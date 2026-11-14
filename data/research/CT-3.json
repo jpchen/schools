@@ -1,0 +1,1114 @@
+{
+ "state": "CT",
+ "part": 3,
+ "schools": [
+  {
+   "id": "ct-kent-school",
+   "name": "Kent School",
+   "state": "CT",
+   "city": "Kent",
+   "metro": null,
+   "website": "https://www.kent-school.edu",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "9-12, PG",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 520,
+   "enrollmentHS": 520,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 62900,
+    "boarding": 83700,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition includes health center, technology and most textbooks; extra fees for health insurance, international students, tuition refund insurance and optional trips."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "admit",
+    "floor": true,
+    "note": "The school publishes 'the complete list of college acceptances for the Classes of 2024-2026' without counts. Harvard, Stanford and MIT are all on it, so each is recorded as at least 1 admit. No matriculation counts are published.",
+    "source": "https://www.kent-school.edu/fs/pages/460"
+   },
+   "classSize": 11,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published on the pages opened",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1313,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": null,
+    "nicheRank": "#11 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL); #9 in Connecticut and #166 in the US (Niche 2026, via Yahoo)",
+    "usNewsRank": null,
+    "text": "Level 4 on Niche's 2026 national rank of #166 among private high schools (reported by Yahoo News). Boarding School Review's 2026-27 listing gives an average SAT of 1313, which alone would be level 3. Four National Merit semifinalists in the 2027 program. Kent labels its top courses 'Advanced Studies'; Boarding School Review lists 64 advanced courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Advanced Studies in Calculus (through series and basic differential equations); Advanced Studies in Postcalculus: independent term courses whose recent topics include multivariate calculus, linear algebra, number theory, statistics and the mathematics of chaos; Advanced Studies in Statistics",
+    "via": null,
+    "source": "https://www.kent-school.edu/academics/course-catalog"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's full team list has Girls Volleyball only; no boys' volleyball team.",
+    "source": "https://www.kent-school.edu/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra, Concert Band, Jazz Band, Concert Choir, auditioned Chamber Choir, a cappella groups (Kentones, Kentettes, Vox Nova), chapel choir; separate dance, drama and visual arts programs.",
+    "source": "https://www.kent-school.edu/arts/music"
+   },
+   "highlights": "Episcopal boarding and day school of 520 students in grades 9-12 plus postgraduates, with its own Advanced Studies curriculum and an engineering program.",
+   "sources": [
+    {
+     "label": "Kent tuition and fees 2026-27",
+     "url": "https://www.kent-school.edu/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "Kent college acceptances, classes of 2024-2026",
+     "url": "https://www.kent-school.edu/fs/pages/460"
+    },
+    {
+     "label": "Kent college counseling",
+     "url": "https://www.kent-school.edu/academics/college-counseling"
+    },
+    {
+     "label": "Kent course catalog",
+     "url": "https://www.kent-school.edu/academics/course-catalog"
+    },
+    {
+     "label": "Kent athletics teams list",
+     "url": "https://www.kent-school.edu/athletics/teams"
+    },
+    {
+     "label": "Kent music",
+     "url": "https://www.kent-school.edu/arts/music"
+    },
+    {
+     "label": "Kent About (520 students, grades 9-12 and PG)",
+     "url": "https://www.kent-school.edu/about"
+    },
+    {
+     "label": "Boarding School Review: Kent School, 2026-27 quick facts (SAT, class size, ratio)",
+     "url": "https://www.boardingschoolreview.com/kent-school-profile"
+    },
+    {
+     "label": "NMSC Connecticut semifinalists, 2027 program",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (Stacker via AOL)",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+     "label": "Niche 2026 Connecticut private high school ranks with national ranks (Yahoo News)",
+     "url": "https://www.yahoo.com/news/articles/connecticut-best-private-school-america-200341759.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-miss-porters-school",
+   "name": "Miss Porter's School",
+   "state": "CT",
+   "city": "Farmington",
+   "metro": "Greater Hartford",
+   "website": "https://www.porters.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Girls",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 340,
+   "enrollmentHS": 340,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 62000,
+    "boarding": 79900,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Families may incur about $1,000-$2,000 of additional expenses a year (insurance, etc.)."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 2,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The college advising page lists where each class of the past five years enrolled, without counts. Harvard appears in 2022, Stanford in 2023 and 2025, MIT in 2022; each is recorded as the number of class years in which it appears (a lower bound).",
+    "source": "https://www.porters.org/college-advising/"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": 40,
+    "note": "Boarding School Review listing; year not stated",
+    "source": "https://www.boardingschoolreview.com/miss-porter-s-school-profile"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": 25,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": null,
+    "nicheRank": "#7 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL); #7 in Connecticut and #159 in the US (Niche 2026, via Yahoo)",
+    "usNewsRank": null,
+    "text": "Level 4 on Niche's 2026 national rank of #159 among private high schools (reported by Yahoo News). The school does not publish test averages; Boarding School Review lists an average ACT of 25 (year not stated). Porter's top courses are its own Advanced Interdisciplinary Seminar (AIS) courses, which it presents as its alternative to AP. One National Merit semifinalist in the 2027 program."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AIS Calculus 1-2, AIS Mathematics: Multivariable Calculus, AIS Mathematics: Linear Algebra With Applications, AIS Mathematics: Post-Calculus Through Narrative (school booklet, Nov 2024); the current curriculum page also lists AIS Mathematics: Discrete Math and AIS Mathematics: Number Theory",
+    "via": null,
+    "source": "https://asset.findingschool.com/attachments/user_file/user240531_file/7de537413a7432aea41b90079197ed7c.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "Girls' school; no boys' teams.",
+    "source": "https://www.porters.org/sport/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra course, private lessons across instruments, music theory and composition, theater in Hacker Theater, dance in the Gaines Dance Barn, a music building with six grand pianos, studios, kilns, a darkroom and two galleries in the Olin Arts and Science Center.",
+    "source": "https://www.porters.org/arts-facilities/"
+   },
+   "highlights": "Girls' boarding and day school (65% boarding, 28 countries) built around its own Advanced Interdisciplinary Seminar courses.",
+   "sources": [
+    {
+     "label": "Porter's tuition 2026-27",
+     "url": "https://www.porters.org/tuition-and-financial-aid/"
+    },
+    {
+     "label": "Porter's admission page, 'by the numbers' 2026-27",
+     "url": "https://www.porters.org/admission/"
+    },
+    {
+     "label": "Porter's college advising: destinations for the past five classes",
+     "url": "https://www.porters.org/college-advising/"
+    },
+    {
+     "label": "Porter's curriculum and departments",
+     "url": "https://www.porters.org/curriculum-and-departments/"
+    },
+    {
+     "label": "Porter's 'Learn' academic booklet, November 2024 (AIS course list; PDF hosted by FindingSchool)",
+     "url": "https://asset.findingschool.com/attachments/user_file/user240531_file/7de537413a7432aea41b90079197ed7c.pdf"
+    },
+    {
+     "label": "Porter's sports list",
+     "url": "https://www.porters.org/sport/"
+    },
+    {
+     "label": "Porter's music",
+     "url": "https://www.porters.org/music/"
+    },
+    {
+     "label": "Porter's arts facilities",
+     "url": "https://www.porters.org/arts-facilities/"
+    },
+    {
+     "label": "Boarding School Review: Miss Porter's School (ACT, acceptance rate)",
+     "url": "https://www.boardingschoolreview.com/miss-porter-s-school-profile"
+    },
+    {
+     "label": "NMSC Connecticut semifinalists, 2027 program",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (Stacker via AOL)",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+     "label": "Niche 2026 Connecticut private high school ranks with national ranks (Yahoo News)",
+     "url": "https://www.yahoo.com/news/articles/connecticut-best-private-school-america-200341759.html"
+    }
+   ],
+   "dated": [
+    "math"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-king-school",
+   "name": "King School",
+   "state": "CT",
+   "city": "Stamford",
+   "metro": "New York metro (Fairfield County)",
+   "website": "https://www.kingschoolct.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 736,
+   "enrollmentHS": 380,
+   "gradClassSize": 100,
+   "tuition": {
+    "day": 59780,
+    "boarding": null,
+    "lower": 51250,
+    "year": "2026-27",
+    "note": "Lower figure is Kindergarten; PreK is $44,990. Lunch ($1,490) and activity fees are extra."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": null,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 'College Matriculation (2022-2026)' list names Harvard without a count, recorded as at least 1. Stanford and MIT are not on that list or on the class of 2026 list; the lists do not claim to be complete, so they are left null.",
+    "source": "https://www.kingschoolct.org/academics/college-counseling/matriculation"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": null,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 24,
+    "nicheGrade": null,
+    "nicheRank": "#21 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL)",
+    "usNewsRank": null,
+    "text": "No level assigned: the 2026-27 school profile publishes no SAT or ACT averages, and none of the rubric's criteria could be verified. What is verified: 5 National Merit semifinalists in the 2027 program from a class of 100 (5%), 24 AP and 46 honors courses plus Advanced Seminars beyond AP, and #21 among Connecticut private high schools on Niche 2027."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB and BC, AP Statistics, Multivariable Calculus (Advanced Seminar), Linear Algebra & Differential Equations",
+    "via": null,
+    "source": "https://www.kingschoolct.org/academics/high-school/curriculum"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle School math courses listed: Pre-Algebra 6, Pre-Algebra 7, Algebra 8, Algebra, Number Theory, and Probability (ANTAP), and Honors Geometry.",
+    "source": "https://www.kingschoolct.org/academics/middle-school/curriculum"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Upper School team list has volleyball for girls only (Varsity Girls and two JV teams, fall); no boys' volleyball.",
+    "source": "https://www.kingschoolct.org/athletics/upper-school"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choir, band, jazz and instrumental ensembles, guitar, piano, music theory, theater and musical theater, audio engineering and stagecraft; Certificate of Distinction in Performing Arts and in Art and Design.",
+    "source": "https://www.kingschoolct.org/arts/us-performing-arts"
+   },
+   "highlights": "PreK-12 day school whose ASPIRE program places students in research labs; class of 2027 has 100 students.",
+   "sources": [
+    {
+     "label": "King tuition and fees 2026-27",
+     "url": "https://www.kingschoolct.org/admission/tuition"
+    },
+    {
+     "label": "King School Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1796135771/kinglow/f9rxz5dwtetcklzrdzpx/KingSchoolProfile2627.pdf"
+    },
+    {
+     "label": "King college counseling",
+     "url": "https://www.kingschoolct.org/academics/college-counseling"
+    },
+    {
+     "label": "King college matriculation: class of 2026 and 2022-2026",
+     "url": "https://www.kingschoolct.org/academics/college-counseling/matriculation"
+    },
+    {
+     "label": "King Upper School curriculum",
+     "url": "https://www.kingschoolct.org/academics/high-school/curriculum"
+    },
+    {
+     "label": "King Middle School curriculum",
+     "url": "https://www.kingschoolct.org/academics/middle-school/curriculum"
+    },
+    {
+     "label": "King Upper School athletics",
+     "url": "https://www.kingschoolct.org/athletics/upper-school"
+    },
+    {
+     "label": "King Upper School performing arts",
+     "url": "https://www.kingschoolct.org/arts/us-performing-arts"
+    },
+    {
+     "label": "Private School Review: King School, 2026-27 quick facts (736 students, 5:1, school verified)",
+     "url": "https://www.privateschoolreview.com/king-school-profile"
+    },
+    {
+     "label": "NMSC Connecticut semifinalists, 2027 program",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (Stacker via AOL)",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level (null: no rubric criterion verifiable)",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-greenwich-country-day-school",
+   "name": "Greenwich Country Day School",
+   "state": "CT",
+   "city": "Greenwich",
+   "metro": "New York metro (Fairfield County)",
+   "website": "https://www.gcds.net",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "N-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1251,
+   "enrollmentHS": null,
+   "gradClassSize": 119,
+   "tuition": {
+    "day": 63600,
+    "boarding": null,
+    "lower": 56315,
+    "year": "2026-27",
+    "note": "Lower figure is Pre-K through Grade 2; Nursery is $48,635, Grades 3-5 $59,150, Grades 6-8 $60,725."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 0,
+    "mit": 2,
+    "window": "2021-25",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's '2021 - 2025 Matriculation' list, which gives a count for every college (387 matriculations in all): Harvard 2, MIT 2. Stanford does not appear on it, recorded as 0. The class of 2025 list (119 students) has MIT 1 and neither Harvard nor Stanford. No class of 2026 list was posted.",
+    "source": "https://www.gcds.net/academics/college-counseling"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": null,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": null,
+    "text": "No level assigned: the school publishes no SAT or ACT averages and no school profile could be found, so none of the rubric's criteria could be verified. What is verified: 7 National Merit semifinalists in the 2026 program (Patch, Sept 2025) and 1 in the 2027 program; the class of 2025 had 119 graduates. The Upper School's top courses are its own application-only 'Advanced Applied' courses, and it lists over 180 courses. Not in Niche 2027's Connecticut private top 25."
+   },
+   "math": {
+    "level": 5,
+    "courses": "AAM: Advanced Calculus (college Calculus I-II), AAM: Multivariable Calculus (with an introduction to proof and linear algebra: vector spaces, linear transformations, eigenvalues), AAM: Discrete Mathematics, AAM: Advanced Statistics, AAM: Advanced Seminar in Mathematics (proof writing; real analysis, complex analysis, differential equations, number theory or graph theory)",
+    "via": null,
+    "source": "https://sites.google.com/gcds.net/2024-2025academicguide/academic-program/mathematics"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: the Middle School academic program page does not list math courses.",
+    "source": "https://www.gcds.net/academics/middle-school-grades-6-8-/middle-school-academic-program"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Upper School team list has volleyball only in the fall (Varsity, JV and 3rd, playing girls' schools such as Holy Child); the spring list has no volleyball, so there is no boys' volleyball team.",
+    "source": "https://www.gcds.net/athletics/upper-school-teams-schedules?schoollevel=Upper%20School"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Theatre (main-stage musicals in three divisions), instrumental and choral music, music theory and technology, dance, visual arts; an Arts Diploma program in the Upper School. The school announced a partnership with a Juilliard pilot collaboration in August 2026 (headline only; details not opened).",
+    "source": "https://www.gcds.net/arts/performing-arts"
+   },
+   "highlights": "Nursery-12 day school whose Upper School offers its own Advanced Applied courses, a junior thesis and diploma programs.",
+   "sources": [
+    {
+     "label": "GCDS tuition 2026-27",
+     "url": "https://www.gcds.net/admissions/tuition-affordability"
+    },
+    {
+     "label": "GCDS college counseling: 2021-2025 and class of 2025 matriculation",
+     "url": "https://www.gcds.net/academics/college-counseling"
+    },
+    {
+     "label": "GCDS Upper School Academic Program Guide 2024-25: Mathematics",
+     "url": "https://sites.google.com/gcds.net/2024-2025academicguide/academic-program/mathematics"
+    },
+    {
+     "label": "GCDS Upper School overview (1:6 faculty/student ratio)",
+     "url": "https://www.gcds.net/academics/upper-school-grades-9-12-/upper-school-overview"
+    },
+    {
+     "label": "GCDS Upper School academic program",
+     "url": "https://www.gcds.net/academics/upper-school-grades-9-12-/upper-school-academic-program"
+    },
+    {
+     "label": "GCDS Upper School teams by season",
+     "url": "https://www.gcds.net/athletics/upper-school-teams-schedules?schoollevel=Upper%20School"
+    },
+    {
+     "label": "GCDS Varsity Volleyball schedule 2026-27",
+     "url": "https://www.gcds.net/athletics/upper-school-teams-schedules/varsity-volleyball?schoollevel=Upper%20School"
+    },
+    {
+     "label": "GCDS performing arts",
+     "url": "https://www.gcds.net/arts/performing-arts"
+    },
+    {
+     "label": "GCDS arts overview",
+     "url": "https://www.gcds.net/arts/arts-at-gcds"
+    },
+    {
+     "label": "GCDS Middle School academic program",
+     "url": "https://www.gcds.net/academics/middle-school-grades-6-8-/middle-school-academic-program"
+    },
+    {
+     "label": "Private School Review: Greenwich Country Day School (1,251 students; the listing credits NCES and does not state the data year)",
+     "url": "https://www.privateschoolreview.com/greenwich-country-day-school-profile"
+    },
+    {
+     "label": "Patch: Greenwich National Merit semifinalists, 2026 program (Sept 12, 2025)",
+     "url": "https://patch.com/connecticut/greenwich/29-greenwich-students-named-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "NMSC Connecticut semifinalists, 2027 program",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (Stacker via AOL)",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    }
+   ],
+   "dated": [
+    "math",
+    "enrollment"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "enrollment: 1,251 confirmed on Private School Review, but that listing credits NCES and gives no data year (not a 2026-27 school figure as the source label said); source label corrected and 'enrollment' added to dated"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.level (null: no rubric criterion verifiable)",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-st-lukes-school",
+   "name": "St. Luke's School",
+   "state": "CT",
+   "city": "New Canaan",
+   "metro": "New York metro (Fairfield County)",
+   "website": "https://www.stlukesct.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "5-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 592,
+   "enrollmentHS": 379,
+   "gradClassSize": 95,
+   "tuition": {
+    "day": 59070,
+    "boarding": null,
+    "lower": 54100,
+    "year": "2026-27",
+    "note": "Lower figure is Grades 5-6; Grades 7-8 are $56,480. Lunch included; other fees average about $1,250."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 0,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's 'Classes 2022-2026' matriculation list, which shows a count beside every college with more than one student: Harvard (3), MIT listed once without a count (1). Stanford does not appear on it, recorded as 0. The class of 2026 list includes MIT.",
+    "source": "https://www.stlukesct.org/academics/college-counseling"
+   },
+   "classSize": 13,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1350,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 4,
+    "nicheGrade": null,
+    "nicheRank": "#20 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL)",
+    "usNewsRank": null,
+    "text": "Level 3 on the 2025-26 school profile: class of 2025 SAT averages 680 reading + 670 math (1350) and ACT 31. Three National Merit semifinalists in the 2027 program (class of 2026 had 95 students). Since 2021-22 the school has kept only four APs (Spanish, French, Calculus AB and BC) and runs 40+ of its own Advanced college-level courses."
+   },
+   "math": {
+    "level": 5,
+    "courses": "AP Calculus AB and BC, Advanced Statistics, Advanced Multivariable Calculus (through Stokes' theorem), Advanced Abstract Mathematics (proof writing; number theory, modern algebra, mathematical logic; prerequisite Multivariable Calculus). The two post-BC courses may not run every year.",
+    "via": null,
+    "source": "https://issuu.com/stlukesschool/docs/sls_curriculum_guide"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle School offers Algebra 7 (a complete algebra course) and Geometry MS (formal proof), alongside Linear Topics in Algebra for eighth graders (2026-27 Curriculum Guide).",
+    "source": "https://issuu.com/stlukesschool/docs/sls_curriculum_guide"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The 2025-26 school profile lists every sport by season; volleyball is marked '(Girls)' only. No boys' volleyball.",
+    "source": "https://issuu.com/stlukesschool/docs/sls_profile_2025-2026"
+   },
+   "arts": {
+    "level": 2,
+    "text": "40 courses in music, theater and visual arts: Band (concert and jazz), Chorale, Digital Music Production, Acting I-III, theater design, ceramics, photography, painting. Seldin Performing Arts Center and a black box theater host seven productions a year; the profile says the theater department won 17 all-state awards in six years.",
+    "source": "https://issuu.com/stlukesschool/docs/sls_profile_2025-2026"
+   },
+   "highlights": "Grades 5-12 day school that replaced most APs with its own Advanced curriculum and runs Global, Literary and STEM Scholars programs.",
+   "sources": [
+    {
+     "label": "St. Luke's tuition 2026-27",
+     "url": "https://www.stlukesct.org/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "SLS Profile 2025-2026 (Issuu; enrollment, class size, test averages, sports, curriculum)",
+     "url": "https://issuu.com/stlukesschool/docs/sls_profile_2025-2026"
+    },
+    {
+     "label": "SLS Curriculum Guide 2026-2027 (Issuu)",
+     "url": "https://issuu.com/stlukesschool/docs/sls_curriculum_guide"
+    },
+    {
+     "label": "St. Luke's college counseling: class of 2026 and classes 2022-2026 matriculation",
+     "url": "https://www.stlukesct.org/academics/college-counseling"
+    },
+    {
+     "label": "St. Luke's Upper School athletics",
+     "url": "https://www.stlukesct.org/athletics/upper-school-athletics"
+    },
+    {
+     "label": "St. Luke's Upper School arts",
+     "url": "https://www.stlukesct.org/arts/upper-school-arts"
+    },
+    {
+     "label": "NMSC Connecticut semifinalists, 2027 program",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (Stacker via AOL)",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-hall-high-school",
+   "name": "Hall High School",
+   "state": "CT",
+   "city": "West Hartford",
+   "metro": "Greater Hartford",
+   "website": "https://hall.whps.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "District public high school, one of two in West Hartford Public Schools",
+   "enrollment": 1313,
+   "enrollmentHS": 1313,
+   "gradClassSize": 334,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for residents."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "admit",
+    "floor": true,
+    "note": "The 2026-27 school profile lists colleges that accepted members of the class of 2026 (334 graduates), without counts. Stanford and MIT are on the list, recorded as at least 1 admit each. Harvard is not on the list; the list does not claim to be complete, so Harvard is null. No matriculation counts are published.",
+    "source": "https://drive.google.com/file/d/1JKRW87Texl5bus7rqMxtlJGoPXMsAbHQ/view"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school; not applicable",
+    "source": null
+   },
+   "academics": {
+    "level": 1,
+    "satAvg": 1130,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 29,
+    "nicheGrade": "A+",
+    "nicheRank": "#13 Best Public High School in Connecticut (Niche 2027, via Stacker)",
+    "usNewsRank": "#368 National, #8 in Connecticut (2026-27)",
+    "text": "Literal rubric result from the only test average published: the 2026 Connecticut School Day SAT, taken by all juniors, averaged 578 reading/writing + 552 math (1130; 12% scored 1400+). Other verified markers: US News 2026-27 #368 nationally and #8 in Connecticut; 4 National Merit semifinalists in the 2027 program and 4 listed for 2025-26; 29 AP courses; 654 students took 1,723 AP exams in 2026 with 86% scoring 3 or higher."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC (UConn ECE), AP Statistics (UConn ECE), Discrete Mathematics (UConn ECE), Honors Multivariable Calculus (grade 12, after BC; UConn MATH 2110Q credit)",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1HhNBfBuuUxW4b1aNZrTJMmRYCogRWtNu/view"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "2026 CIAC Class M semifinalist (14-6): beat Newtown 3-0 and Darien 3-1, then lost 3-0 to top seed Maloney. Class M was the middle of three CIAC divisions (L, M, S) in 2026. 2025: CIAC Class L quarterfinalist (12-9), beat Glastonbury 3-2 and lost 3-2 to Conard. 2024: 8-9. Boys' Volleyball is on the school's spring sports list.",
+    "source": "https://www.maxpreps.com/tournament/p63ElxPjo0ukP6iOaJPdnw/6IH5qMw8oEWLrBJiPLuSaw/boys-volleyball-26/2026-ciac-boys-volleyball-state-championship-(connecticut)-class-m.htm"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Hall's Concert Jazz Band was one of 20 national finalists at Jazz at Lincoln Center's Essentially Ellington in 2026, its 15th appearance, and a finalist again in 2025; a combo was a Mingus competition finalist. Also the I Giovani Solisti string ensemble, the annual Pops 'n Jazz show, choirs, orchestra, bands and theatre arts.",
+    "source": "https://www.hallhighjazz.com"
+   },
+   "highlights": "West Hartford public high school with a nationally known jazz program (15 Essentially Ellington finals appearances).",
+   "sources": [
+    {
+     "label": "Hall High School 2026-27 School Profile (PDF)",
+     "url": "https://drive.google.com/file/d/1JKRW87Texl5bus7rqMxtlJGoPXMsAbHQ/view"
+    },
+    {
+     "label": "West Hartford Public Schools 2026-2027 Program of Studies (PDF)",
+     "url": "https://drive.google.com/file/d/1HhNBfBuuUxW4b1aNZrTJMmRYCogRWtNu/view"
+    },
+    {
+     "label": "Hall school counseling forms and documents (profile link)",
+     "url": "https://hall.whps.org/school-counseling/formsanddocuments"
+    },
+    {
+     "label": "Hall athletics (sports list)",
+     "url": "https://hall.whps.org/athletics"
+    },
+    {
+     "label": "Hall music arts department",
+     "url": "https://hall.whps.org/departments-and-programs/arts/performing-arts"
+    },
+    {
+     "label": "Hall High jazz (Essentially Ellington results)",
+     "url": "https://www.hallhighjazz.com"
+    },
+    {
+     "label": "US News Best High Schools 2026-27: Hall High School",
+     "url": "https://www.usnews.com/education/best-high-schools/connecticut/districts/west-hartford-school-district/hall-high-school-4566"
+    },
+    {
+     "label": "MaxPreps: 2026 CIAC Boys Volleyball Class M bracket",
+     "url": "https://www.maxpreps.com/tournament/p63ElxPjo0ukP6iOaJPdnw/6IH5qMw8oEWLrBJiPLuSaw/boys-volleyball-26/2026-ciac-boys-volleyball-state-championship-(connecticut)-class-m.htm"
+    },
+    {
+     "label": "MaxPreps: Hall boys volleyball 2025-26 schedule",
+     "url": "https://www.maxpreps.com/ct/west-hartford/hall-titans/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps: Hall boys volleyball 2024-25 schedule",
+     "url": "https://www.maxpreps.com/ct/west-hartford/hall-titans/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps: 2025 CIAC Boys Volleyball Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/4e_3jf8HV0GbFx22sWw2qA/2MQwwBPkk0iW0Mhk-vRaPg/boys-volleyball-25/2025-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "MaxPreps: Hall boys volleyball 2023-24 schedule",
+     "url": "https://www.maxpreps.com/ct/west-hartford/hall-titans/volleyball/boys/23-24/schedule/"
+    },
+    {
+     "label": "NMSC Connecticut semifinalists, 2027 program",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut (Stacker)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "MaxPreps: Connecticut boys volleyball playoffs index (2026 Classes L, M, S)",
+     "url": "https://www.maxpreps.com/ct/volleyball/boys/playoffs/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: the 14-6 record is Hall's 2026 record, not Maloney's (wording fixed); 2025 record 12-9 belongs to Hall, not Conard (wording fixed); added the 2025 second-round win over Glastonbury; level unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-south-windsor-high-school",
+   "name": "South Windsor High School",
+   "state": "CT",
+   "city": "South Windsor",
+   "metro": "Greater Hartford",
+   "website": "https://highschool.southwindsorschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "District public high school (grades 9-12), South Windsor Public Schools",
+   "enrollment": 1481,
+   "enrollmentHS": 1481,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for residents."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile, matriculation list or acceptance list was found on the school or district website.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school; not applicable",
+    "source": null
+   },
+   "academics": {
+    "level": 1,
+    "satAvg": 1099,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#16 Best Public High School in Connecticut (Niche 2027, via Stacker)",
+    "usNewsRank": "#717 National, #15 in Connecticut (US News, as shown 2026-12-30)",
+    "text": "Literal rubric result from the only test average found: the March 2026 Connecticut SAT, taken by 98.4% of juniors, averaged a combined 1,099 (state 966) per the district's assessment memo. Other verified markers: 9 National Merit semifinalists in the 2027 program; US News #717 nationally and #15 in Connecticut; 97.3% four-year graduation rate (2025 cohort)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, UConn Discrete Math, Multivariable Calculus (after AP Calculus BC; no college credit)",
+    "via": null,
+    "source": "https://sites.google.com/apps.southwindsorschools.org/course-catalog/math"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "CIAC Class L tournament qualifier in 2026 (10-10; lost 3-0 to Enfield in its first tournament match) and 2024 (13-7; lost 3-2 to New Canaan in the first round). 2025: 3-13, no tournament match. 'Volleyball - Boys' is on the school's sports list.",
+    "source": "https://www.maxpreps.com/ct/south-windsor/south-windsor-bobcats/volleyball/boys/25-26/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Symphonic Band, honors Wind Ensemble, String Orchestra, honors Chamber Orchestra, 'Sound Factory' Concert Chorus, honors Treble Choir and other auditioned ensembles, guitar, piano, theatre management.",
+    "source": "https://sites.google.com/apps.southwindsorschools.org/course-catalog/music"
+   },
+   "highlights": "Nine National Merit semifinalists in the 2027 program; Multivariable Calculus offered after AP Calculus BC.",
+   "sources": [
+    {
+     "label": "SWHS 2025-26 Profile and Performance Report (CT State Department of Education; PDF)",
+     "url": "https://files.smartsites.parentsquare.com/6874/2025-26_swhs_profile_and_performance_report.pdf"
+    },
+    {
+     "label": "South Windsor Public Schools: Summary of 2026 Student Assessment Results (CT SAT)",
+     "url": "https://files.smartsites.parentsquare.com/6874/2026_memo_for__assessment_report_.pdf"
+    },
+    {
+     "label": "South Windsor school profile and performance reports page",
+     "url": "https://www.southwindsorschools.org/school-profile-and-performance-repo"
+    },
+    {
+     "label": "SWHS Course Catalog: Math (2026-27)",
+     "url": "https://sites.google.com/apps.southwindsorschools.org/course-catalog/math"
+    },
+    {
+     "label": "SWHS Course Catalog: Music (2026-27)",
+     "url": "https://sites.google.com/apps.southwindsorschools.org/course-catalog/music"
+    },
+    {
+     "label": "SWHS athletics (sports list)",
+     "url": "https://highschool.southwindsorschools.org/228470_2"
+    },
+    {
+     "label": "MaxPreps: South Windsor boys volleyball 2025-26 schedule",
+     "url": "https://www.maxpreps.com/ct/south-windsor/south-windsor-bobcats/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps: South Windsor boys volleyball 2024-25 schedule",
+     "url": "https://www.maxpreps.com/ct/south-windsor/south-windsor-bobcats/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps: South Windsor boys volleyball 2023-24 schedule",
+     "url": "https://www.maxpreps.com/ct/south-windsor/south-windsor-bobcats/volleyball/boys/23-24/schedule/"
+    },
+    {
+     "label": "MaxPreps: 2026 CIAC Boys Volleyball Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/p63ElxPjo0ukP6iOaJPdnw/0p8_poixdEmHnxwZehjYbA/boys-volleyball-26/2026-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "MaxPreps: 2024 CIAC Boys Volleyball Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/L8KSX7F4Ee6A1Aqb9tl3hA/L8KSYLF4Ee6A1Aqb9tl3hA/boys-volleyball-24/2024-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "US News Best High Schools search listing: South Windsor High School",
+     "url": "https://www.usnews.com/education/best-high-schools/search?name=South%20Windsor&state-urlname=connecticut"
+    },
+    {
+     "label": "NMSC Connecticut semifinalists, 2027 program",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut (Stacker)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: 'lost 3-0 at Enfield' changed to 'to Enfield' (the bracket and schedule do not show the venue); level unchanged"
+    ],
+    "confirmed": [
+     "hsm (null: no profile or college list found)",
+     "tuition",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1420 @@
+{
+ "state": "CT",
+ "part": 1,
+ "schools": [
+  {
+   "id": "ct-choate-rosemary-hall",
+   "name": "Choate Rosemary Hall",
+   "state": "CT",
+   "city": "Wallingford",
+   "metro": null,
+   "website": "https://www.choate.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12, PG",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 861,
+   "enrollmentHS": 861,
+   "gradClassSize": 247,
+   "tuition": {
+    "day": 56610,
+    "boarding": 73530,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Plus a $1,000 technology fee (totals $57,610 day, $74,530 boarding)."
+   },
+   "hsm": {
+    "harvard": 21,
+    "stanford": 3,
+    "mit": 10,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School Profile 2026-27 lists every college where three or more graduates of the classes of 2022-2026 enrolled. The previous profile (classes of 2021-2025) listed Harvard 20, Stanford 8, MIT 10.",
+    "source": "https://resources.finalsite.net/images/v1791298289/choate/xot0zloyj9ckufbdd8qj/College-Profile26-27.pdf"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": 16,
+    "note": "Boarding School Review profile (undated listing); not published on the school's own pages opened",
+    "source": "https://www.boardingschoolreview.com/choate-rosemary-hall-profile"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL); #3 Best Private High School in America (Niche 2026, via Yahoo News)",
+    "usNewsRank": null,
+    "text": "Level 5 on Niche's national ranking: #3 private high school in America in the 2026 edition (reported by Yahoo News/Hearst). The school profile gives no average SAT, only middle 50% ranges for all testers in the class of 2026, including test-optional applicants: SAT 1280-1510 (187 students), ACT 27-34 (67 students). No AP-designated courses (Honors and Advanced designations instead); 210 students took 389 AP exams in 2026 with 79% scoring 4 or 5. The profile lists 11 National Merit semifinalists and 34 commended; the NMSC list for the 2027 program names 10."
+   },
+   "math": {
+    "level": 5,
+    "courses": "Linear Algebra Honors, Multivariable Calculus Honors, Applied Differential Equations Honors, Game Theory Honors, and the Seminars in Modern Mathematics: Foundations of Modern Mathematics (set theory, axiom of choice, constructing the reals), Topics in Modern Mathematics (groups, rings, metric spaces, compactness) and Research Topics in Modern Mathematics",
+    "via": null,
+    "source": "https://web.archive.org/web/20260501150104/https://www.choate.edu/fs/resource-manager/view/1aadcade-ce31-40cb-b16e-a4dbdd1e8568"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Fields a boys' varsity volleyball team (listed as 'Volleyball - Boys Varsity' with a 2026-27 roster on the school's athletics site). The team page's Championships & Records section is empty and no 2024-2026 title was found. Choate is not a CIAC member, so it does not play in the state tournament.",
+    "source": "https://www.choate.edu/athletics/teams-programs/team/team-page/~athletics-team-id/285"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Paul Mellon Arts Center (I.M. Pei, 1972) and the 51,761 sq ft Ann and George Colony Hall (2019, Robert A.M. Stern Architects) with performance hall, recital hall and dance studio; Arts Concentration signature program; Symphony Orchestra, Concert Orchestra, Wind Ensemble, 18-piece Jazz Ensemble, Chorale and Chamber Chorus; three terms of arts required for the diploma.",
+    "source": "https://www.choate.edu/arts/facilities"
+   },
+   "highlights": "Boarding and day school of 861 with a 300-course catalogue, eight signature programs and a math sequence that runs past linear algebra into proof-based seminars in modern mathematics.",
+   "sources": [
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://www.choate.edu/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "School Profile 2026-27 (enrollment, class of 2027, test ranges, five-year matriculation counts)",
+     "url": "https://resources.finalsite.net/images/v1791298289/choate/xot0zloyj9ckufbdd8qj/College-Profile26-27.pdf"
+    },
+    {
+     "label": "School Profile 2025-26, archived copy (earlier five-year matriculation counts)",
+     "url": "https://web.archive.org/web/20251030013707/https://www.choate.edu/fs/resource-manager/view/bc94ab2f-e012-4e80-b17a-ab480ce7ced1"
+    },
+    {
+     "label": "Course Catalogue 2026-27 (Wayback snapshot of 2026-05-01)",
+     "url": "https://web.archive.org/web/20260501150104/https://www.choate.edu/fs/resource-manager/view/1aadcade-ce31-40cb-b16e-a4dbdd1e8568"
+    },
+    {
+     "label": "Teams and programs (full sports list)",
+     "url": "https://www.choate.edu/athletics/teams-programs"
+    },
+    {
+     "label": "Boys' varsity volleyball team page",
+     "url": "https://www.choate.edu/athletics/teams-programs/team/team-page/~athletics-team-id/285"
+    },
+    {
+     "label": "Arts overview",
+     "url": "https://www.choate.edu/arts"
+    },
+    {
+     "label": "Arts facilities",
+     "url": "https://www.choate.edu/arts/facilities"
+    },
+    {
+     "label": "Boarding School Review profile (class size 12, acceptance rate 16%)",
+     "url": "https://www.boardingschoolreview.com/choate-rosemary-hall-profile"
+    },
+    {
+     "label": "College Transitions summary of the 2026-27 profile (cross-check)",
+     "url": "https://www.collegetransitions.com/blog/choate-rosemary-hall-college-matriculation-and-academic-profile-2026/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (rank, Niche grade, enrollment, ratio) via Stacker/AOL",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+     "label": "Niche 2026 CT private high schools with national ranks, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/connecticut-best-private-school-america-200341759.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.text",
+     "math",
+     "volleyball",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-the-hotchkiss-school",
+   "name": "The Hotchkiss School",
+   "state": "CT",
+   "city": "Lakeville",
+   "metro": null,
+   "website": "https://www.hotchkiss.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12, PG",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 633,
+   "enrollmentHS": 633,
+   "gradClassSize": 173,
+   "tuition": {
+    "day": 67450,
+    "boarding": 79350,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Plus fees including an $850 technology fee; published totals are $68,700 day and $80,800 boarding."
+   },
+   "hsm": {
+    "harvard": 18,
+    "stanford": 5,
+    "mit": 8,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School matriculation page gives a count for each college over the classes of 2023, 2024, 2025 and 2026.",
+    "source": "https://www.hotchkiss.org/academics/college-advising/matriculation"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 4,
+   "admitRate": {
+    "pct": 14.8,
+    "note": "Computed from the 2026-27 school profile: 338 admitted of 2,281 applicants (204 matriculated), data as of 8/1/26",
+    "source": "https://resources.finalsite.net/images/v1788986014/hotchkiss/ar6f6p9s1ylaf4aarhrr/26-27_Hotchkiss_School_Profile_FINAL.pdf"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1448,
+    "actAvg": 33,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL); #1 Best Private High School in America (Niche 2026, via Yahoo News)",
+    "usNewsRank": null,
+    "text": "Level 5 on Niche's national ranking: #1 private high school in America in the 2026 edition (reported by Yahoo News/Hearst). School profile 2026-27: class of 2026 average SAT 1448 (middle 50% 1380-1530) and average ACT 33 (33-35), which alone would be level 4. Honors courses are the top level; the profile does not list AP courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Honors Advanced Calculus (AP Calculus BC equivalent), then 600-level post-calculus courses including Multivariable Calculus and Linear Algebra 'and multiple further math electives' (not named in the profile)",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1788986014/hotchkiss/ar6f6p9s1ylaf4aarhrr/26-27_Hotchkiss_School_Profile_FINAL.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The school's full team list has one volleyball program, in the fall (varsity, JV, thirds), whose page lists 'Notable Alumnae'; the spring list has no volleyball.",
+    "source": "https://www.hotchkiss.org/athletics"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Esther Eastman Music Center (2005) with the 715-seat Katherine M. Elfers Hall; Hotchkiss Philharmonic Orchestra, in which students perform alongside professional musicians; Hotchkiss International Piano Competition; Chorus, Orchestra and jazz ensemble; Tremaine Art Gallery; music, studio art, theatre, photography, film and dance; private lessons for credit at no extra cost.",
+    "source": "https://www.hotchkiss.org/arts/esther-eastman-music-center"
+   },
+   "highlights": "Boarding school of 633 (597 in residence) that Niche ranked the #1 private high school in America for 2026; 2,281 applicants for 204 places.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.hotchkiss.org/admission/tuition-financial-aid"
+    },
+    {
+     "label": "School Profile 2026-27 (admission numbers, enrollment, SAT/ACT, curriculum)",
+     "url": "https://resources.finalsite.net/images/v1788986014/hotchkiss/ar6f6p9s1ylaf4aarhrr/26-27_Hotchkiss_School_Profile_FINAL.pdf"
+    },
+    {
+     "label": "College matriculation, classes of 2023-2026",
+     "url": "https://www.hotchkiss.org/academics/college-advising/matriculation"
+    },
+    {
+     "label": "College advising page (links to profile)",
+     "url": "https://www.hotchkiss.org/academics/college-advising"
+    },
+    {
+     "label": "Athletics: full team list by season",
+     "url": "https://www.hotchkiss.org/athletics"
+    },
+    {
+     "label": "Volleyball team page",
+     "url": "https://www.hotchkiss.org/athletics/our-teams/volleyball"
+    },
+    {
+     "label": "Mathematics & Computer Science department",
+     "url": "https://www.hotchkiss.org/academics/academic-departments/mathematics-computer"
+    },
+    {
+     "label": "Arts overview",
+     "url": "https://www.hotchkiss.org/arts"
+    },
+    {
+     "label": "Music program",
+     "url": "https://www.hotchkiss.org/arts/music"
+    },
+    {
+     "label": "Esther Eastman Music Center",
+     "url": "https://www.hotchkiss.org/arts/esther-eastman-music-center"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (rank, Niche grade, enrollment, ratio) via Stacker/AOL",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+     "label": "Niche 2026 CT private high schools with national ranks, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/connecticut-best-private-school-america-200341759.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "No corrections. Note: the course catalog itself (an embedded table that requires a login) could not be opened, so the math level rests on the 2026-27 school profile, which names Multivariable Calculus and Linear Algebra but not the further electives."
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "math",
+     "volleyball",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-hopkins-school",
+   "name": "Hopkins School",
+   "state": "CT",
+   "city": "New Haven",
+   "metro": "New Haven",
+   "website": "https://www.hopkins.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 724,
+   "enrollmentHS": null,
+   "gradClassSize": 138,
+   "tuition": {
+    "day": 55850,
+    "boarding": null,
+    "lower": 55850,
+    "year": "2026-27",
+    "note": "Single tuition for grades 7-12, plus a $455 fee; books, transportation and incidentals run $900-$6,000."
+   },
+   "hsm": {
+    "harvard": 5,
+    "stanford": 2,
+    "mit": 5,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Published as bands for the classes of 2023-2026: Harvard and MIT are in the 'five or more' group, Stanford in the 'two to four' group; the numbers recorded are the band floors. The class of 2026 list alone shows Harvard 3 and Stanford 2, and MIT does not appear on it.",
+    "source": "https://www.hopkins.edu/academics/college-counseling"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published by the school. Private School Review lists 51% (undated, unverified).",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 14,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL); #65 Best Private High School in America (Niche 2026, via Yahoo News)",
+    "usNewsRank": null,
+    "text": "Level 4 on two counts: Niche 2026 national rank #65 among private high schools, and 14 National Merit semifinalists in the 2027 program against a senior class of 138 (10%). School profile 2026-27: class of 2026 SAT middle 50% 1380-1530 (119 students), ACT 30-34 (46 students); no averages published. 34% of the class of 2026 earned National Merit recognition (4 winners, 16 finalists and semifinalists, 32 commended). Hopkins is ending AP classes and exams after 2026-27 in favor of its own Advanced courses; 141 students took 582 AP exams, 81% scoring 4 or 5."
+   },
+   "math": {
+    "level": 5,
+    "courses": "Calculus 1 & 2 (AP Calculus BC equivalent), Linear Algebra Honors, Multivariable Calculus Honors, and a Mathematics Honors Seminar for students who have completed both, with college-level topics that may include differential equations, number theory, complex analysis and topology",
+    "via": null,
+    "source": "https://www.hopkins.edu/ftpimages/82/download/download_11260572.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Course guide sequences Prealgebra, Algebra 1 and Geometry (regular and enriched strands, placement by proficiency test and department approval) but does not state which courses are open to 8th graders.",
+    "source": "https://www.hopkins.edu/ftpimages/82/download/download_11260572.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The school's team pages list only Junior School, JV Girls and Varsity Girls volleyball in the fall; no boys' team in any season.",
+    "source": "https://www.hopkins.edu/athletics/team-pages"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Choir, Orchestra, Jazz/Rock Ensemble and Band for credit; the Concert Choir performs twice a year in Yale's Battell Chapel and a Tour Choir travels abroad every other summer; recording studio and three practice rooms; drama and visual arts programs; 1.5 arts credits required.",
+    "source": "https://www.hopkins.edu/arts/music"
+   },
+   "highlights": "Day school for grades 7-12 on a 108-acre New Haven campus, described in its profile as the third-oldest independent school in the country; 14 National Merit semifinalists in the 2027 program from a senior class of 138.",
+   "sources": [
+    {
+     "label": "Affording Hopkins: tuition 2026-27",
+     "url": "https://www.hopkins.edu/admission/applying-to-hopkins/affording-hopkins"
+    },
+    {
+     "label": "School Profile 2026-27 (enrollment, senior class, test ranges, National Merit)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/82/misc/misc_300038.pdf"
+    },
+    {
+     "label": "College Counseling: matriculation, class of 2026 and classes of 2023-2026",
+     "url": "https://www.hopkins.edu/academics/college-counseling"
+    },
+    {
+     "label": "Hopkins at a Glance (class size, faculty ratio)",
+     "url": "https://www.hopkins.edu/about-us/hopkins-at-a-glance"
+    },
+    {
+     "label": "Course Guide 2026-27 (mathematics)",
+     "url": "https://www.hopkins.edu/ftpimages/82/download/download_11260572.pdf"
+    },
+    {
+     "label": "Curriculum page (course guide links)",
+     "url": "https://www.hopkins.edu/academics/curriculum"
+    },
+    {
+     "label": "Athletics team pages (full list)",
+     "url": "https://www.hopkins.edu/athletics/team-pages"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.hopkins.edu/arts/music"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.hopkins.edu/arts"
+    },
+    {
+     "label": "Private School Review profile (acceptance rate note)",
+     "url": "https://www.privateschoolreview.com/hopkins-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (rank, Niche grade, enrollment, ratio) via Stacker/AOL",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+     "label": "Niche 2026 CT private high schools with national ranks, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/connecticut-best-private-school-america-200341759.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.text",
+     "math",
+     "math8",
+     "volleyball",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-the-loomis-chaffee-school",
+   "name": "The Loomis Chaffee School",
+   "state": "CT",
+   "city": "Windsor",
+   "metro": "Hartford",
+   "website": "https://www.loomischaffee.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12, PG",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 748,
+   "enrollmentHS": 748,
+   "gradClassSize": 216,
+   "tuition": {
+    "day": 59460,
+    "boarding": 77340,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Plus a $1,005 technology fee and a health center fee ($665 boarding, $320 day)."
+   },
+   "hsm": {
+    "harvard": 4,
+    "stanford": 4,
+    "mit": 4,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 college profile lists institutions to which 'four or more' students matriculated 'over the past five years' without counts; Harvard, Stanford and MIT are all on it, so 4 is a floor for each (the five classes are taken to be 2022-2026). Annual lists without counts show all three for the class of 2026, Harvard and Stanford for 2025, and Harvard for 2024.",
+    "source": "https://resources.finalsite.net/images/v1786974202/loomis/npwzbkc1x7xmykwxy4sz/LCCollegeProfile2026-27.pdf"
+   },
+   "classSize": 11,
+   "studentTeacherRatio": 4,
+   "admitRate": {
+    "pct": 16,
+    "note": "Boarding School Review profile (undated listing); not published on the school's own pages opened",
+    "source": "https://www.boardingschoolreview.com/the-loomis-chaffee-school-profile"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL); #26 Best Private High School in America (Niche 2026, via Yahoo News)",
+    "usNewsRank": null,
+    "text": "Level 5 on Niche's national ranking: #26 private high school in America in the 2026 edition (reported by Yahoo News/Hearst). The college profile publishes only middle 50% ranges for the class of 2026, counting all tests whether submitted or not: SAT EBRW 610-750 and Math 590-770, ACT composite 28-33. 19 National Merit semifinalists and 87 commended over five years. No AP-labelled courses: more than 50 'College Level' (CL) courses that the school considers AP level or higher."
+   },
+   "math": {
+    "level": 4,
+    "courses": "CL Multivariable Calculus, CL Linear Algebra (vector spaces, linear transformations, formal proof writing), CL Mathematical Modeling with Differential Equations; independent study beyond these",
+    "via": null,
+    "source": "https://www.loomischaffee.org/academics/departments/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The school's team lists show volleyball only in the fall with girls' varsity, JV and thirds teams; the spring list has no volleyball.",
+    "source": "https://www.loomischaffee.org/athletics/teams/spring"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Three dedicated buildings: Hubbard Music Center (performance hall, nine practice rooms), Richmond Art Center (glass, ceramics, painting, printmaking and digital studios, three galleries) and the Nichols Center for Theater and Dance (opened 2022, Robert A.M. Stern Architects). Concert Choir, Orchestra, Wind Ensemble, Jazz Band, Chamber Singers and chamber groups meet during the class day for credit; 85-120 students take private lessons each year.",
+    "source": "https://www.loomischaffee.org/arts/arts-facilities"
+   },
+   "highlights": "Boarding and day school of 748 (70% boarding) on 300 acres, with 266 courses of which 84 are advanced or college-level.",
+   "sources": [
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://www.loomischaffee.org/admission/tuition-financial-aid"
+    },
+    {
+     "label": "College Admission Profile 2026-27 (class of 2027 size, test ranges, five-year matriculation)",
+     "url": "https://resources.finalsite.net/images/v1786974202/loomis/npwzbkc1x7xmykwxy4sz/LCCollegeProfile2026-27.pdf"
+    },
+    {
+     "label": "Key Facts (enrollment, class size, ratio)",
+     "url": "https://www.loomischaffee.org/about/key-facts"
+    },
+    {
+     "label": "College Guidance page",
+     "url": "https://www.loomischaffee.org/academics/college-guidance"
+    },
+    {
+     "label": "Class of 2026 matriculations",
+     "url": "https://resources.finalsite.net/images/v1786384095/loomis/lbnbxnhk5lytz55xcnun/Classof2026-College-Matriculations.pdf"
+    },
+    {
+     "label": "Class of 2025 matriculations",
+     "url": "https://resources.finalsite.net/images/v1753968550/loomis/iusa982rjunencrmlniv/Classof2025-College-Matriculations.pdf"
+    },
+    {
+     "label": "Class of 2024 matriculations",
+     "url": "https://resources.finalsite.net/images/v1721825834/loomis/jw1b4ssqwxer7awbaeqt/Classof2024-College-Matriculations.pdf"
+    },
+    {
+     "label": "Mathematics department (course descriptions)",
+     "url": "https://www.loomischaffee.org/academics/departments/mathematics"
+    },
+    {
+     "label": "Spring sports and full team navigation",
+     "url": "https://www.loomischaffee.org/athletics/teams/spring"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.loomischaffee.org/arts/music"
+    },
+    {
+     "label": "Arts facilities",
+     "url": "https://www.loomischaffee.org/arts/arts-facilities"
+    },
+    {
+     "label": "Boarding School Review profile (acceptance rate)",
+     "url": "https://www.boardingschoolreview.com/the-loomis-chaffee-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (rank, Niche grade, enrollment, ratio) via Stacker/AOL",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+     "label": "Niche 2026 CT private high schools with national ranks, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/connecticut-best-private-school-america-200341759.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.text",
+     "math",
+     "volleyball",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-the-taft-school",
+   "name": "The Taft School",
+   "state": "CT",
+   "city": "Watertown",
+   "metro": null,
+   "website": "https://www.taftschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12, PG",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 591,
+   "enrollmentHS": 591,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 60050,
+    "boarding": 81400,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Boarding figure includes room and board; books and spending money estimated at $2,000."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 1,
+    "mit": null,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 profile lists colleges where graduates enrolled in 2024-2026 without counts, starring those with three or more. Harvard is starred (floor 3); Stanford is listed without a star (one or two, floor 1); MIT does not appear on the list, which is not stated to be complete.",
+    "source": "https://resources.finalsite.net/images/v1785332184/taft/uhssooxbdaqksjmqwjgu/2627TaftSchoolProfile.pdf"
+   },
+   "classSize": 11,
+   "studentTeacherRatio": 4,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published on the pages opened",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL); #62 Best Private High School in America (Niche 2026, via Yahoo News)",
+    "usNewsRank": null,
+    "text": "Level 4 on Niche's national ranking: #62 private high school in America in the 2026 edition (reported by Yahoo News/Hearst). The 2026-27 school profile publishes no SAT or ACT figures. Honors courses are the school's most advanced level; 200 one-semester courses."
+   },
+   "math": {
+    "level": 5,
+    "courses": "Honors Multivariable Calculus, Honors Differential Equations, Honors Linear Algebra, Honors Graph Theory (rigorous reasoning and proof), Honors Number Theory (proof-writing), Honors Mathematical Logic",
+    "via": null,
+    "source": "https://www.taftschool.org/academics/course-listings/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball found. The school's team list has volleyball only as a fall sport (varsity, JV, III) and nothing in the spring, when boys' volleyball is played in New England; sports offered to both sexes are labelled (Boys)/(Girls) and volleyball carries no boys' entry.",
+    "source": "https://www.taftschool.org/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choral and instrumental music (Jazz Band, Chamber Orchestra), the Music for a While performance series, fine arts, film and performing arts programs, and the Mark W. Potter Gallery; one semester of arts required every year.",
+    "source": "https://www.taftschool.org/arts/programs/music"
+   },
+   "highlights": "Boarding school of 591 with a 4:1 student-faculty ratio and honors mathematics electives in number theory, graph theory and mathematical logic.",
+   "sources": [
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://www.taftschool.org/admission/affording-taft/tuition-and-fees"
+    },
+    {
+     "label": "School Profile 2026-27 (enrollment, class size, ratio, matriculation 2024-2026)",
+     "url": "https://resources.finalsite.net/images/v1785332184/taft/uhssooxbdaqksjmqwjgu/2627TaftSchoolProfile.pdf"
+    },
+    {
+     "label": "College Counseling page",
+     "url": "https://www.taftschool.org/academics/college-counseling"
+    },
+    {
+     "label": "Mathematics course listings",
+     "url": "https://www.taftschool.org/academics/course-listings/mathematics"
+    },
+    {
+     "label": "Athletics teams (full list)",
+     "url": "https://www.taftschool.org/athletics/teams"
+    },
+    {
+     "label": "Music program",
+     "url": "https://www.taftschool.org/arts/programs/music"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.taftschool.org/arts"
+    },
+    {
+     "label": "Boarding School Review profile (cross-check of enrollment and tuition)",
+     "url": "https://www.boardingschoolreview.com/the-taft-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (rank, Niche grade, enrollment, ratio) via Stacker/AOL",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+     "label": "Niche 2026 CT private high schools with national ranks, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/connecticut-best-private-school-america-200341759.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "math",
+     "volleyball",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-greenwich-academy",
+   "name": "Greenwich Academy",
+   "state": "CT",
+   "city": "Greenwich",
+   "metro": "New York metropolitan area",
+   "website": "https://www.greenwichacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Girls",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 833,
+   "enrollmentHS": 347,
+   "gradClassSize": 84,
+   "tuition": {
+    "day": 60820,
+    "boarding": null,
+    "lower": 54260,
+    "year": "2026-27",
+    "note": "Groups IX-XII $60,820; Groups V-VIII $57,070; Groups I-IV $54,530; Pre-Connecting and Connecting $54,260. Lunch, supplies and class trips included."
+   },
+   "hsm": {
+    "harvard": 8,
+    "stanford": 8,
+    "mit": null,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "College counseling page gives a count for every college under 'Matriculations 2022-2026', down to single enrollments. MIT does not appear on it; the page does not state the list is complete, so MIT is left null.",
+    "source": "https://www.greenwichacademy.org/academics/college-counseling"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": null,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 31,
+    "nicheGrade": "A+",
+    "nicheRank": "#19 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL)",
+    "usNewsRank": null,
+    "text": "No rubric criterion could be verified, so the level is left null. The school's 2026-27 Profile for Colleges publishes only middle 50% ranges, not averages: SAT combined 1270-1460 (60 students), ACT composite 30-33 (40 students), as of September 1, 2026. It lists 3 National Merit semifinalists and 12 commended scholars against a class of 2027 of 84 (under 4%); the NMSC list for the 2027 program also names 3. Niche 2027 places it #19 among Connecticut private high schools (outside the state top 10; no national rank found). 31 AP classes are offered through the coordinated program with Brunswick School; 232 students took 614 AP exams in 2026, 86% scoring 4 or 5. Honors Seminars are described as 'post AP'."
+   },
+   "math": {
+    "level": 5,
+    "courses": "AP Calculus AB and BC, AP Statistics, then 'post AP' Honors Seminars in Multivariable Calculus, Linear Algebra, Differential Equations and Abstract Algebra (2026-27 Profile for Colleges). The Upper School web page describes multivariable calculus as an independent study run through Stanford University; the profile does not say how each seminar is delivered.",
+    "via": "multivariable calculus as an independent study through Stanford University, per the Upper School page; delivery of the other Honors Seminars not stated",
+    "source": "https://resources.finalsite.net/images/v1790612672/greenwichacademy/iavhamp0gkckmci6spkn/092826_College_GA_AdmissionsProfile_2026-27.pdf"
+   },
+   "math8": {
+    "level": 4,
+    "text": "From Group VII math is offered at three levels with regular placement tests; Group VIII courses range up to Proof-Based Geometry and Algebra 2 with Trigonometry, though most students finish Algebra 1 with Quadratic Functions by the end of Group VIII.",
+    "source": "https://www.greenwichacademy.org/academics/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Girls' school: no boys' teams. Volleyball is a girls' fall sport here.",
+    "source": "https://www.greenwichacademy.org/athletics/program"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choral groups (Bel Canto, Madrigal Singers, Gospel Choir, coed a cappella) and instrumental ensembles shared with Brunswick School, including the auditioned Blue Notes jazz group; private piano and voice lessons; dance, design, film, theater and visual arts programs with the Luchsinger Gallery.",
+    "source": "https://www.greenwichacademy.org/arts/music"
+   },
+   "highlights": "Girls' day school founded in 1827 that coordinates with its brother school, Brunswick, including coed arts classes and productions; 8 Harvard and 8 Stanford matriculants over the classes of 2022-2026.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.greenwichacademy.org/admission/tuition-affordability"
+    },
+    {
+     "label": "College Counseling: Matriculations 2022-2026",
+     "url": "https://www.greenwichacademy.org/academics/college-counseling"
+    },
+    {
+     "label": "Upper School curriculum (math)",
+     "url": "https://www.greenwichacademy.org/academics/upper-school"
+    },
+    {
+     "label": "Middle School curriculum (math placement)",
+     "url": "https://www.greenwichacademy.org/academics/middle-school"
+    },
+    {
+     "label": "Athletics program (sports by season)",
+     "url": "https://www.greenwichacademy.org/athletics/program"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.greenwichacademy.org/arts/music"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.greenwichacademy.org/arts"
+    },
+    {
+     "label": "Niche 2027 CT private list via Stacker/AOL (rank, grade, ratio 8:1; lists enrollment 832)",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Greenwich National Merit semifinalists, 2026 program (Patch)",
+     "url": "https://patch.com/connecticut/greenwich/29-greenwich-students-named-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Private School Review profile (lists 830 students and a 5:1 ratio; cross-check)",
+     "url": "https://www.privateschoolreview.com/greenwich-academy-profile"
+    },
+    {
+     "label": "2026-27 Profile for Colleges (enrollment, class of 2027, test ranges, National Merit, AP list, Honors Seminars, matriculations 2023-2026)",
+     "url": "https://resources.finalsite.net/images/v1790612672/greenwichacademy/iavhamp0gkckmci6spkn/092826_College_GA_AdmissionsProfile_2026-27.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "enrollment 832 (Niche) corrected to 833 from the school's 2026-27 Profile for Colleges, which the researcher had not found",
+     "enrollmentHS added: 347 (Upper School, 2026-27 profile)",
+     "gradClassSize added: 84 (class of 2027, 2026-27 profile)",
+     "academics.apCount added: 31 (2026-27 profile, coordinated program with Brunswick)",
+     "academics.text rewritten: the school does publish a profile, with SAT/ACT middle 50% ranges and National Merit counts; no averages, so level stays null",
+     "math.level 3 -> 5 and courses expanded: the profile lists Honors Seminars in Abstract Algebra, Differential Equations, Linear Algebra and Multivariable Calculus; source changed to the profile"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "math8",
+     "volleyball",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-brunswick-school",
+   "name": "Brunswick School",
+   "state": "CT",
+   "city": "Greenwich",
+   "metro": "New York metropolitan area",
+   "website": "https://www.brunswickschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1087,
+   "enrollmentHS": null,
+   "gradClassSize": 113,
+   "tuition": {
+    "day": 61400,
+    "boarding": null,
+    "lower": 52000,
+    "year": "2026-27",
+    "note": "2026-2027 schedule: Pre-K and K $52,000; grades 1-4 $54,500; grades 5-8 $57,200; grades 9-12 $61,400."
+   },
+   "hsm": {
+    "harvard": 11,
+    "stanford": 4,
+    "mit": 8,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's 'Composite Matriculation List of 2022-2026' gives counts for colleges with three or more. The class of 2026 table alone shows Harvard 4 and MIT 1.",
+    "source": "https://admissions.brunswickschool.org/about/"
+   },
+   "classSize": 10.2,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published by the school. Private School Review lists 27% (undated, unverified).",
+    "source": null
+   },
+   "academics": {
+    "level": null,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#24 Best Private High School in Connecticut (Niche 2027, via Stacker/AOL)",
+    "usNewsRank": null,
+    "text": "No rubric criterion could be verified: the school publishes no SAT/ACT averages on the pages opened and Niche 2027 places it #24 among Connecticut private high schools (outside the state top 10, no national rank found). National Merit semifinalists: 10 in the 2026 program (Patch), about 9% of a class of 113, and 2 in the 2027 program (NMSC list). AP courses are the top of the standard tracks; the count was not found."
+   },
+   "math": {
+    "level": 5,
+    "courses": "AP Calculus track, Multivariable Calculus, and one in-house proof-based undergraduate-level course each year drawn from Linear Algebra, Real Analysis, Complex Analysis and Mathematical Statistics",
+    "via": null,
+    "source": "https://admissions.brunswickschool.org/upper-school/academics/mathematics/"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Full Algebra I in grades 7-8 for all; accelerated tracks, with a small number of Middle School boys completing Upper School Honors Geometry each year and a few going further.",
+    "source": "https://admissions.brunswickschool.org/middle-school/academics/mathematics/"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No volleyball. The school's Upper School team list (fall, winter, spring) has no volleyball team.",
+    "source": "https://my.brunswickschool.org/athletics/teams/us-teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Instrumental music (Blue Notes jazz ensemble, small combos, large ensembles with three major concerts a year), vocal music, theater and visual arts including computer graphics; arts classes and all productions are coed with Greenwich Academy.",
+    "source": "https://admissions.brunswickschool.org/upper-school/arts/"
+   },
+   "highlights": "Boys' day school on four Greenwich campuses with an average class of 10.2, a $214.7M endowment and a proof-based undergraduate-level math course taught in-house each year.",
+   "sources": [
+    {
+     "label": "Tuition schedule 2026-2027",
+     "url": "https://admissions.brunswickschool.org/apply/tuition-financial-aid/"
+    },
+    {
+     "label": "About: facts and figures, class of 2026 matriculation and composite list 2022-2026",
+     "url": "https://admissions.brunswickschool.org/about/"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://admissions.brunswickschool.org/upper-school/college-counseling/"
+    },
+    {
+     "label": "Upper School mathematics",
+     "url": "https://admissions.brunswickschool.org/upper-school/academics/mathematics/"
+    },
+    {
+     "label": "Middle School mathematics",
+     "url": "https://admissions.brunswickschool.org/middle-school/academics/mathematics/"
+    },
+    {
+     "label": "Upper School teams (full list)",
+     "url": "https://my.brunswickschool.org/athletics/teams/us-teams"
+    },
+    {
+     "label": "Upper School athletics",
+     "url": "https://admissions.brunswickschool.org/upper-school/athletics/"
+    },
+    {
+     "label": "Upper School arts",
+     "url": "https://admissions.brunswickschool.org/upper-school/arts/"
+    },
+    {
+     "label": "Instrumental music",
+     "url": "https://admissions.brunswickschool.org/upper-school/arts/instrumental/"
+    },
+    {
+     "label": "Niche 2027 CT private list via Stacker/AOL (rank, grade, enrollment 1,087)",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Greenwich National Merit semifinalists, 2026 program (Patch)",
+     "url": "https://patch.com/connecticut/greenwich/29-greenwich-students-named-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Private School Review profile (lists 1,046 students; acceptance rate note)",
+     "url": "https://www.privateschoolreview.com/brunswick-school-profile"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "math",
+     "math8",
+     "volleyball",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-staples-high-school",
+   "name": "Staples High School",
+   "state": "CT",
+   "city": "Westport",
+   "metro": "New York metropolitan area",
+   "website": "https://shs.westportps.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned: the single public high school serving the town of Westport",
+   "enrollment": 1600,
+   "enrollmentHS": 1600,
+   "gradClassSize": 404,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; per-pupil expenditure $28,971."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's 'Class of 2024-2026 College Matriculation List' names colleges without counts; Harvard, Stanford and MIT are all on it, so each is at least 1 over the three classes.",
+    "source": "https://drive.google.com/file/d/1S9R_MA6y_0_ZmuTos2IOoAWe859Kk4Zq/view?usp=sharing"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school, no admission process",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1223,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 8,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 26,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Connecticut (Niche 2027, via Stacker)",
+    "usNewsRank": "#270 National, #5 in Connecticut (US News 2026-2027)",
+    "text": "Level 3: mean ACT composite 30.0 (2025-26 school year, middle 50% 28-33) and top 10 in the state on Niche (#2 public, 2027). US News 2026-2027 ranks it #270 nationally, outside the top 250; Niche's national rank could not be opened. Mean SAT for the class of 2026 is 1223 (middle 50% 1090-1360). School profile 2026-27: 26 AP, 43 honors and 7 UConn ECE courses; 588 students took 1,380 AP exams in spring 2026 with a mean score of 4.3."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC, Calculus BC Plus, Multivariable Calculus, Differential Equations (all weighted at college level)",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1789387587/westport/ojcjwailsolqu0fnntpc/StaplesHighSchoolProfile.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Boys' varsity volleyball in the FCIAC. 2024: 12-9, No. 7 seed in the FCIAC tournament (lost the quarterfinal to Darien 3-1), ranked 18th in the final state poll. Won the 2019 CIAC Class L state title over Darien. 2026: one player on the GameTimeCT All-State second team; not among the eight FCIAC quarterfinalists.",
+    "source": "https://www.fciac.net/?p=1205484"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Music ensembles with an honors option, AP Music Theory, AP Art & Design and honors studio, photography and digital design courses; the profile cites active art, music, theater and media programs. Westport Public Schools has been designated a Best Community for Music Education since 2013.",
+    "source": "https://www.wpsarts.org/staplesmusic"
+   },
+   "highlights": "Westport's only public high school: 1,600 students, 40 varsity teams, 26 AP courses and a math sequence that continues to multivariable calculus and differential equations.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (enrollment, tests, AP, courses, class of 2026 outcomes)",
+     "url": "https://resources.finalsite.net/images/v1789387587/westport/ojcjwailsolqu0fnntpc/StaplesHighSchoolProfile.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://shs.westportps.org/general/staples-school-profile"
+    },
+    {
+     "label": "Class of 2024-2026 College Matriculation List",
+     "url": "https://drive.google.com/file/d/1S9R_MA6y_0_ZmuTos2IOoAWe859Kk4Zq/view?usp=sharing"
+    },
+    {
+     "label": "FCIAC 2024 boys' volleyball season recap",
+     "url": "https://www.fciac.net/?p=1205484"
+    },
+    {
+     "label": "FCIAC 2026 boys' volleyball season recap",
+     "url": "https://www.fciac.net/?p=1215326"
+    },
+    {
+     "label": "Westport Public Schools music",
+     "url": "https://www.wpsarts.org/staplesmusic"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut via Stacker (rank, grade, ratio)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "US News Best High Schools, Connecticut top 10, 2025-26 edition via WTNH/Yahoo News (previous edition: #6 in Connecticut)",
+     "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "US News 2026-2027 Best High Schools in Connecticut (state and national rank)",
+     "url": "https://www.usnews.com/education/best-high-schools/connecticut/rankings"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.usNewsRank updated from '#6 in Connecticut (2025-26), national rank not found' to the current US News 2026-2027 edition: #270 National, #5 in Connecticut; academics.text updated to match (level unchanged at 3)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ct-new-canaan-high-school",
+   "name": "New Canaan High School",
+   "state": "CT",
+   "city": "New Canaan",
+   "metro": "New York metropolitan area",
+   "website": "https://www.ncps-k12.org/o/nchs",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned: New Canaan Public Schools' district high school",
+   "enrollment": 1257,
+   "enrollmentHS": 1257,
+   "gradClassSize": 297,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; per-pupil expenditure in 2024-25 was $27,869."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's College Matriculation sheet lists 'colleges attended by recent graduates' with no counts and marks class of 2026 destinations with an asterisk. Stanford and MIT both carry the asterisk, so each enrolled at least one 2026 graduate (recorded as a floor of 1). Harvard is on the list without the asterisk: a recent graduate enrolled there, but the year is not given, so it is left null.",
+    "source": "https://aptg.co/H6sXvY"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school, no admission process",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1249,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 29,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Connecticut (Niche 2027, via Stacker)",
+    "usNewsRank": "#297 National, #6 in Connecticut (US News 2026-2027)",
+    "text": "Level 3: mean ACT composite 31 for the class of 2026 (60 students) and #1 public high school in Connecticut on Niche 2027. US News 2026-2027 ranks it #297 nationally, outside the top 250; Niche's national rank could not be opened. Mean SAT for the class of 2026 is 1249 (287 students; the SAT is state-mandated). 29 AP courses are listed in the 2026-27 profile; 1,354 AP exams in 2026 with 79.2% scoring 4 or 5."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics (UConn credit), High Honors Multivariable Calculus",
+    "via": null,
+    "source": "https://aptg.co/ppN9_b"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "2026 CIAC Class M state champion (3-0 over top seed Maloney; 22-1, the program's first state title) and FCIAC champion in 2025 and 2026. Class M is the middle of three enrollment divisions. 2024: CIAC Class L quarterfinalist, ranked 9th in the final state poll.",
+    "source": "https://www.fciac.net/?p=1215326"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, Wind Ensemble, Orchestra, Jazz Band, Concert Choir, Madrigal Ensemble, Bella Voce and Chamber Music Lab at honors level; AP Music Theory and three AP Art courses. District named a 2026 NAMM Best Communities for Music Education winner; NCHS Theatre won Best Overall Contemporary Musical at the 2026 Halo Awards; 13 students won 7 Gold Keys in the 2025 CT Scholastic Art Awards.",
+    "source": "https://aptg.co/ppN9_b"
+   },
+   "highlights": "Niche's #1 Connecticut public high school for 2027 and the 2026 CIAC Class M boys' volleyball state champion.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (enrollment, class of 2027, SAT/ACT, AP, courses, athletics, arts)",
+     "url": "https://aptg.co/ppN9_b"
+    },
+    {
+     "label": "Profile at a Glance 2026-27",
+     "url": "https://aptg.co/6x46FX"
+    },
+    {
+     "label": "College Matriculation sheet",
+     "url": "https://aptg.co/H6sXvY"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://newcanaanpublicschoolsct.sites.thrillshare.com/o/nchs/page/school-profile"
+    },
+    {
+     "label": "College matriculation page",
+     "url": "https://newcanaanpublicschoolsct.sites.thrillshare.com/o/nchs/page/college"
+    },
+    {
+     "label": "FCIAC 2026 boys' volleyball season recap (FCIAC and CIAC Class M titles)",
+     "url": "https://www.fciac.net/?p=1215326"
+    },
+    {
+     "label": "FCIAC 2024 boys' volleyball season recap",
+     "url": "https://www.fciac.net/?p=1205484"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut via Stacker (rank, grade, ratio)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "US News Best High Schools, Connecticut top 10, 2025-26 edition via WTNH/Yahoo News (previous edition: #2 in Connecticut)",
+     "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "US News 2026-2027 Best High Schools in Connecticut (state and national rank)",
+     "url": "https://www.usnews.com/education/best-high-schools/connecticut/rankings"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.usNewsRank updated from '#2 in Connecticut (2025-26), national rank not found' to the current US News 2026-2027 edition: #297 National, #6 in Connecticut; academics.text updated to match (level unchanged at 3)",
+     "hsm: the researcher's note said only Stanford was marked as a class of 2026 destination; MIT is marked too. Recorded Stanford 1 and MIT 1 as floors for the class of 2026 (window 2026, 1 year, matriculation); Harvard stays null because its year is not given"
+    ],
+    "confirmed": [
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

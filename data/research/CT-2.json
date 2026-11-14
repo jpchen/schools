@@ -1,0 +1,1503 @@
+{
+ "state": "CT",
+ "part": 2,
+ "schools": [
+  {
+   "religion": null,
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "grades": "9-12",
+   "control": "public",
+   "state": "CT",
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for residents."
+   },
+   "math8": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public school)",
+    "source": null
+   },
+   "id": "ct-greenwich-high-school",
+   "name": "Greenwich High School",
+   "city": "Greenwich",
+   "metro": "New York metro (Fairfield County)",
+   "website": "https://ghs.greenwichschools.org",
+   "kind": "District public",
+   "selective": "Zoned: the comprehensive public high school of the Town of Greenwich",
+   "enrollment": 2600,
+   "enrollmentHS": 2600,
+   "gradClassSize": 595,
+   "hsm": {
+    "harvard": 9,
+    "stanford": 6,
+    "mit": 9,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Summed from the school's own Class of 2024, 2025 and 2026 College Matriculation lists (number of enrollments per college): Harvard 3+4+2, Stanford 2+1+3, MIT 5+3+1. Class of 2026 had 595 students.",
+    "source": "https://ghs.greenwichschools.org/academics/guidance/school-profile"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "academics": {
+    "level": 4,
+    "satAvg": 1154,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 15,
+     "year": 2027,
+     "source": "https://drive.google.com/file/d/1kjxN3AhV_7KDXg4zWpThFOSX3sCHVj5R/view"
+    },
+    "apCount": 35,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Connecticut (2027); #5 in Connecticut (2026)",
+    "usNewsRank": "#194 National, #2 in Connecticut (2026-27 edition); #9 in Connecticut (2025-26 edition)",
+    "text": "Level 4 on US News: #194 nationally and #2 in Connecticut in the 2026-27 Best High Schools edition (national top 51-250). Niche 2027: #4 public high school in Connecticut. The 2026-27 profile reports 15 National Merit semifinalists in the class of 2027 (9 in 2026), the most of any Connecticut school on the NMSC list, 35 AP courses, and 3,348 AP exams in May 2026. The SAT figure is the Connecticut School Day SAT taken by all 550 juniors in the class of 2027 (EBRW 580 + Math 574), not a college-bound-only mean."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC; Honors Advanced Calculus (multivariable: vectors, partial derivatives, multiple integration; prerequisite AP Calculus BC); Honors Linear Algebra (prerequisite Honors Advanced Calculus). Discrete Mathematics 1 and 2 are in the guide but marked not offered 2026-27.",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1Ag8w2F87khalkZkGZ9ng4D4NAxgYP10Bg-gYg_eVgDc/edit"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Fields varsity boys volleyball (FCIAC, spring); the school athletics page lists \"Volleyball - Boys\". MaxPreps records: 4-17 in 2026, 6-12 in 2025, 2-15 in 2024, with no playoff games; not in the CIAC Class L or M brackets from the second round on in 2024-2026.",
+    "source": "https://www.maxpreps.com/ct/greenwich/greenwich-cardinals/volleyball/boys/25-26/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: three concert bands (Wind Ensemble, Symphony Band, Concert Band), percussion ensemble, jazz ensemble and jazz lab band, orchestra and string ensemble, choruses including auditioned Chamber Singers, Madrigals and Witchmen, music production; theater arts and productions; visual arts with AP 2D, 3D, Drawing, Art History and AP Music Theory. The school says its band program serves almost 200 students and has performed at the Connecticut Music Educators convention. The same page says the Jazz Ensemble has been a finalist in Lincoln Center's Essentially Ellington competition (year not stated).",
+    "source": "https://ghs.greenwichschools.org/academics/teaching-learning/music"
+   },
+   "highlights": "Connecticut's largest high school in this set (about 2,600 students in five houses) and one of the few publics that publishes per-college matriculation counts; offers multivariable calculus and linear algebra on campus.",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (class of 2027) PDF",
+     "url": "https://drive.google.com/file/d/1kjxN3AhV_7KDXg4zWpThFOSX3sCHVj5R/view"
+    },
+    {
+     "label": "School profile page with matriculation lists",
+     "url": "https://ghs.greenwichschools.org/academics/guidance/school-profile"
+    },
+    {
+     "label": "Class of 2026 College Matriculation (PDF)",
+     "url": "https://drive.google.com/file/d/16FCMVNwd_YgGK88c7IYcSx4fBcJBZA8I/view"
+    },
+    {
+     "label": "Class of 2025 College Matriculation (PDF)",
+     "url": "https://drive.google.com/file/d/1TYo7_kCIFMVB6kdclEmX8iK9zoKNp_WM/view"
+    },
+    {
+     "label": "Class of 2024 College Matriculation (PDF)",
+     "url": "https://drive.google.com/file/d/16k5flUYKYnEKe8gJS2Ncz20USSdYCAQf/view"
+    },
+    {
+     "label": "Course of Study Guide (printable)",
+     "url": "https://docs.google.com/document/d/1Ag8w2F87khalkZkGZ9ng4D4NAxgYP10Bg-gYg_eVgDc/edit"
+    },
+    {
+     "label": "Athletics home (team list incl. Volleyball - Boys)",
+     "url": "https://ghs.greenwichschools.org/athletics-home"
+    },
+    {
+     "label": "Music department page",
+     "url": "https://ghs.greenwichschools.org/academics/teaching-learning/music"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ct/greenwich/greenwich-cardinals/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2024-25",
+     "url": "https://www.maxpreps.com/ct/greenwich/greenwich-cardinals/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2023-24",
+     "url": "https://www.maxpreps.com/ct/greenwich/greenwich-cardinals/volleyball/boys/23-24/schedule/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut, top 25 with enrollment, ratio and grade (via Stacker; niche.com itself blocks automated access)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in Connecticut, top 50 (via Patch)",
+     "url": "https://new.patch.com/connecticut/across-ct/these-are-best-public-high-schools-ct-new-ranking-says"
+    },
+    {
+     "label": "US News Best High Schools, Connecticut top 10, 2025-26 edition (via Yahoo/WTNH; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "MaxPreps index of CIAC boys volleyball brackets 2024-2026",
+     "url": "https://www.maxpreps.com/ct/volleyball/boys/playoffs/"
+    },
+    {
+     "label": "US News Best High Schools 2026-27 edition, Connecticut top 10 with national ranks (CT Insider via Yahoo, Aug 18 2026; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/us/articles/10-best-high-schools-connecticut-050100385.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 4: researcher missed the US News 2026-27 edition, which ranks the school #194 nationally (#2 in CT); usNewsRank and text updated, source added",
+     "volleyball text: removed unverified \"and JV\" (school page lists the sport without levels); added that MaxPreps shows no playoff games",
+     "arts text: added Essentially Ellington finalist statement from the school music page (undated, level left at 2)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "math",
+     "volleyball.level",
+     "arts"
+    ]
+   }
+  },
+  {
+   "religion": null,
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "grades": "9-12",
+   "control": "public",
+   "state": "CT",
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for residents."
+   },
+   "math8": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public school)",
+    "source": null
+   },
+   "id": "ct-darien-high-school",
+   "name": "Darien High School",
+   "city": "Darien",
+   "metro": "New York metro (Fairfield County)",
+   "website": "https://dhs.darienps.org",
+   "kind": "District public",
+   "selective": "Zoned: the public high school of the Town of Darien",
+   "enrollment": 1283,
+   "enrollmentHS": 1283,
+   "gradClassSize": 332,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile publishes no college list or counts.",
+    "source": "https://resources.finalsite.net/images/v1787666766/darienpsorg/rtkoiuroxccq0cd55d7a/Profile2026-278-2026.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 11,
+   "academics": {
+    "level": 4,
+    "satAvg": 1199,
+    "actAvg": 28.9,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 26,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Connecticut (2027); #4 in Connecticut (2026)",
+    "usNewsRank": "#246 National, #4 in Connecticut (2026-27 edition); #4 in Connecticut (2025-26 edition)",
+    "text": "Level 4 on US News: #246 nationally and #4 in Connecticut in the 2026-27 Best High Schools edition (national top 51-250). Mean ACT composite 28.9 (266 students, 2025-26); mean SAT 2026 is ERW 606 + Math 593 for a cohort of 300; #3 public high school in Connecticut on Niche 2027. Class of 2026 produced 8 National Merit finalists and 22 commended; 7 semifinalists in the 2027 program. The profile lists 26 AP courses (counted); 95% of 1,438 AP exams in May 2026 scored 3 or higher."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; Multivariable Calculus (college-level course following AP Calculus BC)",
+    "via": null,
+    "source": "https://sites.google.com/darienps.org/2026-27dhs-course-catalog/home/course-catalog"
+   },
+   "volleyball": {
+    "level": 4,
+    "text": "2024 CIAC Class L (large-school) state finalist as the No. 1 seed, losing 3-1 to Ridgefield, and 2024 FCIAC finalist (22-4). 2025 Class L quarterfinalist; 2026 Class M quarterfinalist (15-8). FCIAC recap credits Darien with Class L state titles in 2021, 2022 and 2023.",
+    "source": "https://www.maxpreps.com/tournament/L8KSX7F4Ee6A1Aqb9tl3hA/L8KSYLF4Ee6A1Aqb9tl3hA/boys-volleyball-24/2024-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: Concert Band, Wind Ensemble Honors, Percussion Ensemble, Concert Orchestra, Chamber Orchestra Honors, Concert Choir, Chamber Choir Honors, guitar ensemble, instrumental and voice lessons, music technology, AP Music Theory; theater program; visual arts including ceramics, printmaking, sculpture and AP 2-D, 3-D and Drawing.",
+    "source": "https://sites.google.com/darienps.org/2026-27dhs-course-catalog/home/course-catalog"
+   },
+   "highlights": "High-scoring Fairfield County public school with multivariable calculus and one of the state's strongest boys volleyball programs (state finalist 2024, champions 2021-23).",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787666766/darienpsorg/rtkoiuroxccq0cd55d7a/Profile2026-278-2026.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://dhs.darienps.org/counseling/school-profile"
+    },
+    {
+     "label": "2026-27 Course Catalog",
+     "url": "https://sites.google.com/darienps.org/2026-27dhs-course-catalog/home/course-catalog"
+    },
+    {
+     "label": "Course catalog document",
+     "url": "https://docs.google.com/document/d/1Mz1VxccLSLDM6MtqwWhl2Nc-PQNhdnEUqwju_RS2JYI/edit"
+    },
+    {
+     "label": "Athletics page (spring sports include boys volleyball)",
+     "url": "https://dhs.darienps.org/athletics"
+    },
+    {
+     "label": "MaxPreps 2024 CIAC Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/L8KSX7F4Ee6A1Aqb9tl3hA/L8KSYLF4Ee6A1Aqb9tl3hA/boys-volleyball-24/2024-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "MaxPreps 2025 CIAC Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/4e_3jf8HV0GbFx22sWw2qA/2MQwwBPkk0iW0Mhk-vRaPg/boys-volleyball-25/2025-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "MaxPreps 2026 CIAC Class M bracket",
+     "url": "https://www.maxpreps.com/tournament/p63ElxPjo0ukP6iOaJPdnw/6IH5qMw8oEWLrBJiPLuSaw/boys-volleyball-26/2026-ciac-boys-volleyball-state-championship-(connecticut)-class-m.htm"
+    },
+    {
+     "label": "FCIAC 2024 boys volleyball recap",
+     "url": "https://www.fciac.net/?p=1205484"
+    },
+    {
+     "label": "MaxPreps Darien boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ct/darien/darien-blue-wave/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut, top 25 with enrollment, ratio and grade (via Stacker; niche.com itself blocks automated access)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in Connecticut, top 50 (via Patch)",
+     "url": "https://new.patch.com/connecticut/across-ct/these-are-best-public-high-schools-ct-new-ranking-says"
+    },
+    {
+     "label": "US News Best High Schools, Connecticut top 10, 2025-26 edition (via Yahoo/WTNH; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "MaxPreps index of CIAC boys volleyball brackets 2024-2026",
+     "url": "https://www.maxpreps.com/ct/volleyball/boys/playoffs/"
+    },
+    {
+     "label": "US News Best High Schools 2026-27 edition, Connecticut top 10 with national ranks (CT Insider via Yahoo, Aug 18 2026; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/us/articles/10-best-high-schools-connecticut-050100385.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 4: researcher missed the US News 2026-27 edition, which ranks the school #246 nationally (#4 in CT); usNewsRank and text updated, source added"
+    ],
+    "confirmed": [
+     "hsm (confirmed none published)",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ct-pierrepont-school",
+   "name": "Pierrepont School",
+   "state": "CT",
+   "city": "Westport",
+   "metro": "New York metro (Fairfield County)",
+   "website": "http://www.pierrepontschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 122,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 59800,
+    "boarding": null,
+    "lower": 56800,
+    "year": "2026-27",
+    "note": "Tuition is set by birth year, not grade: $59,800 for students born 2008-2015 (the older students, including seniors) and $56,800 for those born 2016-2021."
+   },
+   "hsm": {
+    "harvard": 4,
+    "stanford": 7,
+    "mit": 2,
+    "window": "2010-25",
+    "years": 16,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Cumulative \"College Matriculation 2010-2025\" table on the 2025-26 school profile, covering every graduating class since the first senior in 2010. Graduating classes are very small (122 students across K-12); the number of graduates in the window is not published. The school's College Bound web page shows the same three counts (Harvard 4, Stanford 7, MIT 2). The 2025-26 profile states 123 students K-12; the home page states 122.",
+    "source": "http://www.pierrepontschool.org/wordpress/wp-content/uploads/2025/10/Pierrepont-School-Profile-2025-2026-1.pdf"
+   },
+   "classSize": 6,
+   "studentTeacherRatio": 3,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1425,
+    "actAvg": 33,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Connecticut (2027); #4 in Connecticut and #60 in America (2026)",
+    "usNewsRank": null,
+    "text": "Level 4: mean SAT 1425 and mean ACT 33 on the 2025-26 school profile, and #60 private high school in America on Niche 2026. Four National Merit semifinalists in the 2027 program from a K-12 school of 122 students; the senior class size is not published, so the share of the class could not be computed. No AP or Honors courses and no grades: upper school courses are faculty-designed, several marked as college level."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Algebra 2, Geometry, Precalculus, Calculus 1, Calculus 2, Multivariable Calculus, Linear Algebra (the last two marked as college-level classes); independent studies available",
+    "via": null,
+    "source": "http://www.pierrepontschool.org/wordpress/wp-content/uploads/2025/10/Pierrepont-School-Profile-2025-2026-1.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Students are placed by proficiency rather than grade (\"a talented nine-year-old math student should not be restricted by the edicts of a 4th grade math curriculum\"); the math department selects each student's class. No grade-by-grade course sequence is published, so the level reached by 8th graders could not be confirmed.",
+    "source": "http://www.pierrepontschool.org/about-pierrepont/faq"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys volleyball. The school FAQ says \"our organized sports program is limited to basketball\", with a middle and upper school team fielded some years.",
+    "source": "http://www.pierrepontschool.org/about-pierrepont/faq"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Arts classes are built into the school day and 20 of the 100 graduation credits are in arts. Offerings: studio art and artistic anatomy, theater and play production, African and modern dance (required K-8), music theory (harmony, opera and music theater survey), digital audio production, chamber singers and children's chorus. No band or orchestra is listed.",
+    "source": "http://www.pierrepontschool.org/wordpress/wp-content/uploads/2025/10/Pierrepont-School-Profile-2025-2026-1.pdf"
+   },
+   "highlights": "Tiny ungraded K-12 day school (about 122 students, 3:1 ratio, average class of 6) built on primary texts, Latin and Greek, with individual placement in every subject.",
+   "sources": [
+    {
+     "label": "Tuition and Financial Aid 2026-27",
+     "url": "http://www.pierrepontschool.org/tuition-and-financial-aid"
+    },
+    {
+     "label": "School Profile 2025-26 (PDF)",
+     "url": "http://www.pierrepontschool.org/wordpress/wp-content/uploads/2025/10/Pierrepont-School-Profile-2025-2026-1.pdf"
+    },
+    {
+     "label": "College Bound page (matriculation and acceptance lists)",
+     "url": "http://www.pierrepontschool.org/about-pierrepont/college-bound"
+    },
+    {
+     "label": "Home page (enrollment, faculty, ratio)",
+     "url": "http://www.pierrepontschool.org/"
+    },
+    {
+     "label": "FAQ (sports, placement)",
+     "url": "http://www.pierrepontschool.org/about-pierrepont/faq"
+    },
+    {
+     "label": "Mathematics curriculum page",
+     "url": "http://www.pierrepontschool.org/curriculum/mathematics"
+    },
+    {
+     "label": "Seminars and Activities",
+     "url": "http://www.pierrepontschool.org/curriculum/seminars-activities"
+    },
+    {
+     "label": "Music and Music Theory",
+     "url": "http://www.pierrepontschool.org/curriculum/music-and-music-theory"
+    },
+    {
+     "label": "Theater and Dance",
+     "url": "http://www.pierrepontschool.org/curriculum/theatre-and-dance"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Connecticut (via Stacker/AOL)",
+     "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+     "label": "Niche 2026 private school ranks for Connecticut with national ranks (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/articles/connecticut-best-private-school-america-200341759.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 program",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "No values changed. hsm note: added that the College Bound page shows the same Harvard/Stanford/MIT counts and that the profile says 123 students versus 122 on the home page"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "religion": null,
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "grades": "9-12",
+   "control": "public",
+   "state": "CT",
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for residents."
+   },
+   "math8": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public school)",
+    "source": null
+   },
+   "id": "ct-wilton-high-school",
+   "name": "Wilton High School",
+   "city": "Wilton",
+   "metro": "New York metro (Fairfield County)",
+   "website": "https://whs.wiltonps.org",
+   "kind": "District public",
+   "selective": "Zoned: the public high school of the Town of Wilton",
+   "enrollment": 1150,
+   "enrollmentHS": 1150,
+   "gradClassSize": 335,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 profile says 7 graduates of the class of 2026 are enrolled at Ivy League institutions but names no colleges and gives no per-college counts.",
+    "source": "https://files.smartsites.parentsquare.com/8867/whs-school_profile_2026_2027_final.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 29,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Public High School in Connecticut (2027); #7 in Connecticut (2026)",
+    "usNewsRank": "#300 National, #7 in Connecticut (2026-27 edition); #300 National, #5 in Connecticut (2025-26 edition)",
+    "text": "Level 3 on Niche: #8 public high school in Connecticut for 2027. US News 2026-27 ranks it #300 nationally and #7 in Connecticut, outside the national top 250. The 2026-27 profile reports no mean SAT or ACT; it gives Connecticut School Day SAT benchmark rates for the class of 2026 (EBRW 90% met, #6 in the state; Math 76% met, #2 in the state), 10 National Merit finalists and 21 commended in the class of 2026, 99% of AP exams scored 3 or above, and 29 AP courses plus 11 UConn ECE courses."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; Multivariable Calculus (Honors), prerequisite AP Calculus BC, described as completing the equivalent of college Calculus I-III",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1eHU-4e4YdV7LsSBozKgFMkAlIP_5PRn6ALo0_AKS-xE/edit"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "MaxPreps lists Wilton varsity boys volleyball for 2025-26 (8-11 overall, 6-10 FCIAC) and the team was the No. 12 seed in the 2026 CIAC Class M tournament, losing 3-0 to Darien in the second round. MaxPreps shows JV-only seasons in 2023-24 and 2024-25, so 2026 was the first varsity season, and lists varsity, JV and freshman teams for 2026-27. Boys volleyball is not on the school's own 2026-27 team schedule page, which lists girls volleyball only.",
+    "source": "https://www.maxpreps.com/tournament/p63ElxPjo0ukP6iOaJPdnw/6IH5qMw8oEWLrBJiPLuSaw/boys-volleyball-26/2026-ciac-boys-volleyball-state-championship-(connecticut)-class-m.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: Concert Band, Wind Ensemble, Percussion Ensemble, jazz ensemble, marching band, Concert and Symphonic Orchestra, string ensemble, Concert Choir, treble choir, Madrigal and Chamber Singers, theater arts and production, dance, ceramics, photography; AP Music Theory, AP Drawing, AP 2D and 3D Art and Design. The profile also lists access to the Academy for the Performing Arts, a part-time magnet program.",
+    "source": "https://docs.google.com/document/d/1eHU-4e4YdV7LsSBozKgFMkAlIP_5PRn6ALo0_AKS-xE/edit"
+   },
+   "highlights": "Small-town Fairfield County public school with 29 AP courses and multivariable calculus; 10 National Merit finalists in the class of 2026.",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://files.smartsites.parentsquare.com/8867/whs-school_profile_2026_2027_final.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://whs.wiltonps.org/251989_2"
+    },
+    {
+     "label": "2026-27 Program of Studies",
+     "url": "https://docs.google.com/document/d/1eHU-4e4YdV7LsSBozKgFMkAlIP_5PRn6ALo0_AKS-xE/edit"
+    },
+    {
+     "label": "Team schedules page (2026-27 team list)",
+     "url": "https://whs.wiltonps.org/252797_2"
+    },
+    {
+     "label": "Fine and Performing Arts page",
+     "url": "https://whs.wiltonps.org/261200_2"
+    },
+    {
+     "label": "MaxPreps 2026 CIAC Class M bracket",
+     "url": "https://www.maxpreps.com/tournament/p63ElxPjo0ukP6iOaJPdnw/6IH5qMw8oEWLrBJiPLuSaw/boys-volleyball-26/2026-ciac-boys-volleyball-state-championship-(connecticut)-class-m.htm"
+    },
+    {
+     "label": "MaxPreps Wilton boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ct/wilton/wilton-warriors/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut, top 25 with enrollment, ratio and grade (via Stacker; niche.com itself blocks automated access)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in Connecticut, top 50 (via Patch)",
+     "url": "https://new.patch.com/connecticut/across-ct/these-are-best-public-high-schools-ct-new-ranking-says"
+    },
+    {
+     "label": "US News Best High Schools, Connecticut top 10, 2025-26 edition (via Yahoo/WTNH; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "MaxPreps index of CIAC boys volleyball brackets 2024-2026",
+     "url": "https://www.maxpreps.com/ct/volleyball/boys/playoffs/"
+    },
+    {
+     "label": "US News Best High Schools 2026-27 edition, Connecticut top 10 with national ranks (CT Insider via Yahoo, Aug 18 2026; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/us/articles/10-best-high-schools-connecticut-050100385.html"
+    },
+    {
+     "label": "US News 2025-26 edition: Wilton #5 in Connecticut and #300 nationally, Ridgefield #12 in Connecticut (Good Morning Wilton, Aug 19 2025)",
+     "url": "https://goodmorningwilton.com/wilton-us-news-world-report-best-high-school-ranking/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.usNewsRank: added national rank #300 (2025-26 and 2026-27 editions) and the 2026-27 state rank #7, which the researcher recorded as not found; level unchanged at 3",
+     "academics.text: SAT benchmark rank corrected (EBRW was #6 in the state, Math #2; the text applied #2 to both)",
+     "volleyball text: corrected the claim that no earlier MaxPreps season exists (JV seasons are listed for 2023-24 and 2024-25; 2026-27 teams are listed)"
+    ],
+    "confirmed": [
+     "hsm (confirmed none published)",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball.level",
+     "arts"
+    ]
+   }
+  },
+  {
+   "religion": null,
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "grades": "9-12",
+   "control": "public",
+   "state": "CT",
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for residents."
+   },
+   "math8": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public school)",
+    "source": null
+   },
+   "id": "ct-weston-high-school",
+   "name": "Weston High School",
+   "city": "Weston",
+   "metro": "New York metro (Fairfield County)",
+   "website": "https://whs.westonps.org",
+   "kind": "District public",
+   "selective": "Zoned: the public high school of the Town of Weston",
+   "enrollment": 691,
+   "enrollmentHS": 691,
+   "gradClassSize": 192,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile on the website publishes no college list or counts.",
+    "source": "https://whs.westonps.org/school-profile"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 11,
+   "academics": {
+    "level": 4,
+    "satAvg": 1232,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 21,
+    "nicheGrade": "A",
+    "nicheRank": "#19 Best Public High School in Connecticut (2027); #14 in Connecticut (2026)",
+    "usNewsRank": "#235 National, #3 in Connecticut (2026-27 edition); #3 in Connecticut (2025-26 edition)",
+    "text": "Level 4 on US News: #235 nationally and #3 in Connecticut in the 2026-27 Best High Schools edition (national top 51-250). The only school profile on the website is for the class of 2023 (192 seniors): SAT mean 1232, ACT mean 29, 21 AP courses, 86% of AP exams 3 or higher in May 2023; those figures are dated. Niche 2027 has it #19 among Connecticut publics with grade A. One National Merit semifinalist in the 2027 program."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Calculus, AP Calculus AB, AP Calculus BC, AP Statistics, Statistics 1 and 2; no course beyond AP Calculus BC in the 2026-27 Program of Studies",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1Tv3DeyBC7b2mgVJKRcmLTs0EM_qI95faMoN82GinlG4/edit"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics department's Teams & Coaches list for spring 2026 has track and field, tennis, softball, lacrosse, girls golf and baseball; the only volleyball team is the fall (girls) team. Weston does not appear in the 2024-2026 CIAC boys volleyball brackets.",
+    "source": "https://athletics.westonps.org/teams-coaches"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: Concert Band, Symphonic Band, Wind Ensemble, jazz ensemble, String and Symphonic Orchestra, Concert Choir, Chamber Choir/Chamber Singers, AP Music Theory, AP Studio Art, ceramics, photography; the profile names Company as the drama group.",
+    "source": "https://docs.google.com/document/d/1Tv3DeyBC7b2mgVJKRcmLTs0EM_qI95faMoN82GinlG4/edit"
+   },
+   "highlights": "The smallest of the Fairfield County publics in this set (about 690 students); ranked #3 in Connecticut by US News in both the 2025-26 and 2026-27 editions.",
+   "sources": [
+    {
+     "label": "School profile page (class of 2023 profile image, the newest posted)",
+     "url": "https://whs.westonps.org/school-profile"
+    },
+    {
+     "label": "School profile image (class of 2023)",
+     "url": "https://files.smartsites.parentsquare.com/8852/_variants/contain-2048w/imgi_7_img_pd_115428_g3rjxw_1755099204.png"
+    },
+    {
+     "label": "2026-27 Program of Studies",
+     "url": "https://docs.google.com/document/d/1Tv3DeyBC7b2mgVJKRcmLTs0EM_qI95faMoN82GinlG4/edit"
+    },
+    {
+     "label": "Weston Athletics: Teams & Coaches",
+     "url": "https://athletics.westonps.org/teams-coaches"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut, top 25 with enrollment, ratio and grade (via Stacker; niche.com itself blocks automated access)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in Connecticut, top 50 (via Patch)",
+     "url": "https://new.patch.com/connecticut/across-ct/these-are-best-public-high-schools-ct-new-ranking-says"
+    },
+    {
+     "label": "US News Best High Schools, Connecticut top 10, 2025-26 edition (via Yahoo/WTNH; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "MaxPreps index of CIAC boys volleyball brackets 2024-2026",
+     "url": "https://www.maxpreps.com/ct/volleyball/boys/playoffs/"
+    },
+    {
+     "label": "US News Best High Schools 2026-27 edition, Connecticut top 10 with national ranks (CT Insider via Yahoo, Aug 18 2026; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/us/articles/10-best-high-schools-connecticut-050100385.html"
+    }
+   ],
+   "dated": [
+    "academics",
+    "gradClassSize"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 4: researcher missed the US News 2026-27 edition, which ranks the school #235 nationally (#3 in CT); usNewsRank, text and highlights updated, source added"
+    ],
+    "confirmed": [
+     "hsm (confirmed none published)",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "religion": null,
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "grades": "9-12",
+   "control": "public",
+   "state": "CT",
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for residents."
+   },
+   "math8": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public school)",
+    "source": null
+   },
+   "id": "ct-farmington-high-school",
+   "name": "Farmington High School",
+   "city": "Farmington",
+   "metro": "Hartford",
+   "website": "https://fpsct.org/schools/farmington-high-school/",
+   "kind": "District public",
+   "selective": "Zoned: the public high school of the Town of Farmington",
+   "enrollment": 1261,
+   "enrollmentHS": 1261,
+   "gradClassSize": 318,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 profile lists Harvard among the 250+ colleges that admitted members of the class of 2026 (the 2025-26 profile listed Harvard and Stanford for the class of 2025) but gives no counts and no matriculation list.",
+    "source": "https://drive.google.com/file/d/1yGu8zbVUhHvWuSOQ_QG9X3AtMcdPLeqF/view"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "academics": {
+    "level": 3,
+    "satAvg": 1160,
+    "actAvg": 26.9,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 27,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Public High School in Connecticut (2027); #8 in Connecticut (2026)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #7 public high school in Connecticut for 2027. Class of 2026 (325 graduates): SAT taken by 100% of students, Math 574 + EBRW 586; ACT composite 26.9 (6% of students); 5 National Merit semifinalists. Nine semifinalists in the 2027 program. 27 AP courses; 606 students took 1,533 AP exams in 2026 and 89% of AP students scored 3 or higher. Not in the US News Connecticut top 10 in the 2025-26 or 2026-27 editions."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC (UConn ECE), AP Statistics, Statistics Honors (ECE); electives Discrete Mathematics and Logic in Reasoning are college-prep semester courses with an Algebra 2 prerequisite, not post-calculus. The Program of Studies site read on 2026-12-30 is titled 27-28.",
+    "via": null,
+    "source": "https://sites.google.com/fpsct.org/fhsprogramofstudies/course-descriptions/mathematics"
+   },
+   "volleyball": {
+    "level": 3,
+    "text": "2026 CIAC Class M semifinalist as the No. 3 seed (21-3; lost 3-0 to eventual champion New Canaan). 2024 CIAC Class L semifinalist as the No. 3 seed (lost to eventual champion Ridgefield). 2025 Class L No. 7 seed, lost in the second round. Varsity and JV teams.",
+    "source": "https://www.maxpreps.com/tournament/p63ElxPjo0ukP6iOaJPdnw/6IH5qMw8oEWLrBJiPLuSaw/boys-volleyball-26/2026-ciac-boys-volleyball-state-championship-(connecticut)-class-m.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program in music, theater and visual art. The 2026-27 profile reports 80 students selected for the Northern Regional Music Festival and 30 for the Connecticut All-State Music Festival, a \"Best Communities for Music Education\" national award, a drama department nominated for 17 HALO awards (6 wins), and frequent Gold and Silver Keys in the Connecticut Scholastic Art competition. AP Music Theory and AP Studio Art offered.",
+    "source": "https://drive.google.com/file/d/1yGu8zbVUhHvWuSOQ_QG9X3AtMcdPLeqF/view"
+   },
+   "highlights": "Hartford-area public school whose boys volleyball team reached the state semifinals in 2024 and 2026; second-most National Merit semifinalists among Connecticut publics in the 2027 program (9).",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://drive.google.com/file/d/1yGu8zbVUhHvWuSOQ_QG9X3AtMcdPLeqF/view"
+    },
+    {
+     "label": "School profile 2025-26 (PDF)",
+     "url": "https://fpsct.org/wp-content/uploads/2025/12/Farmington-School-Profile-2025-FINAL-1.pdf"
+    },
+    {
+     "label": "Farmington High School page",
+     "url": "https://fpsct.org/schools/farmington-high-school/"
+    },
+    {
+     "label": "Program of Studies: Mathematics",
+     "url": "https://sites.google.com/fpsct.org/fhsprogramofstudies/course-descriptions/mathematics"
+    },
+    {
+     "label": "Athletic Program Offerings (PDF)",
+     "url": "https://fpsct.org/wp-content/uploads/2023/06/AthleticProgramOfferings.pdf"
+    },
+    {
+     "label": "Athletics page",
+     "url": "https://fpsct.org/beyond-the-classroom/athletics/"
+    },
+    {
+     "label": "MaxPreps 2026 CIAC Class M bracket",
+     "url": "https://www.maxpreps.com/tournament/p63ElxPjo0ukP6iOaJPdnw/6IH5qMw8oEWLrBJiPLuSaw/boys-volleyball-26/2026-ciac-boys-volleyball-state-championship-(connecticut)-class-m.htm"
+    },
+    {
+     "label": "MaxPreps 2025 CIAC Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/4e_3jf8HV0GbFx22sWw2qA/2MQwwBPkk0iW0Mhk-vRaPg/boys-volleyball-25/2025-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "MaxPreps 2024 CIAC Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/L8KSX7F4Ee6A1Aqb9tl3hA/L8KSYLF4Ee6A1Aqb9tl3hA/boys-volleyball-24/2024-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "CIAC boys volleyball page (2026 semifinal pairings)",
+     "url": "https://ciac.fpsports.org/SportPages/SportPageInfo.aspx?TournamentID=208"
+    },
+    {
+     "label": "MaxPreps Farmington boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ct/farmington/farmington-river-hawks/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut, top 25 with enrollment, ratio and grade (via Stacker; niche.com itself blocks automated access)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in Connecticut, top 50 (via Patch)",
+     "url": "https://new.patch.com/connecticut/across-ct/these-are-best-public-high-schools-ct-new-ranking-says"
+    },
+    {
+     "label": "US News Best High Schools, Connecticut top 10, 2025-26 edition (via Yahoo/WTNH; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "MaxPreps index of CIAC boys volleyball brackets 2024-2026",
+     "url": "https://www.maxpreps.com/ct/volleyball/boys/playoffs/"
+    },
+    {
+     "label": "US News Best High Schools 2026-27 edition, Connecticut top 10 with national ranks (CT Insider via Yahoo, Aug 18 2026; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/us/articles/10-best-high-schools-connecticut-050100385.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "No values changed. academics.text: noted the school is also outside the US News 2026-27 Connecticut top 10",
+     "math.courses: noted the Program of Studies site is now the 27-28 edition (same course list, no post-calculus course)"
+    ],
+    "confirmed": [
+     "hsm (confirmed no counts published; the \"MIT\" on the profile is a Science Bowl tournament)",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "religion": null,
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "grades": "9-12",
+   "control": "public",
+   "state": "CT",
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for residents."
+   },
+   "math8": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public school)",
+    "source": null
+   },
+   "id": "ct-ridgefield-high-school",
+   "name": "Ridgefield High School",
+   "city": "Ridgefield",
+   "metro": "New York metro (Fairfield County)",
+   "website": "https://rhs.ridgefield.org",
+   "kind": "District public",
+   "selective": "Zoned: the only public high school serving the Town of Ridgefield",
+   "enrollment": 1380,
+   "enrollmentHS": 1380,
+   "gradClassSize": 340,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 profile names Harvard and MIT in \"a sampling of schools recent RHS grads have attended\" but gives no counts or years; Stanford is not in the sampling.",
+    "source": "https://drive.google.com/file/d/1fylIU6eCcWKeDX3L2UNxBU5lFnHbQ9i0/view"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 11,
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 21,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Public High School in Connecticut (2027 and 2026)",
+    "usNewsRank": "#439 National, #9 in Connecticut (2026-27 edition); #12 in Connecticut (2025-26 edition)",
+    "text": "Level 3 on Niche: #6 public high school in Connecticut for 2027. The 2026-27 profile publishes no SAT or ACT means; it reports 340 seniors, 14 National Merit commended students and semifinalists combined (7 semifinalists on the NMSC list), 1,270 AP exams taken by 618 students in 2026, and 94% of the class of 2026 going to four-year colleges. 21 AP courses are listed on the profile (counted). US News 2026-27 ranks it #439 nationally and #9 in Connecticut (#12 in Connecticut in 2025-26), outside the national top 250."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; Multivariable Calculus Honors (prerequisite AP Calculus BC)",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1gjNbAw8nvkwgvPVh3R-yntI7nunKSXjhvzWZwqLk-tY/edit"
+   },
+   "volleyball": {
+    "level": 4,
+    "text": "2024 CIAC Class L (large-school) state champion, beating Darien 3-1, and 2024 FCIAC champion (25-1). 2026 CIAC Class L runner-up to Shelton and 2026 FCIAC runner-up to New Canaan. 2025: No. 16 seed, lost in the Class L second round.",
+    "source": "https://www.maxpreps.com/tournament/L8KSX7F4Ee6A1Aqb9tl3hA/L8KSYLF4Ee6A1Aqb9tl3hA/boys-volleyball-24/2024-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: Concert Band, Wind Ensemble, jazz band, Concert and Symphonic Orchestra, Concert Choir, Acting I and II, dance, ceramics, photography, AP Music Theory, AP Art and Design; the Visual and Performing Arts department runs a theatre season with a booster organization.",
+    "source": "https://docs.google.com/document/d/1gjNbAw8nvkwgvPVh3R-yntI7nunKSXjhvzWZwqLk-tY/edit"
+   },
+   "highlights": "Top-division boys volleyball state champion in 2024 and state runner-up in 2026; multivariable calculus offered.",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://drive.google.com/file/d/1fylIU6eCcWKeDX3L2UNxBU5lFnHbQ9i0/view"
+    },
+    {
+     "label": "School home page",
+     "url": "https://rhs.ridgefield.org"
+    },
+    {
+     "label": "Program of Studies 2026-27",
+     "url": "https://docs.google.com/document/d/1gjNbAw8nvkwgvPVh3R-yntI7nunKSXjhvzWZwqLk-tY/edit"
+    },
+    {
+     "label": "RHS Athletics site",
+     "url": "https://sites.google.com/ridgefieldps.net/rhsathletics/home"
+    },
+    {
+     "label": "RHS theatre / performing arts site",
+     "url": "https://www.rhsperformingarts.info/"
+    },
+    {
+     "label": "MaxPreps 2024 CIAC Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/L8KSX7F4Ee6A1Aqb9tl3hA/L8KSYLF4Ee6A1Aqb9tl3hA/boys-volleyball-24/2024-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "MaxPreps 2025 CIAC Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/4e_3jf8HV0GbFx22sWw2qA/2MQwwBPkk0iW0Mhk-vRaPg/boys-volleyball-25/2025-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "MaxPreps 2026 CIAC Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/p63ElxPjo0ukP6iOaJPdnw/0p8_poixdEmHnxwZehjYbA/boys-volleyball-26/2026-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "FCIAC 2024 boys volleyball recap",
+     "url": "https://www.fciac.net/?p=1205484"
+    },
+    {
+     "label": "FCIAC 2026 boys volleyball recap",
+     "url": "https://www.fciac.net/?p=1215326"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut, top 25 with enrollment, ratio and grade (via Stacker; niche.com itself blocks automated access)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in Connecticut, top 50 (via Patch)",
+     "url": "https://new.patch.com/connecticut/across-ct/these-are-best-public-high-schools-ct-new-ranking-says"
+    },
+    {
+     "label": "US News Best High Schools, Connecticut top 10, 2025-26 edition (via Yahoo/WTNH; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "MaxPreps index of CIAC boys volleyball brackets 2024-2026",
+     "url": "https://www.maxpreps.com/ct/volleyball/boys/playoffs/"
+    },
+    {
+     "label": "US News Best High Schools 2026-27 edition, Connecticut top 10 with national ranks (CT Insider via Yahoo, Aug 18 2026; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/us/articles/10-best-high-schools-connecticut-050100385.html"
+    },
+    {
+     "label": "US News 2025-26 edition: Wilton #5 in Connecticut and #300 nationally, Ridgefield #12 in Connecticut (Good Morning Wilton, Aug 19 2025)",
+     "url": "https://goodmorningwilton.com/wilton-us-news-world-report-best-high-school-ranking/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.usNewsRank: was null; added #439 National / #9 in Connecticut (2026-27 edition) and #12 in Connecticut (2025-26) with sources; level unchanged at 3"
+    ],
+    "confirmed": [
+     "hsm (confirmed no counts published)",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "religion": null,
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "grades": "9-12",
+   "control": "public",
+   "state": "CT",
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for residents."
+   },
+   "math8": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public school)",
+    "source": null
+   },
+   "id": "ct-connecticut-ib-academy",
+   "name": "Connecticut IB Academy",
+   "city": "East Hartford",
+   "metro": "Hartford",
+   "website": "https://ciba.easthartford.org",
+   "kind": "Magnet",
+   "selective": "Interdistrict magnet run by East Hartford Public Schools; admission by lottery through the state Regional School Choice Office (no exam), with sibling, pathway-school and partner-town priorities",
+   "enrollment": 203,
+   "enrollmentHS": 203,
+   "gradClassSize": 48,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 profile's list of colleges that accepted recent graduates does not include Harvard, Stanford or MIT; the 2026 prospective-student brochure lists Stanford among colleges CIBA students \"have attended\". No counts or years are given in either.",
+    "source": "https://ciba.easthartford.org/ib_academics/c_i_b_a_school_profile_2026-2027"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#9 Best Public High School in Connecticut (2027); #11 in Connecticut (2026)",
+    "usNewsRank": "#153 National, #1 in Connecticut (2026-27 edition); #1 in Connecticut (2025-26 edition)",
+    "text": "Level 4 on US News: #153 nationally and #1 in Connecticut in the 2026-27 Best High Schools edition (national top 51-250). Niche 2027: #9 public high school in Connecticut. All-IB school (MYP in grades 9-10, full Diploma Programme in 11-12), no AP courses. The profile publishes no SAT, ACT or IB score averages; class GPA mean 3.33. No semifinalists on the 2027 NMSC list. The profile states 48 students \"in the class of 2026\" as of September 2026, taken here as the current senior class (its grade table for last year's IB DP 1 English, taken by all juniors, also totals 48)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB DP Mathematics: Analysis & Approaches SL and Applications & Interpretation SL are the listed course offerings; the profile's grade distribution also shows two students in IB DP 1 Mathematics: Analysis & Approaches HL. IB-DP Pamoja online courses are available; how the HL course is delivered is not stated.",
+    "via": "delivery not stated: the profile's on-campus course table lists SL math only; IB-DP Pamoja online courses are offered",
+    "source": "https://ciba.easthartford.org/ib_academics/c_i_b_a_school_profile_2026-2027"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "CIBA has no teams of its own: the handbook says CIBA students play only for East Hartford High School, next door. East Hartford fields varsity boys volleyball (CIAC Class L semifinalist in 2024, tournament qualifier in 2025 and 2026); those results belong to East Hartford High, not CIBA.",
+    "source": "https://cdnsm5-ss10.sharpschool.com/UserFiles/Servers/Server_19402919/Image/About%20Us/25-26%20CIBA%20Handbook.pdf"
+   },
+   "arts": {
+    "level": 1,
+    "text": "On campus the arts offering is IB Visual Arts (MYP Art and DP Visual Arts SL). Band, orchestra and choir are taken as electives during the school day at East Hartford High School.",
+    "source": "https://ciba.easthartford.org/UserFiles/Servers/Server_19402919/File/CIBA%20Prospective%20Student%202026%20PRINT%20SPREADS.pdf"
+   },
+   "highlights": "A 200-student all-IB lottery magnet that US News has ranked #1 in Connecticut for three straight years; about a third of students each come from Hartford, East Hartford and other towns.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (PDF)",
+     "url": "https://ciba.easthartford.org/ib_academics/c_i_b_a_school_profile_2026-2027"
+    },
+    {
+     "label": "Parent/Student Handbook 2025-26 (athletics at East Hartford High)",
+     "url": "https://cdnsm5-ss10.sharpschool.com/UserFiles/Servers/Server_19402919/Image/About%20Us/25-26%20CIBA%20Handbook.pdf"
+    },
+    {
+     "label": "Prospective Student brochure 2026 (PDF)",
+     "url": "https://ciba.easthartford.org/UserFiles/Servers/Server_19402919/File/CIBA%20Prospective%20Student%202026%20PRINT%20SPREADS.pdf"
+    },
+    {
+     "label": "Prospective Students page (RSCO lottery, priorities)",
+     "url": "https://ciba.easthartford.org/prospective_students"
+    },
+    {
+     "label": "About CIBA",
+     "url": "https://ciba.easthartford.org/about_c_i_b_a"
+    },
+    {
+     "label": "IB Diploma Programme page",
+     "url": "https://ciba.easthartford.org/ib_academics/ib_diploma_programme_dp"
+    },
+    {
+     "label": "MaxPreps East Hartford boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ct/east-hartford/east-hartford-hornets/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps 2024 CIAC Class L bracket",
+     "url": "https://www.maxpreps.com/tournament/L8KSX7F4Ee6A1Aqb9tl3hA/L8KSYLF4Ee6A1Aqb9tl3hA/boys-volleyball-24/2024-ciac-boys-volleyball-state-championship-(connecticut)-class-l.htm"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut, top 25 with enrollment, ratio and grade (via Stacker; niche.com itself blocks automated access)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in Connecticut, top 50 (via Patch)",
+     "url": "https://new.patch.com/connecticut/across-ct/these-are-best-public-high-schools-ct-new-ranking-says"
+    },
+    {
+     "label": "US News Best High Schools, Connecticut top 10, 2025-26 edition (via Yahoo/WTNH; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "MaxPreps index of CIAC boys volleyball brackets 2024-2026",
+     "url": "https://www.maxpreps.com/ct/volleyball/boys/playoffs/"
+    },
+    {
+     "label": "US News Best High Schools 2026-27 edition, Connecticut top 10 with national ranks (CT Insider via Yahoo, Aug 18 2026; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/us/articles/10-best-high-schools-connecticut-050100385.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 4: researcher recorded the US News national rank as not found; the 2026-27 edition ranks the school #153 nationally (#1 in CT); usNewsRank and text updated, source added",
+     "math.via: was null (which means taught on campus); set to a note that delivery of the HL course is not stated, since the profile lists only SL math on campus"
+    ],
+    "confirmed": [
+     "hsm (confirmed no counts published)",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "selective",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "math.level",
+     "volleyball (CIBA students play for East Hartford High per the handbook)",
+     "arts"
+    ]
+   }
+  },
+  {
+   "religion": null,
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "grades": "9-12",
+   "control": "public",
+   "state": "CT",
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for residents."
+   },
+   "math8": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public school)",
+    "source": null
+   },
+   "id": "ct-avon-high-school",
+   "name": "Avon High School",
+   "city": "Avon",
+   "metro": "Hartford",
+   "website": "https://ahs.avon.k12.ct.us",
+   "kind": "District public",
+   "selective": "Zoned: the public high school of the Town of Avon",
+   "enrollment": 946,
+   "enrollmentHS": 946,
+   "gradClassSize": null,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile publishes no college list or counts.",
+    "source": "https://ahs.avon.k12.ct.us/UserFiles/Servers/Server_158827/File/2026-27%20AHS%20SCHOOL%20PROFILE%20New.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Public High School in Connecticut (2027); #9 in Connecticut (2026)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #5 public high school in Connecticut for 2027. The 2026-27 profile gives no numeric SAT or ACT mean in its text (it says Avon was the 9th highest-scoring district on the 2026 Connecticut School Day SAT), reports 31 \"NMSC qualifiers\" in the class of 2026 and 891 AP exams in May 2026 with 79% scored 4 or 5. Six National Merit semifinalists in the 2027 program. The number of AP courses was not counted reliably from the catalog. Not in the US News Connecticut top 10 in the 2025-26 or 2026-27 editions."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB; AP Calculus BC / UConn ECE Calculus I and II; AP Statistics / ECE; ECE Elementary Discrete Mathematics (UConn MATH 1030Q, Algebra II prerequisite, not a post-calculus course)",
+    "via": null,
+    "source": "https://ahs.avon.k12.ct.us/UserFiles/Servers/Server_158827/File/AHS%20Course%20of%20Studies%2026-27%20(Board%20Approved)%20(1).pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's Teams and Schedules list has varsity, JV and freshman girls volleyball only; no boys volleyball team is listed, and Avon does not appear in the 2024-2026 CIAC boys volleyball brackets.",
+    "source": "https://ahs.avon.k12.ct.us/athletics/teams_and_schedules"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: Concert Band, Symphonic Band, Wind Ensemble, jazz band, percussion ensemble, String, Concert and Chamber Orchestra, Chamber Choir, Camerata Singers (honors), Treble Singers, theatre arts and production, music technology, AP Music Theory, AP Studio Art I and II, ceramics, photography. The profile says more than half of students take part in choral, instrumental and art competitions.",
+    "source": "https://ahs.avon.k12.ct.us/UserFiles/Servers/Server_158827/File/AHS%20Course%20of%20Studies%2026-27%20(Board%20Approved)%20(1).pdf"
+   },
+   "highlights": "Farmington Valley public school of just under 1,000 students; AP Calculus BC and several sciences double as UConn Early College Experience courses.",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://ahs.avon.k12.ct.us/UserFiles/Servers/Server_158827/File/2026-27%20AHS%20SCHOOL%20PROFILE%20New.pdf"
+    },
+    {
+     "label": "College & Career page (profile link)",
+     "url": "https://ahs.avon.k12.ct.us/school_counseling/college_career"
+    },
+    {
+     "label": "Course of Studies 2026-27 (PDF)",
+     "url": "https://ahs.avon.k12.ct.us/UserFiles/Servers/Server_158827/File/AHS%20Course%20of%20Studies%2026-27%20(Board%20Approved)%20(1).pdf"
+    },
+    {
+     "label": "Athletics: Teams and Schedules",
+     "url": "https://ahs.avon.k12.ct.us/athletics/teams_and_schedules"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Connecticut, top 25 with enrollment, ratio and grade (via Stacker; niche.com itself blocks automated access)",
+     "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in Connecticut, top 50 (via Patch)",
+     "url": "https://new.patch.com/connecticut/across-ct/these-are-best-public-high-schools-ct-new-ranking-says"
+    },
+    {
+     "label": "US News Best High Schools, Connecticut top 10, 2025-26 edition (via Yahoo/WTNH; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+     "label": "NMSC list of Connecticut semifinalists, 2027 National Merit program (counted per school)",
+     "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "MaxPreps index of CIAC boys volleyball brackets 2024-2026",
+     "url": "https://www.maxpreps.com/ct/volleyball/boys/playoffs/"
+    },
+    {
+     "label": "US News Best High Schools 2026-27 edition, Connecticut top 10 with national ranks (CT Insider via Yahoo, Aug 18 2026; usnews.com did not load)",
+     "url": "https://www.yahoo.com/news/us/articles/10-best-high-schools-connecticut-050100385.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "No values changed. academics.text: noted the school is also outside the US News 2026-27 Connecticut top 10"
+    ],
+    "confirmed": [
+     "hsm (confirmed none published)",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  }
+ ]
+}

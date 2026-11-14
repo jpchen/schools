@@ -1,0 +1,219 @@
+{
+  "state": "CT",
+  "target": 25,
+  "schools": [
+    {
+      "name": "Choate Rosemary Hall",
+      "city": "Wallingford",
+      "control": "private",
+      "why": "Niche 2027 #1 private high school in CT (Niche 2026: #2 in CT, #3 in the US); 10 National Merit semifinalists (2027 program, NMSC list); InGenius Prep 2026 white paper computes 21.8% of graduates enrolling at Ivy+Stanford+MIT, the highest of any CT boarding school listed; PolarisList (2015-17) #1 in CT for Harvard/Princeton/MIT with 27."
+    },
+    {
+      "name": "The Hotchkiss School",
+      "city": "Lakeville",
+      "control": "private",
+      "why": "Niche 2026 #1 private high school in CT and #1 in the US; Niche 2027 #2 in CT; InGenius Prep 2026: 17.3% of graduates to Ivy+Stanford+MIT; PolarisList (2015-17) #2 in CT with 23 to Harvard/Princeton/MIT; 3 National Merit semifinalists (2027 program)."
+    },
+    {
+      "name": "Hopkins School",
+      "city": "New Haven",
+      "control": "private",
+      "why": "Niche 2027 #4 private in CT (2026: #6 in CT, #65 US); most National Merit semifinalists of any CT private school: 14 in the 2027 program (NMSC list), 16 in 2026 and 19 in 2025 (school news); PolarisList (2015-17) #3 in CT with 21 to Harvard/Princeton/MIT."
+    },
+    {
+      "name": "The Loomis Chaffee School",
+      "city": "Windsor",
+      "control": "private",
+      "why": "Niche 2027 #3 private in CT (2026: #3 in CT, #26 US); 7 National Merit semifinalists (2027 program); PolarisList (2015-17) 12 to Harvard/Princeton/MIT. Publishes matriculation lists without counts (InGenius Prep: 'not disclosed')."
+    },
+    {
+      "name": "The Taft School",
+      "city": "Watertown",
+      "control": "private",
+      "why": "Niche 2027 #5 private in CT (2026: #5 in CT, #62 US); InGenius Prep 2026: 14.3% of graduates to Ivy+Stanford+MIT; 3 National Merit semifinalists (2027 program); PolarisList (2015-17) 11 to Harvard/Princeton/MIT."
+    },
+    {
+      "name": "Greenwich Academy",
+      "city": "Greenwich",
+      "control": "private",
+      "why": "PolarisList (2015-17) #4 in CT with 18 to Harvard/Princeton/MIT (top 50 nationally at the time, dated); 3 National Merit semifinalists in each of the 2026 and 2027 programs; Niche 2027 #19 private in CT."
+    },
+    {
+      "name": "Brunswick School",
+      "city": "Greenwich",
+      "control": "private",
+      "why": "10 National Merit semifinalists in the 2026 program (Patch) and 2 in 2027 (NMSC list); PolarisList (2015-17) 13 to Harvard/Princeton/MIT; Niche 2027 #24 private in CT."
+    },
+    {
+      "name": "Staples High School",
+      "city": "Westport",
+      "control": "public",
+      "why": "Niche 2026 #1 and Niche 2027 #2 public high school in CT; US News 2025-26 #6 in CT; 8 National Merit semifinalists (2027 program); PolarisList (2015-17) 16 to Harvard/Princeton/MIT, second among CT publics."
+    },
+    {
+      "name": "New Canaan High School",
+      "city": "New Canaan",
+      "control": "public",
+      "why": "Niche 2027 #1 public in CT (2026: #2); US News 2025-26 #2 in CT; 5 National Merit semifinalists (2027 program). Boys' volleyball won the 2026 CIAC Class M state title and the 2025 and 2026 FCIAC titles."
+    },
+    {
+      "name": "Greenwich High School",
+      "city": "Greenwich",
+      "control": "public",
+      "why": "Most National Merit semifinalists of any CT school in the 2027 program (15; 9 in 2026); Niche 2027 #4 public in CT; US News 2025-26 #9 in CT; PolarisList (2015-17) 17 to Harvard/Princeton/MIT, the most of any CT public."
+    },
+    {
+      "name": "Darien High School",
+      "city": "Darien",
+      "control": "public",
+      "why": "Niche 2027 #3 public in CT (2026: #4); US News 2025-26 #4 in CT; 7 National Merit semifinalists (2027 program); PolarisList (2015-17) 9 to Harvard/Princeton/MIT. Boys' volleyball: 2024 CIAC Class L and FCIAC finalist."
+    },
+    {
+      "name": "Pierrepont School",
+      "city": "Westport",
+      "control": "private",
+      "why": "Niche 2026 #4 private high school in CT (#60 US) and Niche 2027 #6; 4 National Merit semifinalists (2027 program)."
+    },
+    {
+      "name": "Wilton High School",
+      "city": "Wilton",
+      "control": "public",
+      "why": "US News 2025-26 #5 in CT; Niche 2027 #8 public in CT (2026: #7); 6 National Merit semifinalists (2027 program)."
+    },
+    {
+      "name": "Weston High School",
+      "city": "Weston",
+      "control": "public",
+      "why": "US News 2025-26 #3 in CT; Niche 2027 #19 public in CT (2026: #14); 1 National Merit semifinalist (2027 program)."
+    },
+    {
+      "name": "Farmington High School",
+      "city": "Farmington",
+      "control": "public",
+      "why": "9 National Merit semifinalists in the 2027 program, tied with South Windsor for second-most among CT publics; Niche 2027 #7 public in CT (2026: #8)."
+    },
+    {
+      "name": "Ridgefield High School",
+      "city": "Ridgefield",
+      "control": "public",
+      "why": "Niche 2026 and 2027 #6 public in CT; 7 National Merit semifinalists (2027 program). Boys' volleyball: 2024 CIAC Class L state champion and FCIAC champion (def. Darien in both finals), 2026 Class L and FCIAC finalist."
+    },
+    {
+      "name": "Connecticut IB Academy",
+      "city": "East Hartford",
+      "control": "public",
+      "why": "US News 2025-26 #1 public high school in CT; Niche 2027 #9 public in CT (2026: #11)."
+    },
+    {
+      "name": "Avon High School",
+      "city": "Avon",
+      "control": "public",
+      "why": "Niche 2027 #5 public in CT (2026: #9); 6 National Merit semifinalists (2027 program)."
+    },
+    {
+      "name": "Kent School",
+      "city": "Kent",
+      "control": "private",
+      "why": "Niche 2026 #9 private in CT (#166 US), Niche 2027 #11; 4 National Merit semifinalists (2027 program); InGenius Prep 2026: 7.2% of graduates to Ivy+Stanford+MIT."
+    },
+    {
+      "name": "Miss Porter's School",
+      "city": "Farmington",
+      "control": "private",
+      "why": "Niche 2026 and 2027 #7 private in CT (#159 US in 2026); 1 National Merit semifinalist (2027 program)."
+    },
+    {
+      "name": "King School",
+      "city": "Stamford",
+      "control": "private",
+      "why": "5 National Merit semifinalists in the 2027 program, fourth-most among CT private schools; Niche 2027 #21 private in CT."
+    },
+    {
+      "name": "Greenwich Country Day School",
+      "city": "Greenwich",
+      "control": "private",
+      "why": "7 National Merit semifinalists in the 2026 program (Patch) and 1 in 2027 (NMSC list). Not in Niche 2027's CT private top 25."
+    },
+    {
+      "name": "St. Luke's School",
+      "city": "New Canaan",
+      "control": "private",
+      "why": "3 National Merit semifinalists (2027 program); Niche 2027 #20 private in CT."
+    },
+    {
+      "name": "Hall High School",
+      "city": "West Hartford",
+      "control": "public",
+      "why": "US News 2025-26 #10 in CT; Niche 2027 #13 public in CT (2026: #16); 4 National Merit semifinalists (2027 program)."
+    },
+    {
+      "name": "South Windsor High School",
+      "city": "South Windsor",
+      "control": "public",
+      "why": "9 National Merit semifinalists in the 2027 program (NMSC list), tied for second-most among CT publics; Niche 2027 #16 public in CT (2026: #19)."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Connecticut Interscholastic Athletic Conference (CIAC)",
+    "since": "Start year not stated on the pages opened; the CIAC's 2026 boys' volleyball information packet is titled '25th Annual'",
+    "season": "Spring (2026: first practice March 21, first contest April 4, state tournament first round June 1-2)",
+    "note": "CIAC runs a sanctioned boys' volleyball state tournament. Beginning with the 2026 season there are three divisions by boy enrollment (L 697 and over, M 522-696, S up to 521); it was Class L and M before that. 2026 champions per the FCIAC recap: Class M New Canaan def. Maloney 3-0; Class L Shelton def. Ridgefield 3-0 (a MaxPreps bracket snippet seen in search showed a different Class L final, not opened or verified). The 2026 Class S champion was not found. The CIAC tournament is for CIAC member schools; the independent boarding/day schools (Choate, Hotchkiss, Loomis, Taft, Hopkins, etc.) compete outside CIAC, so their boys' volleyball must be checked school by school.",
+    "source": "https://ciac.fpsports.org/resources/Tournament%20Info/Volleyball%20Boys/Information%20Packet%202025-2026.pdf"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Connecticut, top 25 (via Stacker/AOL, updated 2026-09-29; niche.com itself returned 403)",
+      "url": "https://www.aol.com/best-private-high-schools-connecticut-174018910.html"
+    },
+    {
+      "label": "Niche 2026 private high school ranks for CT with national ranks, top 10 (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/articles/connecticut-best-private-school-america-200341759.html"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Connecticut, top 25 (via Stacker, 2026-10-16)",
+      "url": "https://stacker.com/stories/connecticut/best-public-high-schools-connecticut"
+    },
+    {
+      "label": "Niche 2026 Best Public High Schools in Connecticut, top 50 (via Patch, 2025-09-30)",
+      "url": "https://new.patch.com/connecticut/across-ct/these-are-best-public-high-schools-ct-new-ranking-says"
+    },
+    {
+      "label": "US News Best High Schools, Connecticut top 10 (2025-26 edition, via Yahoo News 2025-08-19; usnews.com timed out)",
+      "url": "https://www.yahoo.com/news/articles/best-high-schools-connecticut-according-174356569.html"
+    },
+    {
+      "label": "NMSC press list: Connecticut semifinalists in the 2027 National Merit Scholarship Program (2026-09-09); per-school counts tallied from it",
+      "url": "https://www.digitalpsat.org/pdf/27-CT-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+      "label": "Greenwich schools' National Merit semifinalists, 2026 program (Patch)",
+      "url": "https://patch.com/connecticut/greenwich/29-greenwich-students-named-national-merit-scholarship-semifinalists"
+    },
+    {
+      "label": "Hopkins School: 16 National Merit semifinalists, 2026 program",
+      "url": "https://www.hopkins.edu/news-detail?pk=1652605"
+    },
+    {
+      "label": "PolarisList Harvard/Princeton/MIT counts 2015-17, CT top 10 (via Patch, 2018; dated)",
+      "url": "https://patch.com/connecticut/greenwich/4-ct-schools-top-50-sending-students-3-elite-universities"
+    },
+    {
+      "label": "InGenius Prep 'Top 100 Boarding Schools College Placement' white paper 2026 (matriculation rates from school lists)",
+      "url": "https://ingeniusprep.com/wp-content/uploads/2026/10/White-Paper-1-Top-100-Boarding-Schools-College-Placement-2026.pdf"
+    },
+    {
+      "label": "FCIAC 2026 boys' volleyball season recap (CIAC Class L and M champions)",
+      "url": "https://www.fciac.net/?p=1215326"
+    },
+    {
+      "label": "CIAC 2026 boys' volleyball information packet",
+      "url": "https://ciac.fpsports.org/resources/Tournament%20Info/Volleyball%20Boys/Information%20Packet%202025-2026.pdf"
+    },
+    {
+      "label": "FCIAC 2024 boys' volleyball season recap (Ridgefield Class L title)",
+      "url": "https://www.fciac.net/?p=1205484"
+    }
+  ],
+  "selectionNote": "Order blends Niche (2026 and 2027), US News 2025-26, 2027 National Merit semifinalist counts and published Harvard/Stanford/MIT-type placement evidence. Boarding/day, gender and grade-span attributes were not verified at selection stage. Near misses: Glastonbury High School (Niche 2027 #11 public, 4 semifinalists), Amity Regional High School (4 semifinalists), Marine Science Magnet High School (US News 2025-26 #7 in CT), and Suffield Academy, The Frederick Gunn School, Pomfret School, Westminster School and Sacred Heart Greenwich (Niche 2027 #8-#13 private in CT)."
+}
