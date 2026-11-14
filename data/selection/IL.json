@@ -1,0 +1,173 @@
+{
+  "state": "IL",
+  "target": 20,
+  "schools": [
+    {
+      "name": "Walter Payton College Preparatory High School",
+      "city": "Chicago",
+      "control": "public",
+      "why": "Selective-enrollment CPS school. 35 National Merit semifinalists in the class-of-2027 list (NMSC Illinois release, 9 Sep 2026), third most in the state; US News 2026-27 #2 in Illinois / #54 national; Niche lists it #1 public high school in Illinois."
+    },
+    {
+      "name": "Illinois Mathematics and Science Academy",
+      "city": "Aurora",
+      "control": "public",
+      "why": "State residential STEM academy (grades 10-12). 22 National Merit semifinalists in the class-of-2027 list; US News 2026-27 #4 in Illinois / #88 national; Niche lists it #3 public in Illinois."
+    },
+    {
+      "name": "University of Chicago Laboratory Schools",
+      "city": "Chicago",
+      "control": "private",
+      "why": "21 National Merit semifinalists in the class-of-2027 list, the most of any Illinois private school; Niche lists it #4 private high school in Illinois; College Transitions reports SAT 1428 / ACT 30.9."
+    },
+    {
+      "name": "Northside College Preparatory High School",
+      "city": "Chicago",
+      "control": "public",
+      "why": "Selective-enrollment CPS school. US News 2026-27 #1 in Illinois / #30 national; Niche lists it #2 public in Illinois; 10 National Merit semifinalists in the class-of-2027 list."
+    },
+    {
+      "name": "Adlai E. Stevenson High School",
+      "city": "Lincolnshire",
+      "control": "public",
+      "why": "District public with the most National Merit semifinalists in Illinois: 53 in the class-of-2027 list. US News 2026-27 #8 in Illinois / #208 national; Niche lists it #6 public in Illinois."
+    },
+    {
+      "name": "Whitney M. Young Magnet High School",
+      "city": "Chicago",
+      "control": "public",
+      "why": "Selective-enrollment CPS magnet. 20 National Merit semifinalists in the class-of-2027 list; US News 2026-27 #6 in Illinois / #107 national; Niche lists it #4 public in Illinois."
+    },
+    {
+      "name": "New Trier Township High School",
+      "city": "Winnetka",
+      "control": "public",
+      "why": "District public with 39 National Merit semifinalists in the class-of-2027 list, second most in the state; US News 2025-26 #13 in Illinois / #371 national; Niche lists it #10 public in Illinois (2026)."
+    },
+    {
+      "name": "Latin School of Chicago",
+      "city": "Chicago",
+      "control": "private",
+      "why": "Independent day school. 11 National Merit semifinalists in the class-of-2027 list (second among Chicago privates); Niche lists it #13 private high school in Illinois; on College Transitions' Chicago private-school list."
+    },
+    {
+      "name": "Lake Forest Academy",
+      "city": "Lake Forest",
+      "control": "private",
+      "why": "Day and boarding school. Niche #1 private high school in Illinois (2026); 12 National Merit semifinalists in the class-of-2027 list; College Transitions reports median SAT 1430 / ACT 31."
+    },
+    {
+      "name": "Lane Technical High School",
+      "city": "Chicago",
+      "control": "public",
+      "why": "Selective-enrollment CPS school. US News 2026-27 #3 in Illinois / #80 national; 11 National Merit semifinalists in the class-of-2027 list; Niche lists it #5 public in Illinois (2026)."
+    },
+    {
+      "name": "Jones College Prep High School",
+      "city": "Chicago",
+      "control": "public",
+      "why": "Selective-enrollment CPS school. US News 2026-27 #5 in Illinois / #99 national; Niche lists it #7 public in Illinois; 5 National Merit semifinalists in the class-of-2027 list."
+    },
+    {
+      "name": "University Laboratory High School",
+      "city": "Urbana",
+      "control": "public",
+      "why": "Small selective lab school of the University of Illinois. US News 2026-27 #7 in Illinois / #162 national; 7 National Merit semifinalists in the class-of-2027 list."
+    },
+    {
+      "name": "Hinsdale Central High School",
+      "city": "Hinsdale",
+      "control": "public",
+      "why": "District public. 26 National Merit semifinalists in the class-of-2027 list (tied fourth in the state); US News 2026-27 #9 in Illinois / #231 national."
+    },
+    {
+      "name": "Francis W. Parker School",
+      "city": "Chicago",
+      "control": "private",
+      "why": "Independent day school. Niche lists it #6 private high school in Illinois; College Transitions reports Harvard 5 and Stanford 6 matriculants in its 2023-26 analysis. No semifinalists in the class-of-2027 National Merit list."
+    },
+    {
+      "name": "Neuqua Valley High School",
+      "city": "Naperville",
+      "control": "public",
+      "why": "District public. 26 National Merit semifinalists in the class-of-2027 list (tied fourth in the state); US News 2025-26 #12 in Illinois / #340 national."
+    },
+    {
+      "name": "North Shore Country Day",
+      "city": "Winnetka",
+      "control": "private",
+      "why": "Small independent day school. Niche lists it #3 private high school in Illinois; on College Transitions' Chicago private-school list; 2 National Merit semifinalists in the class-of-2027 list."
+    },
+    {
+      "name": "William Fremd High School",
+      "city": "Palatine",
+      "control": "public",
+      "why": "District public. 16 National Merit semifinalists in the class-of-2027 list; US News 2025-26 #14 in Illinois / #397 national."
+    },
+    {
+      "name": "St. Ignatius College Prep",
+      "city": "Chicago",
+      "control": "private",
+      "why": "Jesuit day school. 8 National Merit semifinalists in the class-of-2027 list, the most of any Illinois Catholic school; College Transitions reports SAT 1285 / ACT 28.4 and lists Harvard, Stanford and MIT among destinations (no counts)."
+    },
+    {
+      "name": "Metea Valley High School",
+      "city": "Aurora",
+      "control": "public",
+      "why": "District public (Indian Prairie 204). 19 National Merit semifinalists in the class-of-2027 list, ninth most in the state; Niche lists it #14 public high school in the Chicago area."
+    },
+    {
+      "name": "Naperville North High School",
+      "city": "Naperville",
+      "control": "public",
+      "why": "District public (Naperville 203). 18 National Merit semifinalists in the class-of-2027 list, tenth most in the state; Niche lists it #18 public high school in the Chicago area."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Illinois High School Association (IHSA)",
+    "since": "1992",
+    "season": "spring",
+    "note": "IHSA has run a boys volleyball state series since 1992 (first tournament at Niles West; Oak Lawn Richards won), in a single class. The 2026 state finals were held June 5-6, 2026 at Bolingbrook High School; Glenbard West won the title. Season stated as spring on the basis of the early-June state final dates; the IHSA quick-facts PDF could not be opened (404).",
+    "source": "https://www.ihsa.org/data/vbb/records/chron.htm"
+  },
+  "listSources": [
+    {
+      "label": "NMSC: Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026; copy hosted by digitalpsat.org, per-school counts tallied from the PDF)",
+      "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+      "label": "US News 2026-27 Best High Schools, Illinois top 10 (as reported by WROK, 18 Aug 2026)",
+      "url": "https://1440wrok.com/illinois-best-high-schools-2026/"
+    },
+    {
+      "label": "US News 2025-26 Best High Schools, Illinois top 25 (Patch)",
+      "url": "https://patch.com/illinois/across-il/top-25-high-schools-illinois-2025-26-u-s-news-world-report"
+    },
+    {
+      "label": "US News 2025-26 Illinois top 10 (Audacy / US99)",
+      "url": "https://www.audacy.com/us99/news/local/the-top-5-public-illinois-high-schools-are-all-in-chicago"
+    },
+    {
+      "label": "Niche Best Private High Schools in Illinois (page returns 403 to fetch; ranks read from search-result listings only)",
+      "url": "https://www.niche.com/k12/search/best-private-high-schools/s/illinois/"
+    },
+    {
+      "label": "Niche Best Public High Schools in Illinois (page returns 403 to fetch; ranks read from search-result listings only)",
+      "url": "https://www.niche.com/k12/search/best-public-high-schools/s/illinois/"
+    },
+    {
+      "label": "College Transitions: Best Private Schools in Chicago (2025)",
+      "url": "https://www.collegetransitions.com/blog/best-private-schools-chicago/"
+    },
+    {
+      "label": "IHSA boys volleyball chronology",
+      "url": "https://www.ihsa.org/data/vbb/records/chron.htm"
+    },
+    {
+      "label": "Daily Herald: Glenbard West wins 2026 IHSA boys volleyball state title (6 Jun 2026; search result, not fetched)",
+      "url": "https://www.dailyherald.com/20260606/boys-volleyball/boys-volleyball-glenbard-west-wins-pair-of-3-set-thrillers-to-claim-6th-state-title-in-11-years/"
+    }
+  ],
+  "notes": "Niche list pages could not be opened directly (HTTP 403); Niche ranks quoted here come from Niche listing text surfaced in web search results and mix 2026 and 2027 editions, so treat them as approximate. National Merit counts were tallied by script from the NMSC Illinois PDF (657 names in that copy). Harvard/Stanford/MIT placement could not be verified from school-published lists in this pass (UChicago Lab, LFA pages returned 403), so ordering leans on National Merit counts and US News / Niche ranks; private-school placement is under-evidenced. Considered and left out: British International School of Chicago South Loop (Niche #2 private, 1 semifinalist), Lycee Francais de Chicago, Rochelle Zell Jewish HS, Morgan Park Academy, Loyola Academy (3 semifinalists), Benet Academy (5), Hancock College Prep (US News #10), Vernon Hills HS (US News 2025-26 #11, 4 semifinalists), Barrington (12), Evanston Township (11), Lake Forest HS (10), Naperville Central (13)."
+}

@@ -1,0 +1,1618 @@
+{
+  "state": "IL",
+  "part": 2,
+  "schools": [
+    {
+      "id": "il-jones-college-prep",
+      "name": "Jones College Prep High School",
+      "state": "IL",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "website": "https://www.jonescollegeprep.org",
+      "control": "public",
+      "kind": "Exam/selective public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "CPS selective enrollment: admission by entrance test and grades",
+      "enrollment": 1912,
+      "enrollmentHS": 1912,
+      "gradClassSize": 474,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school-published Harvard/Stanford/MIT counts found.",
+        "source": null
+      },
+      "classSize": 27.4,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable / not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1278,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": "#5 Illinois / #99 National (2026-27)",
+        "text": "US News 2026-27 ranks it #99 nationally and #5 in Illinois (as reported by WROK). The school homepage gives a 1278 average SAT (year not stated); the ISBE all-junior state-test average was 1227 in spring 2024. 5 National Merit semifinalists in the class-of-2027 list. ISBE 2026 ACT subject averages: ELA 25.2, Math 27.3, Science 26.1 (no composite published)."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Multivariable Calculus (after AP Calculus AB or BC); AP Calculus BC; AP Statistics; dual-credit Calculus (City Colleges Math 207)",
+        "via": null,
+        "source": "https://sites.google.com/cps.edu/jcpcourses/course-offerings/math"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 3,
+        "text": "IHSA regional champion 2024, 2025 and 2026; sectional finalist 2024 (lost to eventual state champion Marist). Lost the 2026 sectional semifinal to St. Ignatius.",
+        "source": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Course catalog lists concert band, jazz band, beginning/intermediate/advanced orchestra, three choirs, guitar, dance performance, drama and theatre production, plus a visual arts department.",
+        "source": "https://sites.google.com/cps.edu/jcpcourses/course-offerings/performing-arts"
+      },
+      "highlights": "Chicago Public Schools selective-enrollment high school in the South Loop; US Department of Education Blue Ribbon School in 2006, 2012 and 2020.",
+      "sources": [
+        {
+          "label": "ISBE 2026 Illinois Report Card public data set (enrollment by grade, average class size, ACT subject averages)",
+          "url": "https://www.isbe.net/Documents/2026-RC-Public-Data-Set.xlsx"
+        },
+        {
+          "label": "ISBE 2024 Illinois Report Card public data set (SAT averages, spring 2024 state test of all juniors)",
+          "url": "https://www.isbe.net/Documents/24-RC-Pub-Data-Set.xlsx"
+        },
+        {
+          "label": "NMSC Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026)",
+          "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "IHSA boys volleyball season summaries 2020-21 to 2025-26 (regional/sectional titles)",
+          "url": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2023-24",
+          "url": "https://www.ihsa.org/archive/vbb/2023-24/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2024-25",
+          "url": "https://www.ihsa.org/archive/vbb/2024-25/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2025-26",
+          "url": "https://www.ihsa.org/archive/vbb/2025-26/1pair.htm"
+        },
+        {
+          "label": "Jones College Prep homepage (Jones at a Glance: 1278 average SAT)",
+          "url": "https://www.jonescollegeprep.org/"
+        },
+        {
+          "label": "Jones College Prep: Welcome (selective enrollment, grades 9-12)",
+          "url": "https://www.jonescollegeprep.org/apps/pages/index.jsp?uREC_ID=1464484&type=d&pREC_ID=1619892"
+        },
+        {
+          "label": "Jones course offerings: Math",
+          "url": "https://sites.google.com/cps.edu/jcpcourses/course-offerings/math"
+        },
+        {
+          "label": "Jones course offerings: Performing Arts",
+          "url": "https://sites.google.com/cps.edu/jcpcourses/course-offerings/performing-arts"
+        },
+        {
+          "label": "CPS school profile: Jones HS",
+          "url": "https://www.cps.edu/schools/schoolprofiles/jones-hs"
+        },
+        {
+          "label": "Jones awards and honors",
+          "url": "https://www.jonescollegeprep.org/apps/pages/index.jsp?uREC_ID=1464484&type=d&pREC_ID=1619903"
+        },
+        {
+          "label": "Wikipedia: Jones College Prep (selective-enrollment admission by test and grades)",
+          "url": "https://en.wikipedia.org/wiki/Jones_College_Prep_High_School"
+        },
+        {
+          "label": "US News 2026-27 Illinois top 10 as reported by WROK (18 Aug 2026)",
+          "url": "https://1440wrok.com/illinois-best-high-schools-2026/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (none published: confirmed nothing found on school site)",
+          "tuition",
+          "academics.satAvg (1278 on homepage; ISBE 2024 all-junior 1227)",
+          "academics.nationalMerit",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball",
+          "math",
+          "arts",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES",
+          "highlights (Blue Ribbon 2006, 2012, 2020 per school awards page)"
+        ]
+      }
+    },
+    {
+      "id": "il-university-laboratory-high-school",
+      "name": "University Laboratory High School",
+      "state": "IL",
+      "city": "Urbana",
+      "metro": "Champaign-Urbana",
+      "website": "https://uni.illinois.edu",
+      "control": "public",
+      "kind": "Exam/selective public",
+      "religion": null,
+      "grades": "8-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Selective application (essays, recommendations, transcripts, math supplement); Illinois residents; most enter in the 8th-grade 'subfreshman' year",
+      "enrollment": 322,
+      "enrollmentHS": 257,
+      "gradClassSize": 63,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": 0,
+        "year": "2026-27",
+        "note": "Public laboratory school of the University of Illinois; no tuition. Student fees are about $850 per year."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2026",
+        "years": 1,
+        "kind": "admit",
+        "floor": true,
+        "note": "The 2026-27 school profile lists Harvard, Stanford and MIT among colleges that accepted class-of-2026 seniors (59 seniors); no per-college counts are published, so each is recorded as at least 1 admit. The same profile says the 59 seniors are attending 28 institutions but does not name them, so matriculation counts are not available.",
+        "source": "https://uni.illinois.edu/wp-content/uploads/2026/11/2026-2027-School-Profile.pdf"
+      },
+      "classSize": 15,
+      "studentTeacherRatio": 13,
+      "admitRate": {
+        "pct": 25,
+        "note": "About 25% of applicants admitted (8th-grade entry), per the school FAQ and 2026-27 profile.",
+        "source": "https://uni.illinois.edu/admissions/uni-facts-and-myths-faq/"
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1376,
+        "actAvg": 30,
+        "nationalMerit": {
+          "semifinalists": 7,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 0,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": "#7 Illinois / #162 National (2026-27)",
+        "text": "7 National Merit semifinalists in a senior class of 63 (11%, class size per the 2026-27 profile; ISBE counted 61 twelfth graders in its 2026 report card) and US News 2026-27 #162 nationally. School profile reports an ACT composite average of 30 for the class of 2027 (state-mandated test); ISBE spring-2024 SAT average was 1376. No AP courses by design; all courses are honors."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Calculus 2/3 (after Calculus 1); Statistics. University of Illinois courses are available to juniors and seniors by approval but do not count toward graduation credit.",
+        "via": null,
+        "source": "https://uni.illinois.edu/wp-content/uploads/2026/11/2026-2027-School-Profile.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Subfreshmen (8th-grade year) take Math 1 (Algebra I); Geometry & Trigonometry follows in 9th.",
+        "source": "https://uni.illinois.edu/wp-content/uploads/2026/11/2026-2027-School-Profile.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics page lists its high school sports as basketball, track, cross country, soccer, girls swimming, girls volleyball and boys tennis (it calls these 11 no-cut options); boys volleyball is not among them, and the school does not appear in the IHSA boys volleyball state series for 2024-2026.",
+        "source": "https://uni.illinois.edu/student-life/student-life-athletics/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Mixed Chorus, Mixed Orchestra, Madrigals, Piano Performance, Music History, Theatre Arts and Theatre Design, Studio Art and Two-Dimensional Art; three student plays or musicals per year.",
+        "source": "https://uni.illinois.edu/wp-content/uploads/2026/11/2026-2027-School-Profile.pdf"
+      },
+      "highlights": "Five-year public laboratory school on the University of Illinois Urbana-Champaign campus; entry is normally at a combined 7th/8th 'subfreshman' year and the school teaches no AP courses.",
+      "sources": [
+        {
+          "label": "Uni High 2026-27 School Profile (PDF)",
+          "url": "https://uni.illinois.edu/wp-content/uploads/2026/11/2026-2027-School-Profile.pdf"
+        },
+        {
+          "label": "Uni High facts FAQ (enrollment, fees, admission rate)",
+          "url": "https://uni.illinois.edu/admissions/uni-facts-and-myths-faq/"
+        },
+        {
+          "label": "Uni High athletics",
+          "url": "https://uni.illinois.edu/student-life/student-life-athletics/"
+        },
+        {
+          "label": "Uni High academic departments",
+          "url": "https://uni.illinois.edu/academics/academics-beyond-the-classroom/"
+        },
+        {
+          "label": "Uni High about page",
+          "url": "https://uni.illinois.edu/about/"
+        },
+        {
+          "label": "ISBE 2026 Illinois Report Card public data set (enrollment by grade, average class size, ACT subject averages)",
+          "url": "https://www.isbe.net/Documents/2026-RC-Public-Data-Set.xlsx"
+        },
+        {
+          "label": "ISBE 2024 Illinois Report Card public data set (SAT averages, spring 2024 state test of all juniors)",
+          "url": "https://www.isbe.net/Documents/24-RC-Pub-Data-Set.xlsx"
+        },
+        {
+          "label": "NMSC Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026)",
+          "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "US News 2026-27 Illinois top 10 as reported by WROK (18 Aug 2026)",
+          "url": "https://1440wrok.com/illinois-best-high-schools-2026/"
+        },
+        {
+          "label": "IHSA boys volleyball season summaries 2020-21 to 2025-26 (regional/sectional titles)",
+          "url": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2023-24",
+          "url": "https://www.ihsa.org/archive/vbb/2023-24/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2024-25",
+          "url": "https://www.ihsa.org/archive/vbb/2024-25/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2025-26",
+          "url": "https://www.ihsa.org/archive/vbb/2025-26/1pair.htm"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball.text: removed the boys/girls split of basketball, track, cross country and soccer, which the athletics page does not state",
+          "hsm.note and academics.text: added clarifications (no values changed)"
+        ],
+        "confirmed": [
+          "hsm (Harvard, Stanford, MIT all on the class-of-2026 acceptance list; admits, no counts)",
+          "tuition",
+          "academics.actAvg",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball (level 0)",
+          "math",
+          "math8",
+          "arts",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio (13:1 in the profile's statistics box; its prose says 9:1)",
+          "admitRate",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "il-hinsdale-central-high-school",
+      "name": "Hinsdale Central High School",
+      "state": "IL",
+      "city": "Hinsdale",
+      "metro": "Chicago",
+      "website": "https://central.hinsdale86.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district public high school",
+      "enrollment": 2417,
+      "enrollmentHS": 2417,
+      "gradClassSize": 619,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school-published Harvard/Stanford/MIT counts found.",
+        "source": null
+      },
+      "classSize": 22.7,
+      "studentTeacherRatio": 13,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable / not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1314,
+        "actAvg": 26.4,
+        "nationalMerit": {
+          "semifinalists": 26,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 30,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": "#9 Illinois / #231 National (2026-27)",
+        "text": "US News 2026-27 ranks it #231 nationally and #9 in Illinois (as reported by WROK), which sets the level. The school's 2026-27 profile reports, for the class of 2026, an ACT average composite of 26.44 (557 students) and SAT section means of 650 (reading/writing) and 664 (math), i.e. 1314 combined, for the students who took the SAT; the older ISBE all-junior SAT average was 1195 (spring 2024). 26 National Merit semifinalists in the class-of-2027 list (about 4% of 619 seniors). The District 86 program of studies lists 30 AP courses."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Multivariable Calculus Honors (prerequisite AP Calculus BC); AP Calculus BC; AP Calculus AB; AP Statistics. No linear algebra or differential equations course is listed.",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1781191495/d86hinsdale86org/ypyqcdapphhxm4x0k3ta/ProgramofStudies2027SY.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "Fields an IHSA boys team. Won state-series matches in 2024, 2025 and 2026 without a title (lost the 2025 regional final to Lyons); IHSA regional champion in 2021, 2022 and 2023.",
+        "source": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+      },
+      "arts": {
+        "level": 2,
+        "text": "District 86 2026-27 program of studies lists four concert bands (Concert Band to Wind Ensemble Honors), jazz lab and jazz ensemble, six choirs, four orchestras, AP Music Theory, acting courses, and visual art in drawing and painting, graphic design, ceramics, glass and metalsmithing and photography, with AP Art History and AP Art & Design.",
+        "source": "https://resources.finalsite.net/images/v1781191495/d86hinsdale86org/ypyqcdapphhxm4x0k3ta/ProgramofStudies2027SY.pdf"
+      },
+      "highlights": null,
+      "sources": [
+        {
+          "label": "ISBE 2026 Illinois Report Card public data set (enrollment by grade, average class size, ACT subject averages)",
+          "url": "https://www.isbe.net/Documents/2026-RC-Public-Data-Set.xlsx"
+        },
+        {
+          "label": "ISBE 2024 Illinois Report Card public data set (SAT averages, spring 2024 state test of all juniors)",
+          "url": "https://www.isbe.net/Documents/24-RC-Pub-Data-Set.xlsx"
+        },
+        {
+          "label": "NMSC Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026)",
+          "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "IHSA boys volleyball season summaries 2020-21 to 2025-26 (regional/sectional titles)",
+          "url": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2023-24",
+          "url": "https://www.ihsa.org/archive/vbb/2023-24/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2024-25",
+          "url": "https://www.ihsa.org/archive/vbb/2024-25/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2025-26",
+          "url": "https://www.ihsa.org/archive/vbb/2025-26/1pair.htm"
+        },
+        {
+          "label": "US News 2026-27 Illinois top 10 as reported by WROK (18 Aug 2026)",
+          "url": "https://1440wrok.com/illinois-best-high-schools-2026/"
+        },
+        {
+          "label": "Wikipedia: Hinsdale Central High School (NCES 2023-24 student-teacher ratio 12.85; official website)",
+          "url": "https://en.wikipedia.org/wiki/Hinsdale_Central_High_School"
+        },
+        {
+          "label": "Hinsdale Central School Profile 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1788455410/d86hinsdale86org/vpztws9r0lprapio4eid/CentralProfile26-27.pdf"
+        },
+        {
+          "label": "Hinsdale District 86 Program of Studies for 2026-27 (PDF, approved 11/25/25)",
+          "url": "https://resources.finalsite.net/images/v1781191495/d86hinsdale86org/ypyqcdapphhxm4x0k3ta/ProgramofStudies2027SY.pdf"
+        },
+        {
+          "label": "Hinsdale Central counseling: program of studies and profile links",
+          "url": "https://central.hinsdale86.org/student-support-resources/counseling/program-of-studies"
+        }
+      ],
+      "dated": [
+        "studentTeacherRatio"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.satAvg 1195 -> 1314 (class of 2026 SAT section means from the 2026-27 school profile; ISBE 2024 figure kept in text)",
+          "academics.actAvg null -> 26.4 (class of 2026, school profile)",
+          "academics.apCount null -> 30 (District 86 program of studies)",
+          "gradClassSize 601 -> 619 (class of 2027 per school profile)",
+          "math null -> level 3 (Multivariable Calculus in the 2026-27 program of studies)",
+          "arts null -> level 2 (program of studies)",
+          "dated: removed academics"
+        ],
+        "confirmed": [
+          "hsm (none published: profile has no college list)",
+          "tuition",
+          "academics.nationalMerit",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball",
+          "enrollment",
+          "classSize",
+          "studentTeacherRatio (12.85 in Wikipedia infobox)",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "il-francis-w-parker-school",
+      "name": "Francis W. Parker School",
+      "state": "IL",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "website": "https://www.fwparker.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "JK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 940,
+      "enrollmentHS": 329,
+      "gradClassSize": 88,
+      "tuition": {
+        "day": 49900,
+        "boarding": null,
+        "lower": 45570,
+        "year": "2026-27",
+        "note": "Tuition $49,900 for grades 6-12 and $45,570 for JK-5; grade-level fees add $570-$3,430 (12th grade total $52,220)."
+      },
+      "hsm": {
+        "harvard": 8,
+        "stanford": 5,
+        "mit": 0,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School-published list of colleges attended by the classes of 2023-26 with number attending; MIT does not appear on it. Class of 2026 alone: Harvard 2, Stanford 2.",
+        "source": "https://www.fwparker.org/ftpimages/1048/download/download_7784907.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": null,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 0,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 0,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": null,
+        "text": "No level assigned: the school publishes no average test scores, teaches no AP or IB courses (and from 2025-26 offers no AP exams), has no semifinalists in the class-of-2027 National Merit list, and its Niche ranking could not be opened (Niche returned 403 directly and in the Wayback Machine)."
+      },
+      "math": {
+        "level": 2,
+        "courses": "Advanced Calculus I & II (single-variable calculus incl. series, polar and parametric: the top of the sequence, taken in senior year); Advanced Topics I and II (number theory, matrices, topology, set theory; electives with no calculus prerequisite); Discrete Mathematics; Logic & Mathematical Reasoning; Statistics. No multivariable calculus or linear algebra course is listed.",
+        "via": null,
+        "source": "https://fwparker.myschoolapp.com/ftpimages/1048/download/download_4228584.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "8th graders take Algebra I or Algebra I+ (per Upper School placement prerequisites).",
+        "source": "https://fwparker.myschoolapp.com/ftpimages/1048/download/download_4228584.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's Upper School team list has girls volleyball only; no boys volleyball team, and the school does not appear in the IHSA boys volleyball state series for 2024-2026.",
+        "source": "https://www.fwparker.org/school-life/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Four semesters of arts required. The 2026-27 profile lists orchestra, concert band, jazz band, concert, treble and baritone choirs, guitar studio, songwriting and music production, music history; acting, musical theatre, technical theatre, dance; art studio, ceramics and sculpture, painting, filmmaking, animation, architecture, graphic design.",
+        "source": "https://www.fwparker.org/ftpimages/1048/download/download_8083482.pdf"
+      },
+      "highlights": "Progressive JK-12 day school in Lincoln Park that gives no awards or class rank and teaches no AP or IB courses.",
+      "sources": [
+        {
+          "label": "Parker tuition and fees 2026-27",
+          "url": "https://www.fwparker.org/admission/affording-parker"
+        },
+        {
+          "label": "Parker 2026-27 Upper School Profile (PDF)",
+          "url": "https://www.fwparker.org/ftpimages/1048/download/download_8083482.pdf"
+        },
+        {
+          "label": "Parker college matriculation, classes of 2023-26 (PDF)",
+          "url": "https://www.fwparker.org/ftpimages/1048/download/download_7784907.pdf"
+        },
+        {
+          "label": "Parker college matriculation, class of 2026 (PDF)",
+          "url": "https://www.fwparker.org/ftpimages/1048/download/download_3561742.pdf"
+        },
+        {
+          "label": "Parker college counseling",
+          "url": "https://www.fwparker.org/academics/college-counseling"
+        },
+        {
+          "label": "Parker Upper School Curriculum Guide (PDF)",
+          "url": "https://fwparker.myschoolapp.com/ftpimages/1048/download/download_4228584.pdf"
+        },
+        {
+          "label": "Parker athletics (team list)",
+          "url": "https://www.fwparker.org/school-life/athletics"
+        },
+        {
+          "label": "Parker homepage (940 students, 6:1 student-to-teacher ratio)",
+          "url": "https://www.fwparker.org/"
+        },
+        {
+          "label": "NMSC Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026)",
+          "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings 2025-26 (school absent)",
+          "url": "https://www.ihsa.org/archive/vbb/2025-26/1pair.htm"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Chicago (23 Feb 2025)",
+          "url": "https://www.collegetransitions.com/blog/best-private-schools-chicago/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.nicheRank '#6 Best Private High School in Illinois' -> null (Niche pages could not be opened; unverified)",
+          "academics.level 3 -> null (rested only on the unverified Niche rank; no test averages published)",
+          "math.level 3 -> 2 (Advanced Calculus I & II, a BC-equivalent single-variable course, is the ceiling; Advanced Topics and Discrete Math are not post-BC courses)",
+          "arts.text trimmed to courses seen in the profile"
+        ],
+        "confirmed": [
+          "hsm (Harvard 8, Stanford 5, MIT absent from the complete 2023-26 attended list)",
+          "tuition",
+          "academics.nationalMerit (0)",
+          "academics.apCount (0)",
+          "volleyball (level 0)",
+          "math8",
+          "arts.level",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "il-neuqua-valley-high-school",
+      "name": "Neuqua Valley High School",
+      "state": "IL",
+      "city": "Naperville",
+      "metro": "Chicago",
+      "website": "https://nvhs.ipsd.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district public high school",
+      "enrollment": 2983,
+      "enrollmentHS": 2983,
+      "gradClassSize": 749,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school-published Harvard/Stanford/MIT counts found.",
+        "source": null
+      },
+      "classSize": 26.8,
+      "studentTeacherRatio": 15,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable / not published",
+        "source": null
+      },
+      "academics": {
+        "level": 2,
+        "satAvg": 1297,
+        "actAvg": 26.4,
+        "nationalMerit": {
+          "semifinalists": 26,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": "#12 Illinois / #340 National (2025-26)",
+        "text": "Level from the school's 2026-27 profile: class of 2026 mean SAT 1297 (EBRW 639, math 659) and 2025-26 ACT composite 26.4, both in the level-2 band. The older ISBE all-junior SAT average was 1173 (spring 2024). 26 National Merit semifinalists in the class-of-2027 list (about 3.5% of seniors) and US News 2025-26 #340 nationally / #12 in Illinois (per Patch). ISBE 2026 ACT subject averages for juniors: ELA 23.9, Math 25.8, Science 24.5."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Calculus III (honors, dual credit); AP Calculus BC; AP Calculus AB; AP Statistics. The profile lists no linear algebra or differential equations course.",
+        "via": "dual credit through the University of Illinois Urbana-Champaign",
+        "source": "https://resources.finalsite.net/images/v1787837498/ipsdorg/jh2ciij6pfxcku5sykkp/26-27NeuquaValleyHighSchool1.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 3,
+        "text": "IHSA regional champion 2025 (beat Bolingbrook in the regional final, then lost to eventual state runner-up Glenbard West in the sectional semifinal); 24-10 record that season.",
+        "source": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+      },
+      "arts": {
+        "level": 3,
+        "text": "GRAMMY Signature School many times, including National GRAMMY Signature School ('best in nation') in 2005 and 2013, per Wikipedia. The 2026-27 school profile lists Honors Varsity Chamber Singers, Honors Chamber Strings and an honors wind ensemble, plus AP Music Theory, AP Art History and AP Studio Art.",
+        "source": "https://en.wikipedia.org/wiki/Neuqua_Valley_High_School"
+      },
+      "highlights": "Indian Prairie District 204 high school with one of the largest National Merit semifinalist counts in Illinois and a nationally recognized music program.",
+      "sources": [
+        {
+          "label": "ISBE 2026 Illinois Report Card public data set (enrollment by grade, average class size, ACT subject averages)",
+          "url": "https://www.isbe.net/Documents/2026-RC-Public-Data-Set.xlsx"
+        },
+        {
+          "label": "ISBE 2024 Illinois Report Card public data set (SAT averages, spring 2024 state test of all juniors)",
+          "url": "https://www.isbe.net/Documents/24-RC-Pub-Data-Set.xlsx"
+        },
+        {
+          "label": "NMSC Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026)",
+          "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "IHSA boys volleyball season summaries 2020-21 to 2025-26 (regional/sectional titles)",
+          "url": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2023-24",
+          "url": "https://www.ihsa.org/archive/vbb/2023-24/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2024-25",
+          "url": "https://www.ihsa.org/archive/vbb/2024-25/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2025-26",
+          "url": "https://www.ihsa.org/archive/vbb/2025-26/1pair.htm"
+        },
+        {
+          "label": "US News 2025-26 Illinois top 25 as reported by Patch",
+          "url": "https://patch.com/illinois/across-il/top-25-high-schools-illinois-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "Wikipedia: Neuqua Valley High School (NCES 2023-24 ratio 15.0; GRAMMY Signature School awards; official website)",
+          "url": "https://en.wikipedia.org/wiki/Neuqua_Valley_High_School"
+        },
+        {
+          "label": "Neuqua Valley High School Profile 2026-27 (PDF, last edit 8.18.2026)",
+          "url": "https://resources.finalsite.net/images/v1787837498/ipsdorg/jh2ciij6pfxcku5sykkp/26-27NeuquaValleyHighSchool1.pdf"
+        },
+        {
+          "label": "Neuqua Valley school profile page",
+          "url": "https://nvhs.ipsd.org/about-us/neuqua-essentials/2023-2024-school-profile"
+        }
+      ],
+      "dated": [
+        "studentTeacherRatio",
+        "arts"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.satAvg 1173 -> 1297 (class of 2026 mean, 2026-27 school profile; ISBE 2024 figure kept in text)",
+          "academics.actAvg null -> 26.4 (2025-26 composite, school profile)",
+          "academics.level 1 -> 2 (SAT 1297 / ACT 26.4)",
+          "math null -> level 3 (Calculus III by dual credit, school profile)",
+          "arts.text: added ensembles from the school profile",
+          "dated: removed academics"
+        ],
+        "confirmed": [
+          "hsm (none published: profile has no college list)",
+          "tuition",
+          "academics.nationalMerit",
+          "academics.usNewsRank",
+          "volleyball (2025 regional champion, 24-10)",
+          "arts.level (GRAMMY awards per Wikipedia)",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "il-north-shore-country-day",
+      "name": "North Shore Country Day",
+      "state": "IL",
+      "city": "Winnetka",
+      "metro": "Chicago",
+      "website": "https://www.nscds.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "JK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 505,
+      "enrollmentHS": 180,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 45000,
+        "boarding": null,
+        "lower": 26550,
+        "year": "2026-27",
+        "note": "2026-27: junior kindergarten $26,550; senior kindergarten $30,700; grades 1-5 $36,975; grades 6-8 $41,250; grades 9-12 $45,000. Includes technology fees and books."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": 1,
+        "mit": 0,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School-published 'College Matriculation for 2023-2026 NSCD Graduates' list with counts in parentheses (no number = one). Harvard (2), Stanford (1). MIT does not appear; the 2026-27 profile presents the same list as the colleges that 'enrolled the 2023-2026 graduates', and its counts total 213 students over four classes, so MIT is recorded as 0.",
+        "source": "https://www.nscds.org/academics/college-counseling"
+      },
+      "classSize": 12,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": null,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 20,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": null,
+        "text": "No level assigned: the school publishes no average test scores, and its Niche ranking could not be opened (Niche returned 403 directly and in the Wayback Machine). 2 National Merit semifinalists in the class-of-2027 list (upper school of 180). The 2026-27 profile lists 20 AP courses."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Multivariable Calculus; AP Calculus BC; AP Calculus AB; AP Statistics; Advanced Open Studies: Math; Independent Study. No linear algebra or differential equations course is listed.",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1786988898/nscdsorg/cqa32aklt8xrj2wv3ylv/NSCD_Profile_2026-27.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Not found: the middle school page says only that math classes are leveled from sixth grade (standard and advanced courses).",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's Teams page lists girls volleyball only (baseball, boys and girls tennis, flag football, boys and girls basketball, cross country, girls volleyball, track and field, boys and girls soccer, field hockey, golf); no boys volleyball. The school does not appear in the IHSA boys volleyball state series for 2024-2026.",
+        "source": "https://www.nscds.org/athletics/raiders-athletics-hub"
+      },
+      "arts": {
+        "level": 2,
+        "text": "2026-27 profile: instrumental ensemble, touring chorus and pop a cappella, acting ensemble, directing, lighting design and technical direction, ceramics, drawing and painting, digital photography, film; AP Music Theory, AP Art and Design, AP Drawing. Four theatrical productions a year including a full musical; arts center with a 500-seat theater. Every student must perform onstage in at least one production.",
+        "source": "https://resources.finalsite.net/images/v1786988898/nscdsorg/cqa32aklt8xrj2wv3ylv/NSCD_Profile_2026-27.pdf"
+      },
+      "highlights": "Small JK-12 independent day school in Winnetka; every upper school student must perform onstage in at least one production, and all ninth graders play a fall sport.",
+      "sources": [
+        {
+          "label": "Wikipedia: North Shore Country Day School (background)",
+          "url": "https://en.wikipedia.org/wiki/North_Shore_Country_Day_School"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Chicago (23 Feb 2025; older figures, superseded by the school's own pages)",
+          "url": "https://www.collegetransitions.com/blog/best-private-schools-chicago/"
+        },
+        {
+          "label": "NMSC Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026)",
+          "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings 2025-26 (school absent)",
+          "url": "https://www.ihsa.org/archive/vbb/2025-26/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings 2024-25 (school absent)",
+          "url": "https://www.ihsa.org/archive/vbb/2024-25/1pair.htm"
+        },
+        {
+          "label": "NSCD tuition 2026-27",
+          "url": "https://www.nscds.org/admissions/tuition-financial-aid"
+        },
+        {
+          "label": "NSCD By The Numbers (505 students, 180 in upper school, 7:1)",
+          "url": "https://www.nscds.org/about/by-the-numbers"
+        },
+        {
+          "label": "NSCD college counseling (matriculation 2023-2026 with counts)",
+          "url": "https://www.nscds.org/academics/college-counseling"
+        },
+        {
+          "label": "NSCD School Profile 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1786988898/nscdsorg/cqa32aklt8xrj2wv3ylv/NSCD_Profile_2026-27.pdf"
+        },
+        {
+          "label": "NSCD athletics: teams",
+          "url": "https://www.nscds.org/athletics/raiders-athletics-hub"
+        },
+        {
+          "label": "NSCD middle school",
+          "url": "https://www.nscds.org/academics/middle-school"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "tuition: day 42650 -> 45000, lower 25150 -> 26550, year 2025-26 -> 2026-27 (school tuition page; old figures came from Wikipedia)",
+          "hsm: replaced the College Transitions floor entry with the school's own 2023-26 matriculation counts (Harvard 2, Stanford null -> 1, MIT null -> 0; floor true -> false; years 5 -> 4)",
+          "enrollmentHS 195 -> 180 (school By The Numbers page)",
+          "classSize null -> 12 (school profile)",
+          "academics.nicheRank '#3 Best Private High School in Illinois' -> null (Niche pages could not be opened; unverified)",
+          "academics.level 3 -> null (rested only on the unverified Niche rank; no test averages published)",
+          "academics.apCount null -> 20 (school profile)",
+          "math null -> level 3 (Multivariable Calculus in the school profile)",
+          "arts null -> level 2 (school profile)",
+          "volleyball: source changed from MaxPreps/Wikipedia to the school's own team list (level 0 unchanged)",
+          "highlights: removed the unverified 'sports required in grades 6-11' wording",
+          "dated cleared; confidence low -> medium"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "academics.nationalMerit",
+          "volleyball (level 0)",
+          "math",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "classSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "il-william-fremd-high-school",
+      "name": "William Fremd High School",
+      "state": "IL",
+      "city": "Palatine",
+      "metro": "Chicago",
+      "website": "https://fhs.d211.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district public high school",
+      "enrollment": 2660,
+      "enrollmentHS": 2660,
+      "gradClassSize": 666,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school-published Harvard/Stanford/MIT counts found.",
+        "source": null
+      },
+      "classSize": 23.4,
+      "studentTeacherRatio": 17,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable / not published",
+        "source": null
+      },
+      "academics": {
+        "level": 1,
+        "satAvg": 1133,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 16,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": "#14 Illinois / #397 National (2025-26)",
+        "text": "Literal rubric result from the only full test average found: ISBE all-junior SAT average 1133 (spring 2024 state test, every junior tested). Other verified markers: 16 National Merit semifinalists in the class-of-2027 list and US News 2025-26 #397 nationally / #14 in Illinois (per Patch). ISBE 2026 ACT subject averages: ELA 21.7, Math 24.4, Science 23.2."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Multivariable Calculus (M578; prerequisite AP Calculus BC score of 4 or 5; optional University of Illinois credit); AP Calculus BC; AP Calculus AB; AP Statistics. From the District 211 Curriculum Guide for 2024-25, the edition linked from the district curriculum page; no linear algebra or differential equations course is listed.",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1764069438/qlhupy3awhfjpsmk5mi3/Curriculum_Guide_2024-2025.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "Fields an IHSA boys team. Won state-series matches in 2024 (lost the regional final to Conant in three sets) and 2025; lost its 2026 opener. IHSA regional champion in 2021 and 2023.",
+        "source": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+      },
+      "arts": {
+        "level": 2,
+        "text": "District 211 Curriculum Guide (2024-25): four levels each of band, orchestra and chorus, mariachi, music production, AP Music Theory, theater study within English, and a visual art department. Fremd's own department page links its art department and Tri-M Music Honor Society. IHSA state titles in drama (1969-70) and group interpretation (2014-15), per Wikipedia.",
+        "source": "https://resources.finalsite.net/images/v1764069438/qlhupy3awhfjpsmk5mi3/Curriculum_Guide_2024-2025.pdf"
+      },
+      "highlights": null,
+      "sources": [
+        {
+          "label": "ISBE 2026 Illinois Report Card public data set (enrollment by grade, average class size, ACT subject averages)",
+          "url": "https://www.isbe.net/Documents/2026-RC-Public-Data-Set.xlsx"
+        },
+        {
+          "label": "ISBE 2024 Illinois Report Card public data set (SAT averages, spring 2024 state test of all juniors)",
+          "url": "https://www.isbe.net/Documents/24-RC-Pub-Data-Set.xlsx"
+        },
+        {
+          "label": "NMSC Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026)",
+          "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "IHSA boys volleyball season summaries 2020-21 to 2025-26 (regional/sectional titles)",
+          "url": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2023-24",
+          "url": "https://www.ihsa.org/archive/vbb/2023-24/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2024-25",
+          "url": "https://www.ihsa.org/archive/vbb/2024-25/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2025-26",
+          "url": "https://www.ihsa.org/archive/vbb/2025-26/1pair.htm"
+        },
+        {
+          "label": "US News 2025-26 Illinois top 25 as reported by Patch",
+          "url": "https://patch.com/illinois/across-il/top-25-high-schools-illinois-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "Wikipedia: William Fremd High School (NCES 2024-25 ratio 16.56; arts; official website)",
+          "url": "https://en.wikipedia.org/wiki/William_Fremd_High_School"
+        },
+        {
+          "label": "Township High School District 211 Curriculum Guide 2024-2025 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1764069438/qlhupy3awhfjpsmk5mi3/Curriculum_Guide_2024-2025.pdf"
+        },
+        {
+          "label": "District 211 curriculum page (links the guide)",
+          "url": "https://adc.d211.org/departments/academics/curriculum"
+        },
+        {
+          "label": "Fremd academic departments",
+          "url": "https://fhs.d211.org/academics/academic-departments"
+        }
+      ],
+      "dated": [
+        "academics",
+        "arts",
+        "math"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "math null -> level 3 (Multivariable Calculus in the District 211 curriculum guide, 2024-25 edition; marked dated)",
+          "arts: source changed from Wikipedia to the District 211 curriculum guide (level 2 unchanged)"
+        ],
+        "confirmed": [
+          "hsm (none published: no school profile or college list found)",
+          "tuition",
+          "academics.satAvg (ISBE 2024)",
+          "academics.nationalMerit",
+          "academics.usNewsRank (2025-26, 14th on the Patch list)",
+          "academics.level",
+          "volleyball (regional champion 2021 and 2023; lost 2024 regional final)",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio (16.56 in Wikipedia infobox)",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "il-st-ignatius-college-prep",
+      "name": "St. Ignatius College Prep",
+      "state": "IL",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "website": "https://www.ignatius.org",
+      "control": "private",
+      "kind": "Jesuit",
+      "religion": "Catholic (Jesuit)",
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1500,
+      "enrollmentHS": 1500,
+      "gradClassSize": 366,
+      "tuition": {
+        "day": 24300,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": null
+      },
+      "hsm": {
+        "harvard": 4,
+        "stanford": 5,
+        "mit": 2,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Summed from the school's Final College Reports (number of graduates who enrolled each fall). Harvard: 2022 1, 2023 2, 2024 1. Stanford: 2022 1, 2023 1, 2025 1, 2026 2. MIT: 2024 1, 2025 1. The reports are scanned images read by eye.",
+        "source": "https://ignatius.myschoolapp.com/ftpimages/1309/download/download_8843287.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 15,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published. The profile says 700 candidates took the entrance test (HSPT) at the school in December 2025 and 388 matriculated into the class of 2030.",
+        "source": "https://ignatius.myschoolapp.com/ftpimages/1309/download/download_9563923.pdf"
+      },
+      "academics": {
+        "level": 2,
+        "satAvg": 1251,
+        "actAvg": 28.4,
+        "nationalMerit": {
+          "semifinalists": 8,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 31,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": null,
+        "text": "School profile reports ACT composite 28.4 and SAT 1251 as five-year averages for the classes of 2022-26 (ACT 28.4 is the top of the level-2 band). 8 National Merit semifinalists in the class-of-2027 list; 31 AP courses, with 90% of 1,886 AP exams in May 2026 scored 3 or higher."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Multivariable Calculus (after AP Calculus BC); Calculus 4 - Differential Equations (two semesters, after Multivariable); AP Calculus BC; AP Statistics",
+        "via": null,
+        "source": "https://www.ignatius.org/ftpimages/1309/download/download_8532562.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 3,
+        "text": "IHSA regional champion 2026 and sectional finalist (beat Jones in the sectional semifinal, lost the final to Marist 28-26, 26-24). Sectional champion and state qualifier in 2022. Fields freshman, JV and varsity boys teams.",
+        "source": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Fine Arts department with band, choir, orchestra, dance and music theory, plus painting, drawing, sculpture, photography, graphic design and animation; honors ensembles include Bella Voce, Orchestra and Percussion Ensemble; AP Music Theory, AP Studio Art and AP Art History.",
+        "source": "https://www.ignatius.org/academics/a-saint-ignatius-education/fine-arts-department"
+      },
+      "highlights": "Coed Jesuit day school founded in 1869 on a 25-acre Near West Side campus; its original building is a National Historic Landmark that predates the Great Chicago Fire.",
+      "sources": [
+        {
+          "label": "Saint Ignatius tuition 2026-27",
+          "url": "https://www.ignatius.org/admissions/tuition-and-financial-aid"
+        },
+        {
+          "label": "Saint Ignatius 2026-27 School Profile (PDF)",
+          "url": "https://ignatius.myschoolapp.com/ftpimages/1309/download/download_9563923.pdf"
+        },
+        {
+          "label": "Saint Ignatius Final College Reports, classes of 2022-26 (PDF)",
+          "url": "https://ignatius.myschoolapp.com/ftpimages/1309/download/download_8843287.pdf"
+        },
+        {
+          "label": "Saint Ignatius Curriculum Guide 2025-26 (PDF)",
+          "url": "https://www.ignatius.org/ftpimages/1309/download/download_8532562.pdf"
+        },
+        {
+          "label": "Saint Ignatius college counseling",
+          "url": "https://www.ignatius.org/academics/college-counseling"
+        },
+        {
+          "label": "Saint Ignatius Wolfpack sports (team list)",
+          "url": "https://www.ignatius.org/athletics/wolfpack-sports"
+        },
+        {
+          "label": "Saint Ignatius Fine Arts department",
+          "url": "https://www.ignatius.org/academics/a-saint-ignatius-education/fine-arts-department"
+        },
+        {
+          "label": "Saint Ignatius homepage (15:1 student-teacher ratio)",
+          "url": "https://www.ignatius.org/"
+        },
+        {
+          "label": "NMSC Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026)",
+          "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "IHSA boys volleyball season summaries 2020-21 to 2025-26 (regional/sectional titles)",
+          "url": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2023-24",
+          "url": "https://www.ihsa.org/archive/vbb/2023-24/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2024-25",
+          "url": "https://www.ihsa.org/archive/vbb/2024-25/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2025-26",
+          "url": "https://www.ihsa.org/archive/vbb/2025-26/1pair.htm"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (all five Final College Reports read: Harvard 4, Stanford 5, MIT 2, enrolled)",
+          "tuition",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.level",
+          "volleyball (2026 regional champion and sectional finalist; boys freshman, JV and varsity teams on the school's sports list)",
+          "math",
+          "arts",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "il-metea-valley-high-school",
+      "name": "Metea Valley High School",
+      "state": "IL",
+      "city": "Aurora",
+      "metro": "Chicago",
+      "website": "https://mvhs.ipsd.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district public high school",
+      "enrollment": 2663,
+      "enrollmentHS": 2663,
+      "gradClassSize": 681,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school-published Harvard/Stanford/MIT counts found.",
+        "source": null
+      },
+      "classSize": 26.4,
+      "studentTeacherRatio": 14,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable / not published",
+        "source": null
+      },
+      "academics": {
+        "level": 2,
+        "satAvg": 1092,
+        "actAvg": 25.2,
+        "nationalMerit": {
+          "semifinalists": 19,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": null,
+        "text": "Level from the school profile linked on the school's site (2023-24 edition, the newest found): ACT composite 25.2 for 2023, in the level-2 band; the same profile gives a 2023 SAT of 1113. Newer state data are lower: ISBE all-junior SAT average 1092 (spring 2024) and ISBE 2026 ACT subject averages for juniors of ELA 21.3, Math 22.9, Science 21.9. 19 National Merit semifinalists in the class-of-2027 list. Not in the US News Illinois top 25 for 2025-26."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Calculus 3 (honors); AP Calculus BC; AP Calculus AB. From the 2023-24 school profile; no linear algebra or differential equations course is listed there.",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1trb0D2BDC--2H672XDxQQ87jjg0LoUNO/view"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Fields an IHSA boys team. No title or notable result in 2024-2026: won one state-series match in 2024 (beat St. Charles East, then lost to Wheaton Warrenville South) and lost its opening match in 2025 and 2026. The IHSA state series is open to every team, so entry is not a playoff qualification.",
+        "source": "https://www.ihsa.org/archive/vbb/2023-24/1pair.htm"
+      },
+      "arts": {
+        "level": 3,
+        "text": "GRAMMY Signature Schools Gold award in 2016 (one of three given that year), per Wikipedia; marching band performed at the 2013 Outback Bowl. The 2023-24 school profile lists honors Chamber Strings, Chamber Singers and Wind Ensemble, plus AP Music Theory, AP Art History and AP Studio Art.",
+        "source": "https://en.wikipedia.org/wiki/Metea_Valley_High_School"
+      },
+      "highlights": "Indian Prairie District 204 high school opened in 2009; 19 National Merit semifinalists in the class-of-2027 list.",
+      "sources": [
+        {
+          "label": "ISBE 2026 Illinois Report Card public data set (enrollment by grade, average class size, ACT subject averages)",
+          "url": "https://www.isbe.net/Documents/2026-RC-Public-Data-Set.xlsx"
+        },
+        {
+          "label": "ISBE 2024 Illinois Report Card public data set (SAT averages, spring 2024 state test of all juniors)",
+          "url": "https://www.isbe.net/Documents/24-RC-Pub-Data-Set.xlsx"
+        },
+        {
+          "label": "NMSC Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026)",
+          "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "IHSA boys volleyball season summaries 2020-21 to 2025-26 (regional/sectional titles)",
+          "url": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2023-24",
+          "url": "https://www.ihsa.org/archive/vbb/2023-24/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2024-25",
+          "url": "https://www.ihsa.org/archive/vbb/2024-25/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2025-26",
+          "url": "https://www.ihsa.org/archive/vbb/2025-26/1pair.htm"
+        },
+        {
+          "label": "Wikipedia: Metea Valley High School (address in Aurora; student-teacher ratio 14.42; GRAMMY Signature Gold 2016; official website)",
+          "url": "https://en.wikipedia.org/wiki/Metea_Valley_High_School"
+        },
+        {
+          "label": "US News 2025-26 Illinois top 25 as reported by Patch (school not listed)",
+          "url": "https://patch.com/illinois/across-il/top-25-high-schools-illinois-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "Metea Valley school profile (PDF, 2023-24 edition, linked from the school site)",
+          "url": "https://drive.google.com/file/d/1trb0D2BDC--2H672XDxQQ87jjg0LoUNO/view"
+        },
+        {
+          "label": "Metea Valley mathematics department page (links the profile)",
+          "url": "https://mvhs.ipsd.org/departments/academic/mathematics"
+        }
+      ],
+      "dated": [
+        "academics",
+        "studentTeacherRatio",
+        "arts",
+        "math"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.actAvg null -> 25.2 (2023, school profile)",
+          "academics.level 1 -> 2 (ACT 25.2, dated 2023; stated in text with the lower newer state figures)",
+          "math null -> level 3 (Calculus 3 in the 2023-24 school profile; marked dated)",
+          "volleyball.level 2 -> 1 (no title, league championship or qualification in 2024-2026; one opening-round win in an open-entry state series)",
+          "arts.text: added ensembles from the school profile"
+        ],
+        "confirmed": [
+          "hsm (none published: profile has no college list)",
+          "tuition",
+          "academics.satAvg (ISBE 2024)",
+          "academics.nationalMerit",
+          "volleyball results",
+          "arts.level (GRAMMY Gold 2016 per Wikipedia)",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "city",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "il-naperville-north-high-school",
+      "name": "Naperville North High School",
+      "state": "IL",
+      "city": "Naperville",
+      "metro": "Chicago",
+      "website": "https://nnhs.naperville203.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district public high school",
+      "enrollment": 2413,
+      "enrollmentHS": 2413,
+      "gradClassSize": 606,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2026",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The 2026-27 school profile lists Harvard, Stanford and MIT among the colleges where class-of-2026 graduates matriculated (587 graduates); no per-college counts are published, so each is recorded as at least 1.",
+        "source": "https://resources.finalsite.net/images/v1788180991/naperville203org/fog33tccvaqaep0fqvkg/2026-27NNHSProfile.pdf"
+      },
+      "classSize": 23,
+      "studentTeacherRatio": 13,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable / not published",
+        "source": null
+      },
+      "academics": {
+        "level": 1,
+        "satAvg": 1127,
+        "actAvg": 23.6,
+        "nationalMerit": {
+          "semifinalists": 18,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 31,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": null,
+        "text": "Literal rubric result from the full-cohort test averages: state ACT composite 23.6 for the class of 2027 (614 students tested, 2026-27 school profile) and ISBE all-junior SAT average 1127 (spring 2024), both below the level-2 band. Other verified markers: 18 National Merit semifinalists in the class-of-2027 list; 31 AP courses with 91% of 1,944 exams in 2025-26 scored 3 or higher. Not in the US News Illinois top 25 for 2025-26."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Multivariable Calculus with Linear Algebra (weighted, NNHS only; prerequisite AP Calculus BC); AP Calculus BC; AP Calculus AB; AP Statistics; Data Science. Differential Equations is offered at Naperville Central only.",
+        "via": "dual credit (taught at Naperville North; partner college not named in the profile)",
+        "source": "https://app.schoolinks.com/course-catalog/naperville-community-unit-school-district-203/course-offerings/aa378618-52e7-41b5-9236-a567c884e682/mathematics"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Fields an IHSA boys team. No title or notable result in 2024-2026: won one state-series match in 2025 (beat Plainfield North, then lost to Downers Grove North) and lost its opening match in 2024 and 2026. IHSA state champion in 1996-97, outside the rubric's window.",
+        "source": "https://www.ihsa.org/archive/vbb/2024-25/1pair.htm"
+      },
+      "arts": {
+        "level": 2,
+        "text": "District 203 course catalog: band, orchestra and choir at beginning to advanced levels (bass, treble and mixed choirs at NNHS), Music Theory and AP Music Theory, music production, plus separate art and theatre departments; the school profile lists AP 2D and 3D Art & Design, AP Drawing and AP Art History. Per Wikipedia: Marching Huskies band and a nationally competitive winter guard.",
+        "source": "https://app.schoolinks.com/course-catalog/naperville-community-unit-school-district-203/course-offerings/e00c74d5-a112-4822-ac39-f306baa7fff4/music"
+      },
+      "highlights": null,
+      "sources": [
+        {
+          "label": "ISBE 2026 Illinois Report Card public data set (enrollment by grade, average class size, ACT subject averages)",
+          "url": "https://www.isbe.net/Documents/2026-RC-Public-Data-Set.xlsx"
+        },
+        {
+          "label": "ISBE 2024 Illinois Report Card public data set (SAT averages, spring 2024 state test of all juniors)",
+          "url": "https://www.isbe.net/Documents/24-RC-Pub-Data-Set.xlsx"
+        },
+        {
+          "label": "NMSC Illinois semifinalists, 2027 National Merit Scholarship Program (9 Sep 2026)",
+          "url": "https://www.digitalpsat.org/pdf/27-IL-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "IHSA boys volleyball season summaries 2020-21 to 2025-26 (regional/sectional titles)",
+          "url": "https://www.ihsa.org/data/vbb/records/sum-2020.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2023-24",
+          "url": "https://www.ihsa.org/archive/vbb/2023-24/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2024-25",
+          "url": "https://www.ihsa.org/archive/vbb/2024-25/1pair.htm"
+        },
+        {
+          "label": "IHSA boys volleyball state series pairings and results 2025-26",
+          "url": "https://www.ihsa.org/archive/vbb/2025-26/1pair.htm"
+        },
+        {
+          "label": "Wikipedia: Naperville North High School (NCES 2023-24 ratio 13.23; arts; official website)",
+          "url": "https://en.wikipedia.org/wiki/Naperville_North_High_School"
+        },
+        {
+          "label": "US News 2025-26 Illinois top 25 as reported by Patch (school not listed)",
+          "url": "https://patch.com/illinois/across-il/top-25-high-schools-illinois-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "Naperville North High School Profile 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1788180991/naperville203org/fog33tccvaqaep0fqvkg/2026-27NNHSProfile.pdf"
+        },
+        {
+          "label": "Naperville 203 course catalog: Mathematics",
+          "url": "https://app.schoolinks.com/course-catalog/naperville-community-unit-school-district-203/course-offerings/aa378618-52e7-41b5-9236-a567c884e682/mathematics"
+        },
+        {
+          "label": "Naperville 203 course catalog: Music",
+          "url": "https://app.schoolinks.com/course-catalog/naperville-community-unit-school-district-203/course-offerings/e00c74d5-a112-4822-ac39-f306baa7fff4/music"
+        },
+        {
+          "label": "IHSA boys volleyball season summaries 1990s (1996-97 state title)",
+          "url": "https://www.ihsa.org/data/vbb/records/sum-1990.htm"
+        }
+      ],
+      "dated": [
+        "studentTeacherRatio"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm null -> Harvard, Stanford and MIT each at least 1 matriculant, class of 2026 (2026-27 school profile; floor)",
+          "academics.actAvg null -> 23.6 (class of 2027 state ACT composite, school profile)",
+          "academics.apCount null -> 31 (school profile)",
+          "math null -> level 4 (Multivariable Calculus with Linear Algebra, district catalog and school profile)",
+          "arts: source changed from Wikipedia to the district course catalog (level 2 unchanged)",
+          "volleyball.level 2 -> 1 (no title, league championship or qualification in 2024-2026; one opening-round win in an open-entry state series)",
+          "dated: removed academics and arts"
+        ],
+        "confirmed": [
+          "tuition",
+          "academics.satAvg (ISBE 2024)",
+          "academics.nationalMerit",
+          "academics.level",
+          "volleyball results (incl. 1996-97 state title)",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio (13.23 in Wikipedia infobox)",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    }
+  ]
+}
