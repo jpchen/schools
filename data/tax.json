@@ -1,0 +1,415 @@
+{
+  "asOf": "2026-12-30",
+  "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+  "sourceNote": "Base table: Tax Foundation, State Individual Income Tax Rates and Brackets, 2026 (rates in effect Jan 1, 2026; data as of Feb 11, 2026; published Feb 17, 2026). Six states changed their tax-year-2026 top rate by legislation enacted afterwards (AR, GA, ME, SC, UT, WV); those entries carry their own source and override the table. bracketStarts is the single-filer taxable income at which the top rate begins. Local income taxes are excluded from topRate.",
+  "states": {
+    "AL": {
+      "name": "Alabama",
+      "topRate": 5,
+      "bracketStarts": 3000,
+      "taxYear": 2026,
+      "note": "Local occupational/income taxes not included; federal income tax paid is deductible.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "AK": {
+      "name": "Alaska",
+      "topRate": 0,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "No state individual income tax.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "AZ": {
+      "name": "Arizona",
+      "topRate": 2.5,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "AR": {
+      "name": "Arkansas",
+      "topRate": 3.7,
+      "bracketStarts": 4700,
+      "taxYear": 2026,
+      "note": "Cut from 3.9% to 3.7% by HB 1001 / SB 1 (signed May 2026), retroactive to Jan 1, 2026; supersedes the 3.9% in the Tax Foundation table. For taxpayers with taxable income over $94,700 a two-tier table applies: 2% below $4,700, 3.7% from $4,700 (KPMG TWIST, May 18, 2026). For income of $94,700 or less a separate graduated table (0% to 3.7%) applies.",
+      "source": "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/twist-051826-multistate1.pdf"
+    },
+    "CA": {
+      "name": "California",
+      "topRate": 13.3,
+      "bracketStarts": 1000000,
+      "taxYear": 2026,
+      "note": "Includes the 1% mental health services surcharge on income over $1M. Wage income also bears state disability insurance payroll tax (Tax Foundation text cites an all-in 14.4%; its footnote cites 14.6%), not included in topRate.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "CO": {
+      "name": "Colorado",
+      "topRate": 4.4,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate for 2026. Voters approved Amendment 87 (Nov 3, 2026) moving to graduated rates with a reported top rate of 8.4% from Jan 1, 2027 (per search results; subject to litigation). Local occupational taxes not included.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "CT": {
+      "name": "Connecticut",
+      "topRate": 6.99,
+      "bracketStarts": 500000,
+      "taxYear": 2026,
+      "note": "Tax benefit recapture phases out lower-bracket benefits for high earners.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "DE": {
+      "name": "Delaware",
+      "topRate": 6.6,
+      "bracketStarts": 60000,
+      "taxYear": 2026,
+      "note": "Wilmington local wage tax not included.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "FL": {
+      "name": "Florida",
+      "topRate": 0,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "No state individual income tax.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "GA": {
+      "name": "Georgia",
+      "topRate": 4.99,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate. Cut from 5.19% to 4.99% by HB 463 (signed May 11, 2026), beginning Jan 1, 2026; supersedes the 5.19% in the Tax Foundation table. Further 0.125-point annual cuts are contingent on revenue.",
+      "source": "https://gov.georgia.gov/press-releases/2026-05-11/gov-kemp-signs-legislation-lowering-taxes-and-supporting-economic-growth"
+    },
+    "HI": {
+      "name": "Hawaii",
+      "topRate": 11,
+      "bracketStarts": 325000,
+      "taxYear": 2026,
+      "note": "A new 13% bracket on income over $500,000 (single) takes effect in tax year 2027 (Tax Foundation 2027 State Tax Competitiveness Index).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "ID": {
+      "name": "Idaho",
+      "topRate": 5.3,
+      "bracketStarts": 4811,
+      "taxYear": 2026,
+      "note": "Single rate of 5.3% applies to income above $4,811 (income below is untaxed).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "IL": {
+      "name": "Illinois",
+      "topRate": 4.95,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "IN": {
+      "name": "Indiana",
+      "topRate": 2.95,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate; scheduled to fall to 2.9% in 2027. County income taxes not included (Tax Foundation: average 0.35%).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "IA": {
+      "name": "Iowa",
+      "topRate": 3.8,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate. Local surtaxes not included (Tax Foundation: average 0.08%).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "KS": {
+      "name": "Kansas",
+      "topRate": 5.58,
+      "bracketStarts": 23000,
+      "taxYear": 2026,
+      "note": "Two brackets.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "KY": {
+      "name": "Kentucky",
+      "topRate": 3.5,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate; cut from 4% on Jan 1, 2026. Local occupational taxes not included (Tax Foundation: average 0.93%).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "LA": {
+      "name": "Louisiana",
+      "topRate": 3,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "ME": {
+      "name": "Maine",
+      "topRate": 9.15,
+      "bracketStarts": 1000000,
+      "taxYear": 2026,
+      "note": "7.15% top bracket (from $64,849) plus a 2% surcharge on income over $1M single ($1.5M joint / head of household) under L.D. 2212, signed April 9, 2026 and retroactive to Jan 1, 2026; supersedes the 7.15% in the Tax Foundation table. 9.15% combined rate per Tax Foundation 2027 State Tax Competitiveness Index.",
+      "source": "https://taxnews.ey.com/news/2026-0945-maine-law-imposes-income-tax-surcharge-on-millionaires-retroactive-to-january-1-2026"
+    },
+    "MD": {
+      "name": "Maryland",
+      "topRate": 6.5,
+      "bracketStarts": 1000000,
+      "taxYear": 2026,
+      "note": "New 6.25% and 6.5% brackets added by the 2025 budget act. County income taxes are not included (Tax Foundation: average 2.4%); a further 2% surtax applies to capital gains for AGI above $350,000.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "topRate": 9,
+      "bracketStarts": 1083150,
+      "taxYear": 2026,
+      "note": "5% flat rate plus 4% surtax on income over $1,083,150.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "MI": {
+      "name": "Michigan",
+      "topRate": 4.25,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate. City income taxes (e.g. Detroit) not included (Tax Foundation: average 0.16%).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "MN": {
+      "name": "Minnesota",
+      "topRate": 9.85,
+      "bracketStarts": 203150,
+      "taxYear": 2026,
+      "note": "Additional 1% surtax on net investment income above $1M (not wage income).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "MS": {
+      "name": "Mississippi",
+      "topRate": 4,
+      "bracketStarts": 10000,
+      "taxYear": 2026,
+      "note": "Single rate of 4% applies to income above $10,000; scheduled to phase down to 3% by 2030.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "MO": {
+      "name": "Missouri",
+      "topRate": 4.7,
+      "bracketStarts": 9436,
+      "taxYear": 2026,
+      "note": "Local earnings taxes (Kansas City, St. Louis) not included (Tax Foundation: average 0.18%).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "MT": {
+      "name": "Montana",
+      "topRate": 5.65,
+      "bracketStarts": 47500,
+      "taxYear": 2026,
+      "note": "Cut from 5.9% for 2026; 5.4% scheduled for 2027.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "NE": {
+      "name": "Nebraska",
+      "topRate": 4.55,
+      "bracketStarts": 24760,
+      "taxYear": 2026,
+      "note": "Cut from 5.2% on Jan 1, 2026; 3.99% scheduled for 2027.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "NV": {
+      "name": "Nevada",
+      "topRate": 0,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "No state individual income tax.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "topRate": 0,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "No tax on wage income; the interest and dividends tax was repealed as of 2025.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "topRate": 10.75,
+      "bracketStarts": 1000000,
+      "taxYear": 2026,
+      "note": "Some jurisdictions (e.g. Newark) levy payroll taxes, not included.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "NM": {
+      "name": "New Mexico",
+      "topRate": 5.9,
+      "bracketStarts": 210000,
+      "taxYear": 2026,
+      "note": null,
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "NY": {
+      "name": "New York",
+      "topRate": 10.9,
+      "bracketStarts": 25000000,
+      "taxYear": 2026,
+      "note": "Local income taxes are not included (Tax Foundation: average 1.60%). New York City residents pay a city income tax on top, reported as up to 3.876% (from search results citing the NY Department of Taxation; that page was not opened directly).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "NC": {
+      "name": "North Carolina",
+      "topRate": 3.99,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate; cut from 4.25% on Jan 1, 2026. 3.49% scheduled for 2027.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "ND": {
+      "name": "North Dakota",
+      "topRate": 2.5,
+      "bracketStarts": 244825,
+      "taxYear": 2026,
+      "note": "Two brackets.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "OH": {
+      "name": "Ohio",
+      "topRate": 2.75,
+      "bracketStarts": 26050,
+      "taxYear": 2026,
+      "note": "Flat 2.75% on nonbusiness income above $26,050 (income at or below is untaxed) from Jan 1, 2026 under HB 96; top rate was 3.125% for 2025. Municipal income taxes not included (Tax Foundation: average 1.2%).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "topRate": 4.5,
+      "bracketStarts": 7200,
+      "taxYear": 2026,
+      "note": "Three brackets as of 2026 (HB 2764); top rate cut from 4.75%.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "OR": {
+      "name": "Oregon",
+      "topRate": 9.9,
+      "bracketStarts": 125000,
+      "taxYear": 2026,
+      "note": "Local income taxes (e.g. Portland Metro / Multnomah County) not included (Tax Foundation: average 0.18%).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "topRate": 3.07,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate. Local earned income / wage taxes (e.g. Philadelphia) not included (Tax Foundation: average 0.99%).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "topRate": 5.99,
+      "bracketStarts": 186450,
+      "taxYear": 2026,
+      "note": "A surtax on income over $1M adopted in 2026 raises the top rate to 6.99% in 2027, 7.99% in 2028 and 8.99% in 2029; the 2026 top rate stays 5.99% (Tax Foundation 2027 State Tax Competitiveness Index).",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "SC": {
+      "name": "South Carolina",
+      "topRate": 5.21,
+      "bracketStarts": 30000,
+      "taxYear": 2026,
+      "note": "H.4216 (signed March 30, 2026), effective beginning with the 2026 tax year: 1.99% on income under $30,000 and 5.21% at $30,000 and above; supersedes the 6% in the Tax Foundation table.",
+      "source": "https://www.dor.sc.gov/news/information-about-h-4216"
+    },
+    "SD": {
+      "name": "South Dakota",
+      "topRate": 0,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "No state individual income tax.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "TN": {
+      "name": "Tennessee",
+      "topRate": 0,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "No state individual income tax.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "TX": {
+      "name": "Texas",
+      "topRate": 0,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "No state individual income tax.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "UT": {
+      "name": "Utah",
+      "topRate": 4.45,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "Flat rate. Cut from 4.5% to 4.45% by S.B. 60 (signed March 2026), for taxable years beginning on or after Jan 1, 2026 (per search results for the EY alert and the enrolled bill); supersedes the 4.5% in the Tax Foundation table. 4.45% confirmed in the Tax Foundation 2027 State Tax Competitiveness Index.",
+      "source": "https://taxfoundation.org/state-tax-index/individual-income-taxes/"
+    },
+    "VT": {
+      "name": "Vermont",
+      "topRate": 8.75,
+      "bracketStarts": 249700,
+      "taxYear": 2026,
+      "note": null,
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "VA": {
+      "name": "Virginia",
+      "topRate": 5.75,
+      "bracketStarts": 17000,
+      "taxYear": 2026,
+      "note": null,
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "WA": {
+      "name": "Washington",
+      "topRate": 0,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "No tax on wage income in 2026. Capital gains only: 7%, and 9% on gains above $1M. SB 6346 (signed March 30, 2026) imposes a 9.9% tax on income over $1M starting Jan 1, 2028 (legal challenge expected; details from search results). 0.58% WA Cares payroll tax not included.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "WV": {
+      "name": "West Virginia",
+      "topRate": 4.58,
+      "bracketStarts": 60000,
+      "taxYear": 2026,
+      "note": "SB 392 (signed March 31, 2026) cut all rates about 5%, retroactive to Jan 1, 2026; top rate was 4.82%; supersedes the Tax Foundation table. Rate schedule per WV Tax Division.",
+      "source": "https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx/"
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "topRate": 7.65,
+      "bracketStarts": 332720,
+      "taxYear": 2026,
+      "note": null,
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "WY": {
+      "name": "Wyoming",
+      "topRate": 0,
+      "bracketStarts": null,
+      "taxYear": 2026,
+      "note": "No state individual income tax.",
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    },
+    "DC": {
+      "name": "District of Columbia",
+      "topRate": 10.75,
+      "bracketStarts": 1000000,
+      "taxYear": 2026,
+      "note": null,
+      "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+    }
+  }
+}
