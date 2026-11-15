@@ -1,0 +1,1509 @@
+{
+  "state": "MA",
+  "part": 2,
+  "schools": [
+    {
+      "id": "ma-massachusetts-academy-of-math-and-science",
+      "name": "Massachusetts Academy of Math and Science at WPI",
+      "state": "MA",
+      "city": "Worcester",
+      "metro": "Worcester",
+      "website": "https://www.massacademy.org",
+      "control": "public",
+      "kind": "Exam/selective public",
+      "religion": null,
+      "grades": "11-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Competitive statewide application (essays, video, recommendations, transcript); about 50 juniors admitted a year from 180+ applicants; Massachusetts residents only",
+      "enrollment": 100,
+      "enrollmentHS": 100,
+      "gradClassSize": 49,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Tuition-free state public school; families pay for books, math software, lab safety equipment and transportation."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 school profile lists Harvard, MIT and Stanford among college acceptances for the classes of 2022-2026 but publishes no counts and no matriculation list.",
+        "source": "https://bpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/2/277/files/2026/09/MassAcademySchoolProfile-2026-2027.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published. The school profile says only 'approximately 50 students ... from a pool of more than 180 applicants'.",
+        "source": "https://bpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/2/277/files/2026/09/MassAcademySchoolProfile-2026-2027.pdf"
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 7,
+          "year": 2026,
+          "source": "https://bpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/2/277/files/2026/09/MassAcademySchoolProfile-2026-2027.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Public High School in Massachusetts (2027); #3 Best Public High School in America (2026)",
+        "usNewsRank": null,
+        "text": "Level 5 on Niche: ranked #3 public high school in America in Niche's 2026 list (Patch) and #1 in Massachusetts for 2027. Class of 2026 (49 students) had 7 National Merit semifinalists and 23 commended. No SAT average is published; the junior curriculum is the school's own (not AP) and seniors study full time at WPI."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Juniors: Mathematical Modeling. Seniors: WPI four-term Calculus sequence (MA 1021-1024) for university credit; MA 1024 Calculus IV is WPI's introduction to multivariable calculus (partial derivatives, gradient, double and triple integrals). 'Other advanced mathematics courses may be available for some students with faculty approval'; no specific course beyond Calculus IV is named.",
+        "via": "dual enrollment at Worcester Polytechnic Institute (all seniors are full-time WPI students)",
+        "source": "https://www.massacademy.org/about/academics/"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school fields no teams of its own; the profile says students may take part in athletics at their sending schools (MIAA Rule 52 waiver).",
+        "source": "https://www.massacademy.org/about/academics/"
+      },
+      "arts": {
+        "level": 1,
+        "text": "No arts department of its own: students may join the WPI music program (e.g. WPI Concert Band); extracurriculars include photography, filmmaking and slam poetry; seniors may take WPI arts courses for humanities credit.",
+        "source": "https://www.massacademy.org/about/academics/"
+      },
+      "highlights": "State-chartered public school on the WPI campus for about 100 juniors and seniors; every senior is enrolled full time in WPI university courses.",
+      "sources": [
+        {
+          "label": "School profile 2026-2027 (PDF)",
+          "url": "https://bpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/2/277/files/2026/09/MassAcademySchoolProfile-2026-2027.pdf"
+        },
+        {
+          "label": "Mass Academy home page",
+          "url": "https://www.massacademy.org/"
+        },
+        {
+          "label": "Academics page (math, class size, athletics, arts)",
+          "url": "https://www.massacademy.org/about/academics/"
+        },
+        {
+          "label": "FAQ (cost, sports)",
+          "url": "https://www.massacademy.org/frequently-asked-questions-faqs/"
+        },
+        {
+          "label": "Admissions page",
+          "url": "https://www.massacademy.org/admissions/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in MA via Stacker",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "Patch: Niche 2026 national #3",
+          "url": "https://patch.com/massachusetts/worcester/worcester-school-ranked-best-public-high-school-ma-see-new-analysis"
+        },
+        {
+          "label": "WPI Mathematical Sciences course list",
+          "url": "https://www.wpi.edu/academics/departments/mathematical-sciences/courses"
+        },
+        {
+          "label": "WPI catalog: Mathematical Sciences course descriptions (MA 1024 Calculus IV)",
+          "url": "https://www.wpi.edu/academics/calendar-courses/course-descriptions/3801/mathematical-sciences"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "math.level 2 -> 3: WPI's catalog describes MA 1024 Calculus IV, the last course of the senior calculus sequence, as an introduction to multivariable calculus (dual enrollment)",
+          "admitRate.pct 28 -> null: the figure was computed from 'about 50 of more than 180', not published"
+        ],
+        "confirmed": [
+          "hsm (profile lists acceptances only, no counts)",
+          "academics.nationalMerit",
+          "academics.level (Niche 2026 national #3 per Patch)",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio (Niche via Stacker)",
+          "grades",
+          "gender",
+          "boarding",
+          "volleyball",
+          "arts",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "ma-concord-academy",
+      "name": "Concord Academy",
+      "state": "MA",
+      "city": "Concord",
+      "metro": "Greater Boston",
+      "website": "https://concordacademy.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 431,
+      "enrollmentHS": 431,
+      "gradClassSize": 108,
+      "tuition": {
+        "day": 67610,
+        "boarding": 84410,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Books, studio fees and miscellaneous expenses typically add about $1,100."
+      },
+      "hsm": {
+        "harvard": 9,
+        "stanford": 5,
+        "mit": 3,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "First-year matriculation, classes of 2022-2026, from the school's own list (does not reflect transfers).",
+        "source": "https://concordacademy.org/wp-content/uploads/2026/10/CA_Profile_2026%E2%80%9327.pdf"
+      },
+      "classSize": 12,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published by the school.",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": 1511,
+        "actAvg": 34,
+        "nationalMerit": {
+          "semifinalists": 12,
+          "year": 2026,
+          "source": "https://concordacademy.org/wp-content/uploads/2026/10/CA_Profile_2026%E2%80%9327.pdf"
+        },
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#8 Best Private High School in Massachusetts (2027)",
+        "usNewsRank": null,
+        "text": "Level 5 on SAT: class of 2026 mean 755 EBRW + 756 Math = 1511 (50 students who submitted scores) and ACT 34 (17 testers), per the 2026-27 school profile, which also lists 12 National Merit semifinalists and 24 commended. The school dropped AP-designated courses in 2005."
+      },
+      "math": {
+        "level": 5,
+        "courses": "Calculus Parts A, B, C (through BC-level series), Advanced Topics: Linear Algebra, Networks, and the Brain; Advanced Topics: Topology (point-set topology, homotopy, rigorous arguments); Game Theory; departmental study. No multivariable calculus course appears in the 2026-27 catalog.",
+        "via": null,
+        "source": "https://concordacademy.org/wp-content/uploads/2026/04/Course-Catalog-2026-27.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "School teams page lists volleyball for girls only (varsity and JV, fall); no boys' volleyball among its teams.",
+        "source": "https://concordacademy.org/athletics/teams/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Arts are a graduation requirement (10 credits across performing and visual arts): chorus, orchestra, chamber players, jazz ensemble, dance, theater, film, 2D/3D/media art; Centennial Arts Center, Math and Arts Center, dance studio.",
+        "source": "https://concordacademy.org/arts/"
+      },
+      "highlights": "No AP courses, class rank or academic prizes; 200+ courses and an average class of 12 for 431 students, 40% boarding.",
+      "sources": [
+        {
+          "label": "School Profile 2026-27 (PDF)",
+          "url": "https://concordacademy.org/wp-content/uploads/2026/10/CA_Profile_2026%E2%80%9327.pdf"
+        },
+        {
+          "label": "Tuition and financial aid 2026-27",
+          "url": "https://concordacademy.org/admissions/tuition-financial-aid/"
+        },
+        {
+          "label": "Course Catalog 2026-27 (PDF)",
+          "url": "https://concordacademy.org/wp-content/uploads/2026/04/Course-Catalog-2026-27.pdf"
+        },
+        {
+          "label": "Athletics teams",
+          "url": "https://concordacademy.org/athletics/teams/"
+        },
+        {
+          "label": "Arts",
+          "url": "https://concordacademy.org/arts/"
+        },
+        {
+          "label": "College counseling page",
+          "url": "https://concordacademy.org/?p=5617"
+        },
+        {
+          "label": "College Transitions: Concord Academy matriculation 2022-2026",
+          "url": "https://www.collegetransitions.com/blog/concord-academy-college-matriculation-2022-2026/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in MA via Stacker/AOL",
+          "url": "https://www.aol.com/best-private-high-schools-massachusetts-174019281.html"
+        },
+        {
+          "label": "PrivateSchoolReview profile",
+          "url": "https://www.privateschoolreview.com/concord-academy-profile"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "admitRate.note: removed a third-party 28% mention that was not re-verified"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.level",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "tuition",
+          "math",
+          "volleyball",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "ma-middlesex-school",
+      "name": "Middlesex School",
+      "state": "MA",
+      "city": "Concord",
+      "metro": "Greater Boston",
+      "website": "https://www.mxschool.edu",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 427,
+      "enrollmentHS": 427,
+      "gradClassSize": 115,
+      "tuition": {
+        "day": 67730,
+        "boarding": 82575,
+        "lower": null,
+        "year": "2026-27",
+        "note": "No additional fees beyond tuition; books about $1,000 a year (school's Affording MX page)."
+      },
+      "hsm": {
+        "harvard": 16,
+        "stanford": 1,
+        "mit": 0,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School's five-year list (classes of 2022-2026) gives matriculations and admits per college: Harvard 16 enrolled / 17 admitted, Stanford 1 / 2. MIT does not appear anywhere on the list, which itemises 135 destinations down to single matriculants (518 matriculations in total), so MIT is recorded as 0.",
+        "source": "https://resources.finalsite.net/images/v1782229198/mxschooledu/tbarl4mqocloieblkdec/CollegeMatriculation2026-2.pdf"
+      },
+      "classSize": 12,
+      "studentTeacherRatio": 4,
+      "admitRate": {
+        "pct": 16,
+        "note": "Boarding School Review 2026-27 listing; not published on the school pages opened.",
+        "source": "https://www.boardingschoolreview.com/middlesex-school-profile"
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": 1480,
+        "actAvg": 33,
+        "nationalMerit": null,
+        "apCount": 23,
+        "nicheGrade": "A+",
+        "nicheRank": "#9 Best Private High School in Massachusetts (2027)",
+        "usNewsRank": null,
+        "text": "Level 5 on SAT: class of 2026 means of 740 EBRW and 740 Math (sum 1480; 61 score submitters) and mean ACT 33 (25 students), per the 2026-27 school profile; medians were 770/760. Third-party listings show 1510 (Boarding School Review). 107 AP Scholars with Distinction in 2026; the school lists 23 AP courses."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus BC, Vector Calculus, Multi-Variable Calculus, Linear Algebra, Differential Equations, Analysis of Probabilistic Systems, Discrete Mathematics and Data Structures",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1788206982/mxschooledu/u7eqduferluyjdwt3ihm/Profile2026-27_1.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics site lists every team; volleyball (varsity, JV, thirds) is a fall sport whose varsity page is women's volleyball, and no boys' volleyball team is listed.",
+        "source": "https://athletics.mxschool.edu/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Four half-credit arts courses required (rotation through music, drama, art history and drawing); Jazz Orchestra, Chamber Ensemble, Small Chorus and an open Chapel Chorus (about a third of the school), three a cappella groups, theatre productions, AP Studio Art, AP Art History, AP Music Theory; Rachel Carson Music and Campus Center with studios for private lessons.",
+        "source": "https://www.mxschool.edu/arts/music"
+      },
+      "highlights": "University of Chicago was the top destination for the classes of 2022-2026 (35 matriculants), followed by Colby, Brown and Harvard.",
+      "sources": [
+        {
+          "label": "School Profile 2026-2027 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1788206982/mxschooledu/u7eqduferluyjdwt3ihm/Profile2026-27_1.pdf"
+        },
+        {
+          "label": "College matriculations, classes of 2022-2026 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1782229198/mxschooledu/tbarl4mqocloieblkdec/CollegeMatriculation2026-2.pdf"
+        },
+        {
+          "label": "College Transitions: Middlesex matriculation and academic profile 2026",
+          "url": "https://www.collegetransitions.com/blog/middlesex-school-college-matriculation-and-academic-profile-2026/"
+        },
+        {
+          "label": "Boarding School Review profile 2026-27",
+          "url": "https://www.boardingschoolreview.com/middlesex-school-profile"
+        },
+        {
+          "label": "Wikipedia: Middlesex School",
+          "url": "https://en.wikipedia.org/wiki/Middlesex_School"
+        },
+        {
+          "label": "Independent School League sports",
+          "url": "https://www.islsports.org/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in MA via Stacker/AOL",
+          "url": "https://www.aol.com/best-private-high-schools-massachusetts-174019281.html"
+        },
+        {
+          "label": "Affording MX: tuition 2026-27",
+          "url": "https://www.mxschool.edu/admissions/affording-mx"
+        },
+        {
+          "label": "Facts and Figures",
+          "url": "https://www.mxschool.edu/about/facts-and-figures"
+        },
+        {
+          "label": "Athletics site (team list)",
+          "url": "https://athletics.mxschool.edu/"
+        },
+        {
+          "label": "Music",
+          "url": "https://www.mxschool.edu/arts/music"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.mxschool.edu/arts"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball.level null -> 0: the school's athletics site was opened and lists volleyball only as a girls' (women's) fall sport",
+          "tuition confirmed on the school's own page; note and sources now cite it",
+          "arts text rewritten from the school's music and arts pages; unverified facility description removed; source changed",
+          "admitRate.note and academics.text: removed third-party figures that were not re-verified"
+        ],
+        "confirmed": [
+          "hsm (16/1/0; list sums to 518 matriculations)",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.level",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "tuition",
+          "math",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "admitRate (Boarding School Review)",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "ma-winsor-school",
+      "name": "The Winsor School",
+      "state": "MA",
+      "city": "Boston",
+      "metro": "Greater Boston",
+      "website": "https://www.winsor.edu",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "5-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Girls",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 474,
+      "enrollmentHS": 266,
+      "gradClassSize": 65,
+      "tuition": {
+        "day": 68550,
+        "boarding": null,
+        "lower": 68550,
+        "year": "2026-27",
+        "note": "The school publishes a single tuition figure for all grades."
+      },
+      "hsm": {
+        "harvard": 19,
+        "stanford": 3,
+        "mit": 12,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "From the 2026-27 Profile for Colleges list of colleges graduates 'most often entered' in 2023-2026.",
+        "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1082/misc/misc_243740.pdf"
+      },
+      "classSize": 13,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": 25,
+        "note": "PrivateSchoolReview 2026-27 listing; not published on the school's own pages.",
+        "source": "https://www.privateschoolreview.com/winsor-school-profile"
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1412,
+        "actAvg": 32,
+        "nationalMerit": null,
+        "apCount": 13,
+        "nicheGrade": "A+",
+        "nicheRank": "#16 Best Private High School in Massachusetts (2027)",
+        "usNewsRank": null,
+        "text": "Level 4 on SAT: average SAT 1412 and ACT 32 as listed by PrivateSchoolReview (undated; the same listing shows an out-of-date tuition); the school itself does not publish test averages. Its profile lists 13 AP courses and says students rarely take more than four. 31 graduates in 2023-2026 entered Harvard or MIT."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB/BC, AP Statistics, Investigations in Post-Calculus Mathematics (topics may include formal logic, set theory, proof techniques, number theory, group theory, non-Euclidean geometry); no multivariable calculus or linear algebra course listed",
+        "via": null,
+        "source": "https://www.winsor.edu/curriculum-guide/mathematics-2/"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Class IV (8th grade) takes Algebra 1 or Algebra 2; Algebra 1 is open to qualifying Class III (7th grade) students by department permission. Geometry follows in upper school.",
+        "source": "https://www.winsor.edu/curriculum-guide/mathematics/"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Girls' school; its volleyball teams are girls' teams.",
+        "source": "https://www.winsor.edu/athletics/all-teams/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Orchestra, chorus and select vocal groups, rock ensembles, theater, dance ensemble, studio art, ceramics, photography, animation; 500-seat theater, recital hall, black box, dance studio and art studios.",
+        "source": "https://www.winsor.edu/arts/"
+      },
+      "highlights": "Girls' day school for grades 5-12 in Boston's Longwood area; Harvard (19) and MIT (12) were among its most common college destinations for 2023-2026.",
+      "sources": [
+        {
+          "label": "2026-2027 Profile for Colleges (PDF)",
+          "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1082/misc/misc_243740.pdf"
+        },
+        {
+          "label": "Tuition and financial aid 2026-27",
+          "url": "https://www.winsor.edu/admission/tuition-and-financial-aid/"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://www.winsor.edu/academics/college-counseling/"
+        },
+        {
+          "label": "Upper School mathematics curriculum guide",
+          "url": "https://www.winsor.edu/curriculum-guide/mathematics-2/"
+        },
+        {
+          "label": "Lower School mathematics curriculum guide",
+          "url": "https://www.winsor.edu/curriculum-guide/mathematics/"
+        },
+        {
+          "label": "Athletics: all teams",
+          "url": "https://www.winsor.edu/athletics/all-teams/"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.winsor.edu/arts/"
+        },
+        {
+          "label": "PrivateSchoolReview profile 2026-27",
+          "url": "https://www.privateschoolreview.com/winsor-school-profile"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in MA via Stacker/AOL",
+          "url": "https://www.aol.com/best-private-high-schools-massachusetts-174019281.html"
+        }
+      ],
+      "dated": [
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.actAvg null -> 32: the PrivateSchoolReview listing that supplies the SAT average also gives ACT 32",
+          "dated: added academics, because the third-party test averages carry no year",
+          "academics.text: removed an unverified 'roughly 260 graduates' figure"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "academics.satAvg (PrivateSchoolReview)",
+          "academics.level",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "admitRate",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "ma-st-marks-school",
+      "name": "St. Mark's School",
+      "state": "MA",
+      "city": "Southborough",
+      "metro": "Greater Boston",
+      "website": "https://www.stmarksschool.org",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 372,
+      "enrollmentHS": 372,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 66700,
+        "boarding": 82300,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Plus a $3,000 fee for international students (school's tuition page)."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2024-26",
+        "years": 3,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Band floors, not exact counts. The 2026-27 profile lists every college graduates attended in 2024-2026 and prints in bold those that enrolled three or more; Harvard, Stanford and MIT are all listed but none is bold, so each enrolled one or two students over the three classes.",
+        "source": "https://resources.finalsite.net/images/v1792171555/stmarksschool/fvlfcrqoy9q2uxracn5t/2026-2027profile.pdf"
+      },
+      "classSize": 11,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found on a school page.",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#10 Best Private High School in Massachusetts (2027)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche: #10 private high school in Massachusetts for 2027. The school profile publishes no test averages or National Merit counts. No AP classes; the top courses are 'Advanced' and 'Advanced Topics'."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Advanced BC Calculus, Advanced Statistics, Advanced Mathematical Modeling, Advanced Topics in Mathematics (prerequisite Advanced BC Calculus; semester topics rotate and 'have recently included Multivariable Calculus, Linear Algebra, Differential Equations, Probability, Abstract Algebra, Number Theory, and Graph Theory'). The department page lists Multivariable Calculus (fall) and Probability (spring); the 2026-27 profile shows graded 2025-26 sections in Linear Algebra and Number Theory.",
+        "via": null,
+        "source": "https://www.stmarksschool.org/academics/departments/mathematics"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's teams page lists every team; volleyball is 'Varsity Girls' and JV in the fall, and no boys' volleyball team is listed.",
+        "source": "https://www.stmarksschool.org/athletics/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "One-year arts requirement; three curricular ensembles (Orchestra, Choir, Jazz Ensemble), two a cappella groups, private lessons, Advanced Music Theory; main-stage theater productions in fall and winter in a black box theater; printmaking, ceramics, photography, painting and sculpture in the Putnam Family Arts Center; Advanced Studio Art and Advanced Ceramics.",
+        "source": "https://www.stmarksschool.org/arts"
+      },
+      "highlights": "Episcopal boarding and day school with selective STEM and History Research Fellowships as its most advanced courses.",
+      "sources": [
+        {
+          "label": "School Profile 2026-2027 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1792171555/stmarksschool/fvlfcrqoy9q2uxracn5t/2026-2027profile.pdf"
+        },
+        {
+          "label": "College Transitions: St. Mark's matriculation, grades and courses 2026",
+          "url": "https://www.collegetransitions.com/blog/st-marks-school-college-matriculation-grades-courses-2026/"
+        },
+        {
+          "label": "College Transitions directory entry",
+          "url": "https://www.collegetransitions.com/blog/boarding-schools/st-marks-school/"
+        },
+        {
+          "label": "Wikipedia: St. Mark's School (enrollment, class size, tuition, citing school pages retrieved Nov 2026)",
+          "url": "https://en.wikipedia.org/wiki/St._Mark%27s_School_(Massachusetts)"
+        },
+        {
+          "label": "Independent School League sports",
+          "url": "https://www.islsports.org/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in MA via Stacker/AOL",
+          "url": "https://www.aol.com/best-private-high-schools-massachusetts-174019281.html"
+        },
+        {
+          "label": "Tuition and Financial Aid 2026-2027",
+          "url": "https://www.stmarksschool.org/admission/tuition-and-financial-aid"
+        },
+        {
+          "label": "About: By the Numbers",
+          "url": "https://www.stmarksschool.org/about"
+        },
+        {
+          "label": "Mathematics department",
+          "url": "https://www.stmarksschool.org/academics/departments/mathematics"
+        },
+        {
+          "label": "Athletics teams",
+          "url": "https://www.stmarksschool.org/athletics/teams"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.stmarksschool.org/arts"
+        },
+        {
+          "label": "Music",
+          "url": "https://www.stmarksschool.org/arts/music"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm null -> Harvard 1, Stanford 1, MIT 1 as band floors (2024-26, matriculation): the profile bolds colleges with three or more enrollees and none of the three is bold, so each is one or two",
+          "math.level 3 -> 4: the school's math page lists Multivariable Calculus and names Linear Algebra among Advanced Topics sections; the profile shows a graded Linear Algebra section",
+          "volleyball.level null -> 0: the school's teams page was opened and lists only girls' volleyball",
+          "arts.level null -> 2: the school's arts and music pages were opened",
+          "studentTeacherRatio 5 -> 6: the school's own About page says 6:1",
+          "tuition confirmed on the school's own page; note and sources now cite it",
+          "academics.text and admitRate.note: removed third-party figures that were not re-verified"
+        ],
+        "confirmed": [
+          "tuition",
+          "enrollment",
+          "classSize",
+          "academics.level (Niche #10 in state)",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "academics.apCount (no AP courses)",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "ma-belmont-hill-school",
+      "name": "Belmont Hill School",
+      "state": "MA",
+      "city": "Belmont",
+      "metro": "Greater Boston",
+      "website": "https://www.belmonthill.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "7-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Boys",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 468,
+      "enrollmentHS": null,
+      "gradClassSize": 81,
+      "tuition": {
+        "day": 71800,
+        "boarding": null,
+        "lower": 71800,
+        "year": "2026-27",
+        "note": "The school publishes one day tuition for grades 7-12. Five-day boarding is $81,500 (27 students); there is no seven-day boarding. Tuition includes lunch, activity/arts/athletic fees and academic field trips."
+      },
+      "hsm": {
+        "harvard": 20,
+        "stanford": 1,
+        "mit": 2,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "From the school's own matriculation page, 'over the last four years (2023-2026)': Harvard College (20), MIT (2), Stanford University (listed without a number, i.e. one). The 2026-27 school profile prints a similar list headed '2022-2026' with Harvard 21, MIT 2, Stanford 1; that list totals about 325 enrollments, which is four classes, so the website's four-year figures are used.",
+        "source": "https://www.belmonthill.org/academics/college-counseling/acceptance-and-matriculation"
+      },
+      "classSize": 10.6,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": 29,
+        "note": "School profile 2026-27: '29% of applicants admitted in 2026'.",
+        "source": "https://resources.finalsite.net/images/v1785440099/belmonthillorg/vt47qzx9kxcxpbylobnf/2026-2027BelmontHillSchoolProfile.pdf"
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1360,
+        "actAvg": 30.5,
+        "nationalMerit": null,
+        "apCount": 22,
+        "nicheGrade": "A+",
+        "nicheRank": "#18 Best Private High School in Massachusetts (2027)",
+        "usNewsRank": null,
+        "text": "Level 3 on SAT: class of 2026 means of 671.4 EBRW and 688.2 Math (sum 1360) and ACT 30.5, reported for the entire class in the 2026-27 school profile. 22 AP courses. Niche A+ and #18 among Massachusetts private high schools for 2027. Harvard was the top college destination for 2023-2026 (20 graduates)."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, and post-AP Multivariable Calculus and Linear Algebra",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1785440099/belmonthillorg/vt47qzx9kxcxpbylobnf/2026-2027BelmontHillSchoolProfile.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "The middle school curriculum page does not describe the grade 8 math course.",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Boys' school; the school's Our Teams page lists every fall, winter and spring team and volleyball is not among them.",
+        "source": "https://www.belmonthill.org/athletics/our-teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "One year of fine arts plus a carved wood panel required; Middle and Upper School Glee Clubs, the B-Flats, classical, jazz and rock ensembles in the Prenatt Center, theater in the Kraft Theater (Robsham Arts Center), AP Art History, AP 2D and 3D Art and Design.",
+        "source": "https://www.belmonthill.org/arts/music"
+      },
+      "highlights": "Boys' school for grades 7-12 with an optional five-day boarding program for 27 students; Harvard is its most common college destination.",
+      "sources": [
+        {
+          "label": "School Profile 2026-2027 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1785440099/belmonthillorg/vt47qzx9kxcxpbylobnf/2026-2027BelmontHillSchoolProfile.pdf"
+        },
+        {
+          "label": "Matriculation 2023-2026",
+          "url": "https://www.belmonthill.org/academics/college-counseling/acceptance-and-matriculation"
+        },
+        {
+          "label": "Tuition and Financial Aid 2026-2027",
+          "url": "https://www.belmonthill.org/admissions/tuition-and-financial-aid"
+        },
+        {
+          "label": "Boarding at Belmont Hill",
+          "url": "https://www.belmonthill.org/admissions/boarding-at-belmont-hill"
+        },
+        {
+          "label": "Our Teams",
+          "url": "https://www.belmonthill.org/athletics/our-teams"
+        },
+        {
+          "label": "Mathematics department",
+          "url": "https://www.belmonthill.org/academics/departments/mathematics"
+        },
+        {
+          "label": "Music",
+          "url": "https://www.belmonthill.org/arts/music"
+        },
+        {
+          "label": "About",
+          "url": "https://www.belmonthill.org/about"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in MA via Stacker/AOL",
+          "url": "https://www.aol.com/best-private-high-schools-massachusetts-174019281.html"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "tuition.day 68350 -> 71800: the school's tuition page gives $71,800 for 2026-27 (five-day boarding $81,500); tuition.lower set to the same single rate",
+          "hsm counts confirmed (20/1/2, 2023-26) but source changed from a third-party tally to the school's own matriculation page; profile discrepancy noted",
+          "academics: level null -> 3, satAvg null -> 1360, actAvg null -> 30.5, from the 2026-27 school profile the researcher did not find",
+          "math.level null -> 4: the profile lists Multivariable Calculus and Linear Algebra as post-AP courses",
+          "admitRate.pct 20 -> 29 (school profile, 2026)",
+          "enrollment 471 -> 468, gradClassSize null -> 81, classSize 11 -> 10.6, studentTeacherRatio 7 -> 6, all from the school profile",
+          "volleyball and arts sources changed from third-party pages to the school's own pages; confidence low -> high"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "volleyball",
+          "arts",
+          "grades",
+          "gender",
+          "boarding (five-day only)",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "ma-buckingham-browne-nichols-school",
+      "name": "Buckingham Browne & Nichols School",
+      "state": "MA",
+      "city": "Cambridge",
+      "metro": "Greater Boston",
+      "website": "https://www.bbns.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1034,
+      "enrollmentHS": 532,
+      "gradClassSize": 130,
+      "tuition": {
+        "day": 69800,
+        "boarding": null,
+        "lower": 49000,
+        "year": "2026-27",
+        "note": "Beginners-Grade 3 $49,000; Grades 4-5 $54,500; Grade 6 $67,200; Grades 7-12 $69,800. Includes books and lunch; bus, laptops (7-12) and trips are extra."
+      },
+      "hsm": {
+        "harvard": 10,
+        "stanford": 1,
+        "mit": 10,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Published as bands in the 2026-27 school profile: Harvard and MIT are in 'ten or more' graduates enrolled, Stanford in 'one or more' (i.e. 1-4), classes of 2023-2026. Numbers recorded are the band floors.",
+        "source": "https://www.bbns.org/wp-content/uploads/2026/10/V2.1-BBN-College-Profile-2026-DRAFT.pdf"
+      },
+      "classSize": 15,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1360,
+        "actAvg": 30,
+        "nationalMerit": null,
+        "apCount": 21,
+        "nicheGrade": "A+",
+        "nicheRank": "#19 Best Private High School in Massachusetts (2027)",
+        "usNewsRank": null,
+        "text": "Level 3 on SAT: class of 2026 mean 1360 (middle 50% 1240-1490) and ACT composite 30, per the 2026-27 school profile. National Merit 2023-2026 combined: 37 semifinalists, 25 finalists (about 9 semifinalists a year in classes of about 130). In 2025-2026, 79% of 1,195 AP exams scored 4 or higher."
+      },
+      "math": {
+        "level": 5,
+        "courses": "AP Calculus BC, Linear Algebra and Multivariable Calculus (Honors; in the catalog but not offered in 2026-27), Advanced Topics in Mathematics (Honors; proof writing with topics such as set theory, real analysis, abstract algebra, differential geometry, number theory)",
+        "via": null,
+        "source": "https://www.bbns.org/wp-content/uploads/2026/08/Program-Planning-Guide-2026-2027-Upper-School.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "8th graders study Algebra I (advanced and standard sections); acceleration beyond that is rare and happens only between 8th and 9th grade by summer study and exam.",
+        "source": "https://www.bbns.org/wp-content/uploads/2026/09/2026-27-MS-Program-Guide.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "School teams page lists upper school volleyball for girls only (varsity, JV, thirds); its league (ISL) sponsors only girls' volleyball.",
+        "source": "https://www.bbns.org/athletics/teams/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Upper school orchestra (30-40 players), four jazz ensembles, chamber ensembles, 45-member Chorale (seven international tours in 20 years), two a cappella groups, winter musical; advanced courses in architecture, ceramics, drawing and painting, photography, woodworking, filmmaking and theater.",
+        "source": "https://www.bbns.org/arts/music/"
+      },
+      "highlights": "PK-12 day school on three Cambridge campuses; every 9th grader completes Bivouac, a two-week outdoor program, and seniors do an eight-week Senior Spring Project.",
+      "sources": [
+        {
+          "label": "School Profile 2026-27 (PDF, draft v2.1)",
+          "url": "https://www.bbns.org/wp-content/uploads/2026/10/V2.1-BBN-College-Profile-2026-DRAFT.pdf"
+        },
+        {
+          "label": "Tuition 2026-2027 (Affordability)",
+          "url": "https://www.bbns.org/affordability/"
+        },
+        {
+          "label": "Upper School Program Planning Guide 2026-2027 (PDF)",
+          "url": "https://www.bbns.org/wp-content/uploads/2026/08/Program-Planning-Guide-2026-2027-Upper-School.pdf"
+        },
+        {
+          "label": "Middle School Program Guide 2026-27 (PDF)",
+          "url": "https://www.bbns.org/wp-content/uploads/2026/09/2026-27-MS-Program-Guide.pdf"
+        },
+        {
+          "label": "BB&N at a Glance",
+          "url": "https://www.bbns.org/at-a-glance/"
+        },
+        {
+          "label": "Athletics teams",
+          "url": "https://www.bbns.org/athletics/teams/"
+        },
+        {
+          "label": "Music",
+          "url": "https://www.bbns.org/arts/music/"
+        },
+        {
+          "label": "PrivateSchoolReview profile (class size, AP count)",
+          "url": "https://www.privateschoolreview.com/buckingham-browne-nichols-school-profile"
+        },
+        {
+          "label": "Independent School League sports",
+          "url": "https://www.islsports.org/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in MA via Stacker/AOL",
+          "url": "https://www.aol.com/best-private-high-schools-massachusetts-174019281.html"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (bands; floors recorded)",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.level",
+          "academics.apCount (PrivateSchoolReview)",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "tuition",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "classSize (PrivateSchoolReview)",
+          "studentTeacherRatio",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "ma-weston-high-school",
+      "name": "Weston High School",
+      "state": "MA",
+      "city": "Weston",
+      "metro": "Greater Boston",
+      "website": "https://www.westonschools.org/high/",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district high school (Weston Public Schools)",
+      "enrollment": 626,
+      "enrollmentHS": 626,
+      "gradClassSize": 171,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The school does not publish a school profile or matriculation counts on its website; none found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 9.2,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1330,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Public High School in Massachusetts (2027); #66 nationally (2025)",
+        "usNewsRank": "#13 in Massachusetts, #314 National (2026-2027)",
+        "text": "Level 4 on Niche's national list: #66 of 20,733 public high schools in the 2025 edition (as cited by Wikipedia; newer national rank not found) and #2 in Massachusetts for 2027. US News 2026-2027: #13 in Massachusetts, #314 nationally. State DESE reports 2025-26 SAT means of 655 Reading/Writing and 675 Math (1330; 210 tests)."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Mathematical Modeling Honors (prerequisite: BC Calculus)",
+        "via": null,
+        "source": "https://docs.google.com/document/d/11WP6YX4vPrPIw4hdA8NyONVvVQWCttFiTJ3KCNd8m3g/edit?usp=sharing"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Boys' volleyball is listed among the school's spring sports (with a named coach); no 2024-2026 playoff result was found (MaxPreps has no posted results).",
+        "source": "https://www.westonschools.org/high/about-whs-athletics/spring-sports-whs/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Band, auditioned Wind Ensemble, two jazz ensembles, Concert and Chamber Orchestra, Chorus, Concert Choir, Jazz Choir, chamber music, AP Music Theory, WHS Theater Company; the district has 17 consecutive NAMM 'Best Communities for Music Education' designations.",
+        "source": "https://www.westonschools.org/high/departments/music/"
+      },
+      "highlights": "Small suburban public high school (about 630 students) with one of the highest Niche rankings among non-exam publics in Massachusetts.",
+      "sources": [
+        {
+          "label": "MA DESE enrollment 2026-27",
+          "url": "https://profiles.doe.mass.edu/profiles/student.aspx?orgcode=03300505&orgtypecode=6"
+        },
+        {
+          "label": "MA DESE SAT performance 2025-26",
+          "url": "https://profiles.doe.mass.edu/sat/sat_perf_dist.aspx?orgcode=03300505&orgtypecode=6"
+        },
+        {
+          "label": "Program of Studies 2026-2027 (Google Doc)",
+          "url": "https://docs.google.com/document/d/11WP6YX4vPrPIw4hdA8NyONVvVQWCttFiTJ3KCNd8m3g/edit?usp=sharing"
+        },
+        {
+          "label": "Program of Studies index",
+          "url": "https://www.westonschools.org/curriculum/program-of-studies/"
+        },
+        {
+          "label": "Spring sports at WHS",
+          "url": "https://www.westonschools.org/high/about-whs-athletics/spring-sports-whs/"
+        },
+        {
+          "label": "Music department",
+          "url": "https://www.westonschools.org/high/departments/music/"
+        },
+        {
+          "label": "Guidance department",
+          "url": "https://www.westonschools.org/high/departments/guidance/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in MA via Stacker",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "Wikipedia: Weston High School (Niche 2025 and US News 2024 ranks)",
+          "url": "https://en.wikipedia.org/wiki/Weston_High_School_(Massachusetts)"
+        },
+        {
+          "label": "MaxPreps Weston boys volleyball",
+          "url": "https://www.maxpreps.com/ma/weston/weston-wildcats/volleyball/boys/spring/schedule/"
+        },
+        {
+          "label": "US News 2026-2027 Best High Schools in Massachusetts",
+          "url": "https://www.usnews.com/education/best-high-schools/massachusetts/rankings"
+        },
+        {
+          "label": "MA DESE teacher data 2025-26 (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/profiles/teacher.aspx?orgcode=03300505&orgtypecode=6"
+        }
+      ],
+      "dated": [
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.usNewsRank '#12 in Massachusetts, #328 National (2024)' -> '#13 in Massachusetts, #314 National (2026-2027)' from the current US News state list",
+          "studentTeacherRatio 11 -> 9.2: DESE reports 9.2 to 1 for the school in 2025-26 (10.7 is the district figure)"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "academics.satAvg",
+          "academics.level (Niche 2025 national #66 via Wikipedia)",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "enrollment",
+          "gradClassSize",
+          "math",
+          "volleyball",
+          "arts",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "ma-belmont-high-school",
+      "name": "Belmont High School",
+      "state": "MA",
+      "city": "Belmont",
+      "metro": "Greater Boston",
+      "website": "https://www.belmont.k12.ma.us/o/bhs",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district high school (Belmont Public Schools)",
+      "enrollment": 1488,
+      "enrollmentHS": 1488,
+      "gradClassSize": 393,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school-published Harvard/Stanford/MIT counts found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16.5,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1309,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#7 Best Public High School in Massachusetts (2027)",
+        "usNewsRank": "#2 in Massachusetts, #138 National (2026-2027); #37 national STEM",
+        "text": "Level 4 on US News: #138 nationally and #2 in Massachusetts in the 2026-2027 Best High Schools list; #37 among STEM high schools nationally (Boston.com). DESE 2025-26 SAT means 649 Reading/Writing + 660 Math = 1309 (454 tests); Niche 2027 #7 public in the state."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC (open to grades 10-12), AP Calculus AB, Calculus Honors, AP Statistics; no course beyond BC Calculus in the 2026-2027 Program of Studies",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1zIUgWhiKg2ynqSzBielUzSjoDNwfWCS6/view?usp=drive_link"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Fields varsity boys' volleyball (spring, Middlesex League); 5-13 overall and 2-10 in league (6th) in 2026, 7-9 overall in 2025, per MaxPreps; no playoff matches listed.",
+        "source": "https://www.maxpreps.com/ma/belmont/belmont-marauders/volleyball/boys/spring/schedule/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Wind Ensemble, Symphonic Band, Concert and Chamber Orchestra, Concert Chorale, Chamber Singers, Modern Band, jazz, AP Music Theory, acting and technical theater, dance, visual and media arts courses; after-school Performing Arts Company.",
+        "source": "https://drive.google.com/file/d/1zIUgWhiKg2ynqSzBielUzSjoDNwfWCS6/view?usp=drive_link"
+      },
+      "highlights": "US News 2026 ranks it #2 in Massachusetts, behind only Boston Latin School.",
+      "sources": [
+        {
+          "label": "MA DESE enrollment 2026-27",
+          "url": "https://profiles.doe.mass.edu/profiles/student.aspx?orgcode=00260505&orgtypecode=6"
+        },
+        {
+          "label": "MA DESE SAT performance 2025-26",
+          "url": "https://profiles.doe.mass.edu/sat/sat_perf_dist.aspx?orgcode=00260505&orgtypecode=6"
+        },
+        {
+          "label": "2026-2027 Program of Studies (PDF)",
+          "url": "https://drive.google.com/file/d/1zIUgWhiKg2ynqSzBielUzSjoDNwfWCS6/view?usp=drive_link"
+        },
+        {
+          "label": "Program of Studies page",
+          "url": "https://www.belmont.k12.ma.us/o/bhs/page/program-of-studies"
+        },
+        {
+          "label": "Mathematics department page",
+          "url": "https://www.belmont.k12.ma.us/o/bhs/page/mathematics"
+        },
+        {
+          "label": "Boston.com: US News 2026 Massachusetts rankings",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in MA via Stacker",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "MaxPreps Belmont boys volleyball",
+          "url": "https://www.maxpreps.com/ma/belmont/belmont-marauders/volleyball/boys/spring/schedule/"
+        },
+        {
+          "label": "Wikipedia: Belmont High School",
+          "url": "https://en.wikipedia.org/wiki/Belmont_High_School_(Massachusetts)"
+        },
+        {
+          "label": "US News 2026-2027 Best High Schools in Massachusetts",
+          "url": "https://www.usnews.com/education/best-high-schools/massachusetts/rankings"
+        },
+        {
+          "label": "MA DESE teacher data 2025-26 (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/profiles/teacher.aspx?orgcode=00260505&orgtypecode=6"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.level 3 -> 4: the US News 2026-2027 state list was opened and shows Belmont High #138 in national rankings (rubric: national top 51-250)",
+          "academics.usNewsRank now includes the national rank",
+          "studentTeacherRatio 16 -> 16.5 (DESE 2025-26 school figure)",
+          "volleyball.text: added the 2025 record"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "academics.satAvg",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "enrollment",
+          "gradClassSize",
+          "math",
+          "volleyball",
+          "arts",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "ma-brookline-high-school",
+      "name": "Brookline High School",
+      "state": "MA",
+      "city": "Brookline",
+      "metro": "Greater Boston",
+      "website": "https://bhs.brookline.k12.ma.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district high school (Public Schools of Brookline)",
+      "enrollment": 2164,
+      "enrollmentHS": 2164,
+      "gradClassSize": 581,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school"
+      },
+      "hsm": {
+        "harvard": 5,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2025",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Floors only. The 2025-26 school profile lists the colleges the Class of 2025 is attending, with an asterisk for five or more graduates: Harvard has the asterisk (floor 5); Stanford and MIT are listed without it (one to four, floor 1).",
+        "source": "https://web.archive.org/web/20260209065448/https://bhs.brookline.k12.ma.us/uploads/8/0/1/5/801512/profile_2026_v1.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 12,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1312,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 21,
+        "nicheGrade": "A+",
+        "nicheRank": "#5 Best Public High School in Massachusetts (2027)",
+        "usNewsRank": "#19 in Massachusetts, #493 National (2026-2027)",
+        "text": "Level 3 on SAT and state rank: DESE 2025-26 SAT means 650 Reading/Writing + 662 Math = 1312 (635 tests); Niche 2027 #5 public high school in Massachusetts; US News 2026-2027 #19 in the state and #493 nationally."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC is the ceiling; also AP Calculus AB, AP Statistics, Foundations of Calculus, Data Science and Social Justice, Perspectives of a Mathematical Mind",
+        "via": null,
+        "source": "https://web.archive.org/web/20260325202610/https://bhs.brookline.k12.ma.us/uploads/8/0/1/5/801512/26bhscatalog_d.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 4,
+        "text": "MIAA Division 1 state champion in 2025 and 2026 (beat Needham 3-1 in both finals); 2026 team went 20-2 and is ranked #1 in Massachusetts by MaxPreps.",
+        "source": "https://www.miaa.net/news/2026-miaa-spring-volleyball-championships-brookline-goes-back-back-wayland-nets-first-title"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Performing Arts Department courses include Concert Choir, A Cappella Choir, Camerata Honor Choir, Concert Band, String Orchestra, Concert Orchestra, Advanced Chamber Orchestra, jazz band and ensembles, AP Music Theory, drama and stagecraft, and four dance courses; a separate Visual Arts Department.",
+        "source": "https://bhs.brookline.k12.ma.us/academics/departments/performing-arts"
+      },
+      "highlights": "Back-to-back MIAA Division 1 boys' volleyball state champions (2025, 2026); one of the largest public high schools in the state with about 2,160 students.",
+      "sources": [
+        {
+          "label": "MA DESE enrollment 2026-27",
+          "url": "https://profiles.doe.mass.edu/profiles/student.aspx?orgcode=00460505&orgtypecode=6"
+        },
+        {
+          "label": "MA DESE SAT performance 2025-26",
+          "url": "https://profiles.doe.mass.edu/sat/sat_perf_dist.aspx?orgcode=00460505&orgtypecode=6"
+        },
+        {
+          "label": "MIAA 2026 Spring Volleyball Championships recap",
+          "url": "https://www.miaa.net/news/2026-miaa-spring-volleyball-championships-brookline-goes-back-back-wayland-nets-first-title"
+        },
+        {
+          "label": "MIAA 2026 Spring Volleyball state tournament program",
+          "url": "https://www.miaa.net/spring-volleyball-2026-state-tournament-program"
+        },
+        {
+          "label": "MaxPreps Brookline boys volleyball 2025-26",
+          "url": "https://www.maxpreps.com/ma/brookline/brookline-warriors/volleyball/boys/spring/25-26/schedule/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in MA via Stacker",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "Boston.com: US News 2026 Massachusetts rankings",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings"
+        },
+        {
+          "label": "Wikipedia: Brookline High School",
+          "url": "https://en.wikipedia.org/wiki/Brookline_High_School"
+        },
+        {
+          "label": "US News 2026-2027 Best High Schools in Massachusetts",
+          "url": "https://www.usnews.com/education/best-high-schools/massachusetts/rankings"
+        },
+        {
+          "label": "Performing Arts Department",
+          "url": "https://bhs.brookline.k12.ma.us/academics/departments/performing-arts"
+        },
+        {
+          "label": "Visual Arts Department",
+          "url": "https://bhs.brookline.k12.ma.us/academics/departments/visual-arts"
+        },
+        {
+          "label": "Math Department",
+          "url": "https://bhs.brookline.k12.ma.us/academics/departments/math"
+        },
+        {
+          "label": "MA DESE teacher data 2025-26 (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/profiles/teacher.aspx?orgcode=00460505&orgtypecode=6"
+        },
+        {
+          "label": "BHS Course Catalog 2026-27 (PDF, Wayback snapshot 2026-03-25)",
+          "url": "https://web.archive.org/web/20260325202610/https://bhs.brookline.k12.ma.us/uploads/8/0/1/5/801512/26bhscatalog_d.pdf"
+        },
+        {
+          "label": "BHS school profile 2025-26 (PDF, Wayback snapshot 2026-02-09)",
+          "url": "https://web.archive.org/web/20260209065448/https://bhs.brookline.k12.ma.us/uploads/8/0/1/5/801512/profile_2026_v1.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "arts.level null -> 2: the school's performing arts and visual arts pages were opened",
+          "academics.usNewsRank: added national rank #493 from the US News 2026-2027 state list",
+          "hsm.note corrected: the school site opens, but publishes no profile or counts",
+          "math left null: the math department page and site map were opened and link no course catalog",
+          "2026-12-31: added math ceiling from the 2026-27 course catalog (archived PDF)",
+          "2026-12-31: added hsm floors for the class of 2025 and AP count (21) from the archived school profile; the earlier note that no profile is published was wrong"
+        ],
+        "confirmed": [
+          "academics.satAvg",
+          "academics.level",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio (DESE 12.1)",
+          "volleyball (MIAA recap and MaxPreps)",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    }
+  ]
+}

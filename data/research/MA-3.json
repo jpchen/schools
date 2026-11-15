@@ -1,0 +1,1754 @@
+{
+  "state": "MA",
+  "part": 3,
+  "schools": [
+    {
+      "id": "ma-acton-boxborough-regional-high-school",
+      "name": "Acton-Boxborough Regional High School",
+      "state": "MA",
+      "city": "Acton",
+      "metro": "Greater Boston",
+      "website": "https://abrhs.abschools.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned regional district high school for Acton and Boxborough",
+      "enrollment": 1575,
+      "enrollmentHS": 1575,
+      "gradClassSize": 395,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition for residents."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "School does not publish counts. Its Class of 2026 profile lists Harvard University and MIT among 'Colleges Attended by AB Graduates Class of 2026' with no numbers; Stanford is not on that list.",
+        "source": null
+      },
+      "classSize": 18.7,
+      "studentTeacherRatio": 13.7,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1361,
+        "actAvg": 31,
+        "nationalMerit": {
+          "semifinalists": 12,
+          "year": 2026,
+          "source": "https://drive.google.com/file/d/1KmiyMbH_qobp6015cmzewSwcYUpJNN3v/view"
+        },
+        "apCount": 16,
+        "nicheGrade": "A+",
+        "nicheRank": "#13 Best Public High School in Massachusetts (Niche 2027, via Stacker)",
+        "usNewsRank": "#11 in Massachusetts (2026); national rank not found",
+        "text": "School profile reports Class of 2026 mean SAT 672 ERW + 689 Math = 1361 and mean ACT 31 (level 3 by SAT); 12 National Merit semifinalists in a class of 413. State DESE reports a 2025-26 all-tests SAT mean of 1317. AP count is the 16 AP courses named on the profile, including two new for 2026-27."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics and Probability; no course beyond BC Calculus in the 2026-27 Program of Studies",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1gUPCJlSj-Pz9oJhcphaB64pcWsgRn_YPfKUQFsEBwcc/edit"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "MIAA Division 1 tournament: quarterfinalist 2025 (seed 9, lost to eventual champion Brookline), round of 16 in 2026 (seed 10). 12-9 in 2026 per MaxPreps (Dual County League). Boys' Volleyball is on the school's spring sports list.",
+        "source": "https://www.miaa.net/miaa-spring-volleyball-2025-division-1-state-tournament"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band (concert, marching, jazz), string orchestra, chorus/madrigal/a cappella, theater (Proscenium Circus), ceramics, photography, AP Art and Design. 2025-26: marching band won USBands Division V-A state title; play was a METG semifinalist; 9 Scholastic Art Awards; district named a 2024 NAMM Best Community for Music Education.",
+        "source": "https://drive.google.com/file/d/1KmiyMbH_qobp6015cmzewSwcYUpJNN3v/view"
+      },
+      "highlights": "Class of 2026 profile: 2026 state champion Academic Decathlon team placed 3rd at nationals, math team won the MAML Olympiad, Science Olympiad team placed 11th at nationals.",
+      "sources": [
+        {
+          "label": "ABRHS School Profile, Class of 2026 (PDF)",
+          "url": "https://drive.google.com/file/d/1KmiyMbH_qobp6015cmzewSwcYUpJNN3v/view"
+        },
+        {
+          "label": "ABRHS 2026-27 Program of Studies",
+          "url": "https://docs.google.com/document/d/1gUPCJlSj-Pz9oJhcphaB64pcWsgRn_YPfKUQFsEBwcc/edit"
+        },
+        {
+          "label": "ABRHS About Athletics (sports list)",
+          "url": "https://abrhs.abschools.org/about-us-3"
+        },
+        {
+          "label": "AB Performing Arts department",
+          "url": "https://performingarts.abschools.org/"
+        },
+        {
+          "label": "MaxPreps Acton-Boxborough boys volleyball",
+          "url": "https://www.maxpreps.com/ma/acton/acton-boxborough-revolution/volleyball/boys/"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2025 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2025-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2026-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Boys Volleyball tournament alignment, Spring 2027 (cycle 2025-26 and 2026-27): list of all member schools with boys' volleyball",
+          "url": "https://www.miaa.net/spring-volleyball-tournament-alignment-spring-2027"
+        },
+        {
+          "label": "MA DESE 2025-26 SAT Performance Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/sat.aspx"
+        },
+        {
+          "label": "MA DESE 2026-27 Enrollment by Grade Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/enrollmentbygrade.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Class Size Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/classsizebygenderpopulation.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Teacher Data Report (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/statereport/teacherdata.aspx"
+        },
+        {
+          "label": "MA DESE school profile: Acton-Boxborough Regional High (address, grades served)",
+          "url": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=06000505&orgtypecode=6"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Massachusetts, top 25 (Stacker republication; niche.com returned 403)",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "US News 2026 Massachusetts rankings as reported by Boston.com (Aug 18 2026); usnews.com itself did not load",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings/"
+        },
+        {
+          "label": "National Merit semifinalists by MA school, class of 2024 (Patch, Sept 13 2023)",
+          "url": "https://patch.com/massachusetts/across-ma/massachusetts-students-named-national-merit-scholarship-semifinalists"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (school publishes no counts; Harvard and MIT named, Stanford absent on Class of 2026 profile)",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.level",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "academics.usNewsRank",
+          "math",
+          "volleyball",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "ma-northfield-mount-hermon",
+      "name": "Northfield Mount Hermon",
+      "state": "MA",
+      "city": "Mount Hermon (Gill)",
+      "metro": null,
+      "website": "https://www.nmhschool.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "9-12, PG",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 620,
+      "enrollmentHS": 620,
+      "gradClassSize": 186,
+      "tuition": {
+        "day": 52181,
+        "boarding": 79382,
+        "lower": null,
+        "year": "2026-27",
+        "note": "School's Tuition & Expenses page, Basic Charges 2026-27: boarding tuition, room and board $79,382 plus $1,625 fees ($2,675 for international students); day tuition $52,181 plus $3,025 fees. Boarding School Review lists lower figures ($74,826 / $49,751) under a 26-27 label; the school's own page is used."
+      },
+      "hsm": {
+        "harvard": 11,
+        "stanford": null,
+        "mit": null,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "From the school's 2026-27 Profile, 'College Matriculation (2023-26)', which lists only colleges that four or more NMH graduates attend, with counts: Harvard College 11. Stanford and MIT are not on the list (fewer than four each; exact counts not published). The profile does not say whether 2023-26 means four graduating classes. The school's website page 'Where Recent NMH Grads Now Study' still shows an older four-year list with Harvard 8.",
+        "source": "https://online.fliphtml5.com/apxze/ajrs/"
+      },
+      "classSize": 12,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": 31,
+        "note": "Boarding School Review 2026-27 quick facts",
+        "source": "https://www.boardingschoolreview.com/northfield-mount-hermon-profile"
+      },
+      "academics": {
+        "level": null,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#14 Best Private High School in Massachusetts (Niche 2027, via Stacker/AOL)",
+        "usNewsRank": null,
+        "text": "No rubric criterion could be verified: the 2026-27 school profile publishes no SAT/ACT figures and no National Merit count, and the school's Niche 2027 state rank (#14 private, via Stacker/AOL) is outside the top 10; national Niche rank not found. Per the profile, NMH stopped offering AP courses in 2022-23 and replaced them with its Advanced Scholars Program (500- and 600-level courses), so no AP count applies."
+      },
+      "math": {
+        "level": 4,
+        "courses": "MAT 611 Multivariable Calculus, MAT 612 Linear Algebra, MAT 615 Proof and Logic (all 'Advanced Mathematics II', 600 = college level); MAT 525 Advanced Calculus I and II, MAT 523 Advanced Statistics. Level 4 on multivariable + linear algebra; the Proof and Logic course description could not be opened, so level 5 is not claimed.",
+        "via": null,
+        "source": "https://www.nmhschool.org/academics/curriculum/curriculum-guide?post_category_id=158"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "School's Boys' Volleyball page: NMH has fielded a boys' volleyball team for more than 30 years; varsity and JV teams play in the spring against public high school teams in western Massachusetts. No tournament or league-title result found for 2024-2026.",
+        "source": "https://www.nmhschool.org/athletics-home/programs/boys/volleyball"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Rhodes Arts Center: a 250-seat performance space, an 80-seat black box theater, practice rooms with sprung floors, studios for ceramics, design, drawing, painting, printmaking and digital photography, a darkroom and a gallery with six curated shows a year. Orchestra, concert band, jazz combo, NMH Singers, two dance companies, multiple theater productions (school pages and 2026-27 profile).",
+        "source": "https://www.nmhschool.org/academics/arts/rhodes-arts-center"
+      },
+      "highlights": "Coed boarding and day school (93 day students among 620, per the 2026-27 profile) for grades 9-12 plus a postgraduate year; students take the equivalent of three major courses per semester under its College-Model Academic Program.",
+      "sources": [
+        {
+          "label": "Boarding School Review: Northfield Mount Hermon (2026-27 tuition, enrollment, class size, acceptance rate)",
+          "url": "https://www.boardingschoolreview.com/northfield-mount-hermon-profile"
+        },
+        {
+          "label": "College Transitions: NMH college matriculation 2023-26, from the 2026-27 School Profile",
+          "url": "https://www.collegetransitions.com/blog/northfield-mount-hermon-college-matriculation-ranked-2026/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Massachusetts, top 25 (Stacker via AOL)",
+          "url": "https://www.aol.com/best-private-high-schools-massachusetts-174019281.html"
+        },
+        {
+          "label": "Wikipedia: Northfield Mount Hermon School (location, boarding share)",
+          "url": "https://en.wikipedia.org/wiki/Northfield_Mount_Hermon_School"
+        },
+        {
+          "label": "Wikipedia: Rhodes Arts Center",
+          "url": "https://en.wikipedia.org/wiki/Rhodes_Arts_Center"
+        },
+        {
+          "label": "MaxPreps NMH boys volleyball",
+          "url": "https://www.maxpreps.com/ma/mount-hermon/northfield-mount-hermon-hoggers/volleyball/boys/"
+        },
+        {
+          "label": "NMH Tuition & Expenses (Basic Charges 2026-27)",
+          "url": "https://www.nmhschool.org/admission/tuition-expenses"
+        },
+        {
+          "label": "NMH 2026-27 Profile (flipbook): enrollment, senior class, AP policy, College Matriculation 2023-26",
+          "url": "https://online.fliphtml5.com/apxze/ajrs/"
+        },
+        {
+          "label": "NMH: Where Recent NMH Grads Now Study",
+          "url": "https://www.nmhschool.org/academics/college-counseling/where-recent-nmh-grads-now-study"
+        },
+        {
+          "label": "NMH curriculum guide: mathematics courses",
+          "url": "https://www.nmhschool.org/academics/curriculum/curriculum-guide?post_category_id=158"
+        },
+        {
+          "label": "NMH Mathematics department page",
+          "url": "https://www.nmhschool.org/academics/curriculum/mathematics"
+        },
+        {
+          "label": "NMH Boys' Volleyball",
+          "url": "https://www.nmhschool.org/athletics-home/programs/boys/volleyball"
+        },
+        {
+          "label": "NMH Rhodes Arts Center",
+          "url": "https://www.nmhschool.org/academics/arts/rhodes-arts-center"
+        },
+        {
+          "label": "NMH Music",
+          "url": "https://www.nmhschool.org/academics/arts/music"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "tuition.day corrected 49751 -> 52181 and tuition.boarding 74826 -> 79382 (school's own 2026-27 Tuition & Expenses page; Boarding School Review figures were lower)",
+          "tuition.note rewritten with the school's fee figures",
+          "hsm.source changed to the school's 2026-27 Profile, which was opened and shows Harvard College 11 for 2023-26",
+          "math added: level 4 (Multivariable Calculus, Linear Algebra, Proof and Logic in the school's curriculum guide)",
+          "volleyball source and text replaced with the school's Boys' Volleyball page; removed the unconfirmed MaxPreps 0-1 record",
+          "arts source changed from Wikipedia to the school's Rhodes Arts Center page; removed unconfirmed 'opened 2008' and 'concert hall' wording",
+          "academics.text: added that NMH dropped AP courses in 2022-23",
+          "highlights: boarding share restated from the profile (93 day students of 620)",
+          "confidence low -> medium"
+        ],
+        "confirmed": [
+          "hsm.harvard",
+          "hsm.window",
+          "hsm.kind",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "admitRate",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "academics.level (null: no criterion verifiable)",
+          "volleyball.level",
+          "arts.level",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES",
+          "city"
+        ]
+      }
+    },
+    {
+      "id": "ma-dover-sherborn-regional-high-school",
+      "name": "Dover-Sherborn Regional High School",
+      "state": "MA",
+      "city": "Dover",
+      "metro": "Greater Boston",
+      "website": "https://www.doversherborn.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned regional district high school for Dover and Sherborn",
+      "enrollment": 559,
+      "enrollmentHS": 559,
+      "gradClassSize": 135,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition for residents."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": 0,
+        "mit": 6,
+        "window": "2024-26",
+        "years": 3,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Summed from the school's own College Matriculation Lists for the classes of 2024 (174 students), 2025 (153) and 2026 (180): Harvard 1+0+1, MIT 4+1+1, Stanford not listed in any year. Each list gives a count for every destination (including gap year, work and unknown) and the counts add up to the stated class total, so Stanford is recorded as 0.",
+        "source": "https://hs.doversherborn.org/programs-and-services/guidance/college-information"
+      },
+      "classSize": 14.0,
+      "studentTeacherRatio": 10.1,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1286,
+        "actAvg": 29.2,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2027,
+          "source": "https://resources.finalsite.net/images/v1790695623/doversherborn/iqgm1jgpinuhjdu1c9qo/2026-2027DSHSSchoolProfile.pdf"
+        },
+        "apCount": 17,
+        "nicheGrade": "A+",
+        "nicheRank": "#8 Best Public High School in Massachusetts (Niche 2027, via Stacker)",
+        "usNewsRank": "#10 in Massachusetts (2026); national rank not found",
+        "text": "Level 3 on Niche 2027 state rank (#8 public in MA) and on ACT. School profile 2026-27: Class of 2026 mean of highest SAT scores 640 EBRW + 646 Math = 1286 (86% tested); ACT composite mean 29.2 (50 test takers, 2025-26); 5 National Merit semifinalists and 11 commended in the Class of 2027; 17 AP courses offered in 2025-26. State DESE 2025-26 all-tests SAT mean is 1289."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics; no course beyond BC Calculus in the 2025-26 Program of Studies (newest posted)",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1743603862/doversherborn/lkcumivvuwi6l4nf56bq/DSHS_POS_2025-2026_online_2.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's own list of sport offerings has no boys' volleyball (spring: lacrosse, tennis, softball, baseball, track and field, sailing; fall lists girls' volleyball, JV only). Also not on MIAA's boys' volleyball alignment for 2025-26 and 2026-27.",
+        "source": "https://hs.doversherborn.org/programs-and-services/athletics-clone"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Chorus, Concert Band, Jazz Band, Music Theory, American Musical Theater, Ceramics I-II, photography (film and digital), AP Art & Design in the 2025-26 Program of Studies; 18 credits required across technology/engineering/computer science and fine and performing arts.",
+        "source": "https://resources.finalsite.net/images/v1743603862/doversherborn/lkcumivvuwi6l4nf56bq/DSHS_POS_2025-2026_online_2.pdf"
+      },
+      "highlights": "Small regional high school (about 130-160 per class) with the lowest average class size (14.0) of the Massachusetts publics in this group per state data.",
+      "sources": [
+        {
+          "label": "College Transitions: Dover-Sherborn college matriculation, classes of 2024-2026",
+          "url": "https://www.collegetransitions.com/blog/dover-sherborn-high-school-college-matriculation-2024-2026/"
+        },
+        {
+          "label": "MIAA Boys Volleyball tournament alignment, Spring 2027 (cycle 2025-26 and 2026-27): list of all member schools with boys' volleyball",
+          "url": "https://www.miaa.net/spring-volleyball-tournament-alignment-spring-2027"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2025 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2025-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2026-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2025 Division 2 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2025-division-2-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 Division 2 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2026-division-2-state-tournament"
+        },
+        {
+          "label": "MA DESE 2025-26 SAT Performance Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/sat.aspx"
+        },
+        {
+          "label": "MA DESE 2026-27 Enrollment by Grade Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/enrollmentbygrade.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Class Size Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/classsizebygenderpopulation.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Teacher Data Report (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/statereport/teacherdata.aspx"
+        },
+        {
+          "label": "MA DESE school profile: Dover-Sherborn Regional High (address, grades served)",
+          "url": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=06550505&orgtypecode=6"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Massachusetts, top 25 (Stacker republication; niche.com returned 403)",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "US News 2026 Massachusetts rankings as reported by Boston.com (Aug 18 2026); usnews.com itself did not load",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings/"
+        },
+        {
+          "label": "DSHS School Profile 2026-2027 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1790695623/doversherborn/iqgm1jgpinuhjdu1c9qo/2026-2027DSHSSchoolProfile.pdf"
+        },
+        {
+          "label": "DSHS Program of Studies 2025-2026 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1743603862/doversherborn/lkcumivvuwi6l4nf56bq/DSHS_POS_2025-2026_online_2.pdf"
+        },
+        {
+          "label": "DSHS College Information: College Matriculation Lists 2017-2026",
+          "url": "https://hs.doversherborn.org/programs-and-services/guidance/college-information"
+        },
+        {
+          "label": "DSHS Class of 2026 Matriculation list (PDF)",
+          "url": "https://resources.finalsite.net/images/v1783446342/doversherborn/snzcdgooeqabmzde8y78/Matriculation2026_1.pdf"
+        },
+        {
+          "label": "DSHS Class of 2025 Matriculation list (PDF)",
+          "url": "https://resources.finalsite.net/images/v1749497022/doversherborn/rpyecpztaoq0eedmqbr3/Matriculation_2025_1.pdf"
+        },
+        {
+          "label": "DSHS Class of 2024 Matriculation list (PDF)",
+          "url": "https://resources.finalsite.net/images/v1718219916/doversherborn/r7eg4tk9xkfafnwkdmj3/Matriculation_2024.pdf"
+        },
+        {
+          "label": "DSHS Athletics: sport offerings by season",
+          "url": "https://hs.doversherborn.org/programs-and-services/athletics-clone"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm.stanford null -> 0 (school's three matriculation lists opened; each accounts for the whole class and none lists Stanford)",
+          "hsm.source changed from College Transitions to the school's own matriculation lists; Harvard 2 and MIT 6 re-derived from them",
+          "academics.satAvg 1289 (DESE all-tests) -> 1286 (school profile, Class of 2026)",
+          "academics.actAvg added: 29.2",
+          "academics.nationalMerit added: 5 semifinalists, Class of 2027",
+          "academics.apCount added: 17 (2025-26)",
+          "math added: level 2 (AP Calculus BC ceiling, 2025-26 Program of Studies)",
+          "arts added: level 2",
+          "volleyball: level 0 now backed by the school's own sports list; text and source replaced",
+          "confidence low -> high"
+        ],
+        "confirmed": [
+          "hsm.harvard",
+          "hsm.mit",
+          "hsm.window",
+          "hsm.kind",
+          "academics.level",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "academics.usNewsRank",
+          "volleyball.level",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "ma-hopkinton-high-school",
+      "name": "Hopkinton High School",
+      "state": "MA",
+      "city": "Hopkinton",
+      "metro": "Greater Boston",
+      "website": "https://highschool.hopkinton.k12.ma.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district high school",
+      "enrollment": 1286,
+      "enrollmentHS": 1286,
+      "gradClassSize": 316,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition for residents."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "Not published in the 2025-26 school profile.",
+        "source": null
+      },
+      "classSize": 18.5,
+      "studentTeacherRatio": 14.1,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1286,
+        "actAvg": 28.9,
+        "nationalMerit": {
+          "semifinalists": 4,
+          "year": 2026,
+          "source": "https://docs.google.com/document/d/1Ru_8smZOwWQwKQC3YsBFD4sBuLHWqMB44CfK_6GSzDw/export?format=pdf"
+        },
+        "apCount": 24,
+        "nicheGrade": "A+",
+        "nicheRank": "#6 Best Public High School in Massachusetts (Niche 2027, via Stacker)",
+        "usNewsRank": "#8 in Massachusetts (2026); national rank not found",
+        "text": "Level 3 on Niche 2027 state rank (#6 public in MA). School profile 2025-26: Class of 2025 mean SAT 642 EBRW + 644 Math = 1286 and ACT 28.9 (means of seniors' highest scores); 4 National Merit semifinalists and 22 commended in the Class of 2026; 24 AP courses offered in 2024-25. State DESE 2025-26 all-tests SAT mean is 1268."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics, AP Precalculus on the profile's course list; other courses only through unspecified Virtual High School / TEC online seats",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1Ru_8smZOwWQwKQC3YsBFD4sBuLHWqMB44CfK_6GSzDw/export?format=pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "MIAA Division 1 tournament qualifier 2026 (seed 34, lost preliminary round 3-2 to Woburn); 12-7 in 2026 per MaxPreps. School profile lists JV and Varsity Boys Volleyball.",
+        "source": "https://www.miaa.net/miaa-spring-volleyball-2026-division-1-state-tournament"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert band, string orchestra, mixed and treble chorus, jazz ensemble and jazz lab, a cappella groups, drama (fall musical, winter play, one-act festival), drawing and painting, ceramics, photography, AP Art & Design, AP Art History, AP Music Theory.",
+        "source": "https://docs.google.com/document/d/1Ru_8smZOwWQwKQC3YsBFD4sBuLHWqMB44CfK_6GSzDw/export?format=pdf"
+      },
+      "highlights": "2025 AP results per the school profile: 590 students took 1,498 exams, 96% scored 3 or higher, 316 AP Scholars.",
+      "sources": [
+        {
+          "label": "Hopkinton High School Profile 2025-2026 (Google Doc)",
+          "url": "https://docs.google.com/document/d/1Ru_8smZOwWQwKQC3YsBFD4sBuLHWqMB44CfK_6GSzDw/export?format=pdf"
+        },
+        {
+          "label": "MaxPreps Hopkinton boys volleyball",
+          "url": "https://www.maxpreps.com/ma/hopkinton/hopkinton-hillers/volleyball/boys/"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2026-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Boys Volleyball tournament alignment, Spring 2027 (cycle 2025-26 and 2026-27): list of all member schools with boys' volleyball",
+          "url": "https://www.miaa.net/spring-volleyball-tournament-alignment-spring-2027"
+        },
+        {
+          "label": "MA DESE 2025-26 SAT Performance Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/sat.aspx"
+        },
+        {
+          "label": "MA DESE 2026-27 Enrollment by Grade Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/enrollmentbygrade.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Class Size Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/classsizebygenderpopulation.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Teacher Data Report (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/statereport/teacherdata.aspx"
+        },
+        {
+          "label": "MA DESE school profile: Hopkinton High (address, grades served)",
+          "url": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=01390505&orgtypecode=6"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Massachusetts, top 25 (Stacker republication; niche.com returned 403)",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "US News 2026 Massachusetts rankings as reported by Boston.com (Aug 18 2026); usnews.com itself did not load",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball.text: removed the league name (Tri-Valley League), which no opened page confirmed"
+        ],
+        "confirmed": [
+          "hsm (not published in the 2025-26 profile)",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.level",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "academics.usNewsRank",
+          "math",
+          "volleyball.level",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "ma-newton-north-high-school",
+      "name": "Newton North High School",
+      "state": "MA",
+      "city": "Newton",
+      "metro": "Greater Boston",
+      "website": "https://nnhs.newton.k12.ma.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district high school",
+      "enrollment": 1980,
+      "enrollmentHS": 1980,
+      "gradClassSize": 541,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition for residents."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": 2,
+        "mit": 2,
+        "window": "2024-26",
+        "years": 3,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "School profile 2026-27 lists 'College Matriculations of two or more Newton North High School students for the three most recent graduating classes (2024, 2025, 2026)' without counts. Harvard, Stanford and MIT are all on the list, so each is recorded as a floor of 2 (two or more); exact counts are not published.",
+        "source": "https://docs.google.com/document/d/1uC3t47v7liiYpw23OClP_eKXIIXSiCCFnrgwSjJyHP4/edit"
+      },
+      "classSize": 14.7,
+      "studentTeacherRatio": 10.7,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1288,
+        "actAvg": 29.4,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2026,
+          "source": "https://docs.google.com/document/d/1uC3t47v7liiYpw23OClP_eKXIIXSiCCFnrgwSjJyHP4/edit"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#9 Best Public High School in Massachusetts (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche 2027 state rank (#9 public in MA) and on ACT. School profile 2026-27: Class of 2026 SAT means 629 EBRW + 659 Math = 1288 (325 seniors tested); ACT composite mean 29.4 (194 tested); 5 National Merit semifinalists, 35 commended and 3 scholarship winners in the Class of 2026. State DESE 2025-26 all-tests SAT mean is 1260 (540 tests). AP course count not tallied; 735 students sat 1,649 AP exams in 29 subjects in spring 2026. Not in the US News 2026 Massachusetts top 20 reported by Boston.com."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics, Data Science; no course beyond BC Calculus on the Mathematics & Computer Science page of the 2026-27 course catalog",
+        "via": null,
+        "source": "https://nnhs.newton.k12.ma.us/nnhs-course-opportunities/subjects/mathematics-computer-science"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 4,
+        "text": "MIAA Division 1 state champion 2024 (beat Needham 3-2); Division 1 semifinalist 2025 and 2026; state finalist 2023. Boys Volleyball is on the school's spring sports list.",
+        "source": "https://www.miaa.net/spring-volleyball-2026-state-tournament-program"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Per the 2026-27 school profile: theater department produces 12-14 shows a year (plays, musicals, comedy, dance, a playwrights' festival); ten performing music ensembles give 20+ concerts a year, plus courses in music theory, film scoring and improvisation; visual arts include 2D studio art, ceramics, photography, sculpture, animation and AP Art History; 12 arts credits required.",
+        "source": "https://docs.google.com/document/d/1uC3t47v7liiYpw23OClP_eKXIIXSiCCFnrgwSjJyHP4/edit"
+      },
+      "highlights": "Largest school in this group (1,980 students); 2024 MIAA Division 1 boys' volleyball state champion.",
+      "sources": [
+        {
+          "label": "MIAA Spring Volleyball 2026 State Tournament Program (championship and finals history)",
+          "url": "https://www.miaa.net/spring-volleyball-2026-state-tournament-program"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2025 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2025-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2026-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Boys Volleyball tournament alignment, Spring 2027 (cycle 2025-26 and 2026-27): list of all member schools with boys' volleyball",
+          "url": "https://www.miaa.net/spring-volleyball-tournament-alignment-spring-2027"
+        },
+        {
+          "label": "MA DESE 2025-26 SAT Performance Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/sat.aspx"
+        },
+        {
+          "label": "MA DESE 2026-27 Enrollment by Grade Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/enrollmentbygrade.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Class Size Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/classsizebygenderpopulation.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Teacher Data Report (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/statereport/teacherdata.aspx"
+        },
+        {
+          "label": "MA DESE school profile: Newton North High (address, grades served)",
+          "url": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=02070505&orgtypecode=6"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Massachusetts, top 25 (Stacker republication; niche.com returned 403)",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "US News 2026 Massachusetts rankings as reported by Boston.com (Aug 18 2026); usnews.com itself did not load",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings/"
+        },
+        {
+          "label": "Newton North High School 2026-2027 School Profile (accessible Google Doc)",
+          "url": "https://docs.google.com/document/d/1uC3t47v7liiYpw23OClP_eKXIIXSiCCFnrgwSjJyHP4/edit"
+        },
+        {
+          "label": "Newton North 2026-2027 School Profile (PDF)",
+          "url": "https://resources.finalsite.net/images/v1790777810/newtonk12maus/newtonk12maus/newtonk12maus/a5b91lv982opxqykl27q/NNHSSchoolProfile2.pdf"
+        },
+        {
+          "label": "NNHS College & Career Center (profile links)",
+          "url": "https://nnhs.newton.k12.ma.us/counseling/college-career-center"
+        },
+        {
+          "label": "NNHS Course Opportunities 2026-2027: Mathematics & Computer Science",
+          "url": "https://nnhs.newton.k12.ma.us/nnhs-course-opportunities/subjects/mathematics-computer-science"
+        },
+        {
+          "label": "NNHS Sports list",
+          "url": "https://nnhs.newton.k12.ma.us/athletics/nnhs-sports"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm added from the school's 2026-27 profile (researcher could not open it): Harvard, Stanford and MIT each a floor of 2 over the classes of 2024-26",
+          "academics.satAvg 1260 (DESE all-tests) -> 1288 (school profile, Class of 2026)",
+          "academics.actAvg added: 29.4",
+          "academics.nationalMerit added: 5 semifinalists, Class of 2026",
+          "math added: level 2 (AP Calculus BC ceiling in the 2026-27 catalog)",
+          "arts added: level 2",
+          "confidence low -> high"
+        ],
+        "confirmed": [
+          "volleyball",
+          "academics.level",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "ma-newton-south-high-school",
+      "name": "Newton South High School",
+      "state": "MA",
+      "city": "Newton",
+      "metro": "Greater Boston",
+      "website": "https://nshs.newton.k12.ma.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district high school",
+      "enrollment": 1855,
+      "enrollmentHS": 1855,
+      "gradClassSize": 480,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition for residents."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "School does not publish counts. Its 2026/2027 profile lists Harvard College, Stanford University and Massachusetts Institute of Technology among 'College Enrollments: Newton South Graduates 2022-2026' with no numbers.",
+        "source": null
+      },
+      "classSize": 14.5,
+      "studentTeacherRatio": 11.5,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1311,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 12,
+          "year": 2027,
+          "source": "https://resources.finalsite.net/images/v1790943038/newtonk12maus/gaey6jtpxjqorvkqvkld/SchoolProfile26-27.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#17 Best Public High School in Massachusetts (Niche 2027, via Stacker)",
+        "usNewsRank": "#20 in Massachusetts (2026); national rank not found for 2026",
+        "text": "Level 3 on SAT: state DESE 2025-26 mean over all tests taken is 650 Reading/Writing + 661 Math = 1311 (556 tests). The school's 2026/2027 profile gives only middle-50% scores for the Class of 2026 (SAT 1210-1450, median 1340, 352 tested; ACT composite 26-32, median 29, 72 tested), so no ACT mean is recorded. National Merit: 12 semifinalists and 59 commended in the Class of 2027. AP course count not recorded (the catalog and the profile list differ)."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Honors Linear Algebra (semester; corequisite Precalculus Honors or AP Calculus), AP Calculus BC, AP Calculus AB, AP Statistics; no multivariable calculus in the 2026-27 full course catalog",
+        "via": null,
+        "source": "https://nshs.newton.k12.ma.us/nshs-program-of-studies/full-course-catalog"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "MIAA Division 1 quarterfinalist 2026 (seed 7, lost to eventual champion Brookline); round of 16 in 2025 (seed 17). State champion 2014. Boys Volleyball is on the school's spring sports page.",
+        "source": "https://www.miaa.net/miaa-spring-volleyball-2026-division-1-state-tournament"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Per the 2026/2027 school profile: the Newton South Jazz Band again won a Gold Medal at the Massachusetts Jazz Educators festival and in recent years performed at Lincoln Center in the Essentially Ellington competition; South Stage produces seven shows a year. Courses include Symphonic Band, Select Wind Ensemble, Honors Jazz Ensemble and Combo, String Orchestra, Madrigals, AP Music Theory, AP Studio Art, AP 3-D Design, AP Art History, ceramics, photography.",
+        "source": "https://resources.finalsite.net/images/v1790943038/newtonk12maus/gaey6jtpxjqorvkqvkld/SchoolProfile26-27.pdf"
+      },
+      "highlights": null,
+      "sources": [
+        {
+          "label": "MIAA Spring Volleyball 2026 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2026-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2025 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2025-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 State Tournament Program (championship and finals history)",
+          "url": "https://www.miaa.net/spring-volleyball-2026-state-tournament-program"
+        },
+        {
+          "label": "MIAA Boys Volleyball tournament alignment, Spring 2027 (cycle 2025-26 and 2026-27): list of all member schools with boys' volleyball",
+          "url": "https://www.miaa.net/spring-volleyball-tournament-alignment-spring-2027"
+        },
+        {
+          "label": "MA DESE 2025-26 SAT Performance Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/sat.aspx"
+        },
+        {
+          "label": "MA DESE 2026-27 Enrollment by Grade Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/enrollmentbygrade.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Class Size Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/classsizebygenderpopulation.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Teacher Data Report (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/statereport/teacherdata.aspx"
+        },
+        {
+          "label": "MA DESE school profile: Newton South High (address, grades served)",
+          "url": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=02070510&orgtypecode=6"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Massachusetts, top 25 (Stacker republication; niche.com returned 403)",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "US News 2026 Massachusetts rankings as reported by Boston.com (Aug 18 2026); usnews.com itself did not load",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings/"
+        },
+        {
+          "label": "Newton South High School 2026/2027 School Profile (PDF)",
+          "url": "https://resources.finalsite.net/images/v1790943038/newtonk12maus/gaey6jtpxjqorvkqvkld/SchoolProfile26-27.pdf"
+        },
+        {
+          "label": "NSHS School Profile page",
+          "url": "https://nshs.newton.k12.ma.us/our-school/school-profile"
+        },
+        {
+          "label": "NSHS Program of Studies 2026-2027: full course catalog",
+          "url": "https://nshs.newton.k12.ma.us/nshs-program-of-studies/full-course-catalog"
+        },
+        {
+          "label": "NSHS Spring Sports",
+          "url": "https://nshs.newton.k12.ma.us/athletics/spring-sports"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm.note rewritten from the school's 2026/2027 profile (Harvard, Stanford, MIT listed without counts; values stay null)",
+          "academics.nationalMerit added: 12 semifinalists, Class of 2027",
+          "math added: level 3 (Honors Linear Algebra beyond AP Calculus BC; no multivariable)",
+          "arts added: level 3 (Essentially Ellington appearance and MAJE gold medal per the profile)",
+          "confidence low -> high"
+        ],
+        "confirmed": [
+          "academics.satAvg",
+          "academics.level",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "academics.usNewsRank",
+          "volleyball",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "ma-lincoln-sudbury-regional-high-school",
+      "name": "Lincoln-Sudbury Regional High School",
+      "state": "MA",
+      "city": "Sudbury",
+      "metro": "Greater Boston",
+      "website": "https://www.lsrhs.net",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned regional high school for Lincoln and Sudbury",
+      "enrollment": 1305,
+      "enrollmentHS": 1305,
+      "gradClassSize": 339,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition for residents."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "Not published in the 2026-27 school profile.",
+        "source": null
+      },
+      "classSize": 16.8,
+      "studentTeacherRatio": 10.5,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1316,
+        "actAvg": 30.3,
+        "nationalMerit": null,
+        "apCount": 11,
+        "nicheGrade": "A+",
+        "nicheRank": "#14 Best Public High School in Massachusetts (Niche 2027, via Stacker)",
+        "usNewsRank": "Not in Massachusetts top 20 (2026); #32 on US News national STEM list (2026)",
+        "text": "School profile 2026-27: Class of 2026 mean SAT 1316 (654 ERW + 663 Math, 264 students) and mean ACT composite 30.3 (level 3 by SAT). The profile reports 7 National Merit finalists and 25 commended for 2026 but no semifinalist count; a Patch list showed 10 semifinalists for the class of 2024. AP count is the 11 AP courses named on the profile."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics; Discrete Math is a college-prep semester elective, not a post-BC course",
+        "via": null,
+        "source": "https://docs.google.com/document/d/15kklaN_j6pZSBA63cyFgVokgswGtA3FqTaNx6Tnzups/edit"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Fields varsity, JV and 9th-grade boys' volleyball (school athletics overview, 2026-27). Not in the 2025 or 2026 MIAA Division 1 brackets; 2024 tournament status not confirmed. State champion 2009 and 2011, state finalist 2021.",
+        "source": "https://docs.google.com/document/d/1og_OQAyA64CEK_bgjQLkua9EocxaO4YxtlY4FH7IfX8/edit"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert band, symphonic band, jazz ensemble, orchestra, concert choir, AP Music Theory; LSB Players stage up to four productions a year in the Kirshner Auditorium and Rogers Black Box Theatre; drawing, painting, ceramics, photography, AP 2-D and 3-D Art & Design.",
+        "source": "https://www.lsrhs.net/drama"
+      },
+      "highlights": "Unweighted GPA and three course levels; US News 2026 placed it #32 on its national STEM high schools list, the highest in Massachusetts.",
+      "sources": [
+        {
+          "label": "L-S School Profile 2026-2027 (Google Doc)",
+          "url": "https://docs.google.com/document/d/1CFpbIQ-rdb3L-HFBdMKStqePgp2F9rSGeMu6_5ttXIw/edit"
+        },
+        {
+          "label": "L-S Program of Studies 2026-2027",
+          "url": "https://docs.google.com/document/d/15kklaN_j6pZSBA63cyFgVokgswGtA3FqTaNx6Tnzups/edit"
+        },
+        {
+          "label": "L-S athletic program overview (teams by season)",
+          "url": "https://docs.google.com/document/d/1og_OQAyA64CEK_bgjQLkua9EocxaO4YxtlY4FH7IfX8/edit"
+        },
+        {
+          "label": "L-S Music department",
+          "url": "https://www.lsrhs.net/music"
+        },
+        {
+          "label": "L-S Drama (LSB Players)",
+          "url": "https://www.lsrhs.net/drama"
+        },
+        {
+          "label": "MaxPreps Lincoln-Sudbury boys volleyball",
+          "url": "https://www.maxpreps.com/ma/sudbury/lincoln-sudbury-warriors/volleyball/boys/"
+        },
+        {
+          "label": "MaxPreps Lincoln-Sudbury boys volleyball 2023-24 schedule",
+          "url": "https://www.maxpreps.com/ma/sudbury/lincoln-sudbury-warriors/volleyball/boys/23-24/schedule/"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 State Tournament Program (championship and finals history)",
+          "url": "https://www.miaa.net/spring-volleyball-2026-state-tournament-program"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2025 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2025-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2026-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Boys Volleyball tournament alignment, Spring 2027 (cycle 2025-26 and 2026-27): list of all member schools with boys' volleyball",
+          "url": "https://www.miaa.net/spring-volleyball-tournament-alignment-spring-2027"
+        },
+        {
+          "label": "MA DESE 2025-26 SAT Performance Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/sat.aspx"
+        },
+        {
+          "label": "MA DESE 2026-27 Enrollment by Grade Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/enrollmentbygrade.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Class Size Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/classsizebygenderpopulation.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Teacher Data Report (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/statereport/teacherdata.aspx"
+        },
+        {
+          "label": "MA DESE school profile: Lincoln-Sudbury Regional High (address, grades served)",
+          "url": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=06950505&orgtypecode=6"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Massachusetts, top 25 (Stacker republication; niche.com returned 403)",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "US News 2026 Massachusetts rankings as reported by Boston.com (Aug 18 2026); usnews.com itself did not load",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings/"
+        },
+        {
+          "label": "National Merit semifinalists by MA school, class of 2024 (Patch, Sept 13 2023)",
+          "url": "https://patch.com/massachusetts/across-ma/massachusetts-students-named-national-merit-scholarship-semifinalists"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball.text: removed the 2026 (7-10) and 2024 (12-8) season records, which could not be read unambiguously from MaxPreps"
+        ],
+        "confirmed": [
+          "hsm (not published in the 2026-27 profile)",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.apCount",
+          "academics.level",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "academics.usNewsRank",
+          "math",
+          "volleyball.level",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "ma-wayland-high-school",
+      "name": "Wayland High School",
+      "state": "MA",
+      "city": "Wayland",
+      "metro": "Greater Boston",
+      "website": "https://whs.waylandps.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district high school",
+      "enrollment": 832,
+      "enrollmentHS": 832,
+      "gradClassSize": 190,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition for residents."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "School does not publish counts. Its profile lists Harvard University among 'College & University Matriculations - Past Four Years' with no numbers; Stanford and MIT are not on that list.",
+        "source": null
+      },
+      "classSize": 14.5,
+      "studentTeacherRatio": 9.6,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1325,
+        "actAvg": 31,
+        "nationalMerit": {
+          "semifinalists": 6,
+          "year": 2026,
+          "source": "https://docs.google.com/document/d/1VIyadXqvtDZVztskuCiHtyBMSSG0-hATBXxjqkEWAOA/edit"
+        },
+        "apCount": 18,
+        "nicheGrade": "A+",
+        "nicheRank": "#20 Best Public High School in Massachusetts (Niche 2027, via Stacker)",
+        "usNewsRank": "#14 in Massachusetts (2026); #39 on US News national STEM list (2026); overall national rank not found",
+        "text": "School profile: Class of 2026 mean SAT 661 Reading/Writing + 664 Math = 1325 (141 tested) and mean ACT composite 31 (36 tested), level 3 on both; 6 National Merit semifinalists and 21 commended on the profile (class year not stated; listed next to Class of 2026 data, class of 196). 18 AP courses named on the profile."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics; no course beyond BC Calculus in the 2026-27 Program of Studies",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1A8veiJ84lSB5VhnSu2gZoWGof9gHFbGNV1dpPdLFmys/edit"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 3,
+        "text": "MIAA Division 2 state champion 2026 (beat Westfield 3-1, first title in program history); Division 2 state finalist 2024 and 2025.",
+        "source": "https://www.miaa.net/news/2026-miaa-spring-volleyball-championships-brookline-goes-back-back-wayland-nets-first-title"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Orchestras, concert band, wind ensemble, jazz ensemble, chorale and honors concert choir, drama (WHSTE), AP Music Theory, AP Studio Art; 4 fine-arts credits required. District named a NAMM Best Community for Music Education every year from 2009-10 through 2024-25.",
+        "source": "https://whs.waylandps.org/194750_3"
+      },
+      "highlights": "2026 MIAA Division 2 boys' volleyball state champion; Finn Bell recorded a state-record 1,485th career kill in the final, per MIAA.",
+      "sources": [
+        {
+          "label": "Wayland High School Profile (2026-27 enrollment, Class of 2026 data; Google Doc)",
+          "url": "https://docs.google.com/document/d/1VIyadXqvtDZVztskuCiHtyBMSSG0-hATBXxjqkEWAOA/edit"
+        },
+        {
+          "label": "WHS Program of Studies 2026-2027",
+          "url": "https://docs.google.com/document/d/1A8veiJ84lSB5VhnSu2gZoWGof9gHFbGNV1dpPdLFmys/edit"
+        },
+        {
+          "label": "WHS Fine and Performing Arts department",
+          "url": "https://whs.waylandps.org/194750_3"
+        },
+        {
+          "label": "MIAA 2026 Spring Volleyball Championships recap",
+          "url": "https://www.miaa.net/news/2026-miaa-spring-volleyball-championships-brookline-goes-back-back-wayland-nets-first-title"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 State Tournament Program (championship and finals history)",
+          "url": "https://www.miaa.net/spring-volleyball-2026-state-tournament-program"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 Division 2 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2026-division-2-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2025 Division 2 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2025-division-2-state-tournament"
+        },
+        {
+          "label": "MIAA Boys Volleyball tournament alignment, Spring 2027 (cycle 2025-26 and 2026-27): list of all member schools with boys' volleyball",
+          "url": "https://www.miaa.net/spring-volleyball-tournament-alignment-spring-2027"
+        },
+        {
+          "label": "MA DESE 2025-26 SAT Performance Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/sat.aspx"
+        },
+        {
+          "label": "MA DESE 2026-27 Enrollment by Grade Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/enrollmentbygrade.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Class Size Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/classsizebygenderpopulation.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Teacher Data Report (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/statereport/teacherdata.aspx"
+        },
+        {
+          "label": "MA DESE school profile: Wayland High School (address, grades served)",
+          "url": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=03150505&orgtypecode=6"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Massachusetts, top 25 (Stacker republication; niche.com returned 403)",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "US News 2026 Massachusetts rankings as reported by Boston.com (Aug 18 2026); usnews.com itself did not load",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball.text: removed 'fields varsity, JV and freshman boys' teams' (ArbiterLive page not confirmed) and dropped that source"
+        ],
+        "confirmed": [
+          "hsm (no counts published; Harvard named, Stanford and MIT absent on the profile)",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.level",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "academics.usNewsRank",
+          "math",
+          "volleyball.level",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "ma-needham-high-school",
+      "name": "Needham High School",
+      "state": "MA",
+      "city": "Needham",
+      "metro": "Greater Boston",
+      "website": "https://nhs.needham.k12.ma.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district high school",
+      "enrollment": 1631,
+      "enrollmentHS": 1631,
+      "gradClassSize": 375,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition for residents."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": null,
+        "mit": 1,
+        "window": "2023",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "From '2023 Graduates - Schools Attended' in the newest profile the counseling site posts (Class of 2024 profile, 2023-24). Harvard is shown as (2); MIT is listed with no number, read as 1 because the list only prints counts above one. Stanford is not on the list; recorded as null rather than 0 because the list does not state that it is complete. One class only, and dated.",
+        "source": "https://drive.google.com/file/d/1FOXKqfYSKHy5cnTNnhUctYZFW5ihuHnX/preview"
+      },
+      "classSize": 16.1,
+      "studentTeacherRatio": 12.0,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 2,
+        "satAvg": 1298,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 21,
+        "nicheGrade": "A+",
+        "nicheRank": "#12 Best Public High School in Massachusetts (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 2 on SAT: state DESE 2025-26 mean over all tests taken is 643 Reading/Writing + 655 Math = 1298 (448 tests). The newest school profile posted (Class of 2024) only carries 2022 scores (SAT mean 632 + 644 = 1276, ACT 28.4), so it was not used. 21 AP courses counted in the 2026-27 Program of Studies. Not in the US News 2026 Massachusetts top 20 reported by Boston.com."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Multivariable Calculus (full-year post-AP elective), AP Calculus BC, AP Statistics",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1lIZ5P0xCBdnK4GrFc2H_-Wm_W3GKQjLlCw8l0QLV8Fw/edit"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 4,
+        "text": "MIAA Division 1 state finalist 2024, 2025 and 2026 (lost to Newton North, then Brookline twice); state champion 2021, 2022 and 2023; six straight title-match appearances and nine finals overall.",
+        "source": "https://www.miaa.net/spring-volleyball-2026-state-tournament-program"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Symphonic and concert band, string orchestra, jazz ensemble, chorus, Concert Chorale, theatre arts, Art 1-4 with AP Art and Design, ceramics, photography, AP Music Theory; 8 arts credits (two years) required to graduate.",
+        "source": "https://sites.google.com/needham.k12.ma.us/nhs-fineandperformingarts/home"
+      },
+      "highlights": "Six straight MIAA boys' volleyball title-match appearances (2021-2026), and an on-campus Multivariable Calculus course in the 2026-27 catalog.",
+      "sources": [
+        {
+          "label": "NHS Program of Studies 2026-2027",
+          "url": "https://docs.google.com/document/d/1lIZ5P0xCBdnK4GrFc2H_-Wm_W3GKQjLlCw8l0QLV8Fw/edit"
+        },
+        {
+          "label": "NHS Profile, Class of 2024 (2023-24; newest posted on the counseling site)",
+          "url": "https://drive.google.com/file/d/1FOXKqfYSKHy5cnTNnhUctYZFW5ihuHnX/preview"
+        },
+        {
+          "label": "NHS Counseling: school profile page",
+          "url": "https://sites.google.com/needham.k12.ma.us/nhscounselingdepartment/post-secondary-information-and-planning/nhs-school-profile"
+        },
+        {
+          "label": "NHS Fine and Performing Arts site",
+          "url": "https://sites.google.com/needham.k12.ma.us/nhs-fineandperformingarts/home"
+        },
+        {
+          "label": "Needham Athletics site",
+          "url": "https://sites.google.com/needham.k12.ma.us/rockets/home"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 State Tournament Program (championship and finals history)",
+          "url": "https://www.miaa.net/spring-volleyball-2026-state-tournament-program"
+        },
+        {
+          "label": "MIAA 2026 Spring Volleyball Championships recap",
+          "url": "https://www.miaa.net/news/2026-miaa-spring-volleyball-championships-brookline-goes-back-back-wayland-nets-first-title"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2026-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2025 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2025-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Boys Volleyball tournament alignment, Spring 2027 (cycle 2025-26 and 2026-27): list of all member schools with boys' volleyball",
+          "url": "https://www.miaa.net/spring-volleyball-tournament-alignment-spring-2027"
+        },
+        {
+          "label": "MA DESE 2025-26 SAT Performance Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/sat.aspx"
+        },
+        {
+          "label": "MA DESE 2026-27 Enrollment by Grade Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/enrollmentbygrade.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Class Size Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/classsizebygenderpopulation.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Teacher Data Report (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/statereport/teacherdata.aspx"
+        },
+        {
+          "label": "MA DESE school profile: Needham High (address, grades served)",
+          "url": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=01990505&orgtypecode=6"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Massachusetts, top 25 (Stacker republication; niche.com returned 403)",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "US News 2026 Massachusetts rankings as reported by Boston.com (Aug 18 2026); usnews.com itself did not load",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings/"
+        }
+      ],
+      "dated": [
+        "hsm"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm.stanford 0 -> null (absent from a one-year list that does not claim to be complete)",
+          "arts.text: removed the unconfirmed 'gold medal at states' jazz claim and ensemble names not found on opened pages"
+        ],
+        "confirmed": [
+          "hsm.harvard",
+          "hsm.mit",
+          "hsm.window",
+          "hsm.kind",
+          "academics.satAvg",
+          "academics.apCount",
+          "academics.level",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "math",
+          "volleyball",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "arts.level",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "ma-concord-carlisle-high-school",
+      "name": "Concord-Carlisle High School",
+      "state": "MA",
+      "city": "Concord",
+      "metro": "Greater Boston",
+      "website": "https://www.concordcarlisle.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned regional high school for Concord and Carlisle",
+      "enrollment": 1107,
+      "enrollmentHS": 1107,
+      "gradClassSize": 267,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition for residents."
+      },
+      "hsm": {
+        "harvard": 3,
+        "stanford": null,
+        "mit": null,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "School profile 2026-27 lists '2022-26 Post Secondary Placements (3+ students)' without counts. Harvard University is on the list, recorded as a floor of 3; Stanford and MIT are not on it (fewer than three each over the five classes, exact counts not published).",
+        "source": "https://resources.finalsite.net/images/v1787068002/concordpsorg/k2enptdi1cl9lgtttdu0/CCHS2026-2027SchoolProfile.pdf"
+      },
+      "classSize": 15.4,
+      "studentTeacherRatio": 11.0,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1306,
+        "actAvg": 30,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2026,
+          "source": "https://resources.finalsite.net/images/v1787068002/concordpsorg/k2enptdi1cl9lgtttdu0/CCHS2026-2027SchoolProfile.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#18 Best Public High School in Massachusetts (Niche 2027, via Stacker)",
+        "usNewsRank": "Not in Massachusetts top 20 (2026); #35 on US News national STEM list (2026)",
+        "text": "Level 3 on SAT and ACT: school profile 2026-27 reports Class of 2026 mean SAT 1306 (653 EBRW + 653 Math) and mean ACT composite 30; 5 National Merit semifinalists, 5 finalists and 26 commended. State DESE 2025-26 all-tests SAT mean is 1292 (330 tests). Niche 2027 state rank is #18."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics, AP Precalculus; no course beyond BC Calculus in the 2026-27 Program of Studies",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1779215930/concordpsorg/concordpsorg/concordpsorg/pdrto3leklogo9reni74/ProgramofStudies2026-2027.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's spring sports page lists baseball, boys' and girls' lacrosse, boys' rugby, softball, track and field, tennis and ultimate frisbee; no boys' volleyball. Also not on MIAA's boys' volleyball alignment for 2025-26 and 2026-27.",
+        "source": "https://www.concordcarlisle.org/athletics/spring-sports"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Band, Wind Ensemble, Orchestra, Jazz Ensemble, Concert Chorus, Select Choir, AP Music Theory; ceramics, darkroom and digital photography with AP portfolio courses (2026-27 Program of Studies). Theatre Workshop is listed but not offered in 2026-27.",
+        "source": "https://resources.finalsite.net/images/v1779215930/concordpsorg/concordpsorg/concordpsorg/pdrto3leklogo9reni74/ProgramofStudies2026-2027.pdf"
+      },
+      "highlights": null,
+      "sources": [
+        {
+          "label": "MIAA Boys Volleyball tournament alignment, Spring 2027 (cycle 2025-26 and 2026-27): list of all member schools with boys' volleyball",
+          "url": "https://www.miaa.net/spring-volleyball-tournament-alignment-spring-2027"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2025 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2025-division-1-state-tournament"
+        },
+        {
+          "label": "MIAA Spring Volleyball 2026 Division 1 bracket",
+          "url": "https://www.miaa.net/miaa-spring-volleyball-2026-division-1-state-tournament"
+        },
+        {
+          "label": "MaxPreps Concord-Carlisle boys volleyball (placeholder page, no games)",
+          "url": "https://www.maxpreps.com/ma/concord/concord-carlisle-patriots/volleyball/boys/schedule/"
+        },
+        {
+          "label": "MA DESE 2025-26 SAT Performance Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/sat.aspx"
+        },
+        {
+          "label": "MA DESE 2026-27 Enrollment by Grade Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/enrollmentbygrade.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Class Size Report (school level)",
+          "url": "https://profiles.doe.mass.edu/statereport/classsizebygenderpopulation.aspx"
+        },
+        {
+          "label": "MA DESE 2025-26 Teacher Data Report (student/teacher ratio)",
+          "url": "https://profiles.doe.mass.edu/statereport/teacherdata.aspx"
+        },
+        {
+          "label": "MA DESE school profile: Concord Carlisle High (address, grades served)",
+          "url": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=06400505&orgtypecode=6"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Massachusetts, top 25 (Stacker republication; niche.com returned 403)",
+          "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+        },
+        {
+          "label": "US News 2026 Massachusetts rankings as reported by Boston.com (Aug 18 2026); usnews.com itself did not load",
+          "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings/"
+        },
+        {
+          "label": "CCHS 2026-27 School Profile (PDF)",
+          "url": "https://resources.finalsite.net/images/v1787068002/concordpsorg/k2enptdi1cl9lgtttdu0/CCHS2026-2027SchoolProfile.pdf"
+        },
+        {
+          "label": "CCHS Program of Studies 2026-2027 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1779215930/concordpsorg/concordpsorg/concordpsorg/pdrto3leklogo9reni74/ProgramofStudies2026-2027.pdf"
+        },
+        {
+          "label": "CCHS Guidance and Counseling (profile and program of studies links)",
+          "url": "https://www.concordcarlisle.org/students/guidance-and-counseling"
+        },
+        {
+          "label": "CCHS Spring Sports",
+          "url": "https://www.concordcarlisle.org/athletics/spring-sports"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.satAvg 1292 (DESE all-tests) -> 1306 (school profile, Class of 2026)",
+          "academics.level 2 -> 3 (SAT 1306, ACT 30)",
+          "academics.actAvg added: 30",
+          "academics.nationalMerit added: 5 semifinalists, Class of 2026",
+          "hsm added from the school's 2026-27 profile: Harvard floor of 3 over 2022-26; Stanford and MIT not on the 3+ list (null)",
+          "math added: level 2 (AP Calculus BC ceiling, 2026-27 Program of Studies)",
+          "arts added: level 2",
+          "volleyball: level 0 now backed by the school's own spring sports list; text and source replaced",
+          "confidence low -> high"
+        ],
+        "confirmed": [
+          "volleyball.level",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "academics.usNewsRank",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    }
+  ]
+}

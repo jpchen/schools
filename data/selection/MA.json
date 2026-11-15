@@ -1,0 +1,228 @@
+{
+  "state": "MA",
+  "target": 30,
+  "schools": [
+    {
+      "name": "Phillips Academy Andover",
+      "city": "Andover",
+      "control": "private",
+      "why": "Niche 2027 #1 private high school in MA; 21 National Merit semifinalists (class of 2024, Patch); PolarisList class of 2024: 11 Harvard, 7 Princeton, 6 MIT (#2 in MA). Day+boarding."
+    },
+    {
+      "name": "The Roxbury Latin School",
+      "city": "West Roxbury (Boston)",
+      "control": "private",
+      "why": "Niche 2027 #11 private in MA; PolarisList class of 2024 reports 9 Harvard matriculants, tied for third-most in the state despite a very small boys-only class."
+    },
+    {
+      "name": "Groton School",
+      "city": "Groton",
+      "control": "private",
+      "why": "Niche 2027 #2 private high school in MA. Boarding/day."
+    },
+    {
+      "name": "Noble and Greenough School",
+      "city": "Dedham",
+      "control": "private",
+      "why": "Niche 2027 #4 private in MA; 10 National Merit semifinalists (class of 2024, Patch); PolarisList lists it #4 in MA for Harvard/Princeton/MIT placement."
+    },
+    {
+      "name": "Milton Academy",
+      "city": "Milton",
+      "control": "private",
+      "why": "Niche 2027 #7 private in MA; K-12 day+boarding; publishes a college matriculation list (to be pulled in research)."
+    },
+    {
+      "name": "Boston Latin School",
+      "city": "Boston",
+      "control": "public",
+      "why": "US News 2026 #1 in MA and #44 nationally; Niche 2027 #3 public in MA; PolarisList class of 2024 #1 in MA with 22 Harvard, 4 Princeton, 1 MIT; 11 National Merit semifinalists (class of 2024). Exam school, grades 7-12."
+    },
+    {
+      "name": "Lexington High School",
+      "city": "Lexington",
+      "control": "public",
+      "why": "38 National Merit semifinalists (class of 2024), most in MA; PolarisList class of 2024: 9 Harvard, 5 MIT (#3 in MA); US News 2026 #5 in MA and #44 national STEM; Niche 2027 #4 public."
+    },
+    {
+      "name": "Deerfield Academy",
+      "city": "Deerfield",
+      "control": "private",
+      "why": "Niche 2027 #3 private high school in MA. Boarding/day."
+    },
+    {
+      "name": "Commonwealth School",
+      "city": "Boston",
+      "control": "private",
+      "why": "Niche 2027 #6 private high school in MA; small Back Bay day school."
+    },
+    {
+      "name": "Boston University Academy",
+      "city": "Boston",
+      "control": "private",
+      "why": "Niche 2027 #5 private high school in MA; students take Boston University courses (math ceiling to verify in research)."
+    },
+    {
+      "name": "Massachusetts Academy of Math and Science at WPI",
+      "city": "Worcester",
+      "control": "public",
+      "why": "Niche 2027 #1 public high school in MA; state-sponsored selective STEM school for grades 11-12 at WPI; publishes National Merit semifinalist counts."
+    },
+    {
+      "name": "Concord Academy",
+      "city": "Concord",
+      "control": "private",
+      "why": "Niche 2027 #8 private high school in MA. Day+boarding."
+    },
+    {
+      "name": "Middlesex School",
+      "city": "Concord",
+      "control": "private",
+      "why": "Niche 2027 #9 private high school in MA. Boarding/day."
+    },
+    {
+      "name": "The Winsor School",
+      "city": "Boston",
+      "control": "private",
+      "why": "Niche 2027 #16 private in MA; girls' day school, grades 5-12."
+    },
+    {
+      "name": "St. Mark's School",
+      "city": "Southborough",
+      "control": "private",
+      "why": "Niche 2027 #10 private high school in MA. Boarding/day."
+    },
+    {
+      "name": "Belmont Hill School",
+      "city": "Belmont",
+      "control": "private",
+      "why": "Niche 2027 #18 private in MA; boys' school with a published matriculation list (to be pulled in research)."
+    },
+    {
+      "name": "Buckingham Browne & Nichols School",
+      "city": "Cambridge",
+      "control": "private",
+      "why": "Niche 2027 #19 private in MA; PK-12 day school in Cambridge."
+    },
+    {
+      "name": "Weston High School",
+      "city": "Weston",
+      "control": "public",
+      "why": "Niche 2027 #2 public in MA; PolarisList class of 2024: 4 Harvard, 1 Princeton, 3 MIT (#5 in MA)."
+    },
+    {
+      "name": "Belmont High School",
+      "city": "Belmont",
+      "control": "public",
+      "why": "US News 2026 #2 in MA and #37 national STEM; Niche 2027 #7 public; 10 National Merit semifinalists (class of 2024)."
+    },
+    {
+      "name": "Brookline High School",
+      "city": "Brookline",
+      "control": "public",
+      "why": "Niche 2027 #5 public in MA; US News 2026 #19 in MA; MIAA Division 1 boys' volleyball state champion 2025 and 2026."
+    },
+    {
+      "name": "Acton-Boxborough Regional High School",
+      "city": "Acton",
+      "control": "public",
+      "why": "17 National Merit semifinalists (class of 2024), third-most in MA; US News 2026 #11 in MA; Niche 2027 #13 public."
+    },
+    {
+      "name": "Northfield Mount Hermon",
+      "city": "Mount Hermon (Gill)",
+      "control": "private",
+      "why": "Niche 2027 #14 private in MA; large boarding/day school in western MA."
+    },
+    {
+      "name": "Dover-Sherborn Regional High School",
+      "city": "Dover",
+      "control": "public",
+      "why": "Niche 2027 #8 public and US News 2026 #10 in MA; district ranked #1 in MA by Niche 2027."
+    },
+    {
+      "name": "Hopkinton High School",
+      "city": "Hopkinton",
+      "control": "public",
+      "why": "Niche 2027 #6 public and US News 2026 #8 in MA."
+    },
+    {
+      "name": "Newton North High School",
+      "city": "Newton",
+      "control": "public",
+      "why": "Niche 2027 #9 public in MA; MIAA Division 1 boys' volleyball state champion 2024 and finalist 2023."
+    },
+    {
+      "name": "Newton South High School",
+      "city": "Newton",
+      "control": "public",
+      "why": "Niche 2027 #17 public and US News 2026 #20 in MA; 2014 boys' volleyball state champion."
+    },
+    {
+      "name": "Lincoln-Sudbury Regional High School",
+      "city": "Sudbury",
+      "control": "public",
+      "why": "US News 2026 #32 national STEM (highest in MA); Niche 2027 #14 public; 10 National Merit semifinalists (class of 2024); boys' volleyball state champion 2009, 2011."
+    },
+    {
+      "name": "Wayland High School",
+      "city": "Wayland",
+      "control": "public",
+      "why": "US News 2026 #14 in MA and #39 national STEM; Niche 2027 #20 public; MIAA Division 2 boys' volleyball state champion 2026, finalist 2024 and 2025."
+    },
+    {
+      "name": "Needham High School",
+      "city": "Needham",
+      "control": "public",
+      "why": "Niche 2027 #12 public in MA; the state's dominant boys' volleyball program: Division 1 champion 2021-2023 and finalist 2024, 2025, 2026."
+    },
+    {
+      "name": "Concord-Carlisle High School",
+      "city": "Concord",
+      "control": "public",
+      "why": "US News 2026 #35 national STEM; Niche 2027 #18 public in MA."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Massachusetts Interscholastic Athletic Association (MIAA)",
+    "since": "1991 (first boys' state champion listed by MIAA); two-division statewide tournament since 2022",
+    "season": "Spring",
+    "note": "MIAA 'Spring Volleyball' is the boys' sport. State champions are listed from 1991 (New Bedford); statewide Division 1 and Division 2 tournaments began in 2022. 2024: D1 Newton North def. Needham, D2 Westfield def. Wayland (final-match listing; the program's summary table lists Wayland for 2024 D2, an internal inconsistency to resolve). 2025: D1 Brookline def. Needham, D2 Agawam def. Wayland. 2026: D1 Brookline def. Needham 3-1, D2 Wayland def. Westfield 3-1. Many independent (ISL/NEPSAC) schools are not MIAA members; their boys' volleyball must be checked school by school.",
+    "source": "https://www.miaa.net/spring-volleyball-2026-state-tournament-program"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Massachusetts, top 25 (via Stacker on AOL, Sept 29 2026; niche.com itself returned 403)",
+      "url": "https://www.aol.com/best-private-high-schools-massachusetts-174019281.html"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Massachusetts, top 25 (via Stacker)",
+      "url": "https://stacker.com/stories/massachusetts/best-public-high-schools-massachusetts"
+    },
+    {
+      "label": "US News 2026 Massachusetts top 20, national STEM and charter ranks (Boston.com, Aug 18 2026)",
+      "url": "https://www.boston.com/news/education/2026/08/18/best-high-schools-massachusetts-us-news-rankings/"
+    },
+    {
+      "label": "National Merit semifinalists by MA school, class of 2024 (Patch, Sept 13 2023) - DATED; no statewide class of 2026/2027 per-school list found",
+      "url": "https://patch.com/massachusetts/across-ma/massachusetts-students-named-national-merit-scholarship-semifinalists"
+    },
+    {
+      "label": "PolarisList class of 2024 Harvard/Princeton/MIT counts for MA schools (USA TODAY Network via Yahoo, Apr 4 2025)",
+      "url": "https://www.yahoo.com/news/whats-best-ma-high-school-090902882.html"
+    },
+    {
+      "label": "PolarisList Massachusetts ranking",
+      "url": "https://www.polarislist.com/"
+    },
+    {
+      "label": "MIAA Spring Volleyball 2026 State Tournament Program (championship history)",
+      "url": "https://www.miaa.net/spring-volleyball-2026-state-tournament-program"
+    },
+    {
+      "label": "MIAA 2026 Spring Volleyball Championships recap",
+      "url": "https://www.miaa.net/news/2026-miaa-spring-volleyball-championships-brookline-goes-back-back-wayland-nets-first-title"
+    }
+  ]
+}
