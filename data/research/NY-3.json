@@ -1,0 +1,1591 @@
+{
+ "state": "NY",
+ "part": 3,
+ "schools": [
+  {
+   "id": "ny-nightingale-bamford-school",
+   "name": "The Nightingale-Bamford School",
+   "state": "NY",
+   "city": "New York",
+   "metro": "New York City",
+   "website": "https://www.nightingale.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Girls",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 734,
+   "enrollmentHS": 250,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 71665,
+    "boarding": null,
+    "lower": 71665,
+    "year": "2026-27",
+    "note": "One rate for K-XII; includes lunch, books, class trips and iPads (III-XII)."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": null,
+    "mit": 1,
+    "window": "2021-25",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's 2021-2025 matriculation list: Harvard (3); MIT is listed with no number (unnumbered entries read as one; College Transitions' tally of the same list gives MIT 1); Stanford does not appear, and the list does not claim to be complete, so Stanford is null rather than 0.",
+    "source": "https://www.nightingale.org/college-counseling-internships/"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1430,
+    "actAvg": 32,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2026,
+     "source": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#10 Best Private High School in New York (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on SAT: Niche's user-reported averages are SAT 1430 (84 responses) and ACT 32 (77 responses) on the Niche school page archived Apr 2025; the school itself publishes no averages, so these are self-reported and dated. Niche ranked it #55 nationally among private high schools in its 2023 edition (archived Dec 2022) and #10 in New York in the 2027 edition (via Stacker); the 2027 national list could not be opened. No Nightingale students appear on the NMSC 2026 New York semifinalist list. The 2026-27 curriculum guide uses 'Advanced' courses and does not mention AP."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Advanced Calculus (A Level, covers series, parametric/polar, first-order differential equations), Advanced Math: Linear Algebra (college-level, after Advanced Calculus A), Statistics, Chaos Theory and Collaborative Problem-Solving minors; Interschool consortium math courses",
+    "via": null,
+    "source": "https://www.datocms-assets.com/30545/1794425844-2026-2027-curriculum-guide-11-11.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Class VIII math is Algebra I (2026-27 curriculum guide).",
+    "source": "https://www.datocms-assets.com/30545/1794425844-2026-2027-curriculum-guide-11-11.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Girls' school; no boys' teams (school fields girls' volleyball in the fall).",
+    "source": "https://www.nightingale.org/athletics/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School Chorus, auditioned Chamber Chorus (NYSSMA Choral Festival Gold with Distinction), a cappella, strings and instrumental concerts, fall play and spring musical, Dance Collective, black box theater; visual arts program.",
+    "source": "https://www.nightingale.org/performing-arts/"
+   },
+   "highlights": "K-12 girls' day school on the Upper East Side; member of the Interschool consortium with Brearley, Chapin, Collegiate, Dalton, Spence, Trinity and Browning.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.nightingale.org/affording-nightingale/"
+    },
+    {
+     "label": "College matriculation 2021-2025",
+     "url": "https://www.nightingale.org/college-counseling-internships/"
+    },
+    {
+     "label": "College Transitions tally of the 2021-2025 list",
+     "url": "https://www.collegetransitions.com/blog/nightingale-bamford-school-college-matriculation-2021-2025/"
+    },
+    {
+     "label": "Nightingale at a Glance (enrollment, class size, ratio)",
+     "url": "https://www.nightingale.org/nightingale-at-a-glance/"
+    },
+    {
+     "label": "2026-2027 Curriculum Guide",
+     "url": "https://www.datocms-assets.com/30545/1794425844-2026-2027-curriculum-guide-11-11.pdf"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.nightingale.org/athletics/"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://www.nightingale.org/performing-arts/"
+    },
+    {
+     "label": "Niche 2027 NY private list via Stacker",
+     "url": "https://stacker.com/stories/new-york/best-private-high-schools-new-york"
+    },
+    {
+     "label": "NMSC 2026 NY semifinalists",
+     "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche school page, archived 2025-04-26 (user-reported SAT/ACT)",
+     "url": "https://web.archive.org/web/20250426064859/https://www.niche.com/k12/the-nightingale-bamford-school-new-york-ny/"
+    },
+    {
+     "label": "Niche 2023 Best Private High Schools in America, page 3, archived 2022-12-27",
+     "url": "https://web.archive.org/web/20221227222612/https://www.niche.com/k12/search/best-private-high-schools/?page=3"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 4: added Niche user-reported SAT 1430 / ACT 32 (archived Apr 2025, self-reported, dated); Niche 2023-edition national rank #55 found as supporting evidence",
+     "academics.satAvg and actAvg were null; filled from archived Niche page and flagged dated"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "grades",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ny-staten-island-technical-high-school",
+   "name": "Staten Island Technical High School",
+   "state": "NY",
+   "city": "Staten Island",
+   "metro": "New York City",
+   "website": "https://www.siths.org",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "NYC specialized high school; admission by SHSAT exam",
+   "enrollment": 1395,
+   "enrollmentHS": 1395,
+   "gradClassSize": 355,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts published. The school's admissions booklet (2024-25 data) gives a 'College Acceptances (Partial List)' without numbers: Harvard and MIT are on it, Stanford is not.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1409,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 14,
+     "year": 2026,
+     "source": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Public High School in New York (Niche 2027, via Stacker); #25 Best Public High School in America (Niche 2026 edition, archived Nov 2025)",
+    "usNewsRank": null,
+    "text": "Level 5 on the Niche criterion: #25 nationally among public high schools in Niche's 2026 edition (list archived 14 Nov 2025); the 2027 national page beyond the top 25 could not be opened, and the 2027 edition ranks it #5 in New York (via Stacker). The school's admissions booklet reports 2024-25 SAT total mean 1409 (ERW 683, math 726) and ACT composite 30.04 (155 tested), which alone would be level 4. 14 National Merit semifinalists (2026) in a senior class of 355 (NYSED 2025-26). Catalog states 20 AP courses."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Multivariable Calculus (grade 12, after AP Calculus BC), AP Calculus BC, AP Statistics; Math Team elective touches linear algebra, number theory and analysis topics",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1zsnzLf6Qmv9OIFyBpJ8-h7ntfTgHY0nDo-qMMkbzSAw/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Boys volleyball is on the joint McKee/S.I. Tech PSAL team list; MaxPreps shows the McKee Vo-Tech Seagulls boys team 11-2 in spring 2025 and 5-1 in spring 2026 (schedule incomplete). No match is labelled a playoff and no title was found.",
+    "source": "https://www.siths.org/apps/pages/index.jsp?uREC_ID=1555033&type=d&pREC_ID=2198182"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Four concert bands (Freshman, Symphonic, Concert, Wind Ensemble), Jazz Ensemble, String Ensemble, Marching Band, drama; InsideSchools reports about a third of students play in a band, a black box theater and the annual SING!.",
+    "source": "https://docs.google.com/document/d/1zsnzLf6Qmv9OIFyBpJ8-h7ntfTgHY0nDo-qMMkbzSAw/edit?usp=sharing"
+   },
+   "highlights": "SHSAT school with a required engineering/CTE sequence and Russian language study; athletics are fielded jointly with McKee High School.",
+   "sources": [
+    {
+     "label": "2026-2027 Course & Elective Catalog",
+     "url": "https://docs.google.com/document/d/1zsnzLf6Qmv9OIFyBpJ8-h7ntfTgHY0nDo-qMMkbzSAw/edit?usp=sharing"
+    },
+    {
+     "label": "McKee - S.I. Tech athletics team list",
+     "url": "https://www.siths.org/apps/pages/index.jsp?uREC_ID=1555033&type=d&pREC_ID=2198182"
+    },
+    {
+     "label": "MaxPreps McKee Vo-Tech boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ny/staten-island/mckee-vo-tech-seagulls/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "NYSED enrollment 2025-26",
+     "url": "https://data.nysed.gov/enrollment.php?year=2026&instid=800000041734"
+    },
+    {
+     "label": "InsideSchools profile",
+     "url": "https://insideschools.org/school/31R605"
+    },
+    {
+     "label": "Niche 2027 NY public list via Stacker (enrollment, ratio)",
+     "url": "https://stacker.com/stories/new-york/best-public-high-schools-new-york"
+    },
+    {
+     "label": "NMSC 2026 NY semifinalists",
+     "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Wikipedia (joint MSIT teams)",
+     "url": "https://en.wikipedia.org/wiki/Staten_Island_Technical_High_School"
+    },
+    {
+     "label": "SITHS Admissions Booklet 2025, pp. 38-39 (2024-25 SAT/ACT, college acceptance list)",
+     "url": "https://online.flippingbook.com/view/825187737/38/"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in America, archived 2025-11-14",
+     "url": "https://web.archive.org/web/20251114024018/https://www.niche.com/k12/search/best-public-high-schools/"
+    },
+    {
+     "label": "MaxPreps McKee Vo-Tech boys volleyball 2024-25",
+     "url": "https://www.maxpreps.com/ny/staten-island/mckee-vo-tech-seagulls/volleyball/boys/24-25/schedule/"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg",
+    "academics.level"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 5: Niche 2026 edition national rank #25 found on the archived national list (dated edition)",
+     "academics.satAvg null -> 1409 and actAvg null -> 30.0 from the school's admissions booklet (2024-25 data), which the researcher reported as unreadable",
+     "hsm.note corrected: booklet's partial acceptance list (no counts) includes Harvard and MIT, not Stanford; counts stay null",
+     "volleyball.text: added 2025 record (11-2)"
+    ],
+    "confirmed": [
+     "tuition",
+     "grades",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ny-high-school-for-math-science-and-engineering-at-city-college",
+   "name": "High School for Math, Science and Engineering at City College",
+   "state": "NY",
+   "city": "New York",
+   "metro": "New York City",
+   "website": "https://www.hsmse.org",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "NYC specialized high school; admission by SHSAT exam",
+   "enrollment": 581,
+   "enrollmentHS": 581,
+   "gradClassSize": 129,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Oct 2026 school profile lists colleges with at least 3 offers to 2022-26 graduates without counts: MIT is on that list, Harvard and Stanford are not. No per-college counts are published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Profile says HSMSE enrolls less than 1% of students who take the SHSAT; no admit rate published",
+    "source": "https://4.files.edl.io/ea28/10/22/26/132450-2c262a44-c638-42cb-af1a-95d6db7bdfa6.pdf"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1406,
+    "actAvg": 33.2,
+    "nationalMerit": {
+     "semifinalists": 11,
+     "year": 2027,
+     "source": "https://4.files.edl.io/ea28/10/22/26/132450-2c262a44-c638-42cb-af1a-95d6db7bdfa6.pdf"
+    },
+    "apCount": 15,
+    "nicheGrade": "A+",
+    "nicheRank": "#17 Best Public High School in America (Niche 2027, archived Nov 2026); #3 in New York (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 5 on the Niche criterion: #17 nationally among public high schools in Niche's 2027 edition (list archived 10 Nov 2026). School profile (Oct 2026) reports average SAT 1406 and ACT composite 33.2 for the Class of 2027, and 11 National Merit semifinalists in that class (7 on the NMSC 2026 list). 15 AP courses plus CCNY dual-enrollment courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Linear Algebra (college-level, taught on campus), AP Calculus BC, AP Statistics, Introduction to Mathematical Reasoning; Calculus III and IV listed as independent study with CCNY permission",
+    "via": "Calculus III/IV (multivariable) only by independent study with City College permission; Linear Algebra is taught by the school",
+    "source": "https://www.hsmse.org/apps/pages/index.jsp?uREC_ID=4472910&type=d"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Boys varsity volleyball in PSAL Division 2A Manhattan I; 6-2 in spring 2026 on MaxPreps (ranked #21 of 71 PSAL teams) and 2-6 in spring 2025. No playoff result found.",
+    "source": "https://www.hsmse.org/apps/pages/index.jsp?uREC_ID=4472919&type=d"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Core Music, art, digital photography, AP Art History and AP Music Theory, classical guitar, jazz band, sound engineering; no orchestra, choir or theater program listed.",
+    "source": "https://www.hsmse.org/apps/pages/index.jsp?uREC_ID=4472910&type=d"
+   },
+   "highlights": "Small SHSAT school on the City College campus with math, science, engineering and Mount Sinai biomedical research concentrations.",
+   "sources": [
+    {
+     "label": "School Profile October 2026 (SAT, ACT, NMSF, AP, colleges)",
+     "url": "https://4.files.edl.io/ea28/10/22/26/132450-2c262a44-c638-42cb-af1a-95d6db7bdfa6.pdf"
+    },
+    {
+     "label": "Course list",
+     "url": "https://www.hsmse.org/apps/pages/index.jsp?uREC_ID=4472910&type=d"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.hsmse.org/apps/pages/index.jsp?uREC_ID=4472919&type=d"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ny/new-york/math-science-and-engineering/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps PSAL boys volleyball rankings spring 2026",
+     "url": "https://www.maxpreps.com/ny/section-12-psal/volleyball/boys/25-26/rankings/1/"
+    },
+    {
+     "label": "NYSED enrollment 2025-26",
+     "url": "https://data.nysed.gov/enrollment.php?year=2026&instid=800000056079"
+    },
+    {
+     "label": "Niche 2027 NY public list via Stacker",
+     "url": "https://stacker.com/stories/new-york/best-public-high-schools-new-york"
+    },
+    {
+     "label": "NMSC 2026 NY semifinalists",
+     "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in America, archived 2026-11-10",
+     "url": "https://web.archive.org/web/20261110082255/https://www.niche.com/k12/search/best-public-high-schools/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2024-25",
+     "url": "https://www.maxpreps.com/ny/new-york/math-science-and-engineering/volleyball/boys/24-25/schedule/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 4 -> 5: Niche 2027 national rank #17 found on the archived national list (researcher could not open it)",
+     "math.level 3 -> 4: the school's course list has both Linear Algebra and Calculus III/IV (the latter by independent study with CCNY permission); via set accordingly",
+     "volleyball.text: added 2025 record (2-6)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "grades",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "volleyball",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ny-townsend-harris-high-school",
+   "name": "Townsend Harris High School",
+   "state": "NY",
+   "city": "Flushing",
+   "metro": "New York City",
+   "website": "https://www.thhs.qc.edu",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Screened admission (grades 60%, essay 20%, video 20% per InsideSchools); no entrance exam",
+   "enrollment": 1321,
+   "enrollmentHS": 1321,
+   "gradClassSize": 304,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts published; the newest posted profile (Class of 2023) has no college list.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": 3,
+    "note": "Class of 2023 profile: about 10,000 applied, 3% accepted",
+    "source": "https://4.files.edl.io/b9e6/04/25/24/211225-5f95f178-8654-4814-84e2-a049827f5e3e.pdf"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1369,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2026,
+     "source": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in New York (Niche 2027, via Stacker); #42 Best Public High School in America (Niche 2026 edition, archived Nov 2025)",
+    "usNewsRank": null,
+    "text": "Level 5 on the Niche criterion: #42 nationally among public high schools in Niche's 2026 edition (list archived 14 Nov 2025); the 2027 national page beyond the top 25 could not be opened, and the 2027 edition ranks it #4 in New York (via Stacker). The newest school-published SAT means are for the Class of 2022 (672 + 697 = 1369, from the Class of 2023 profile), which alone would be level 3. 24 AP courses per InsideSchools (2024 directory); seniors also take Queens College courses."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC, AP Calculus AB, AP Statistics (2024-25 elective guide); seniors take a Queens College elective each semester, but no specific post-calculus math course is listed",
+    "via": null,
+    "source": "https://4.files.edl.io/6f71/04/26/24/154745-c85b45f1-68dd-40d0-abe2-19ef406daf0f.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Boys volleyball listed as a spring PSAL team; MaxPreps shows 7-1 in spring 2025 and 4-0 in spring 2026 (schedule incomplete). No match is labelled a playoff and no title was found.",
+    "source": "https://www.thhs.qc.edu/apps/pages/index.jsp?uREC_ID=1316385&type=d&pREC_ID=1515823"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphony Orchestra, Concert and Symphonic Band, Wind Ensemble, Jazz Ensemble, String Ensemble and Chamber Strings, Chorus, Modern Band, theater electives, Studio Art and AP Art History.",
+    "source": "https://4.files.edl.io/6f71/04/26/24/154745-c85b45f1-68dd-40d0-abe2-19ef406daf0f.pdf"
+   },
+   "highlights": "Humanities-focused selective school on the Queens College campus; all seniors take Queens College courses in the Bridge Year program and all students study Latin or Greek.",
+   "sources": [
+    {
+     "label": "Class of 2023 school profile (SAT Class of 2022, admit rate)",
+     "url": "https://4.files.edl.io/b9e6/04/25/24/211225-5f95f178-8654-4814-84e2-a049827f5e3e.pdf"
+    },
+    {
+     "label": "Elective Guide 2024-25",
+     "url": "https://4.files.edl.io/6f71/04/26/24/154745-c85b45f1-68dd-40d0-abe2-19ef406daf0f.pdf"
+    },
+    {
+     "label": "Athletic program team list",
+     "url": "https://www.thhs.qc.edu/apps/pages/index.jsp?uREC_ID=1316385&type=d&pREC_ID=1515823"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ny/flushing/townsend-harris-hawks/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "NYSED enrollment 2025-26",
+     "url": "https://data.nysed.gov/enrollment.php?year=2026&instid=800000042092"
+    },
+    {
+     "label": "InsideSchools profile",
+     "url": "https://insideschools.org/school/25Q525"
+    },
+    {
+     "label": "Niche 2027 NY public list via Stacker",
+     "url": "https://stacker.com/stories/new-york/best-public-high-schools-new-york"
+    },
+    {
+     "label": "NMSC 2026 NY semifinalists",
+     "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in America, page 2, archived 2025-11-14",
+     "url": "https://web.archive.org/web/20251114024022/https://www.niche.com/k12/search/best-public-high-schools/?page=2"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2024-25",
+     "url": "https://www.maxpreps.com/ny/flushing/townsend-harris-hawks/volleyball/boys/24-25/schedule/"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "admitRate",
+    "math",
+    "academics.level"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 5: Niche 2026 edition national rank #42 found on the archived national list (dated edition)",
+     "volleyball.text: added 2025 record (7-1)"
+    ],
+    "confirmed": [
+     "tuition",
+     "grades",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "selective",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ny-brooklyn-technical-high-school",
+   "name": "Brooklyn Technical High School",
+   "state": "NY",
+   "city": "Brooklyn",
+   "metro": "New York City",
+   "website": "https://www.bths.edu",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "NYC specialized high school; admission by SHSAT exam",
+   "enrollment": 5664,
+   "enrollmentHS": 5664,
+   "gradClassSize": 1481,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The college office posts Post Secondary Results lists without counts: Harvard and MIT appear on both the 2025 and 2026 lists, Stanford on the 2026 list only. No per-college numbers are published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 20,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1410,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 42,
+     "year": 2026,
+     "source": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 29,
+    "nicheGrade": "A+",
+    "nicheRank": "#15 Best Public High School in New York (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on SAT: Niche's user-reported averages are SAT 1410 (3,764 responses) and ACT 31 (353 responses) on the Niche school page archived Jan 2025; the school publishes no averages, so these are self-reported and dated. Niche ranked it #95 nationally among public high schools in its 2023 edition (archived Oct 2022) and #15 in New York in the 2027 edition (via Stacker). 42 National Merit semifinalists (2026), 2.8% of a 1,481-student senior class. 29 AP courses per InsideSchools (2024 directory)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Multivariable Calculus, Linear Algebra, Math Research, AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://www.bths.edu/apps/pages/index.jsp?uREC_ID=228633&type=d"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "PSAL 2A boys' city champion 2025: beat John Jay Campus 2-0 in the final (Brooklyn Eagle scholastic roundup, 6 Jun 2025, read through a news-digest summary because the Eagle's own page was blocked); MaxPreps shows a 13-0 season ending with that win. Spring 2026: 5-0 when MaxPreps was last updated, #3 of 71 PSAL teams; no 2026 playoff result found.",
+    "source": "https://briefly-stg.herokuapp.com/anchor/Brooklyn_Nets/story/scholastic-roundup-titles-for-brooklyn-tech-in-volleyball-and-lacrosse"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert, Symphonic, Junior and Jazz bands, Orchestra and String Orchestra, Concert Choir, Treble Choir, Tech Chorale, Brass Ensemble, AP Music Theory, spring musical and Stageworks; media, architecture and industrial design majors.",
+    "source": "https://www.bths.edu/apps/pages/index.jsp?uREC_ID=228861&type=d"
+   },
+   "highlights": "Largest specialized high school in New York City; students choose an engineering or science major from 10th grade.",
+   "sources": [
+    {
+     "label": "Math curriculum course list",
+     "url": "https://www.bths.edu/apps/pages/index.jsp?uREC_ID=228633&type=d"
+    },
+    {
+     "label": "Music curriculum",
+     "url": "https://www.bths.edu/apps/pages/index.jsp?uREC_ID=228861&type=d"
+    },
+    {
+     "label": "Post secondary results 2026",
+     "url": "https://www.bths.edu/apps/pages/index.jsp?uREC_ID=236753&type=d&termREC_ID=&pREC_ID=1230973"
+    },
+    {
+     "label": "Post secondary results 2025",
+     "url": "https://www.bths.edu/apps/pages/index.jsp?uREC_ID=236753&type=d&termREC_ID=&pREC_ID=1230972"
+    },
+    {
+     "label": "PSAL coaches (boys volleyball listed)",
+     "url": "https://www.bths.edu/apps/pages/index.jsp?uREC_ID=229767&type=d&termREC_ID=&pREC_ID=680380"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2024-25",
+     "url": "https://www.maxpreps.com/ny/brooklyn/brooklyn-technical-engineers/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ny/brooklyn/brooklyn-technical-engineers/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps PSAL boys volleyball rankings spring 2026",
+     "url": "https://www.maxpreps.com/ny/section-12-psal/volleyball/boys/25-26/rankings/1/"
+    },
+    {
+     "label": "NYSED enrollment 2025-26",
+     "url": "https://data.nysed.gov/enrollment.php?year=2026&instid=800000043516"
+    },
+    {
+     "label": "InsideSchools profile",
+     "url": "https://insideschools.org/school/13K430"
+    },
+    {
+     "label": "Niche 2027 NY public list via Stacker",
+     "url": "https://stacker.com/stories/new-york/best-public-high-schools-new-york"
+    },
+    {
+     "label": "NMSC 2026 NY semifinalists",
+     "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Brooklyn Eagle scholastic roundup 6 Jun 2025 (digest summary): PSAL 2A boys volleyball title",
+     "url": "https://briefly-stg.herokuapp.com/anchor/Brooklyn_Nets/story/scholastic-roundup-titles-for-brooklyn-tech-in-volleyball-and-lacrosse"
+    },
+    {
+     "label": "Niche school page, archived 2025-01-24 (user-reported SAT/ACT)",
+     "url": "https://web.archive.org/web/20250124192723/https://www.niche.com/k12/brooklyn-technical-high-school-brooklyn-ny/"
+    },
+    {
+     "label": "Niche 2023 Best Public High Schools in America, page 4, archived 2022-10-02",
+     "url": "https://web.archive.org/web/20221002174049/https://www.niche.com/k12/search/best-public-high-schools/?page=4"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level null -> 4: added Niche user-reported SAT 1410 / ACT 31 (archived Jan 2025, self-reported, dated); Niche 2023-edition national rank #95 as supporting evidence",
+     "volleyball.level 2 -> 3: 2025 PSAL 2A city championship confirmed from a Brooklyn Eagle roundup summary plus MaxPreps 13-0 (researcher had inferred a playoff run without confirmation)"
+    ],
+    "confirmed": [
+     "hsm (no counts published; list contents confirmed)",
+     "tuition",
+     "grades",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ny-edgemont-junior-senior-high-school",
+   "name": "Edgemont Junior-Senior High School",
+   "state": "NY",
+   "city": "Scarsdale",
+   "metro": "New York City",
+   "website": "https://www.edgemont.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned (Edgemont Union Free School District)",
+   "enrollment": 926,
+   "enrollmentHS": 596,
+   "gradClassSize": 156,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "2026-27 school profile lists every Class of 2026 acceptance with matriculations in bold and no counts. MIT is bold (at least one enrolled, exact number not published, hence floor). Harvard and Stanford are listed but not bold: students were admitted and none enrolled. One class only.",
+    "source": "https://drive.google.com/file/d/1GrG_63rbhoXa1DPylclw59qiDyza6p5G/view"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1338,
+    "actAvg": 29.6,
+    "nationalMerit": {
+     "semifinalists": 21,
+     "year": 2026,
+     "source": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 16,
+    "nicheGrade": "A+",
+    "nicheRank": "#48 Best Public High School in New York (Niche 2025 edition, school page archived Jul 2025)",
+    "usNewsRank": null,
+    "text": "Level 4 on the National Merit criterion: 21 semifinalists on the NMSC 2026 list against a 12th grade of 156 (NYSED 2025-26; the profile counts 147 graduates), about 13.5-14% of the class. The 2026-27 school profile reports 2025-26 SAT mean 1338 (ERW 659, math 678) and ACT composite 29.6, which alone would be level 3, and lists 16 AP courses. Not in the Niche 2027 New York public top 25 reproduced by Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC, AP Calculus AB, AP Statistics, AP Computer Science A; no course beyond AP Calculus BC in the 2026-27 catalog",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1DDWwAlHOad1RNvHuckRh_UiKPpSdikmiFZlYASfIK-g/edit"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Grade 8 takes Math 8, Algebra I or Honors Algebra I (Regents); Honors Geometry is a grade 9 course (2026-27 catalog).",
+    "source": "https://docs.google.com/document/d/1DDWwAlHOad1RNvHuckRh_UiKPpSdikmiFZlYASfIK-g/edit"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "School athletics page lists Boys Volleyball at varsity, JV and modified levels in the fall (NYSPHSAA Section 1). MaxPreps shows 0-2 in each of 2024, 2025 and 2026 with incomplete schedules; no playoff result found.",
+    "source": "https://www.edgemont.org/departments/athletics/program-information"
+   },
+   "arts": {
+    "level": 2,
+    "text": "2026-27 catalog: Band, Chorus and Orchestra for grades 7-8 and 9-12, AP Music Theory, Studio in 2-D and 3-D Art, Drawing and Painting, Photography, AP Studio Art; the district site also advertises a junior high musical and a winter concert with six ensembles.",
+    "source": "https://docs.google.com/document/d/1ypUuffA3QBJ1oZ8dDp66VajW28InjfCVULjYqWNz8qM/edit"
+   },
+   "highlights": "Small grades 7-12 district school in the Edgemont section of Greenburgh with one of the highest National Merit rates among New York publics.",
+   "sources": [
+    {
+     "label": "NMSC 2026 NY semifinalists",
+     "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "NYSED enrollment 2025-26",
+     "url": "https://data.nysed.gov/enrollment.php?year=2026&instid=800000035506"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025",
+     "url": "https://www.maxpreps.com/ny/scarsdale/edgemont-panthers/volleyball/boys/fall/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2024",
+     "url": "https://www.maxpreps.com/ny/scarsdale/edgemont-panthers/volleyball/boys/fall/24-25/schedule/"
+    },
+    {
+     "label": "Niche 2027 NY public list via Stacker (school not in top 25)",
+     "url": "https://stacker.com/stories/new-york/best-public-high-schools-new-york"
+    },
+    {
+     "label": "School Profile 2026-2027 (SAT/ACT, AP list, Class of 2026 acceptances and matriculation)",
+     "url": "https://drive.google.com/file/d/1GrG_63rbhoXa1DPylclw59qiDyza6p5G/view"
+    },
+    {
+     "label": "Counseling: school profiles page",
+     "url": "https://sites.google.com/edgemont.org/ehscounseling/school-profiles"
+    },
+    {
+     "label": "2026-27 course catalog: Mathematics",
+     "url": "https://docs.google.com/document/d/1DDWwAlHOad1RNvHuckRh_UiKPpSdikmiFZlYASfIK-g/edit"
+    },
+    {
+     "label": "2026-27 course catalog: Fine and Performing Arts",
+     "url": "https://docs.google.com/document/d/1ypUuffA3QBJ1oZ8dDp66VajW28InjfCVULjYqWNz8qM/edit"
+    },
+    {
+     "label": "Athletics program information (sports offered)",
+     "url": "https://www.edgemont.org/departments/athletics/program-information"
+    },
+    {
+     "label": "Niche school page, archived 2025-07-22 (grade, NY rank, 11:1 ratio)",
+     "url": "https://web.archive.org/web/20250722101640/https://www.niche.com/k12/edgemont-junior-senior-high-school-scarsdale-ny/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2026",
+     "url": "https://www.maxpreps.com/ny/scarsdale/edgemont-panthers/volleyball/boys/fall/26-27/schedule/"
+    }
+   ],
+   "dated": [
+    "academics.nicheRank",
+    "studentTeacherRatio"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm was all null ('site returned 403'): the 2026-27 profile opens in a browser; recorded Class of 2026 matriculation Harvard 0, Stanford 0, MIT 1+ (floor, bold-type list without counts)",
+     "academics.satAvg null -> 1338, actAvg null -> 29.6, apCount null -> 16 from the school profile",
+     "academics.nicheGrade/nicheRank null -> A+ / #48 in New York (Niche 2025 edition, archived; dated)",
+     "math null -> level 2 (AP Calculus BC ceiling) from the 2026-27 catalog",
+     "math8 null -> level 2 (Algebra I / Honors Algebra I in grade 8)",
+     "arts: replaced undated Wikipedia description with the school's catalog; level 2 unchanged",
+     "volleyball: source changed to the school's own sports list; added 2026 season; level 1 unchanged",
+     "studentTeacherRatio null -> 11 (Niche, archived Jul 2025, dated)"
+    ],
+    "confirmed": [
+     "grades",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.level",
+     "volleyball",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ny-high-school-of-american-studies-at-lehman-college",
+   "name": "High School of American Studies at Lehman College",
+   "state": "NY",
+   "city": "Bronx",
+   "metro": "New York City",
+   "website": "https://hsas-lehman.org",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "NYC specialized high school; admission by SHSAT exam",
+   "enrollment": 378,
+   "enrollmentHS": 378,
+   "gradClassSize": 97,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts published on the college office pages, handbook or bulletin.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1420,
+    "actAvg": 32,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2026,
+     "source": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 8,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Public High School in New York (Niche 2027, via Stacker); #36 Best Public High School in America (Niche 2026 edition, archived Nov 2025)",
+    "usNewsRank": null,
+    "text": "Level 5 on the Niche criterion: #36 nationally among public high schools in Niche's 2026 edition (list archived 14 Nov 2025); the 2027 national page beyond the top 25 could not be opened, and the 2027 edition ranks it #8 in New York (via Stacker). The only averages found are 2022 figures quoted by Wikipedia (SAT 1420, ACT 32), which are dated and alone would be level 4. Wikipedia also cites US News 2022: #49 nationally, #8 in New York; the current US News page could not be reached. Course catalogue lists 8 AP exams; juniors and seniors may take Lehman College courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: AP Calculus AB, Honors Linear Algebra/Pre-Calculus sequence, combinatorics, logic and statistics electives. Lehman College courses open to eligible juniors and seniors include Linear Algebra and Multivariate Calculus (listed as sample courses)",
+    "via": "dual enrollment at Lehman College (CUNY)",
+    "source": "https://docs.google.com/document/d/1Dsp7Pwgf3N0iFmwk-Rn9MX0MXf5iOn-f/edit"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's full list of PSAL teams (cross country, bowling, tennis, basketball, softball, baseball, outdoor track) has no volleyball; InsideSchools' team list agrees.",
+    "source": "https://docs.google.com/document/d/1rcVqynV8050XCwKko3IcSYXyilExg18BlyzxxLLCoag/edit"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Required music and art mini-courses (music history, photography, studio art); electives offered as interest permits: acting/improv, advanced drawing, portfolio workshop, documentary film, after-school band. No orchestra or choir.",
+    "source": "https://docs.google.com/document/d/1Dsp7Pwgf3N0iFmwk-Rn9MX0MXf5iOn-f/edit"
+   },
+   "highlights": "Smallest of the SHSAT schools, on the Lehman College campus, built around three years of American history and access to Lehman College courses.",
+   "sources": [
+    {
+     "label": "Course Catalogue & Academic Policies",
+     "url": "https://docs.google.com/document/d/1Dsp7Pwgf3N0iFmwk-Rn9MX0MXf5iOn-f/edit"
+    },
+    {
+     "label": "Athletics page",
+     "url": "https://hsas-lehman.org/student-life/athletics/"
+    },
+    {
+     "label": "HSAS PSAL Athletics full team list",
+     "url": "https://docs.google.com/document/d/1rcVqynV8050XCwKko3IcSYXyilExg18BlyzxxLLCoag/edit"
+    },
+    {
+     "label": "College admissions page",
+     "url": "https://hsas-lehman.org/guidance-college-office/college-admissions/"
+    },
+    {
+     "label": "Wikipedia (2022 SAT/ACT, US News history)",
+     "url": "https://en.wikipedia.org/wiki/High_School_of_American_Studies_at_Lehman_College"
+    },
+    {
+     "label": "InsideSchools profile",
+     "url": "https://insideschools.org/school/10X696"
+    },
+    {
+     "label": "NYSED enrollment 2025-26",
+     "url": "https://data.nysed.gov/enrollment.php?year=2026&instid=800000056067"
+    },
+    {
+     "label": "Niche 2027 NY public list via Stacker",
+     "url": "https://stacker.com/stories/new-york/best-public-high-schools-new-york"
+    },
+    {
+     "label": "NMSC 2026 NY semifinalists",
+     "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in America, page 2, archived 2025-11-14",
+     "url": "https://web.archive.org/web/20251114024022/https://www.niche.com/k12/search/best-public-high-schools/?page=2"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg",
+    "academics.level"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 4 -> 5: Niche 2026 edition national rank #36 found on the archived national list (dated edition)"
+    ],
+    "confirmed": [
+     "tuition",
+     "grades",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ny-avenues-the-world-school",
+   "name": "Avenues The World School",
+   "state": "NY",
+   "city": "New York",
+   "metro": "New York City",
+   "website": "https://www.avenues.org/new-york",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1885,
+   "enrollmentHS": 552,
+   "gradClassSize": 147,
+   "tuition": {
+    "day": 75300,
+    "boarding": null,
+    "lower": 75300,
+    "year": "2026-27",
+    "note": "One fee for Nursery-Grade 12; includes books, lunch, field trips and technology."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 3,
+    "mit": null,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's Classes of 2023-2026 matriculation list: Harvard 3 (1 in 2026), Stanford 3 (1 in 2026). MIT does not appear; the list does not state that it is complete, so MIT is null rather than 0.",
+    "source": "https://www.avenues.org/new-york/-/media/avenues-new-york/files/260929_any_matriculation_list_2023-2026_final.pdf"
+   },
+   "classSize": 17,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2026,
+     "source": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#9 Best Private High School in New York (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on a dated Niche rank: #74 nationally among private high schools in Niche's 2023 edition (list archived Dec 2022), the newest national position that could be opened; it was outside the national top 50 in the 2026 edition and is #9 in New York in the 2027 edition (via Stacker), which alone would be level 3. No SAT/ACT averages are published. 4 National Merit semifinalists (2026) in a 147-graduate class. The school offers no AP or IB courses; its own 'Advanced' courses are the top level."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Advanced Multivariable Calculus, Advanced Calculus (BC-equivalent), Discrete Math, Statistics; Institute for Advanced Mathematics track (number theory, research)",
+    "via": null,
+    "source": "https://www.avenues.org/new-york/-/media/avenues-new-york/files/any-school-profile.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Grade 8 takes Integrated Math 8 or Integrated Math (STEM) 8, both algebra-based (linear functions, factoring and quadratics, Pythagorean theorem). The selective Institute of Advanced Mathematics for grades 7-8 goes further, but the page does not say what its 8th graders study, so it is not counted.",
+    "source": "https://www.avenues.org/new-york/academics/upper-division/middle-grades"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Boys' Volleyball (grades 9-12) is listed as a spring team. No 2024-2026 result found.",
+    "source": "https://www.avenues.org/new-york/student-life/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Auditioned Advanced Music and Advanced Choir ensembles, instrumental and vocal workshops, drama program with four or more productions a year, fine arts and film courses.",
+    "source": "https://www.avenues.org/new-york/student-life/arts/performing-arts"
+   },
+   "highlights": "Largest independent school in New York City (1,885 students), with Mandarin or Spanish immersion in the lower grades and no AP courses.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.avenues.org/new-york/admissions/tuition-and-financial-aid"
+    },
+    {
+     "label": "School Profile 2026-27",
+     "url": "https://www.avenues.org/new-york/-/media/avenues-new-york/files/any-school-profile.pdf"
+    },
+    {
+     "label": "College matriculation 2023-2026",
+     "url": "https://www.avenues.org/new-york/-/media/avenues-new-york/files/260929_any_matriculation_list_2023-2026_final.pdf"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.avenues.org/new-york/academics/college-counseling"
+    },
+    {
+     "label": "Upper grades (class size, ratio, 9-12 enrollment)",
+     "url": "https://www.avenues.org/new-york/academics/upper-division/upper-grades"
+    },
+    {
+     "label": "Middle grades math",
+     "url": "https://www.avenues.org/new-york/academics/upper-division/middle-grades"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.avenues.org/new-york/student-life/athletics"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://www.avenues.org/new-york/student-life/arts/performing-arts"
+    },
+    {
+     "label": "Niche 2027 NY private list via Stacker",
+     "url": "https://stacker.com/stories/new-york/best-private-high-schools-new-york"
+    },
+    {
+     "label": "NMSC 2026 NY semifinalists",
+     "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2023 Best Private High Schools in America, page 3, archived 2022-12-27",
+     "url": "https://web.archive.org/web/20221227222612/https://www.niche.com/k12/search/best-private-high-schools/?page=3"
+    }
+   ],
+   "dated": [
+    "academics.level"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 4: Niche 2023-edition national rank #74 found on the archived national list (dated; current-edition evidence alone is level 3)",
+     "math8.level 3 -> 2: the regular grade 8 course is algebra-based; geometry in grade 8 is not stated on the cited page"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "grades",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ny-basis-independent-brooklyn",
+   "name": "BASIS Independent Brooklyn",
+   "state": "NY",
+   "city": "Brooklyn",
+   "metro": "New York City",
+   "website": "https://basisindependent.com/brooklyn",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 679,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 46510,
+    "boarding": null,
+    "lower": 41525,
+    "year": "2027-28",
+    "note": "The school's tuition page now shows only 2027-28 rates; 2026-27 figures were not posted. Grades 1-12 $46,510; Kindergarten $41,525; PreK $40,970."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "admit",
+    "floor": true,
+    "note": "Acceptances, not enrollments, for the 24 Class of 2026 students who applied. The school's post lists Stanford without a number while marking others with counts (e.g. Cornell (5), Michigan (3)), so 1 is the minimum. Harvard and MIT are not on the acceptance list. The separate '2026 acceptances' list on the college admissions page is network-wide.",
+    "source": "https://basisindependent.com/brooklyn/news/celebrating-basis-independent-brooklyns-class-of-2026-college-acceptances"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1430,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2026,
+     "source": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in New York (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on SAT: Niche's user-reported average SAT is 1430 (56 responses) on the Niche school page archived Jun 2025 (ACT 33 from only 23 responses, not recorded); self-reported and dated. The campus site quotes a 2026 average SAT of 1514 and ACT of 34, but the same figures appear on every BASIS Independent campus site, so they are network-wide and not recorded. #6 private high school in New York (Niche 2027, via Stacker). 3 students on the NMSC 2026 New York semifinalist list. All students take AP courses from grade 9."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Campus 2026-27 sample schedule: grade 9 Algebra II or Pre-Calculus, grade 11 at minimum AP Calculus AB, grade 12 'Math: Post-AP/Capstone'. The post-AP courses at this campus are not named (the network page mentions AP Calculus BC, linear algebra, differential equations and multivariable calculus but says offerings vary by campus), so only the AP Calculus level is counted.",
+    "via": null,
+    "source": "https://basisindependent.com/brooklyn/high-school"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Network curriculum: by grade 7 students typically begin an integrated algebra and geometry sequence (through proofs, circle theorems and basic trigonometry).",
+    "source": "https://basisindependent.com/brooklyn/math"
+   },
+   "volleyball": {
+    "level": null,
+    "text": "The sports page lists Middle School & Varsity Girls Volleyball and no boys' volleyball, but describes its list as 'a sampling of our offerings', so a boys' team cannot be ruled out.",
+    "source": "https://basisindependent.com/brooklyn/sports-athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Faculty page lists teachers for band (middle/high school), choir (primary/middle school), art and performing arts; the Upper School campus has three music classrooms, two art rooms and a theater. Students won 2026 Scholastic Gold Medals in photography, and the school holds a Spring Fine Arts Festival. High school theater courses at this campus were not confirmed.",
+    "source": "https://basisindependent.com/brooklyn/faculty"
+   },
+   "highlights": "For-profit BASIS Independent Schools campus (Spring Education Group) with an accelerated, AP-from-grade-9 curriculum and senior capstones.",
+   "sources": [
+    {
+     "label": "Tuition & fees (2027-28)",
+     "url": "https://basisindependent.com/brooklyn/tuition-and-fees"
+    },
+    {
+     "label": "College admissions",
+     "url": "https://basisindependent.com/brooklyn/college-admissions"
+    },
+    {
+     "label": "High school program",
+     "url": "https://basisindependent.com/brooklyn/high-school"
+    },
+    {
+     "label": "Math",
+     "url": "https://basisindependent.com/brooklyn/math"
+    },
+    {
+     "label": "Sports & athletics",
+     "url": "https://basisindependent.com/brooklyn/sports-athletics"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://basisindependent.com/brooklyn/fine-arts"
+    },
+    {
+     "label": "National Merit (network figures)",
+     "url": "https://basisindependent.com/brooklyn/national-merit"
+    },
+    {
+     "label": "Niche 2027 NY private list via Stacker (rank, enrollment, ratio)",
+     "url": "https://stacker.com/stories/new-york/best-private-high-schools-new-york"
+    },
+    {
+     "label": "NMSC 2026 NY semifinalists",
+     "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Grades 9-12 sample course schedule 2026-27",
+     "url": "https://basisindependent.com/documents/CC_HIYvaS9uBLlc8Mo6VoA/brooklyn-grades-9-12-profile.pdf"
+    },
+    {
+     "label": "Niche school page, archived 2025-06-30 (user-reported SAT)",
+     "url": "https://web.archive.org/web/20250630164818/https://www.niche.com/k12/basis-independent-brooklyn-brooklyn-ny/"
+    },
+    {
+     "label": "Class of 2026 college acceptances",
+     "url": "https://basisindependent.com/brooklyn/news/celebrating-basis-independent-brooklyns-class-of-2026-college-acceptances"
+    },
+    {
+     "label": "Faculty (subjects and divisions)",
+     "url": "https://basisindependent.com/brooklyn/faculty"
+    },
+    {
+     "label": "Campus facilities",
+     "url": "https://basisindependent.com/brooklyn/campus"
+    },
+    {
+     "label": "2026 Scholastic Arts and Writing Awards",
+     "url": "https://basisindependent.com/brooklyn/news/2026-scholastic-arts-and-writing-awards"
+    }
+   ],
+   "dated": [
+    "academics.satAvg"
+   ],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.level 0 -> null: the school's sports list is explicitly 'a sampling', not a full list, so 'confirmed none' is not supported",
+     "academics.level 3 -> 4 and satAvg null -> 1430 from archived Niche page (user-reported, 56 responses, dated)",
+     "math.courses rewritten from the campus's own grades 9-12 schedule PDF; level 2 unchanged",
+     "2026-12-31: hsm null -> Harvard 0, Stanford 1 (minimum), MIT 0 admits from the campus Class of 2026 acceptance list",
+     "2026-12-31: arts.level null -> 2 from campus faculty, campus and awards pages"
+    ],
+    "confirmed": [
+     "tuition",
+     "grades",
+     "enrollment",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "math8",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ny-basis-independent-manhattan",
+   "name": "BASIS Independent Manhattan",
+   "state": "NY",
+   "city": "New York",
+   "metro": "New York City",
+   "website": "https://basisindependent.com/manhattan",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 303,
+   "enrollmentHS": null,
+   "gradClassSize": 9,
+   "tuition": {
+    "day": 50215,
+    "boarding": null,
+    "lower": 41110,
+    "year": "2027-28",
+    "note": "The school's tuition page now shows only 2027-28 rates; 2026-27 figures were not posted. Grades 9-12 $50,215; grades 6-8 $48,260; grades 1-5 $44,430; Kindergarten $41,110; PreK $39,025."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "One class of nine seniors. The school's Class of 2026 results post names where all nine enrolled (Yale, Columbia, Michigan, Virginia, Carnegie Mellon, Northeastern (2), George Washington, American). Harvard, Stanford and MIT are not on its Class of 2026 acceptances list either. The separate '2026 acceptances' list on the college admissions page is network-wide.",
+    "source": "https://basisindependent.com/manhattan/news/basis-independent-manhattan-class-of-2026-college-enrollment-results"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2026,
+     "source": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in New York (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the Niche criterion: #3 private high school in New York (Niche 2027, confirmed on the Niche school page archived Oct 2026 and via Stacker); its national rank could not be opened. Niche's user-reported SAT average (1440) rests on 19 responses and is not recorded. The campus site quotes a 2026 average SAT of 1514 and ACT of 34, but the same figures appear on every BASIS Independent campus site, so they are network-wide and not recorded. No students on the NMSC 2026 New York semifinalist list. All students take AP courses from grade 9."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Campus 2026-27 sample schedule: grade 11 at minimum AP Calculus AB, grade 12 'Math Capstone'. The capstone courses at this campus are not named (the network page mentions AP Calculus BC, linear algebra, differential equations and multivariable calculus but says offerings vary by campus), so only the AP Calculus level is counted.",
+    "via": null,
+    "source": "https://basisindependent.com/manhattan/high-school"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Network curriculum: by grade 7 students typically begin an integrated algebra and geometry sequence (through proofs, circle theorems and basic trigonometry).",
+    "source": "https://basisindependent.com/manhattan/math"
+   },
+   "volleyball": {
+    "level": null,
+    "text": "Sports page lists a sample of offerings including 'Volleyball' with no gender or level, and says several sports are non-competitive; a boys' team could not be confirmed or ruled out.",
+    "source": "https://basisindependent.com/manhattan/sports-athletics"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Upper School has art, drama and music rooms and a flexible performance space, and the faculty page shows one art and one music teacher for middle/high school; clubs include drama, dance, photography and set design. No band, orchestra or choir could be confirmed at this campus (the fine arts page describes those network-wide and says electives vary by campus).",
+    "source": "https://basisindependent.com/manhattan/faculty"
+   },
+   "highlights": "For-profit BASIS Independent Schools campus (Spring Education Group) with an accelerated, AP-from-grade-9 curriculum and senior capstones.",
+   "sources": [
+    {
+     "label": "Tuition & fees (2027-28)",
+     "url": "https://basisindependent.com/manhattan/tuition-and-fees"
+    },
+    {
+     "label": "College admissions",
+     "url": "https://basisindependent.com/manhattan/college-admissions"
+    },
+    {
+     "label": "High school program",
+     "url": "https://basisindependent.com/manhattan/high-school"
+    },
+    {
+     "label": "Math",
+     "url": "https://basisindependent.com/manhattan/math"
+    },
+    {
+     "label": "Sports & athletics",
+     "url": "https://basisindependent.com/manhattan/sports-athletics"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://basisindependent.com/manhattan/fine-arts"
+    },
+    {
+     "label": "National Merit (network figures)",
+     "url": "https://basisindependent.com/manhattan/national-merit"
+    },
+    {
+     "label": "Niche 2027 NY private list via Stacker (rank, enrollment, ratio)",
+     "url": "https://stacker.com/stories/new-york/best-private-high-schools-new-york"
+    },
+    {
+     "label": "NMSC 2026 NY semifinalists",
+     "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Grades 9-12 sample course schedule 2026-27",
+     "url": "https://basisindependent.com/documents/Y4sjwjuSRUuPcnZEVYwqjA/manhattan-grades-9-12-profile.pdf"
+    },
+    {
+     "label": "Niche school page, archived 2026-10-07",
+     "url": "https://web.archive.org/web/20261007234657/https://www.niche.com/k12/basis-independent-manhattan-new-york-ny/"
+    },
+    {
+     "label": "Class of 2026 college results (enrollments and acceptances)",
+     "url": "https://basisindependent.com/manhattan/news/basis-independent-manhattan-class-of-2026-college-enrollment-results"
+    },
+    {
+     "label": "Faculty (subjects and divisions)",
+     "url": "https://basisindependent.com/manhattan/faculty"
+    },
+    {
+     "label": "Campus facilities",
+     "url": "https://basisindependent.com/manhattan/campus"
+    },
+    {
+     "label": "Clubs & activities",
+     "url": "https://basisindependent.com/manhattan/clubs-activities"
+    }
+   ],
+   "dated": [],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.courses rewritten from the campus's own grades 9-12 schedule PDF; level 2 unchanged",
+     "academics.text: Niche rank confirmed on the archived Niche page; no value changed",
+     "2026-12-31: hsm null -> 0/0/0 from the campus Class of 2026 enrollment post, which accounts for all nine seniors",
+     "2026-12-31: gradClassSize null -> 9 (Class of 2026)",
+     "2026-12-31: arts.level null -> 1 from campus faculty, campus and clubs pages"
+    ],
+    "confirmed": [
+     "tuition",
+     "grades",
+     "enrollment",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math8",
+     "volleyball",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

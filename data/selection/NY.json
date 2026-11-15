@@ -1,0 +1,296 @@
+{
+  "state": "NY",
+  "target": 40,
+  "schools": [
+    {
+      "name": "Trinity School",
+      "city": "New York",
+      "control": "private",
+      "why": "Avg SAT 1500 / ACT 34 (College Transitions NYC private list); 13 National Merit semifinalists (2026); Harvard, Yale, MIT, Stanford among listed destinations; Niche 2027 #21 NY private."
+    },
+    {
+      "name": "The Brearley School",
+      "city": "New York",
+      "control": "private",
+      "why": "Girls. Avg SAT 1510 / ACT 34 (College Transitions); #1 of 84 US private schools for Ivy+ enrollment share (52.1%) and top Harvard share (9.5% of class) per InGenius Prep; 12 NMSF (2026) in a ~70-student class."
+    },
+    {
+      "name": "Collegiate School",
+      "city": "New York",
+      "control": "private",
+      "why": "Boys. Avg SAT 1480 / ACT 34 (College Transitions); 45.6%+ of class to Ivy+ (InGenius Prep, floor figure); 7 NMSF (2026) in a ~49-senior class; Niche 2027 #14 NY private."
+    },
+    {
+      "name": "Horace Mann School",
+      "city": "Bronx",
+      "control": "private",
+      "why": "Niche 2027 #2 NY private and #3 Best College Prep Private HS in America; 38.5%+ Ivy+ share (InGenius Prep, floor); avg SAT 1426 / ACT 33 (College Transitions); 9 NMSF (2026)."
+    },
+    {
+      "name": "Stuyvesant High School",
+      "city": "New York",
+      "control": "public",
+      "why": "Exam (SHSAT) public. Niche 2027 #1 NY public; 138 National Merit semifinalists (2026), by far the most in the state."
+    },
+    {
+      "name": "Hunter College High School",
+      "city": "New York",
+      "control": "public",
+      "why": "Selective public run by CUNY Hunter College (entry by exam in grade 7). 56 National Merit semifinalists (2026), second most in NY."
+    },
+    {
+      "name": "Regis High School",
+      "city": "New York",
+      "control": "private",
+      "why": "Boys, Jesuit, tuition-free merit admission. SAT middle 50% 1430-1530, ACT 33-35 (College Transitions); 21 NMSF (2026) in a ~131-senior class; Niche 2027 #8 NY private."
+    },
+    {
+      "name": "The Spence School",
+      "city": "New York",
+      "control": "private",
+      "why": "Girls. 44.6% of class to Ivy+ (InGenius Prep, #3 nationally); Harvard 26 over its published window; avg SAT 1452 / ACT 33; Niche 2027 #7 NY private."
+    },
+    {
+      "name": "The Dalton School",
+      "city": "New York",
+      "control": "private",
+      "why": "18 NMSF (2026), most of any NY private school; 29.3% Ivy+ share (InGenius Prep); 48 Harvard enrollments in its 2021-26 matriculation table (College Transitions); avg SAT 1430 / ACT 33; Niche 2027 #11."
+    },
+    {
+      "name": "The Chapin School",
+      "city": "New York",
+      "control": "private",
+      "why": "Girls. Niche 2027 #1 NY private; 32.6% Ivy+ share (InGenius Prep top 7 nationally); avg SAT 1400 / ACT 32; 5 NMSF (2026)."
+    },
+    {
+      "name": "Riverdale Country School",
+      "city": "Bronx",
+      "control": "private",
+      "why": "Niche 2027 #4 NY private; avg SAT 1440 / ACT 33 (College Transitions); 9 NMSF (2026)."
+    },
+    {
+      "name": "The Bronx High School of Science",
+      "city": "Bronx",
+      "control": "public",
+      "why": "Exam (SHSAT) public. Niche 2027 #2 NY public; 35 NMSF (2026)."
+    },
+    {
+      "name": "Rye Country Day School",
+      "city": "Rye",
+      "control": "private",
+      "why": "Niche 2027 #5 NY private; 14 NMSF (2026, confirmed by school news post and NMSC list); SAT ~1420 / ACT 33 (College Transitions)."
+    },
+    {
+      "name": "Ethical Culture Fieldston School",
+      "city": "Bronx",
+      "control": "private",
+      "why": "Niche 2027 #13 NY private; 11 NMSF (2026)."
+    },
+    {
+      "name": "Saint Ann's School",
+      "city": "Brooklyn",
+      "control": "private",
+      "why": "Niche 2027 #16 NY private; 10 NMSF (2026); arts-centered, no grades."
+    },
+    {
+      "name": "Hackley School",
+      "city": "Tarrytown",
+      "control": "private",
+      "why": "Day + 5-day boarding. Niche 2027 #15 NY private; 7 NMSF (2026)."
+    },
+    {
+      "name": "Scarsdale High School",
+      "city": "Scarsdale",
+      "control": "public",
+      "why": "District public. Niche 2027 #9 NY public; 29 NMSF (2026), most of any non-exam NY public."
+    },
+    {
+      "name": "Great Neck South High School",
+      "city": "Great Neck",
+      "control": "public",
+      "why": "District public. 23 NMSF (2026, district announcement and NMSC list); Niche 2027 #25 NY public."
+    },
+    {
+      "name": "Syosset High School",
+      "city": "Syosset",
+      "control": "public",
+      "why": "District public. Niche 2027 #7 NY public; 24 NMSF (2026, district announcement)."
+    },
+    {
+      "name": "Jericho High School",
+      "city": "Jericho",
+      "control": "public",
+      "why": "District public. Niche 2027 #10 NY public; 20 NMSF (2026)."
+    },
+    {
+      "name": "The Nightingale-Bamford School",
+      "city": "New York",
+      "control": "private",
+      "why": "Girls. Niche 2027 #10 NY private."
+    },
+    {
+      "name": "Staten Island Technical High School",
+      "city": "Staten Island",
+      "control": "public",
+      "why": "Exam (SHSAT) public. Niche 2027 #5 NY public; 14 NMSF (2026)."
+    },
+    {
+      "name": "High School for Math, Science and Engineering at City College",
+      "city": "New York",
+      "control": "public",
+      "why": "Exam (SHSAT) public, ~576 students. Niche 2027 #3 NY public; 7 NMSF (2026)."
+    },
+    {
+      "name": "Townsend Harris High School",
+      "city": "Flushing",
+      "control": "public",
+      "why": "Selective screened public. Niche 2027 #4 NY public; 4 NMSF (2026)."
+    },
+    {
+      "name": "Brooklyn Technical High School",
+      "city": "Brooklyn",
+      "control": "public",
+      "why": "Exam (SHSAT) public. 42 NMSF (2026), third most in NY; Niche 2027 #15 NY public; PSAL boys volleyball top-4 ranked (MaxPreps spring 2026)."
+    },
+    {
+      "name": "Edgemont Junior-Senior High School",
+      "city": "Scarsdale",
+      "control": "public",
+      "why": "Small district public. 21 NMSF (2026) per NMSC list, one of the highest per-capita counts among NY publics."
+    },
+    {
+      "name": "High School of American Studies at Lehman College",
+      "city": "Bronx",
+      "control": "public",
+      "why": "Exam (SHSAT) public, ~393 students. Niche 2027 #8 NY public."
+    },
+    {
+      "name": "Avenues The World School",
+      "city": "New York",
+      "control": "private",
+      "why": "Niche 2027 #9 NY private; 4 NMSF (2026); Harvard, Princeton, Stanford, Yale among listed destinations (College Transitions)."
+    },
+    {
+      "name": "BASIS Independent Brooklyn",
+      "city": "Brooklyn",
+      "control": "private",
+      "why": "Niche 2027 #6 NY private; 3 NMSF (2026); accelerated AP-heavy curriculum."
+    },
+    {
+      "name": "BASIS Independent Manhattan",
+      "city": "New York",
+      "control": "private",
+      "why": "Niche 2027 #3 NY private; small upper school (303 students total)."
+    },
+    {
+      "name": "Convent of the Sacred Heart",
+      "city": "New York",
+      "control": "private",
+      "why": "Girls, Catholic. Niche 2027 #12 NY private; 2 NMSF (2026)."
+    },
+    {
+      "name": "The Masters School",
+      "city": "Dobbs Ferry",
+      "control": "private",
+      "why": "Day + boarding. 6 NMSF (2026); boys varsity volleyball reached NYSAIS semifinals (school paper)."
+    },
+    {
+      "name": "Manhasset Secondary School",
+      "city": "Manhasset",
+      "control": "public",
+      "why": "District public. Niche 2027 #11 NY public; 12 NMSF (2026)."
+    },
+    {
+      "name": "Half Hollow Hills High School West",
+      "city": "Dix Hills",
+      "control": "public",
+      "why": "District public. Niche 2027 #6 NY public; 5 NMSF (2026)."
+    },
+    {
+      "name": "Roslyn High School",
+      "city": "Roslyn Heights",
+      "control": "public",
+      "why": "District public. Niche 2027 #12 NY public; 6 NMSF (2026)."
+    },
+    {
+      "name": "Horace Greeley High School",
+      "city": "Chappaqua",
+      "control": "public",
+      "why": "District public. 12 NMSF (2026)."
+    },
+    {
+      "name": "The Brooklyn Latin School",
+      "city": "Brooklyn",
+      "control": "public",
+      "why": "Exam (SHSAT) public, IB. US News 2026-27 #1 in NY and #73 nationally; Niche 2027 #13 NY public; 4 NMSF (2026)."
+    },
+    {
+      "name": "Friends Academy",
+      "city": "Locust Valley",
+      "control": "private",
+      "why": "Quaker day school, Long Island. Niche 2027 #18 NY private; 4 NMSF (2026)."
+    },
+    {
+      "name": "Emma Willard School",
+      "city": "Troy",
+      "control": "private",
+      "why": "Girls, day + boarding; the leading upstate boarding school on the lists opened. 3 NMSF (2026)."
+    },
+    {
+      "name": "Pittsford Mendon High School",
+      "city": "Pittsford",
+      "control": "public",
+      "why": "District public (Rochester area), the top upstate school on Niche 2027 (#19 NY public); 9 NMSF (2026)."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "NYSPHSAA (public schools outside NYC); also PSAL (NYC publics), CHSAA (Catholic) and NYSAISAA (independent schools)",
+    "since": null,
+    "season": "Fall for NYSPHSAA; spring for PSAL, CHSAA and NYSAISAA",
+    "note": "NYSPHSAA runs a boys volleyball state championship in the fall in two divisions (2025 finals Nov 22-23 at Roberts Wesleyan / Finger Lakes CC; Penfield and Eastport-South Manor were the 2024 Division 1 and 2 champions). NYC public schools play in the PSAL in spring (MaxPreps 'Section 12 PSAL Boys Volleyball Spring 2026'), Catholic schools in the CHSAA in spring, and independent schools in NYSAISAA in spring (recent champions per Wikipedia: Calhoun 2022-23, Trinity 2024, UNIS 2025). The first year of the NYSPHSAA state tournament was not confirmed on a page opened; a search snippet said 'since 2010' but the source page could not be opened, so 'since' is null.",
+    "source": "https://nysphsaa.org/news/2025/11/19/robert-wesleyan-university-and-finger-lakes-community-college-host-nysphsaa-boys-volleyball-championships-for-first-time.aspx"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in New York (via Stacker; niche.com returned 403)",
+      "url": "https://stacker.com/stories/new-york/best-private-high-schools-new-york"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in New York (via Stacker; niche.com returned 403)",
+      "url": "https://stacker.com/stories/new-york/best-public-high-schools-new-york"
+    },
+    {
+      "label": "NMSC Semifinalists in the 2026 National Merit Scholarship Program, New York list (counted per school)",
+      "url": "https://huntingtonnow.com/wp-content/uploads/2025/09/26-NY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+      "label": "US News 2026-27 Best High Schools, NY schools in national ranking (Fox 5 NY). Note: NY AP data was not shared with US News this cycle",
+      "url": "https://www.fox5ny.com/news/best-public-high-schools-ny-nj-2026-us-news"
+    },
+    {
+      "label": "College Transitions: Best Private Schools in NYC (SAT/ACT, destinations)",
+      "url": "https://www.collegetransitions.com/blog/private-high-schools-nyc/"
+    },
+    {
+      "label": "InGenius Prep: Best private high schools for college admissions (Ivy+ enrollment shares)",
+      "url": "https://ingeniusprep.com/blog/best-private-high-schools-college-admissions/"
+    },
+    {
+      "label": "NYSPHSAA 2025 Boys Volleyball State Championships release",
+      "url": "https://nysphsaa.org/news/2025/11/19/robert-wesleyan-university-and-finger-lakes-community-college-host-nysphsaa-boys-volleyball-championships-for-first-time.aspx"
+    },
+    {
+      "label": "Wikipedia: NYSPHSAA (sports by season)",
+      "url": "https://en.wikipedia.org/wiki/New_York_State_Public_High_School_Athletic_Association"
+    },
+    {
+      "label": "Wikipedia: NYSAISAA (boys volleyball, spring)",
+      "url": "https://en.wikipedia.org/wiki/New_York_State_Association_of_Independent_Schools_Athletic_Association"
+    },
+    {
+      "label": "MaxPreps Section 12 PSAL boys volleyball (spring 2026)",
+      "url": "https://www.maxpreps.com/ny/section-12-psal/volleyball/boys/rankings/1"
+    }
+  ]
+}
