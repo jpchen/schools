@@ -1,0 +1,1322 @@
+{
+ "state": "NJ",
+ "part": 1,
+ "schools": [
+  {
+   "id": "nj-lawrenceville-school",
+   "name": "The Lawrenceville School",
+   "state": "NJ",
+   "city": "Lawrenceville",
+   "metro": null,
+   "website": "https://www.lawrenceville.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12, PG",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 827,
+   "enrollmentHS": 827,
+   "gradClassSize": 228,
+   "tuition": {
+    "day": 68060,
+    "boarding": 82710,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Comprehensive tuition; Fifth Form (12th grade) families pay an additional $525 for senior-year events."
+   },
+   "hsm": {
+    "harvard": 25,
+    "stanford": 14,
+    "mit": 7,
+    "window": "last five classes (school does not name them; list read Dec 2026)",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's college counseling page lists every college where five or more Lawrentians matriculated 'in the last five years', with counts. The page does not say which five graduating classes are covered.",
+    "source": "https://www.lawrenceville.org/academics/college-counseling"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": 17,
+    "note": "Boarding School Review 2026-27 profile; not found on the school's own pages",
+    "source": "https://www.boardingschoolreview.com/lawrenceville-school-profile"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1455,
+    "actAvg": 33,
+    "nationalMerit": {
+     "semifinalists": 15,
+     "year": 2026,
+     "source": "https://patch.com/new-jersey/lawrenceville/17-lawrenceville-students-named-national-merit-scholarship-semifinalists"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in New Jersey (Niche 2027, via Stacker); #5 Best Private High School in America (Niche 2026 edition, Wayback snapshot 2026-05-10)",
+    "usNewsRank": null,
+    "text": "Niche's 2026 edition ranks it #5 among private high schools in America (archived list, snapshot 2026-05-10), which sets level 5; the 2027 national list could not be opened, but Niche 2027 keeps it #1 in New Jersey. Average SAT 1455 and ACT 33 per Boarding School Review's 2026-27 profile (the school publishes no test averages). 15 National Merit semifinalists in the 2026 program (Patch) against a class of 228. The 2026-27 catalog labels no course AP; Honors Calculus AB/BC and Honors Statistics prepare for the AP exam."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Honors Calculus BC, Honors Calculus-Based Probability & Statistics (includes proofs of key results), Math Seminar: Number Theory (formal logic, proof-writing, congruences, Chinese Remainder Theorem, cryptography). No multivariable calculus or linear algebra course is listed in the 2026-27 catalog.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1788547372/lawrencevilleorg/flb57szebukchjsesrzt/course-catalog.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's athletics site lists every team; volleyball appears only as Girls Varsity and Girls Junior Varsity. No boys' volleyball team.",
+    "source": "https://athletics.lawrenceville.org"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Gruss Center for Art and Design and Hutchins Galleries on campus; Lawrenceville Philharmonic and Collegium orchestras, jazz ensembles, Lawrenceville Singers and the auditioned Lawrentians; advanced theatre studios (acting/directing, design, musical theatre); ceramics and filmmaking sequences.",
+    "source": "https://resources.finalsite.net/images/v1788547372/lawrencevilleorg/flb57szebukchjsesrzt/course-catalog.pdf"
+   },
+   "highlights": "Harkness-method boarding school that publishes exact five-year matriculation counts: 25 to Harvard, 14 to Stanford, 7 to MIT, 32 to Princeton.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.lawrenceville.org/admission/tuition-aid"
+    },
+    {
+     "label": "College counseling page (five-year matriculation counts)",
+     "url": "https://www.lawrenceville.org/academics/college-counseling"
+    },
+    {
+     "label": "Course catalog 2026-27",
+     "url": "https://resources.finalsite.net/images/v1788547372/lawrencevilleorg/flb57szebukchjsesrzt/course-catalog.pdf"
+    },
+    {
+     "label": "Athletics site (team list)",
+     "url": "https://athletics.lawrenceville.org"
+    },
+    {
+     "label": "Boarding School Review profile 2026-27 (enrollment, class size, ratio, SAT/ACT, acceptance rate)",
+     "url": "https://www.boardingschoolreview.com/lawrenceville-school-profile"
+    },
+    {
+     "label": "College Transitions profile (class of 2026 size 228, catalog notes)",
+     "url": "https://www.collegetransitions.com/blog/the-lawrenceville-school-college-matriculation-and-academic-profile-2026/"
+    },
+    {
+     "label": "National Merit semifinalists, 2026 program (Patch)",
+     "url": "https://patch.com/new-jersey/lawrenceville/17-lawrenceville-students-named-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Niche 2027 NJ private ranking via Stacker",
+     "url": "https://stacker.com/new-jersey/best-private-high-schools-new-jersey"
+    },
+    {
+     "label": "Niche 2026 Best Private High Schools in America, ranks 1-25 (Wayback 2026-05-10)",
+     "url": "https://web.archive.org/web/20260510220910/https://www.niche.com/k12/search/best-private-high-schools/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 4 -> 5: Niche 2026 edition national rank #5 (archived list) meets the rubric's top-50 criterion; nicheRank and text updated",
+     "arts.text: removed 'Kirby Arts Center', which is not on the pages opened"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "math",
+     "volleyball",
+     "classSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "boarding",
+     "arts",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "nj-princeton-international-school-of-mathematics-and-science",
+   "name": "Princeton International School of Mathematics and Science",
+   "state": "NJ",
+   "city": "Princeton",
+   "metro": null,
+   "website": "https://www.prismsus.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 120,
+   "enrollmentHS": 120,
+   "gradClassSize": 33,
+   "tuition": {
+    "day": 51000,
+    "boarding": 70000,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Boarding figure is a comprehensive fee for tuition, room and board."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 12,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School list states it 'represents all institutions where PRISMS students have matriculated in the past four years (2023-2026)'. MIT is listed with 12; Stanford is listed without a number (entries without a number are read as one student); Harvard does not appear on the list.",
+    "source": "https://www.prismsus.org/source/pdfs/PRISMS_matriculations_list.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 4,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1464,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 15,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in New Jersey (Niche 2027, via Stacker); #43 Best Private High School in America (Niche 2026 edition, Wayback snapshot 2026-05-10)",
+    "usNewsRank": null,
+    "text": "Niche's 2026 edition ranks it #43 among private high schools in America (archived list, snapshot 2026-05-10), which sets level 5; the 2027 national list could not be opened, but Niche 2027 ranks it #2 in New Jersey. School profile 2026-27: SAT averages for 2025-26 of 761 Math and 703 Verbal (1464 combined). In May 2026, 82 students took 273 AP exams; 78% scored 4 or higher. The profile also cites Niche's #3 Best High School for STEM in the USA."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Multivariable Calculus, Differential Equations, Linear Algebra, Game Theory (all post-AP); AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://www.prismsus.org/source/pdfs/PRISMS-Course-Catalog.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team: the school lists four varsity teams (soccer, tennis, basketball, volleyball), and its October 2025 sports report identifies the volleyball team as the girls' team, playing in the fall.",
+    "source": "https://prismsus.org/news/PRISMS_sports_teams_25"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Catalog lists Visual Art, AP Visual Arts Studio, Music Theory and Introduction to Musical Composition; choir, jazz band and theatre run as student clubs.",
+    "source": "https://www.prismsus.org/source/pdfs/PRISMS-Course-Catalog.pdf"
+   },
+   "highlights": "120-student STEM boarding and day school where every student completes a two-year original research project; 12 of its 2023-2026 graduates enrolled at MIT.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.prismsus.org/admissions/tuition-affordability.html"
+    },
+    {
+     "label": "School profile 2026-27",
+     "url": "https://www.prismsus.org/source/pdfs/prisms_school_profile.pdf"
+    },
+    {
+     "label": "Matriculation list 2023-2026",
+     "url": "https://www.prismsus.org/source/pdfs/PRISMS_matriculations_list.pdf"
+    },
+    {
+     "label": "Course catalog 2026-27",
+     "url": "https://www.prismsus.org/source/pdfs/PRISMS-Course-Catalog.pdf"
+    },
+    {
+     "label": "Clubs and athletics",
+     "url": "https://www.prismsus.org/student-life/clubs-athletics.html"
+    },
+    {
+     "label": "Niche 2027 NJ private ranking via Stacker",
+     "url": "https://stacker.com/new-jersey/best-private-high-schools-new-jersey"
+    },
+    {
+     "label": "Niche 2026 Best Private High Schools in America, ranks 26-50 (Wayback 2026-05-10)",
+     "url": "https://web.archive.org/web/20260510220911/https://www.niche.com/k12/search/best-private-high-schools/?page=2"
+    },
+    {
+     "label": "PRISMS fall 2025 sports report (girls' volleyball)",
+     "url": "https://prismsus.org/news/PRISMS_sports_teams_25"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 4 -> 5: Niche 2026 edition national rank #43 (archived list) meets the rubric's top-50 criterion; nicheRank and text updated",
+     "2026-12-31: volleyball.level null -> 0: school news shows its varsity volleyball team is the girls' team"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.apCount",
+     "math",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "boarding",
+     "arts",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "nj-high-technology-high-school",
+   "name": "High Technology High School",
+   "state": "NJ",
+   "city": "Lincroft",
+   "metro": null,
+   "website": "https://www.hths.mcvsd.org/o/hths",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Pre-engineering career academy of the Monmouth County Vocational School District; admission by application (criteria page not opened in this pass)",
+   "enrollment": 284,
+   "enrollmentHS": 284,
+   "gradClassSize": 67,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile gives no college-by-college counts.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Not found",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1508,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 13,
+     "year": 2026,
+     "source": "https://www.hths.mcvsd.org/o/hths/page/school-profile"
+    },
+    "apCount": 8,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Public High School in New Jersey (Niche 2027, via Stacker); #47 Best Public High School in America (Niche 2026 edition, Wayback snapshot 2025-11-14)",
+    "usNewsRank": "#28 National, #1 New Jersey (2026-27)",
+    "text": "School profile, class of 2026 (67 graduates): SAT means 745 Reading & Writing and 763 Math (1508), and 13 National Merit semifinalists (19% of the class). US News 2026-27 ranks it #28 nationally and #1 in New Jersey. AP courses offered: Biology, Calculus AB and BC, Chemistry, Computer Science A, Physics C (both), Statistics."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Multivariable Calculus, Discrete Mathematics, AP Calculus BC, AP Statistics (no linear algebra on the school's course list)",
+    "via": null,
+    "source": "https://www.hths.mcvsd.org/o/hths/page/courses"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team: the school is not on MaxPreps' statewide list of New Jersey boys' volleyball teams (200 schools), its website has no athletics section, and its entry in the 2023-24 state performance report lists only clubs.",
+    "source": "https://www.maxpreps.com/nj/volleyball/boys/schools/"
+   },
+   "arts": {
+    "level": 1,
+    "text": "The school's course list shows no music, theater or studio art courses; its only Visual & Performing Arts entry is Introduction to Engineering Design.",
+    "source": "https://www.hths.mcvsd.org/o/hths/page/courses"
+   },
+   "highlights": "Pre-engineering academy on the Brookdale Community College campus; US News' #1 STEM high school in the country.",
+   "sources": [
+    {
+     "label": "School profile (class of 2026 SAT, National Merit, AP courses)",
+     "url": "https://www.hths.mcvsd.org/o/hths/page/school-profile"
+    },
+    {
+     "label": "Course list",
+     "url": "https://www.hths.mcvsd.org/o/hths/page/courses"
+    },
+    {
+     "label": "US News 2026-27 NJ top 20 (The Digest)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    },
+    {
+     "label": "Niche 2027 NJ public ranking via Stacker",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "Average SAT by school, 2023-24 state data (Patch): 1512",
+     "url": "https://patch.com/new-jersey/across-nj/nj-sat-scores-released-2024-see-top-school-performances-county"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in America, ranks 26-50 (Wayback 2025-11-14)",
+     "url": "https://web.archive.org/web/20251114024022/https://www.niche.com/k12/search/best-public-high-schools/?page=2"
+    },
+    {
+     "label": "School profile, archived copy read (Wayback 2026-11-15)",
+     "url": "https://web.archive.org/web/20261115013901/https://www.hths.mcvsd.org/o/hths/page/school-profile"
+    },
+    {
+     "label": "MaxPreps: New Jersey boys volleyball teams (statewide list)",
+     "url": "https://www.maxpreps.com/nj/volleyball/boys/schools/"
+    },
+    {
+     "label": "NJ School Performance Report 2023-24 (clubs list)",
+     "url": "https://www.nj.gov/education/sprreports/202324/School-Detail/25-3260-010.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.nicheRank: added Niche 2026 edition national rank #47 from the archived list (level unchanged)",
+     "2026-12-31: volleyball.level null -> 0 from MaxPreps' statewide team list and the state performance report"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "gradClassSize",
+     "grades",
+     "tuition",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "nj-bergen-county-academies",
+   "name": "Bergen County Academies",
+   "state": "NJ",
+   "city": "Hackensack",
+   "metro": null,
+   "website": "https://www.bergen.org/bergencountyacademies",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Free magnet school for Bergen County residents; admission by application, entrance exam and interview",
+   "enrollment": 1130,
+   "enrollmentHS": 1130,
+   "gradClassSize": 272,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": 20,
+    "stanford": 5,
+    "mit": 20,
+    "window": "2021-24",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the 'College Enrollments 2021-2024' table in the Class of 2025 school profile, the newest profile found (the Class of 2023 profile gave Harvard 24, Stanford 5, MIT 17 for 2019-2022). Separately, PolarisList (via NJ Family) reported 4 Harvard and 5 MIT for 2023-24 graduates; Stanford was not covered.",
+    "source": "https://www.bergen.org/cms/lib/NJ02213295/Centricity/Domain/688/BCA%20School%20Profile%202025.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": 19,
+    "note": "Class of 2025 school profile",
+    "source": "https://www.bergen.org/cms/lib/NJ02213295/Centricity/Domain/688/BCA%20School%20Profile%202025.pdf"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1472,
+    "actAvg": 33,
+    "nationalMerit": {
+     "semifinalists": 26,
+     "year": 2025,
+     "source": "https://www.bergen.org/cms/lib/NJ02213295/Centricity/Domain/688/BCA%20School%20Profile%202025.pdf"
+    },
+    "apCount": 14,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in New Jersey (Niche 2027, via Stacker); #32 Best Public High School in America (Niche 2026 edition, Wayback snapshot 2025-11-14)",
+    "usNewsRank": "#78 National, #6 New Jersey (2026-27)",
+    "text": "Niche's 2026 edition ranks it #32 among public high schools in America (archived list, snapshot 2025-11-14), which sets level 5; the 2027 national rank could not be opened (it is outside the 2027 top 25). Class of 2025 profile: average SAT 1472 (726 EBRW, 746 Math), average ACT 33, 26 National Merit semifinalists in a class of 272 (9.6%). State data for 2023-24 showed an average SAT of 1461 (Patch). US News 2026-27 ranks it #78 nationally. Also offers IB courses; the profile lists 14 AP courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Multivariable Calculus, Linear Algebra/Differential Equations, Advanced Math Topics, AP Calculus BC+, IB Math SL/HL (listed as post-AP/IB courses in the Class of 2025 profile)",
+    "via": null,
+    "source": "https://www.bergen.org/cms/lib/NJ02213295/Centricity/Domain/688/BCA%20School%20Profile%202025.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "BCA students play for the district-wide Bergen Tech Knights (five campuses, Big North Conference). Boys' varsity volleyball went 8-11 in 2026, 13-8 in 2025 and 14-13 in 2024, when MaxPreps marks two playoff matches (East Orange Campus, Clifton). Not a state or sectional finalist in 2024-2026.",
+    "source": "https://www.maxpreps.com/nj/hackensack/bergen-tech-knights/volleyball/boys/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "One of the seven academies is the Academy for Visual & Performing Arts, with Music, Theatre and Visual concentrations (college-level music theory, acting/dance/voice sequences, design and animation); named a Model School in the Arts by the NJ Department of Education; students performed at Lincoln Center's Young Musicians Concert in May 2025.",
+    "source": "https://www.bergen.org/cms/lib/NJ02213295/Centricity/Domain/688/BCA%20School%20Profile%202025.pdf"
+   },
+   "highlights": "Seven-academy county magnet with professional research labs (stem cell, nanotechnology, electron microscopy) and a required senior-year internship.",
+   "sources": [
+    {
+     "label": "Class of 2025 school profile (enrollment 1,131, 272 seniors, SAT/ACT, acceptance rate, courses, college enrollments 2021-2024)",
+     "url": "https://www.bergen.org/cms/lib/NJ02213295/Centricity/Domain/688/BCA%20School%20Profile%202025.pdf"
+    },
+    {
+     "label": "School homepage (news: 26 National Merit semifinalists, Lincoln Center)",
+     "url": "https://www.bergen.org/bergencountyacademies"
+    },
+    {
+     "label": "Bergen Tech Knights athletics",
+     "url": "https://www.bergen.org/Page/5207.html"
+    },
+    {
+     "label": "MaxPreps Bergen Tech boys volleyball",
+     "url": "https://www.maxpreps.com/nj/hackensack/bergen-tech-knights/volleyball/boys/"
+    },
+    {
+     "label": "MaxPreps 2023-24 schedule (playoff matches)",
+     "url": "https://www.maxpreps.com/nj/hackensack/bergen-tech-knights/volleyball/boys/23-24/schedule/"
+    },
+    {
+     "label": "NJSIAA boys volleyball championship history 1988-2026",
+     "url": "https://www.njsiaa.org/sites/default/files/documents/2020-11/2020-volleyball-history.pdf"
+    },
+    {
+     "label": "National Merit semifinalists 2025 program, Bergen County (Patch)",
+     "url": "https://patch.com/new-jersey/ridgewood/bergen-county-teens-announced-2025-national-merit-semifinalists"
+    },
+    {
+     "label": "Average SAT by school, 2023-24 state data (Patch)",
+     "url": "https://patch.com/new-jersey/across-nj/nj-sat-scores-released-2024-see-top-school-performances-county"
+    },
+    {
+     "label": "US News 2026-27 NJ top 20 (The Digest)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    },
+    {
+     "label": "Niche 2027 NJ public ranking via Stacker",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "PolarisList 2023-24 graduates (NJ Family)",
+     "url": "https://www.njfamily.com/?p=222253"
+    },
+    {
+     "label": "Wikipedia (official website link, admissions process, NCES enrollment 2024-25)",
+     "url": "https://en.wikipedia.org/wiki/Bergen_County_Academies"
+    },
+    {
+     "label": "Class of 2023 school profile (older; college enrollments 2019-2022)",
+     "url": "https://bca-admissions.bergen.org/pdfs/BCA_School_Profile.pdf"
+    },
+    {
+     "label": "Niche 2026 Best Public High Schools in America, ranks 26-50 (Wayback 2025-11-14)",
+     "url": "https://web.archive.org/web/20251114024022/https://www.niche.com/k12/search/best-public-high-schools/?page=2"
+    }
+   ],
+   "dated": [
+    "hsm",
+    "math",
+    "apCount"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: replaced 2019-22 counts (Harvard 24, Stanford 5, MIT 17) with the newer Class of 2025 profile's 2021-24 counts (Harvard 20, Stanford 5, MIT 20); source URL fixed",
+     "gradClassSize 265 -> 272 (class of 2025)",
+     "admitRate 22 -> 19 (Class of 2025 profile)",
+     "academics.satAvg 1461 (2023-24 state data) -> 1472 (class of 2025, school profile)",
+     "academics.level 4 -> 5: Niche 2026 edition national rank #32 (archived list) meets the rubric's top-50 criterion; nicheRank and text updated",
+     "math.source, arts.source, nationalMerit.source and course list moved to the Class of 2025 profile; dated list reduced to hsm, math, apCount"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "selective",
+     "grades",
+     "tuition",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "nj-edison-academy-magnet-school",
+   "name": "Edison Academy Magnet School",
+   "state": "NJ",
+   "city": "Edison",
+   "metro": null,
+   "website": "https://eams.mcmsnj.net",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Middlesex County 8th graders apply; fewer than 10% of applicants accepted",
+   "enrollment": 173,
+   "enrollmentHS": 173,
+   "gradClassSize": 44,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 profile lists 'Colleges Attended by the Class of 2026 (44 students)' by name without counts. MIT and Stanford are on the list (at least one each, so recorded as a floor of 1); Harvard is not on the list.",
+    "source": "https://resources.finalsite.net/images/v1788968635/mcvtsnet/jnxj6ey7whsracoy539h/SchoolProfile2026-2027.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": null,
+    "note": "'Less than 10% of applicants are accepted' (school profile 2026-27); no exact figure",
+    "source": "https://resources.finalsite.net/images/v1788968635/mcvtsnet/jnxj6ey7whsracoy539h/SchoolProfile2026-2027.pdf"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1475,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1788968635/mcvtsnet/jnxj6ey7whsracoy539h/SchoolProfile2026-2027.pdf"
+    },
+    "apCount": 14,
+    "nicheGrade": "A+",
+    "nicheRank": "#24 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#40 National, #2 New Jersey (2026-27)",
+    "text": "US News 2026-27 ranks it #40 nationally, which sets level 5. School profile, class of 2026 (44 students): SAT means 721 ERW and 754 Math (1475), 6 National Merit semifinalists. State data for 2023-24 showed an average SAT of 1530, the highest in New Jersey (Patch). 515 AP exams in 2026 with a 4.4 average score. AP count is from the campus catalog plus the profile's course grid."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Calculus III, Differential Equations, Linear Algebra (Honors), Discrete Mathematics (Honors); AP Calculus BC in grade 11",
+    "via": "Listed in the school's own catalog; Calculus III, Differential Equations, Linear Algebra and Discrete Mathematics are marked as carrying Middlesex College credit",
+    "source": "https://sites.google.com/mcvts.net/mcms-course-catalog/academic-programs-by-campus/academy-at-edison"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's official athletic website lists its teams as boys' soccer and boys' and girls' tennis (varsity and JV) only; no volleyball.",
+    "source": "https://289676.digitalsports.com/pages/calendar/schedule.php"
+   },
+   "arts": {
+    "level": 1,
+    "text": "The profile's four-year course grid shows Visual Arts in grade 9 and one art slot in grade 12; the campus course catalog lists no music or theater courses.",
+    "source": "https://resources.finalsite.net/images/v1788968635/mcvtsnet/jnxj6ey7whsracoy539h/SchoolProfile2026-2027.pdf"
+   },
+   "highlights": "Engineering career academy of about 44 students per class on the Middlesex College campus, with an optional associate degree in mathematics.",
+   "sources": [
+    {
+     "label": "School profile 2026-27",
+     "url": "https://resources.finalsite.net/images/v1788968635/mcvtsnet/jnxj6ey7whsracoy539h/SchoolProfile2026-2027.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://eams.mcmsnj.net/about-us/school-profile"
+    },
+    {
+     "label": "Course catalog, Academy at Edison",
+     "url": "https://sites.google.com/mcvts.net/mcms-course-catalog/academic-programs-by-campus/academy-at-edison"
+    },
+    {
+     "label": "Official athletic website (team list)",
+     "url": "https://289676.digitalsports.com/pages/calendar/schedule.php"
+    },
+    {
+     "label": "District athletics schedules page",
+     "url": "https://sites.google.com/mcvts.net/athletics/athletic-schedules"
+    },
+    {
+     "label": "US News 2026-27 NJ top 20 (The Digest)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    },
+    {
+     "label": "Niche 2027 NJ public ranking via Stacker",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "Average SAT by school, 2023-24 state data (Patch)",
+     "url": "https://patch.com/new-jersey/across-nj/nj-sat-scores-released-2024-see-top-school-performances-county"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.courses: Calculus III and Differential Equations are not labelled Honors in the catalog; names fixed",
+     "math.via: added that the four post-BC courses are marked in the catalog as carrying Middlesex College credit (level unchanged)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "gradClassSize",
+     "admitRate",
+     "selective",
+     "grades",
+     "tuition",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "nj-pingry-school",
+   "name": "The Pingry School",
+   "state": "NJ",
+   "city": "Basking Ridge",
+   "metro": null,
+   "website": "https://www.pingry.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1205,
+   "enrollmentHS": 593,
+   "gradClassSize": 149,
+   "tuition": {
+    "day": 57069,
+    "boarding": null,
+    "lower": 48463,
+    "year": "2026-27",
+    "note": "Grades 6-8 are $54,925. Mandatory lunch program adds $2,141 per year; books, laptop and uniform fees are extra. Lower School (K-5) is on a separate campus in Short Hills."
+   },
+   "hsm": {
+    "harvard": 10,
+    "stanford": 7,
+    "mit": 6,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School profile 2025-26 gives matriculations for the classes of 2022-2025 (Harvard 7, Stanford 5, MIT 5); the school's class of 2026 list adds Harvard 3, Stanford 2, MIT 1.",
+    "source": "https://resources.finalsite.net/images/v1759842908/pingry/zw7bxglgce9crkp0le12/2025-2026PingrySchoolProfile2Page.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": 15,
+    "note": "School's At-A-Glance page",
+    "source": "https://www.pingry.org/we-are-pingry/pingry-at-a-glance"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 13,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1759842908/pingry/zw7bxglgce9crkp0le12/2025-2026PingrySchoolProfile2Page.pdf"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Private High School in New Jersey (Niche 2027, via Stacker); #44 Best Private High School in America (Niche 2026 edition, Wayback snapshot 2026-05-10)",
+    "usNewsRank": null,
+    "text": "Niche's 2026 edition ranks it #44 among private high schools in America (archived list, snapshot 2026-05-10), which sets level 5; the 2027 national list could not be opened, and Niche 2027 ranks it #8 in New Jersey. The school publishes middle-50% ranges, not averages: SAT 1360-1540 and ACT 30-35 (profile 2025-26). 13 National Merit semifinalists in the class of 2026 (8.7% of 149). 20 AP courses plus 8 post-AP Advanced Topics courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Linear Algebra, Differential Equations, Number Theory, Discrete Mathematics, Math 6: Mathematics Seminar, AP Calculus BC (course descriptions could not be opened, so proof content is unverified)",
+    "via": null,
+    "source": "https://www.pingry.org/learn/upper-school/mathematics"
+   },
+   "math8": {
+    "level": 4,
+    "text": "Middle School math classes are grouped by ability, and the Middle School curriculum guide lists Advanced Algebra and Trigonometry Honors, a course beyond geometry.",
+    "source": "https://www.pingry.org/learn/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics site's spring team list (baseball, golf, lacrosse, softball, track, tennis and others) has no volleyball; no boys' volleyball team.",
+    "source": "https://gobigblue.pingry.org/teams/spring-clone"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School Wind Sinfonia, Jazz Ensemble, Glee Clubs and two auditioned a cappella groups (Balladeers, Buttondowns); drama and an Upper School winter musical; visual arts with the Hostetter Arts Center Gallery; about 30 musical or theatrical performances a year.",
+    "source": "https://www.pingry.org/experience/arts/music"
+   },
+   "highlights": "K-12 day school on three campuses guided by a student-written Honor Code; 35 sports and a post-AP Advanced Topics tier.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27 (Affording Pingry)",
+     "url": "https://www.pingry.org/apply/affordingpingry"
+    },
+    {
+     "label": "School profile 2025-26",
+     "url": "https://resources.finalsite.net/images/v1759842908/pingry/zw7bxglgce9crkp0le12/2025-2026PingrySchoolProfile2Page.pdf"
+    },
+    {
+     "label": "College matriculations, class of 2026",
+     "url": "https://www.pingry.org/we-are-pingry/news/post-detail-page/~board/migrated-news/post/college-matriculations-for-the-class-of-2026"
+    },
+    {
+     "label": "Pingry At-A-Glance",
+     "url": "https://www.pingry.org/we-are-pingry/pingry-at-a-glance"
+    },
+    {
+     "label": "Upper School mathematics courses",
+     "url": "https://www.pingry.org/learn/upper-school/mathematics"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://www.pingry.org/learn/middle-school"
+    },
+    {
+     "label": "Athletics: spring teams",
+     "url": "https://gobigblue.pingry.org/teams/spring-clone"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.pingry.org/experience/arts/music"
+    },
+    {
+     "label": "College Transitions tally of Pingry class lists 2022-2026",
+     "url": "https://www.collegetransitions.com/blog/pingry-school-college-matriculation-2022-2026/"
+    },
+    {
+     "label": "Niche 2027 NJ private ranking via Stacker",
+     "url": "https://stacker.com/new-jersey/best-private-high-schools-new-jersey"
+    },
+    {
+     "label": "Niche 2026 Best Private High Schools in America, ranks 26-50 (Wayback 2026-05-10)",
+     "url": "https://web.archive.org/web/20260510220911/https://www.niche.com/k12/search/best-private-high-schools/?page=2"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 5: Niche 2026 edition national rank #44 (archived list) meets the rubric's top-50 criterion; nicheRank and text updated",
+     "studentTeacherRatio 6 -> null: not on the At-A-Glance page, profile or any page opened"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "classSize",
+     "admitRate",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "hasES",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "nj-newark-academy",
+   "name": "Newark Academy",
+   "state": "NJ",
+   "city": "Livingston",
+   "metro": null,
+   "website": "https://www.newarka.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 691,
+   "enrollmentHS": 490,
+   "gradClassSize": 118,
+   "tuition": {
+    "day": 55525,
+    "boarding": null,
+    "lower": 55525,
+    "year": "2026-27",
+    "note": "Plus $2,350 in required fees. The school states one tuition figure for all grades."
+   },
+   "hsm": {
+    "harvard": 8,
+    "stanford": 2,
+    "mit": 3,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's 'Colleges and Universities Attended by Newark Academy Graduates, 2023-2026', which gives a count for every college.",
+    "source": "https://newarka.myschoolapp.com/ftpimages/85/download/download_11879339.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2026,
+     "source": "https://newarka.myschoolapp.com/ftpimages/85/download/download_8656832.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in New Jersey (Niche 2027, via Stacker); #49 Best Private High School in America (Niche 2026 edition, Wayback snapshot 2026-05-10)",
+    "usNewsRank": null,
+    "text": "Niche's 2026 edition ranks it #49 among private high schools in America (archived list, snapshot 2026-05-10), which sets level 5; the 2027 national list could not be opened, but Niche 2027 ranks it #4 in New Jersey. The school publishes no test averages: its 2026-27 profile gives middle-50% ranges for the class of 2026 of SAT 670-760 Reading/Writing and 670-790 Math, ACT composite 31-35. 9 National Merit semifinalists in the class of 2026. IB World School: 206 students sat 1,260 IB exams in May 2025 (94.7% scored 4+); 170 students also sat 227 AP exams; the number of AP courses offered was not counted."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Multivariable Calculus (through Green's and Stokes' theorems), Differential Equations (after BC Calculus), Discrete Mathematics and Other Advanced Topics, IB Math Analysis HL, AP Calculus AB/BC",
+    "via": null,
+    "source": "https://www.newarka.edu/how-we-learn/upper-school/us-curriculum-guide"
+   },
+   "math8": {
+    "level": 4,
+    "text": "Middle School curriculum guide lists Geometry Honors for grades 7-8 and Algebra 2/Trigonometry for grade 8.",
+    "source": "https://www.newarka.edu/how-we-learn/middle-school/ms-curriculum-guide"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's teams page lists Girls' Volleyball and Middle School Volleyball; spring teams are baseball, boys' and girls' golf, lacrosse, softball, boys' tennis and track. No boys' volleyball team.",
+    "source": "https://www.newarka.edu/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra and jazz programs, chorus, four theater courses, dance, ceramics and studio art, filmmaking and digital photography.",
+    "source": "https://www.newarka.edu/arts"
+   },
+   "highlights": "The only independent school in New Jersey offering the IB Diploma; every member of the class of 2027 takes at least one IB course.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.newarka.edu/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "School profile 2026-27",
+     "url": "https://newarka.myschoolapp.com/ftpimages/85/download/download_8656832.pdf"
+    },
+    {
+     "label": "Colleges attended by graduates, 2023-2026",
+     "url": "https://newarka.myschoolapp.com/ftpimages/85/download/download_11879339.pdf"
+    },
+    {
+     "label": "College counseling page",
+     "url": "https://www.newarka.edu/how-we-learn/college-counseling"
+    },
+    {
+     "label": "Upper School curriculum guide (mathematics)",
+     "url": "https://www.newarka.edu/how-we-learn/upper-school/us-curriculum-guide"
+    },
+    {
+     "label": "Middle School curriculum guide (mathematics)",
+     "url": "https://www.newarka.edu/how-we-learn/middle-school/ms-curriculum-guide"
+    },
+    {
+     "label": "Athletics teams",
+     "url": "https://www.newarka.edu/athletics/teams"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.newarka.edu/arts"
+    },
+    {
+     "label": "College Transitions: best private high schools in NJ (its undated, unsourced average SAT 1446 / ACT 31 was not used)",
+     "url": "https://www.collegetransitions.com/blog/best-private-high-school-nj-new-jersey/"
+    },
+    {
+     "label": "Niche 2027 NJ private ranking via Stacker",
+     "url": "https://stacker.com/new-jersey/best-private-high-schools-new-jersey"
+    },
+    {
+     "label": "Niche 2026 Best Private High Schools in America, ranks 26-50 (Wayback 2026-05-10)",
+     "url": "https://web.archive.org/web/20260510220911/https://www.niche.com/k12/search/best-private-high-schools/?page=2"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.satAvg 1446 -> null and actAvg 31 -> null: College Transitions gives them with no year or source, and an average ACT of 31 contradicts the school's own class of 2026 middle-50% range of 31-35",
+     "academics.level 4 -> 5: Niche 2026 edition national rank #49 (archived list) meets the rubric's top-50 criterion; nicheRank and text updated",
+     "studentTeacherRatio 8 -> null: not on the profile or any page opened"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "classSize",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "hasMS",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "nj-academy-for-mathematics-science-and-engineering",
+   "name": "The Academy for Mathematics, Science & Engineering",
+   "state": "NJ",
+   "city": "Rockaway",
+   "metro": null,
+   "website": "https://www.mcvts.org/schools/academy-for-math-science-engineering",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Morris County residents; competitive admission through the Morris County Vocational School District (28.4% of applicants admitted for 2021-22)",
+   "enrollment": 181,
+   "enrollmentHS": 181,
+   "gradClassSize": 43,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No college-by-college counts found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": 28.4,
+    "note": "Academy profile 2021-22",
+    "source": "https://drive.google.com/file/d/1YnCQHNxDjxRGIq56C3ZIkdblu8cmdvtr/view"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1517,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in New Jersey (Niche 2027, via Stacker); #20 Best Public High School in America (Niche 2027, Wayback snapshot 2026-11-10)",
+    "usNewsRank": null,
+    "text": "Niche 2027 ranks it #20 among public high schools in America (archived list, snapshot 2026-11-10) and #1 in New Jersey, which sets level 5. Average SAT 1517 (744 EBRW, 773 Math) for the class of 2021, from the academy's 2021-22 profile, the newest found; that also meets level 5 but is five years old. In 2021, 173 students took 982 AP exams, 80% scoring 4 or 5. AP count is from the same profile and includes courses taken at Morris Hills High School."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Calculus III - Multivariable (Honors), AP Calculus BC, AP Statistics (2021-22 profile; no linear algebra listed)",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1YnCQHNxDjxRGIq56C3ZIkdblu8cmdvtr/view"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team: academy students play for host Morris Hills High School, whose 2026-27 list of head coaches by sport shows girls' volleyball only. The vocational district's own teams do not include boys' volleyball either.",
+    "source": "https://mh.mhrd.org/athletics/head-coaches-2026-27"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Through Morris Hills High School: Advanced Band, Strings Ensemble, Chorus, AP Music Theory, AP Art History and three AP studio art courses (2021-22 profile). Theater offerings not verified.",
+    "source": "https://drive.google.com/file/d/1YnCQHNxDjxRGIq56C3ZIkdblu8cmdvtr/view"
+   },
+   "highlights": "Small academy (43 seniors in the class of 2022) housed in a technology center on the Morris Hills High School campus; students take 9 classes a year plus a technical internship.",
+   "sources": [
+    {
+     "label": "District page for the academy (address)",
+     "url": "https://www.mcvts.org/schools/academy-for-math-science-engineering"
+    },
+    {
+     "label": "Academy profile 2021-22",
+     "url": "https://drive.google.com/file/d/1YnCQHNxDjxRGIq56C3ZIkdblu8cmdvtr/view"
+    },
+    {
+     "label": "Morris County School of Technology athletics",
+     "url": "https://www.mcvts.org/athletics"
+    },
+    {
+     "label": "Niche 2027 NJ public ranking via Stacker",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "Wikipedia (location at Morris Hills, extracurriculars, links to profile)",
+     "url": "https://en.wikipedia.org/wiki/Academy_for_Mathematics,_Science,_and_Engineering"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in America, ranks 1-25 (Wayback 2026-11-10)",
+     "url": "https://web.archive.org/web/20261110082255/https://www.niche.com/k12/search/best-public-high-schools/"
+    },
+    {
+     "label": "Morris Hills High School head coaches 2026-27 (sports list)",
+     "url": "https://mh.mhrd.org/athletics/head-coaches-2026-27"
+    },
+    {
+     "label": "MaxPreps: New Jersey boys volleyball teams (statewide list)",
+     "url": "https://www.maxpreps.com/nj/volleyball/boys/schools/"
+    }
+   ],
+   "dated": [
+    "satAvg",
+    "apCount",
+    "math",
+    "arts",
+    "gradClassSize",
+    "admitRate"
+   ],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.nicheRank: added Niche 2027 national rank #20 from the archived list; level 5 now rests on that current ranking rather than only the 2021 SAT average; text updated",
+     "dated: 'academics' replaced by 'satAvg' and 'apCount' (the ranking is current, the profile figures are from 2021-22)",
+     "volleyball.text: clarified with the district team list actually shown on the athletics page (level stays null)",
+     "2026-12-31: volleyball.level null -> 0 from Morris Hills High School's 2026-27 coaches list"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "arts",
+     "admitRate",
+     "gradClassSize",
+     "enrollment",
+     "selective",
+     "grades",
+     "tuition",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "nj-union-county-magnet-high-school",
+   "name": "Union County Magnet High School",
+   "state": "NJ",
+   "city": "Scotch Plains",
+   "metro": null,
+   "website": "https://mhs.ucvts.org",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Full-time academy of the Union County Vocational-Technical Schools; admission by application (criteria page not opened in this pass)",
+   "enrollment": 297,
+   "enrollmentHS": 297,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list found on the school site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 20,
+   "admitRate": {
+    "pct": null,
+    "note": "Not found",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1448,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 18,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#59 National, #3 New Jersey (2026-27)",
+    "text": "Average SAT 1448 in 2023-24 state data (Patch) and US News 2026-27 rank of #59 nationally; both set level 4. The academic program guide lists 18 AP courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Multivariable Calculus, Linear Algebra, Mathematical Statistics and Data Sciences (calculus-based), AP Calculus II/BC, AP Statistics",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1UxS6osxZDt0h7Ksejxl-FTCT2OjkBzAmIc7VOfrp1Ao/edit?tab=t.0"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team: the school is not on MaxPreps' statewide list of New Jersey boys' volleyball teams (200 schools), and the 2023-24 state performance report lists only clubs and says students may play sports at their sending district.",
+    "source": "https://www.nj.gov/education/sprreports/202324/School-Detail/39-5260-040.pdf"
+   },
+   "arts": {
+    "level": 1,
+    "text": "The program guide lists Music Technology, Dance Lab and Technical Theatre Lab for non-majors and a required 10th-grade Dance Appreciation mini-course; no band, orchestra or choir.",
+    "source": "https://docs.google.com/document/d/1UxS6osxZDt0h7Ksejxl-FTCT2OjkBzAmIc7VOfrp1Ao/edit?tab=t.0"
+   },
+   "highlights": "Science, mathematics and technology magnet on the Union County Vocational-Technical Schools campus, with engineering electives through a senior capstone.",
+   "sources": [
+    {
+     "label": "School website",
+     "url": "https://mhs.ucvts.org"
+    },
+    {
+     "label": "Academic Program Guide",
+     "url": "https://docs.google.com/document/d/1UxS6osxZDt0h7Ksejxl-FTCT2OjkBzAmIc7VOfrp1Ao/edit?tab=t.0"
+    },
+    {
+     "label": "District website",
+     "url": "https://www.ucvts.org"
+    },
+    {
+     "label": "Wikipedia (campus location, NCES enrollment 2024-25)",
+     "url": "https://en.wikipedia.org/wiki/Union_County_Magnet_High_School"
+    },
+    {
+     "label": "US News 2026-27 NJ top 20 (The Digest)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    },
+    {
+     "label": "Average SAT by school, 2023-24 state data (Patch)",
+     "url": "https://patch.com/new-jersey/across-nj/nj-sat-scores-released-2024-see-top-school-performances-county"
+    },
+    {
+     "label": "Niche 2027 NJ public ranking via Stacker (enrollment, ratio)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "NJ School Performance Report 2023-24 (clubs; athletics at sending district)",
+     "url": "https://www.nj.gov/education/sprreports/202324/School-Detail/39-5260-040.pdf"
+    },
+    {
+     "label": "MaxPreps: New Jersey boys volleyball teams (statewide list)",
+     "url": "https://www.maxpreps.com/nj/volleyball/boys/schools/"
+    }
+   ],
+   "dated": [
+    "satAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: volleyball.level null -> 0 from the state performance report and MaxPreps' statewide team list"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "tuition",
+     "nicheRank"
+    ]
+   }
+  }
+ ]
+}

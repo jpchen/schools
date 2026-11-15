@@ -1,0 +1,1083 @@
+{
+ "state": "NJ",
+ "part": 3,
+ "schools": [
+  {
+   "id": "nj-bergen-county-technical-high-school-teterboro",
+   "name": "Bergen County Technical High School - Teterboro",
+   "state": "NJ",
+   "city": "Teterboro",
+   "metro": "New York City area",
+   "website": "https://www.bergen.org/site/Default1e41.html?PageID=15",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "County vocational-technical school open to Bergen County residents; admission weighs middle school grades, standardized test scores, teacher recommendations and writing and math assessments",
+   "enrollment": 673,
+   "enrollmentHS": 673,
+   "gradClassSize": 178,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 3,
+    "mit": 1,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's per-class acceptance / matriculation spreadsheets linked in its Class of 2027 profile. 2026: Harvard 1 (2 accepted), Stanford 2; 2025: MIT 1; 2024: Stanford 1; a college missing from a year's sheet is counted as 0 (the sheets list every destination with counts; matriculant totals are 156 for 2026, 151 for 2025 and 176 for 2024, against classes of about 166-178, so a few students may be unlisted). Outside the window: class of 2022 MIT 1 matriculant; the class of 2023 sheet lists acceptances only (Harvard 1).",
+    "source": "https://docs.google.com/document/d/1ukrzSWjZBk9f1n5f_X3c8mUVoqgdKHps4JAXfL3N1j0/edit?usp=sharing"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Selective admission; rate not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1398,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://docs.google.com/document/d/1ukrzSWjZBk9f1n5f_X3c8mUVoqgdKHps4JAXfL3N1j0/edit?usp=sharing"
+    },
+    "apCount": 21,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#8 in New Jersey, #84 National (US News 2026-27, via The Digest)",
+    "text": "Level 4 on the US News 2026-27 national rank of #84 (as listed by The Digest, 6 Nov 2026; the school's own Class of 2027 profile quotes #8 in New Jersey and #93 nationally without naming the edition; both fall in the 51-250 band). The school's Class of 2027 profile reports a Class of 2026 average SAT of 1398 and ACT of 30, 5 National Merit semifinalists and 30 commended in the class of 2027, 21 AP courses, and a 4.1 average score on 1,026 AP exams in 2026."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, then MAT 397: Calculus III (multivariable; 4 Syracuse University credits, requires a 4+ on AP Calculus BC)",
+    "via": "dual enrollment with Syracuse University, listed in the school's own 2026-27 course catalog",
+    "source": "https://docs.google.com/document/d/1YKLUysESqva1XjPKPjrayXI2ZB5Du2mFGISBIHJhuwg/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Boys' volleyball is fielded as the district-wide Bergen Tech Knights (one team drawing on all five Bergen County Technical Schools campuses, including Teterboro). Spring 2026: 9-13 overall, 5-7 Big North Liberty; lost in the first round of the Bergen County Tournament and of the NJSIAA North Jersey Group 4 tournament (at Livingston). Not an NJSIAA finalist in 2024-2026.",
+    "source": "https://highschoolsports.nj.com/school/hackensack-bergen-tech/boysvolleyball/season/2025-2026"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Two of the nine majors are arts majors (Commercial Art & Graphic Design; Digital & Media Arts). Catalog electives include Band (jazz instrumentation), Band 2, Chorus (SATB), Music Appreciation, drawing and AP Studio Art 2-D. No theater course was found in the catalog.",
+    "source": "https://docs.google.com/document/d/1YKLUysESqva1XjPKPjrayXI2ZB5Du2mFGISBIHJhuwg/edit?usp=sharing"
+   },
+   "highlights": "Selective Bergen County vocational-technical high school with nine career majors and a year-long Wednesday senior internship.",
+   "sources": [
+    {
+     "label": "School home page (Teterboro campus)",
+     "url": "https://www.bergen.org/site/Default1e41.html?PageID=15"
+    },
+    {
+     "label": "Class of 2027 school profile (SAT/ACT, National Merit, AP list, matriculation links)",
+     "url": "https://docs.google.com/document/d/1ukrzSWjZBk9f1n5f_X3c8mUVoqgdKHps4JAXfL3N1j0/edit?usp=sharing"
+    },
+    {
+     "label": "College matriculation, class of 2026",
+     "url": "https://docs.google.com/spreadsheets/d/1i_rmSsRB_x_tKsmI7IQxfuEzndanaBhd5JVpWgrOUxI/edit?usp=sharing"
+    },
+    {
+     "label": "College matriculation, class of 2025",
+     "url": "https://docs.google.com/spreadsheets/d/1iMec_FjA0w73Ku2_Zy5HdY15pAAkHaaDdyGS141RmIM/edit?usp=sharing"
+    },
+    {
+     "label": "College matriculation, class of 2024",
+     "url": "https://docs.google.com/spreadsheets/d/1Lnz18lItRCW3_eH9qDmPcZNTQL3TlvZml1jOZysrKjs/edit?usp=sharing"
+    },
+    {
+     "label": "College acceptances, class of 2023",
+     "url": "https://docs.google.com/spreadsheets/d/1Vd2kgw4w6DpCAgEFfeadF39q64-w5FUqhWnlziVf774/edit?usp=sharing"
+    },
+    {
+     "label": "College matriculation, class of 2022",
+     "url": "https://docs.google.com/spreadsheets/d/1zkI834mrIAxa9GY28mrnmxX-s-Hl-77eA5kGonbceWU/edit?usp=sharing"
+    },
+    {
+     "label": "2026-27 Academic Course Catalog & Scope and Sequence",
+     "url": "https://docs.google.com/document/d/1YKLUysESqva1XjPKPjrayXI2ZB5Du2mFGISBIHJhuwg/edit?usp=sharing"
+    },
+    {
+     "label": "Course selection page",
+     "url": "https://www.bergen.org/Page/4833.html"
+    },
+    {
+     "label": "College planning page",
+     "url": "https://www.bergen.org/Page/4837.html"
+    },
+    {
+     "label": "Bergen Tech athletics (district-wide teams)",
+     "url": "https://www.bergen.org/Page/5207.html"
+    },
+    {
+     "label": "Bergen Tech head coaches (Volleyball - Boys listed)",
+     "url": "https://www.bergen.org/Page/5251.html"
+    },
+    {
+     "label": "Bergen Tech athletic accomplishments 2025-26",
+     "url": "https://www.bergen.org/Page/5250.html"
+    },
+    {
+     "label": "NJ.com Bergen Tech boys volleyball 2025-26",
+     "url": "https://highschoolsports.nj.com/school/hackensack-bergen-tech/boysvolleyball/season/2025-2026"
+    },
+    {
+     "label": "NJSIAA boys volleyball championship history 1988-2026",
+     "url": "https://www.njsiaa.org/sites/default/files/documents/2020-11/2020-volleyball-history.pdf"
+    },
+    {
+     "label": "NJ School Performance Report 2023-24 (enrollment, ratio)",
+     "url": "https://www.nj.gov/education/sprreports/202324/School-Detail/03-0290-070.pdf"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NJ (via Stacker)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "US News 2026-27 top 20 NJ high schools (The Digest)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    }
+   ],
+   "dated": [
+    "enrollment",
+    "enrollmentHS",
+    "gradClassSize",
+    "studentTeacherRatio"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.note: replaced the claim that each sheet's matriculation total matches the class with the actual sheet totals (156 / 151 / 176); counts unchanged",
+     "academics.text: noted that the school profile quotes US News #93 nationally while The Digest's 2026-27 list gives #84; level unchanged (both are in the 51-250 band)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "volleyball",
+     "math",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "selective"
+    ]
+   }
+  },
+  {
+   "id": "nj-marine-academy-of-technology-and-environmental-science",
+   "name": "Marine Academy of Technology & Environmental Science",
+   "state": "NJ",
+   "city": "Manahawkin",
+   "metro": null,
+   "website": "https://www.ocvts.org/mates",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Ocean County Vocational Technical School career academy; competitive application for Ocean County residents entering 9th grade",
+   "enrollment": 270,
+   "enrollmentHS": 270,
+   "gradClassSize": 65,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard / Stanford / MIT counts published by the school or district were found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": null,
+    "note": "Competitive application; rate not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1380,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the average SAT of 1380 (679 reading and writing + 701 math) in the NJ School Performance Report for 2023-24, the newest report that could be opened; also #2 public high school in New Jersey on Niche 2027. Not in the US News 2026-27 New Jersey top 20 list that was checked. Upper-level courses carry Stockton University credit rather than AP; the state report lists only AP Chemistry and AP English Literature. Niche's national list could not be opened (403), so a national Niche rank was not checked."
+   },
+   "math": {
+    "level": 1,
+    "courses": "Algebra / Data Analysis, Geometry, Algebra II / Trigonometry, Pre-Calculus, Calculus I (Stockton University MATH 2215) in senior year; BioStatistics elective",
+    "via": null,
+    "source": "https://www.ocvts.org/matestudy"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team: an NJEA article (page dated April 2026) states 'There are no sports at MATES, only academic clubs and activities', and the school is not on MaxPreps' statewide list of New Jersey boys' volleyball teams.",
+    "source": "https://careertechnj.org/the-jersey-shore-is-their-classroom-njea/"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Course of study lists only senior electives in art: Introduction to Art and Art History / Basic Drawing (Stockton GAH 2243 / GAH 1261). No music or theater courses listed.",
+    "source": "https://www.ocvts.org/matestudy"
+   },
+   "highlights": "Marine and environmental science STEM academy where all students follow one honors course of study with Stockton University dual-credit courses.",
+   "sources": [
+    {
+     "label": "MATES academy page",
+     "url": "https://www.ocvts.org/mates"
+    },
+    {
+     "label": "MATES course of study",
+     "url": "https://www.ocvts.org/matestudy"
+    },
+    {
+     "label": "OCVTS admissions",
+     "url": "https://www.ocvts.org/admissions"
+    },
+    {
+     "label": "NJ School Performance Report 2023-24 (enrollment, SAT, ratio, AP list)",
+     "url": "https://www.nj.gov/education/sprreports/202324/School-Detail/29-3790-045.pdf"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NJ (via Stacker)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "US News 2026-27 top 20 NJ high schools (The Digest)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    },
+    {
+     "label": "NJSIAA boys volleyball championship history 1988-2026",
+     "url": "https://www.njsiaa.org/sites/default/files/documents/2020-11/2020-volleyball-history.pdf"
+    },
+    {
+     "label": "NJEA article on MATES (no sports)",
+     "url": "https://careertechnj.org/the-jersey-shore-is-their-classroom-njea/"
+    },
+    {
+     "label": "MaxPreps: New Jersey boys volleyball teams (statewide list)",
+     "url": "https://www.maxpreps.com/nj/volleyball/boys/schools/"
+    }
+   ],
+   "dated": [
+    "enrollment",
+    "enrollmentHS",
+    "gradClassSize",
+    "studentTeacherRatio",
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: volleyball.level null -> 0: article states the school has no sports; absent from MaxPreps' statewide team list"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "tuition",
+     "hsm (confirmed nothing published on the pages opened)"
+    ]
+   }
+  },
+  {
+   "id": "nj-academy-for-information-technology",
+   "name": "Academy for Information Technology",
+   "state": "NJ",
+   "city": "Scotch Plains",
+   "metro": "New York City area",
+   "website": "https://ait.ucvts.org",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Full-time academy of the Union County Vocational-Technical Schools; admission by application",
+   "enrollment": 300,
+   "enrollmentHS": 300,
+   "gradClassSize": 74,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list was found on the school's counseling pages.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1389,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#7 in New Jersey, #83 National (US News 2026-27, via The Digest)",
+    "text": "Level 4 on the US News 2026-27 national rank of #83. Average SAT 1389 (688 reading and writing + 701 math) in the NJ School Performance Report for 2023-24, the newest report that could be opened; ACT section averages there were 31-33. The state report puts the student-teacher ratio at 17:1 (Niche lists 22:1)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus I/AB, AP Calculus II/BC, Multivariable Calculus and Linear Algebra (sequenced together after BC), Mathematical Statistics and Data Sciences, Probability & Statistics",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1p5uSs3qdl9YCI_nLp4JQcJRFIyTOoBuZ4MxAex6xRGs/edit?tab=t.0"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team: the school's 'Sports and Athletics' entry in the 2023-24 state performance report describes only an intramural program, and the school is not on MaxPreps' statewide list of New Jersey boys' volleyball teams (200 schools).",
+    "source": "https://www.nj.gov/education/sprreports/202324/School-Detail/39-5260-030.pdf"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Arts electives in the program guide are limited to Music Technology, Dance Lab and Technical Theatre Lab for non-majors and Dance Appreciation; clubs include Art Club / Art Honor Society, Drama Club and Music Club / NAfME.",
+    "source": "https://docs.google.com/document/d/1p5uSs3qdl9YCI_nLp4JQcJRFIyTOoBuZ4MxAex6xRGs/edit?tab=t.0"
+   },
+   "highlights": "Small IT-focused county academy whose math sequence runs through Multivariable Calculus and Linear Algebra.",
+   "sources": [
+    {
+     "label": "School home page",
+     "url": "https://ait.ucvts.org"
+    },
+    {
+     "label": "Academic Program Guide",
+     "url": "https://docs.google.com/document/d/1p5uSs3qdl9YCI_nLp4JQcJRFIyTOoBuZ4MxAex6xRGs/edit?tab=t.0"
+    },
+    {
+     "label": "Counseling page",
+     "url": "https://ait.ucvts.org/about-us/counseling"
+    },
+    {
+     "label": "Student organizations and clubs",
+     "url": "https://ait.ucvts.org/academics/student-organizations-and-clubs"
+    },
+    {
+     "label": "UCVTS full-time academies admissions",
+     "url": "https://www.ucvts.org/admissions/full-time-academies"
+    },
+    {
+     "label": "NJ School Performance Report 2023-24 (enrollment, SAT, ratio)",
+     "url": "https://www.nj.gov/education/sprreports/202324/School-Detail/39-5260-030.pdf"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NJ (via Stacker)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "US News 2026-27 top 20 NJ high schools (The Digest)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    },
+    {
+     "label": "NJSIAA boys volleyball championship history 1988-2026",
+     "url": "https://www.njsiaa.org/sites/default/files/documents/2020-11/2020-volleyball-history.pdf"
+    },
+    {
+     "label": "MaxPreps: New Jersey boys volleyball teams (statewide list)",
+     "url": "https://www.maxpreps.com/nj/volleyball/boys/schools/"
+    }
+   ],
+   "dated": [
+    "enrollment",
+    "enrollmentHS",
+    "gradClassSize",
+    "studentTeacherRatio",
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: volleyball.level null -> 0 from the state performance report and MaxPreps' statewide team list"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "tuition",
+     "hsm (counseling page links only Naviance / College Board; no profile or matriculation list)"
+    ]
+   }
+  },
+  {
+   "id": "nj-blair-academy",
+   "name": "Blair Academy",
+   "state": "NJ",
+   "city": "Blairstown",
+   "metro": null,
+   "website": "https://www.blair.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 484,
+   "enrollmentHS": 484,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 57000,
+    "boarding": 81950,
+    "lower": null,
+    "year": "2026-27",
+    "note": "$81,950 boarding / $57,000 day are the figures in the Tuition & Fees panel of the school's Tuition & Financial Aid page as read on 2026-12-30; the panel does not label the school year. Wikipedia's Blair Academy article attributes the same $81,950 / $57,000 to 2026-27 and $78,980 / $55,050 to 2025-26 (the figures BoardingSchoolReview still shows), which is the basis for the 2026-27 label. Tuition refund plan ($960 boarding / $670 day) and course, lesson and trip fees are extra."
+   },
+   "hsm": {
+    "harvard": 6,
+    "stanford": 7,
+    "mit": null,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's five-year list shows only colleges with three or more matriculants; MIT is not on it (so fewer than 3 in 2022-26). The class of 2026 list alone shows Harvard 2, Stanford 2, MIT 1.",
+    "source": "https://www.blair.edu/admission/college-matriculation"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": 15,
+    "note": "Acceptance rate on the school's Blair at a Glance page",
+    "source": "https://www.blair.edu/admission/blair-at-a-glance"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#9 Best Private High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 as a Niche 2027 top-10 private high school in New Jersey (#9); the school does not publish average SAT / ACT or National Merit counts. Blair has moved off the AP model and lists 68 honors and advanced courses among 160 total."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Advanced Survey: Integral Calculus & Sequences & Series (Calculus B and C), Advanced Seminar: Multivariable Calculus, Advanced Seminar: Linear Algebra (in the 2026-27 catalog but marked 'Not offered in 2026-2027'), Advanced Seminar: Data Science, Advanced Survey: Applied Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1787323246/blair/ztvakenardafc6odpwa3/2026-27CourseCatalog.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's athletics menu lists spring sports as baseball, crew, golf, lacrosse, softball, boys' tennis and track & field, and its only volleyball team is the girls' fall varsity (begun in 2010 as a girls' intramural) that plays in the Mid-Atlantic Prep League.",
+    "source": "https://www.blair.edu/athletics/fall-sports/volleyball"
+   },
+   "arts": {
+    "level": 2,
+    "text": "65-student Symphony Orchestra, vocal music, three theatrical productions a year, private lessons, 2D and 3D art, film, architecture and photography; Armstrong-Hipkins Center for the Arts with the Romano Gallery (nine professional exhibits a year).",
+    "source": "https://www.blair.edu/the-arts"
+   },
+   "highlights": "85% boarding school of 484 students on a 463-acre campus, with a 5:1 student-faculty ratio and a post-AP advanced curriculum.",
+   "sources": [
+    {
+     "label": "Blair at a Glance (enrollment, class size, ratio, acceptance rate)",
+     "url": "https://www.blair.edu/admission/blair-at-a-glance"
+    },
+    {
+     "label": "Tuition & Financial Aid (Tuition & Fees panel)",
+     "url": "https://www.blair.edu/admission/tuition-financial-aid"
+    },
+    {
+     "label": "BoardingSchoolReview profile (tuition labelled 26-27)",
+     "url": "https://www.boardingschoolreview.com/blair-academy-profile"
+    },
+    {
+     "label": "College matriculation, class of 2026 and classes of 2022-2026",
+     "url": "https://www.blair.edu/admission/college-matriculation"
+    },
+    {
+     "label": "2026-27 Course Catalog (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787323246/blair/ztvakenardafc6odpwa3/2026-27CourseCatalog.pdf"
+    },
+    {
+     "label": "Courses & Curriculum",
+     "url": "https://www.blair.edu/academics/course-catalog-and-curriculum"
+    },
+    {
+     "label": "Mathematics department",
+     "url": "https://www.blair.edu/academics/academic-departments/mathematics"
+    },
+    {
+     "label": "Volleyball (girls' varsity) and athletics menu of all teams",
+     "url": "https://www.blair.edu/athletics/fall-sports/volleyball"
+    },
+    {
+     "label": "The Arts at a Glance",
+     "url": "https://www.blair.edu/the-arts"
+    },
+    {
+     "label": "Niche 2027 best private high schools in NJ (via Stacker)",
+     "url": "https://stacker.com/new-jersey/best-private-high-schools-new-jersey"
+    },
+    {
+     "label": "NJSIAA boys volleyball championship history 1988-2026",
+     "url": "https://www.njsiaa.org/sites/default/files/documents/2020-11/2020-volleyball-history.pdf"
+    },
+    {
+     "label": "Wikipedia: Blair Academy (tuition by year: 2025-26 and 2026-27)",
+     "url": "https://en.wikipedia.org/wiki/Blair_Academy"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition.note: the 2026-27 year label is now corroborated (Wikipedia gives $81,950 / $57,000 for 2026-27 and $78,980 / $55,050 for 2025-26); figures unchanged",
+     "math.courses: added that Linear Algebra is listed in the 2026-27 catalog as 'Not offered in 2026-2027'; level 4 kept because the rubric counts the course catalog, but only Multivariable Calculus runs this year",
+     "sources: removed the College Transitions page, which nothing in the record depends on and which was not re-opened"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "boarding",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "nj-montclair-kimberley-academy",
+   "name": "Montclair Kimberley Academy",
+   "state": "NJ",
+   "city": "Montclair",
+   "metro": "New York City area",
+   "website": "https://www.mka.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1047,
+   "enrollmentHS": null,
+   "gradClassSize": 104,
+   "tuition": {
+    "day": 55650,
+    "boarding": null,
+    "lower": 38500,
+    "year": "2026-27",
+    "note": "Jr-K and K $38,500; grades 1-3 $43,600; 4-5 $46,850; 6-8 $52,300; 9-12 $55,650. Includes fees, laptops (grades 4-12) and trips; books, lunch and bus are extra."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 3,
+    "mit": 2,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 school profile lists colleges with two or more matriculants in 2023-2026 without counts, bolding those with three or more. Harvard and Stanford are bold (3 or more); MIT is listed but not bold (2).",
+    "source": "https://cdn.usa.digistormhosting.com/mka-us-nj-1272-website-2025/content/DOCUMENTS/MKA-School-Profile.pdf?v=1790086841"
+   },
+   "classSize": 16,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#10 Best Private High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 as a Niche 2027 top-10 private high school in New Jersey (#10). The 2026-27 school profile gives no SAT / ACT averages; it reports 6 National Merit Finalists and 24 Commended Scholars in 2026 (semifinalist count not stated) and 91% of AP exams scored 3 or higher. Niche's own pages could not be opened (403), so a national Niche rank was not checked."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Calculus AB/BC, AP Statistics, Post-AP Multivariable Calculus",
+    "via": null,
+    "source": "https://cdn.usa.digistormhosting.com/mka-us-nj-1272-website-2025/content/DOCUMENTS/MKA-School-Profile.pdf?v=1790086841"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle School math placement not found on the pages opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's team list shows Volleyball only among the fall teams (girls' season in New Jersey; boys' volleyball is a spring sport); spring teams are baseball, golf, boys' and girls' lacrosse, softball, boys' tennis and track & field.",
+    "source": "https://www.mka.org/athletics/athletics-teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Choir, Chamber Singers, Jazz Choir, Remix A Cappella, Concert Band, Jazz Band, Pep Band and String Orchestra; three theatre productions a year (500-seat proscenium theatre and a black box).",
+    "source": "https://www.mka.org/arts/upper-school-fine-performing-arts"
+   },
+   "highlights": "Three-campus Jr-K-12 day school; the profile notes that only one of three Post-AP math / computer science courses runs in 2026-27.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.mka.org/admissions/tuition"
+    },
+    {
+     "label": "2026-27 School Profile (PDF)",
+     "url": "https://cdn.usa.digistormhosting.com/mka-us-nj-1272-website-2025/content/DOCUMENTS/MKA-School-Profile.pdf?v=1790086841"
+    },
+    {
+     "label": "College Counseling Office",
+     "url": "https://www.mka.org/academics/upper/college-counseling-office"
+    },
+    {
+     "label": "Upper School academics",
+     "url": "https://www.mka.org/academics/upper"
+    },
+    {
+     "label": "Athletics teams",
+     "url": "https://www.mka.org/athletics/athletics-teams"
+    },
+    {
+     "label": "Volleyball team page",
+     "url": "https://www.mka.org/athletics/athletics-teams/volleyball"
+    },
+    {
+     "label": "Upper School arts",
+     "url": "https://www.mka.org/arts/upper-school-fine-performing-arts"
+    },
+    {
+     "label": "Arts at MKA",
+     "url": "https://www.mka.org/arts/arts-at-mka"
+    },
+    {
+     "label": "Middle School",
+     "url": "https://www.mka.org/academics/middle"
+    },
+    {
+     "label": "Niche 2027 best private high schools in NJ (via Stacker)",
+     "url": "https://stacker.com/new-jersey/best-private-high-schools-new-jersey"
+    },
+    {
+     "label": "NJSIAA boys volleyball championship history 1988-2026",
+     "url": "https://www.njsiaa.org/sites/default/files/documents/2020-11/2020-volleyball-history.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "studentTeacherRatio: 7 set to null; it was Niche's figure and Niche could not be opened, and the school profile and site pages opened do not state a ratio",
+     "volleyball.text: reworded; the school's list shows 'Volleyball' under fall teams without a gender label and no spring volleyball (level 0 unchanged)",
+     "arts.text: corrected to what the Upper School arts page lists (Concert Band and String Orchestra are Upper School ensembles); removed items not re-confirmed"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "nj-tenafly-high-school",
+   "name": "Tenafly High School",
+   "state": "NJ",
+   "city": "Tenafly",
+   "metro": "New York City area",
+   "website": "https://ths.tenaflyschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district high school for Tenafly, also receiving students from the Alpine sending district; no admission test",
+   "enrollment": 1178,
+   "enrollmentHS": 1178,
+   "gradClassSize": 273,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Class of 2026 matriculation list in the 2026-27 school profile (273 enrolling at 116 institutions): Harvard 1; Stanford and MIT do not appear. Only one class is published.",
+    "source": "https://resources.finalsite.net/images/v1792422611/tenaflyschoolsorg/qqh5hwdi8p21rkesg9mv/TenaflyHighSchool17.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1333,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1792422611/tenaflyschoolsorg/qqh5hwdi8p21rkesg9mv/TenaflyHighSchool17.pdf"
+    },
+    "apCount": 28,
+    "nicheGrade": "A+",
+    "nicheRank": "#12 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#23 in New Jersey, #389 National ('2026-2027 Rankings' in the school profile, publisher not named)",
+    "text": "Level 3 on the Class of 2026 mean SAT of 1333 (1364 superscored) and mean ACT of 29 in the school's 2026-27 profile (internal data). National Merit semifinalists: 8 in the class of 2026 and 6 in the class of 2027; 28 AP courses; 94% of AP students scored 3 or higher in 2026."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; also Calculus CP, Discrete CP and Statistics CP. No course beyond AP Calculus BC in the 2026-27 Program of Studies.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1770387391/tenaflyschoolsorg/njbu1f8q51jazwncpm8w/THSPROGRAMOFSTUDIES2026-20274.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the athletics coach directory (as of 7/10/26) lists volleyball only in the fall (girls) season; spring sports are baseball, boys' and girls' golf, boys' and girls' lacrosse, softball, boys' tennis, outdoor track and girls' flag football. MaxPreps also lists only girls' volleyball.",
+    "source": "https://docs.google.com/spreadsheets/d/1WeB4qK4kUI6aBm3S6g6_YA5ueLIcqEQP/edit?usp=sharing&ouid=109760154235016053826&rtpof=true&sd=true"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, Symphony Orchestra and Philharmonic Orchestra, Concert Choir and mixed / treble choirs, AP Music Theory, guitar, digital music production, acting and musical theatre courses, AP Studio Art and AP Art History; a Performing Arts Endorsement program in music and theater.",
+    "source": "https://resources.finalsite.net/images/v1792422611/tenaflyschoolsorg/qqh5hwdi8p21rkesg9mv/TenaflyHighSchool17.pdf"
+   },
+   "highlights": "Open-enrollment Bergen County high school six miles from New York City; 45% of the class of 2026 earned the Seal of Biliteracy.",
+   "sources": [
+    {
+     "label": "2026-27 School Profile (PDF)",
+     "url": "https://resources.finalsite.net/images/v1792422611/tenaflyschoolsorg/qqh5hwdi8p21rkesg9mv/TenaflyHighSchool17.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://ths.tenaflyschools.org/guidance/curriculum-studies/2026-2027-school-profile"
+    },
+    {
+     "label": "High School Program of Studies 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1770387391/tenaflyschoolsorg/njbu1f8q51jazwncpm8w/THSPROGRAMOFSTUDIES2026-20274.pdf"
+    },
+    {
+     "label": "District program of studies page",
+     "url": "https://www.tenaflyschools.org/academics1/district-curriculum/program-of-studies"
+    },
+    {
+     "label": "Athletics coach directory (as of 7/10/26)",
+     "url": "https://docs.google.com/spreadsheets/d/1WeB4qK4kUI6aBm3S6g6_YA5ueLIcqEQP/edit?usp=sharing&ouid=109760154235016053826&rtpof=true&sd=true"
+    },
+    {
+     "label": "Coaches directory page",
+     "url": "https://ths.tenaflyschools.org/our-school/athletics2/2324-coach-directory-update"
+    },
+    {
+     "label": "MaxPreps Tenafly Tigers sports list",
+     "url": "https://www.maxpreps.com/nj/tenafly/tenafly-tigers/"
+    },
+    {
+     "label": "NJ School Performance Report 2023-24 (student-teacher ratio)",
+     "url": "https://www.nj.gov/education/sprreports/202324/School-Detail/03-5160-050.pdf"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NJ (via Stacker)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "US News 2026-27 top 20 NJ high schools (The Digest; Tenafly not listed)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    },
+    {
+     "label": "NJSIAA boys volleyball championship history 1988-2026",
+     "url": "https://www.njsiaa.org/sites/default/files/documents/2020-11/2020-volleyball-history.pdf"
+    }
+   ],
+   "dated": [
+    "studentTeacherRatio"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "nj-kent-place-school",
+   "name": "Kent Place School",
+   "state": "NJ",
+   "city": "Summit",
+   "metro": "New York City area",
+   "website": "https://www.kentplace.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Girls",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 691,
+   "enrollmentHS": 321,
+   "gradClassSize": 81,
+   "tuition": {
+    "day": 58300,
+    "boarding": null,
+    "lower": 46170,
+    "year": "2026-27",
+    "note": "Kindergarten $46,170; grades 1-5 $48,710; 6-8 $57,020; 9-12 $58,300. Coeducational preschool from $22,860 (half-day Junior Pre-K) to $38,880 (Pre-K)."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 3,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Counted from the school's per-class college destination lists: Stanford 1 (2026); MIT 1 (2024) and 2 (2023); Harvard does not appear in any of the four classes. The 2026-27 school profile's 'College Matriculation 2023-2026' list agrees: MIT (3), Stanford (1), Harvard absent.",
+    "source": "https://www.kentplace.org/academics/college-advising/college-destinations"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#23 Best Private High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "The school's 2026-27 profile publishes middle-50% ranges rather than averages for the class of 2026 (81 students): SAT total 1290-1480 (49 tested; EBRW 640-740, math 660-750) and ACT composite 28-34 (48 tested). Level 3 rests on the midpoints of those ranges (about 1385 SAT / 31 ACT); no average is published, so satAvg / actAvg stay null. Also 25 AP courses, 398 AP exams in 22 subjects by the class of 2026, 4 National Merit Scholarship recipients and 20 Commended (semifinalist count not stated). #23 private high school in New Jersey on Niche 2027."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Math 1-4 (integrated), Calculus, Statistics, AP Statistics, AP Calculus AB, AP Calculus BC; beyond AP on-site: Research in Advanced Mathematics, Multivariable Calculus; Linear Algebra through One Schoolhouse (earns KPS credit); Intro to Cryptography",
+    "via": "Multivariable Calculus on campus; Linear Algebra through the One Schoolhouse online consortium",
+    "source": "https://issuu.com/kentplace/docs/kent_place_school_profile_-_2026-2027"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Middle School courses are Math 6, Math 7, Math 1 and an accelerated 'Math 1 and 2'; the Upper School sequence assumes an Algebra course completed by the end of grade 8 and evaluates students who arrive having completed Geometry.",
+    "source": "https://www.kentplace.org/academics/middle-school/middle-school-curriculum"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Girls' school (K-12); no boys' teams.",
+    "source": "https://www.kentplace.org"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphony Orchestra, String, Wind and Percussion Ensembles, auditioned Meraki Chamber Ensemble, Jazz Band; Chorale, Kent Place Singers, Chamber Singers and Treblemakers a cappella; dance, theater, visual arts and the Kent Place Gallery.",
+    "source": "https://www.kentplace.org/arts/music"
+   },
+   "highlights": "Girls' K-12 day school (coed preschool) with 321 Upper School students and a 7:1 student-teacher ratio.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.kentplace.org/admission/tuition"
+    },
+    {
+     "label": "School Profile 2026-2027 (Issuu; all 4 pages read from the page images)",
+     "url": "https://issuu.com/kentplace/docs/kent_place_school_profile_-_2026-2027"
+    },
+    {
+     "label": "College destinations, classes of 2023-2026",
+     "url": "https://www.kentplace.org/academics/college-advising/college-destinations"
+    },
+    {
+     "label": "College Advising",
+     "url": "https://www.kentplace.org/academics/college-advising"
+    },
+    {
+     "label": "Upper School curriculum (Mathematics panel)",
+     "url": "https://www.kentplace.org/academics/upper-school/upper-school-curriculum"
+    },
+    {
+     "label": "Middle School curriculum (Mathematics panel)",
+     "url": "https://www.kentplace.org/academics/middle-school/middle-school-curriculum"
+    },
+    {
+     "label": "School home page (team list; girls' school)",
+     "url": "https://www.kentplace.org"
+    },
+    {
+     "label": "Arts at KPS",
+     "url": "https://www.kentplace.org/arts"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.kentplace.org/arts/music"
+    },
+    {
+     "label": "Niche 2027 best private high schools in NJ (via Stacker)",
+     "url": "https://stacker.com/new-jersey/best-private-high-schools-new-jersey"
+    },
+    {
+     "label": "School Profile 2026-2027, page 3 image (SAT / ACT ranges, National Merit, course list)",
+     "url": "https://image.isu.pub/260915133806-0d83e4c6c3263913c0756935ec61965a/jpg/page_3.jpg"
+    },
+    {
+     "label": "School Profile 2026-2027, page 4 image (class of 2026 destinations; matriculation 2023-2026)",
+     "url": "https://image.isu.pub/260915133806-0d83e4c6c3263913c0756935ec61965a/jpg/page_4.jpg"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.level: 3 corrected to 4; the school profile's course list includes Linear Algebra (through One Schoolhouse, for KPS credit) alongside on-site Multivariable Calculus; via and source set accordingly",
+     "academics.text: replaced the third-party (College Transitions, Feb 2025) SAT / ACT ranges with the school's own class of 2026 middle-50% ranges from pages 2-4 of the profile, which the researcher could not read; level 3 unchanged; 'academics' removed from dated",
+     "hsm.note: added that the profile's 2023-2026 matriculation list corroborates the counts (unchanged)",
+     "sources: removed College Transitions; added the profile page images"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender"
+    ]
+   }
+  }
+ ]
+}

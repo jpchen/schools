@@ -1,0 +1,1373 @@
+{
+ "state": "NJ",
+ "part": 2,
+ "schools": [
+  {
+   "id": "nj-princeton-day-school",
+   "name": "Princeton Day School",
+   "state": "NJ",
+   "city": "Princeton",
+   "metro": "Trenton-Princeton",
+   "website": "https://www.pds.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 994,
+   "enrollmentHS": 447,
+   "gradClassSize": 95,
+   "tuition": {
+    "day": 55500,
+    "boarding": null,
+    "lower": 40980,
+    "year": "2026-27",
+    "note": "Grades 9-12 $55,500; PreK-K $40,980; grades 1-4 $41,380; 5-6 $50,330; 7-8 $54,060. Additional annual grade fees of $120-$1,170 plus an $85 Parents Association fee."
+   },
+   "hsm": {
+    "harvard": 7,
+    "stanford": 2,
+    "mit": 3,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "College Transitions tally of the class-by-class matriculation lists on PDS's college counseling page (522 listed enrollments at 167 colleges, Princeton 25). The school's own Class of 2026 list, opened directly, shows Harvard 1, MIT 2, Stanford 2, Princeton 3.",
+    "source": "https://www.collegetransitions.com/blog/princeton-day-school-college-matriculation-2022-2026/"
+   },
+   "classSize": 13,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1365,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2026,
+     "source": "https://patch.com/new-jersey/princeton/19-princeton-students-named-national-merit-scholarship-semifinalists"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3: school profile 2026-27 gives Class of 2026 averages of 685 EBRW + 680 Math (1365) and ACT 30; also #6 on Niche's 2027 NJ private list. 20 AP courses plus post-AP courses in math, computer science, Chinese, French and Spanish; 2 National Merit semifinalists in the 2026 program (Patch)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; Post-AP Topics in Mathematics: Multivariable Calculus (with differential equations) and Linear Algebra, taught in alternating years. Students who finish the highest math courses may apply to take classes at Princeton University.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1774372650/princetonday/bejoay3bubzdf3f9xysl/2026-2027UpperSchoolCurriculumGuide.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Middle School curriculum guide lists Mathematics 5, Pre-Algebra 6 and Algebra I as its math courses; no geometry course is listed in the middle school guide.",
+    "source": "https://www.pds.org/academics/middle-school/curriculum"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's spring varsity team list is track and field, baseball, boys' lacrosse, boys' tennis, golf, figure skating, girls' lacrosse and girls' golf, and NJ.com lists no PDS boys' volleyball team for 2024-2026.",
+    "source": "https://www.pds.org/athletics/teams/spring"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Jacobson Music Scholar Program (selective, for juniors and seniors heading toward college auditions, with juries and solo recitals); multiple choirs, string ensembles and bands at all levels; dance; 375-seat McAneny Theater with scene shop; Anne Reid '72 Gallery; architecture, film and furniture design courses.",
+    "source": "https://www.pds.org/the-arts/performing-arts"
+   },
+   "highlights": "PreK-12 day school of 994 students whose Upper School adds post-AP math, a summer laboratory research program (REx) and the Jacobson Music Scholar Program.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.pds.org/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "At a Glance (enrollment, class size range 5-17)",
+     "url": "https://www.pds.org/who-we-are/at-a-glance"
+    },
+    {
+     "label": "School Profile 2026-2027 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1791389658/princetonday/toqguheuyr1m4x0cuxg4/2026-2027PDSSchoolProfile.pdf"
+    },
+    {
+     "label": "College matriculation, Class of 2026 list",
+     "url": "https://www.pds.org/academics/college-counseling/matriculation"
+    },
+    {
+     "label": "College Transitions tally of PDS matriculation lists 2022-2026",
+     "url": "https://www.collegetransitions.com/blog/princeton-day-school-college-matriculation-2022-2026/"
+    },
+    {
+     "label": "Upper School Curriculum Guide 2026-2027 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1774372650/princetonday/bejoay3bubzdf3f9xysl/2026-2027UpperSchoolCurriculumGuide.pdf"
+    },
+    {
+     "label": "Upper School curriculum course list",
+     "url": "https://www.pds.org/academics/upper-school/curriculum"
+    },
+    {
+     "label": "Middle School curriculum guide",
+     "url": "https://www.pds.org/academics/middle-school/curriculum"
+    },
+    {
+     "label": "Spring teams",
+     "url": "https://www.pds.org/athletics/teams/spring"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://www.pds.org/the-arts/performing-arts"
+    },
+    {
+     "label": "Niche 2027 best private high schools in NJ (Stacker)",
+     "url": "https://stacker.com/new-jersey/best-private-high-schools-new-jersey"
+    },
+    {
+     "label": "Princeton-area comparison, average class size 13 (College Transitions)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-princeton-new-jersey/"
+    },
+    {
+     "label": "National Merit semifinalists 2026 program, Princeton (Patch)",
+     "url": "https://patch.com/new-jersey/princeton/19-princeton-students-named-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "NJ.com school page (no boys' volleyball team)",
+     "url": "https://highschoolsports.nj.com/school/princeton-princeton-day"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "nationalMerit",
+     "nicheRank",
+     "tuition",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nj-peddie-school",
+   "name": "The Peddie School",
+   "state": "NJ",
+   "city": "Hightstown",
+   "metro": "Trenton-Princeton",
+   "website": "https://www.peddie.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12, PG",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 545,
+   "enrollmentHS": 545,
+   "gradClassSize": 160,
+   "tuition": {
+    "day": 69300,
+    "boarding": 81000,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Includes three daily meals for boarding and day students. 39% of students receive need- or merit-based aid."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 4,
+    "mit": null,
+    "window": "2025-26",
+    "years": 2,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Class of 2026 list on the school's site (opened directly): Harvard 2, Stanford 2, MIT not listed. Class of 2025 per College Transitions' tally of the list in the Fall 2025 Peddie Chronicle: Harvard 0, Stanford 2. MIT does not appear among colleges with two or more enrollments across the two classes and is absent from the 2026 list; the 2025 single-enrollment list was not seen, so MIT is left null.",
+    "source": "https://www.collegetransitions.com/blog/peddie-school-college-matriculation-two-classes-2026/"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1400,
+    "actAvg": 33,
+    "nationalMerit": null,
+    "apCount": 21,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4: school profile 2026-27 reports Class of 2026 averages of SAT Reading 700 + Math 700 (118 test takers) and ACT 33 (13 test takers). 21 AP courses; in 2026, 299 students took 792 AP exams with an average score of 4.45. No National Merit count is published."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus, AP Statistics, Multivariable Calculus (three terms), Linear Algebra (three terms); the profile describes these as 'two post-AP math courses'.",
+    "via": null,
+    "source": "https://peddie.org/wp-content/uploads/2026/07/2026-27-Fall-Course-Catalog.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's team list has girls' volleyball only (fall), and NJ.com lists no Peddie boys' volleyball team for 2024-2026.",
+    "source": "https://peddie.org/peddie-education/athletics/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: orchestra and chorus as full-year classes, three choral groups and seven instrumental ensembles (17 arts ensembles per the school profile), theater and musical productions, visual arts, AP Music Theory, and a Signature Experience in art.",
+    "source": "https://peddie.org/peddie-education/arts/music/"
+   },
+   "highlights": "Boarding and day school of 545 students (62% boarding) with a $549 million endowment and a six-day class week.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.peddie.org/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "School Profile 2026-2027 (PDF)",
+     "url": "https://peddie.org/wp-content/uploads/2026/01/Peddie-College-Profile-2026-2027.pdf"
+    },
+    {
+     "label": "Matriculation list, Class of 2026",
+     "url": "https://peddie.org/peddie-education/academics/college-counseling/matriculation-list/"
+    },
+    {
+     "label": "College Transitions tally of Peddie classes of 2025 and 2026",
+     "url": "https://www.collegetransitions.com/blog/peddie-school-college-matriculation-two-classes-2026/"
+    },
+    {
+     "label": "2026-27 Course Catalog (PDF)",
+     "url": "https://peddie.org/wp-content/uploads/2026/07/2026-27-Fall-Course-Catalog.pdf"
+    },
+    {
+     "label": "Athletics teams",
+     "url": "https://peddie.org/peddie-education/athletics/"
+    },
+    {
+     "label": "Music",
+     "url": "https://peddie.org/peddie-education/arts/music/"
+    },
+    {
+     "label": "Niche 2027 best private high schools in NJ (Stacker)",
+     "url": "https://stacker.com/new-jersey/best-private-high-schools-new-jersey"
+    },
+    {
+     "label": "Princeton-area comparison, average class size 12 (College Transitions)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-princeton-new-jersey/"
+    },
+    {
+     "label": "NJ.com school page (no boys' volleyball team)",
+     "url": "https://highschoolsports.nj.com/school/hightstown-peddie"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "nicheRank",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nj-princeton-high-school",
+   "name": "Princeton High School",
+   "state": "NJ",
+   "city": "Princeton",
+   "metro": "Trenton-Princeton",
+   "website": "https://phs.princetonk12.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district high school (Princeton Public Schools)",
+   "enrollment": 1518,
+   "enrollmentHS": 1518,
+   "gradClassSize": 371,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": 5,
+    "window": "2024",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList counts of 2023-24 graduates from college enrollment records, as reported by NJ Family (also Princeton 19). Stanford is not covered by that source. The school's own profile lists Harvard and MIT among matriculation destinations for the classes of 2020-2026 without counts, and does not list Stanford in its sample.",
+    "source": "https://www.njfamily.com/?p=222253"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1319,
+    "actAvg": 28.7,
+    "nationalMerit": {
+     "semifinalists": 12,
+     "year": 2026,
+     "source": "https://patch.com/new-jersey/princeton/19-princeton-students-named-national-merit-scholarship-semifinalists"
+    },
+    "apCount": 28,
+    "nicheGrade": "A+",
+    "nicheRank": "#19 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#37 New Jersey, #616 National (most recent list as cited by College Transitions; edition not stated)",
+    "text": "Level 3: school profile 2026-27 gives a Class of 2026 SAT mean of 1319 (654 ERW + 664 Math, 294 test takers) and ACT composite 28.7 (117 test takers). Class of 2026 (371 students) had 12 National Merit finalists and 56 commended; 28 AP courses and 1,834 AP exams in 2026 with 97.8% of AP students scoring 3+."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multivariable Calculus & Linear Algebra; students may also take courses at Princeton University.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1791470153/princetonk12org/i5ys7j8uz0toqzhks3tw/PrincetonHighSchoolProfile2026-2027.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the district athletic department's sport list has 'Volleyball Girls' only (spring sports are baseball, golf, boys' and girls' lacrosse, softball, track and boys' tennis). NJ.com has no Princeton boys' volleyball team page for 2025-26, and its 2023-24 and 2024-25 pages are empty shells with no schedule or record.",
+    "source": "https://princetonpsathleticdept.com"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Princeton High School Studio Band is described as an elite performance group that played at presidential inaugural balls and inspired the 2014 film Whiplash (Wikipedia); the school profile lists AP Music Theory and AP Art History and a one-year visual/performing arts graduation requirement. The school's own arts pages were not opened.",
+    "source": "https://en.wikipedia.org/wiki/Princeton_High_School_(New_Jersey)"
+   },
+   "highlights": "Open-enrollment public high school next to Princeton University, where students who exhaust the catalog can take university courses.",
+   "sources": [
+    {
+     "label": "School Profile 2026-2027 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1791470153/princetonk12org/i5ys7j8uz0toqzhks3tw/PrincetonHighSchoolProfile2026-2027.pdf"
+    },
+    {
+     "label": "School counseling page (profile link)",
+     "url": "https://phs.princetonk12.org/counseling"
+    },
+    {
+     "label": "Program of Studies page",
+     "url": "https://phs.princetonk12.org/students/program-of-studies"
+    },
+    {
+     "label": "Princeton Public Schools athletic department sport list",
+     "url": "https://princetonpsathleticdept.com"
+    },
+    {
+     "label": "PolarisList 2023-24 graduates to Harvard, Princeton, MIT (NJ Family)",
+     "url": "https://www.njfamily.com/?p=222253"
+    },
+    {
+     "label": "National Merit semifinalists 2026 program (Patch)",
+     "url": "https://patch.com/new-jersey/princeton/19-princeton-students-named-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NJ, enrollment and ratio (Stacker)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "Princeton-area comparison with US News ranks (College Transitions)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-princeton-new-jersey/"
+    },
+    {
+     "label": "Wikipedia: Princeton High School (enrollment 2024-25, Studio Band)",
+     "url": "https://en.wikipedia.org/wiki/Princeton_High_School_(New_Jersey)"
+    },
+    {
+     "label": "NJ.com Princeton boys volleyball 2025-26 (team not found)",
+     "url": "https://highschoolsports.nj.com/school/princeton-princeton/boysvolleyball/season/2025-2026"
+    }
+   ],
+   "dated": [
+    "hsm",
+    "enrollment"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball text: clarified that NJ.com's 2023-24 and 2024-25 Princeton boys' volleyball pages exist but are empty (no schedule or record); level 0 unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "nationalMerit",
+     "nicheRank",
+     "usNewsRank",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nj-biotechnology-high-school",
+   "name": "Biotechnology High School",
+   "state": "NJ",
+   "city": "Freehold",
+   "metro": "New York City metro (Monmouth County)",
+   "website": "https://bths.mcvsd.org",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Competitive application to a Monmouth County Vocational School District career academy (7th/8th grade record and an admission exam, per Wikipedia); students come from more than thirty Monmouth County districts",
+   "enrollment": 320,
+   "enrollmentHS": 320,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2025-2026 school profile prints a Class of 2025 matriculation list without counts; Harvard, Stanford and MIT are not on it, but the list does not claim to be complete.",
+    "source": "https://docs.google.com/presentation/d/1OdTmk0pkL_K15OiZAo2eH18re1OC6BSMyZWsWqn23ng/edit?usp=sharing"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1427,
+    "actAvg": 32,
+    "nationalMerit": null,
+    "apCount": 7,
+    "nicheGrade": "A+",
+    "nicheRank": "#9 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#4 New Jersey, #72 National (US News 2026-27, via The Digest)",
+    "text": "Level 4: school profile 2025-2026 reports an average SAT of 1427 and ACT of 32, and US News 2026-27 ranks it #72 nationally. Every junior and senior is an IB Diploma candidate (the only NJ high school where that is true, per the profile); the program of study also names 7 AP courses. The profile is the 2025-26 edition and 'approximately 320' is its enrollment figure."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Geometry or Algebra II/Trig, Precalculus/Stats, AP Calculus AB, then IB Math SL or AP Calculus BC in senior year.",
+    "via": null,
+    "source": "https://docs.google.com/presentation/d/1OdTmk0pkL_K15OiZAo2eH18re1OC6BSMyZWsWqn23ng/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No school teams: the profile states 'sports are not offered'; students may play at the high schools in their sending districts.",
+    "source": "https://docs.google.com/presentation/d/1OdTmk0pkL_K15OiZAo2eH18re1OC6BSMyZWsWqn23ng/edit?usp=sharing"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Limited: no arts department is described; the profile lists electives such as Intro to Film & Media and Creative Writing Workshop, co-curricular arts activities, and visual/performing arts credit through Option 2.",
+    "source": "https://docs.google.com/presentation/d/1OdTmk0pkL_K15OiZAo2eH18re1OC6BSMyZWsWqn23ng/edit?usp=sharing"
+   },
+   "highlights": "County career academy of about 320 students where all juniors and seniors are IB Diploma candidates and every senior completes an industry internship.",
+   "sources": [
+    {
+     "label": "School Profile 2025-2026 (Google Slides, linked from the school's About page)",
+     "url": "https://docs.google.com/presentation/d/1OdTmk0pkL_K15OiZAo2eH18re1OC6BSMyZWsWqn23ng/edit?usp=sharing"
+    },
+    {
+     "label": "About Us page (Wayback snapshot 2026-07-10)",
+     "url": "https://web.archive.org/web/20260710103928/https://www.bths.mcvsd.org/o/bhs/page/about-us"
+    },
+    {
+     "label": "US News 2026-27 NJ top 20 (The Digest)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NJ, enrollment and ratio (Stacker)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "Wikipedia: Biotechnology High School (admissions, enrollment 2024-25)",
+     "url": "https://en.wikipedia.org/wiki/Biotechnology_High_School"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (confirmed not published with counts)",
+     "academics",
+     "nicheRank",
+     "usNewsRank",
+     "apCount",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "selective",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nj-mcnair-academic-high-school",
+   "name": "Dr. Ronald E. McNair Academic High School",
+   "state": "NJ",
+   "city": "Jersey City",
+   "metro": "New York City metro",
+   "website": "https://mhs.jcboe.org",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Selective Jersey City magnet: application weighing PSAT scores, middle school grades, teacher recommendations, attendance and extracurriculars (per Wikipedia)",
+   "enrollment": 692,
+   "enrollmentHS": 692,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list with counts was found on the school's site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": 24,
+    "note": "About 240 acceptances from about 1,000 applications in 2017, per Wikipedia; no newer figure found.",
+    "source": "https://en.wikipedia.org/wiki/Dr._Ronald_E._McNair_Academic_High_School"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1359,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2026,
+     "source": "https://patch.com/new-jersey/hoboken/amp/32941204/teens-in-hoboken-jersey-city-secaucus-named-national-merit-semi-finalists-see-who"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#9 New Jersey, #114 National (US News 2026-27, via The Digest)",
+    "text": "Level 4: ranked #114 nationally by US News 2026-27. Average SAT 1359 (694 Math + 665 Reading/Writing) in 2023-24 state data reported by Patch; 9 National Merit semifinalists in the fall 2025 announcement (2026 program). No current school profile or AP course count was found on the school's site."
+   },
+   "math": {
+    "level": 2,
+    "courses": "District grades 9-12 mathematics course list: Algebra 1 through Precalculus / AP Precalculus, AP Calculus AB, AP Calculus BC, Statistics, AP Statistics, College Algebra. This is the Jersey City Public Schools list, not a McNair-specific catalog.",
+    "via": null,
+    "source": "http://www.jcboe.org/apps/pages/index.jsp?uREC_ID=1537407&type=d&pREC_ID=1796210"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Boys' varsity and JV teams. 2026: 10-14, won an NJSIAA South Jersey Group 1 first-round match and lost in the quarterfinals. 2025: 12-11, same result (first-round win, quarterfinal loss to St. John Vianney). 2024: 18-8, reached the South Jersey Group 1 sectional final and lost to St. John Vianney; also a sectional finalist in 2023 (19-6).",
+    "source": "https://highschoolsports.nj.com/school/jersey-city-mcnair/boysvolleyball/season/2025-2026"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Music and visual arts but little theater: in 2023-24, 32% of students took a music class and 34% a visual arts class, against 0.4% in drama and none in dance (state performance report). AP Music Theory is offered, the staff page lists art and music teachers, and the calendar shows a spring choir concert. No band or orchestra could be confirmed.",
+    "source": "https://www.nj.gov/education/sprreports/202324/School-Detail/17-2390-075.pdf"
+   },
+   "highlights": "Selective Jersey City magnet school of about 700 students, ranked #114 in the nation by US News for 2026-27.",
+   "sources": [
+    {
+     "label": "School home page",
+     "url": "https://mhs.jcboe.org/"
+    },
+    {
+     "label": "Teams by season (school PDF)",
+     "url": "https://4.files.edl.io/43f8/12/13/21/134845-8e320d94-f764-48d0-9ab4-0eb26325d9af.pdf"
+    },
+    {
+     "label": "NJ.com McNair boys volleyball 2025-26",
+     "url": "https://highschoolsports.nj.com/school/jersey-city-mcnair/boysvolleyball/season/2025-2026"
+    },
+    {
+     "label": "NJSIAA feature on the 2024 South Jersey Group 1 sectional final",
+     "url": "https://njsiaa.org/sites/default/files/documents/2024-06/mcnair-vianney-feature.pdf"
+    },
+    {
+     "label": "Jersey City Public Schools mathematics curriculum",
+     "url": "http://www.jcboe.org/apps/pages/index.jsp?uREC_ID=1537407&type=d&pREC_ID=1796210"
+    },
+    {
+     "label": "US News 2026-27 NJ top 20 (The Digest)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NJ, student-teacher ratio (Stacker)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "Average SAT by school, 2023-24 (Patch)",
+     "url": "https://patch.com/new-jersey/across-nj/nj-sat-scores-released-2024-see-top-school-performances-county"
+    },
+    {
+     "label": "National Merit semifinalists, Hudson County, Sept 2025 (Patch)",
+     "url": "https://patch.com/new-jersey/hoboken/amp/32941204/teens-in-hoboken-jersey-city-secaucus-named-national-merit-semi-finalists-see-who"
+    },
+    {
+     "label": "Wikipedia: McNair Academic High School (admissions; enrollment 692 in 2025-26)",
+     "url": "https://en.wikipedia.org/wiki/Dr._Ronald_E._McNair_Academic_High_School"
+    },
+    {
+     "label": "NJ.com McNair boys volleyball 2024-25",
+     "url": "https://highschoolsports.nj.com/school/jersey-city-mcnair/boysvolleyball/season/2024-2025"
+    },
+    {
+     "label": "NJ.com McNair boys volleyball 2023-24",
+     "url": "https://highschoolsports.nj.com/school/jersey-city-mcnair/boysvolleyball/season/2023-2024"
+    },
+    {
+     "label": "NJ.com McNair boys volleyball 2022-23",
+     "url": "https://highschoolsports.nj.com/school/jersey-city-mcnair/boysvolleyball/season/2022-2023"
+    },
+    {
+     "label": "NJ School Performance Report 2023-24 (arts participation, AP Music Theory)",
+     "url": "https://www.nj.gov/education/sprreports/202324/School-Detail/17-2390-075.pdf"
+    },
+    {
+     "label": "Staff directory (art and music teachers)",
+     "url": "https://mhs.jcboe.org/apps/staff/"
+    }
+   ],
+   "dated": [
+    "academics",
+    "admitRate",
+    "arts"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "enrollment and enrollmentHS 716 -> 692: Wikipedia now cites a 2025-26 figure, newer than the Niche figure; removed 'enrollment' from dated",
+     "volleyball text: added the missing 2025 season (12-11, sectional quarterfinal) and records for 2023 and 2024; level 2 unchanged",
+     "2026-12-31: arts.level null -> 1 from the 2023-24 state performance report and staff directory"
+    ],
+    "confirmed": [
+     "academics",
+     "nationalMerit",
+     "nicheRank",
+     "usNewsRank",
+     "satAvg",
+     "tuition",
+     "volleyball",
+     "admitRate",
+     "studentTeacherRatio",
+     "selective",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "math (district course list only; no McNair-specific catalog exists on the school site, which links to the district curriculum)"
+    ]
+   }
+  },
+  {
+   "id": "nj-delbarton-school",
+   "name": "Delbarton School",
+   "state": "NJ",
+   "city": "Morristown",
+   "metro": "New York City metro",
+   "website": "https://www.delbarton.org",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Benedictine)",
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 645,
+   "enrollmentHS": null,
+   "gradClassSize": 143,
+   "tuition": {
+    "day": 51500,
+    "boarding": null,
+    "lower": 51500,
+    "year": "2026-27",
+    "note": "One tuition figure is published for all grades; it includes books and lunch. Optional contracted busing is $7,000 a year ($4,000 from Morristown station)."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 2,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Counted from the school's five College Selection lists (classes of 2022-2026), each of which gives a number for every college: Harvard 1 in 2023 and 1 in 2024; Stanford 1 in 2022 and 1 in 2025; MIT on none of the five lists (Princeton 12). The 2027 Profile lists Harvard among colleges enrolling 3 or more of the 566 graduates of 2023-2026, which does not match the lists.",
+    "source": "https://www.delbarton.org/academics/college-counseling"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 26,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Private High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche's 2027 NJ private list (#7). The 2027 Profile publishes only middle-50% ranges for the Class of 2027 through junior year (143 students): SAT 1200-1420, ACT 27-33; no averages. 26 AP courses plus post-AP Linear Algebra and Data Structures."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC & Multivariable Calculus (one combined course), AP Statistics, Linear Algebra (post-AP, for students who have completed BC).",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1771342867/delbarton/yau7yxhbwkunb8cjwz5r/CurriculumGuideCourseCatalog2026-27.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The course catalog's sequence chart shows Algebra IB or Geometry in grade 8.",
+    "source": "https://resources.finalsite.net/images/v1771342867/delbarton/yau7yxhbwkunb8cjwz5r/CurriculumGuideCourseCatalog2026-27.pdf"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Varsity boys' volleyball began in spring 2026 as the school's 18th varsity sport; the first season finished 2-19, with a first-round win in the Northwest Jersey Athletic Conference tournament and no NJSIAA tournament match listed.",
+    "source": "https://highschoolsports.nj.com/school/morristown-delbarton/boysvolleyball/season/2025-2026"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: Symphony Orchestra, Jazz Band, Schola Cantorum and chorus, keyboard and guitar ensembles, winter musical and theater, visual arts; the school counts 11 musical and theater performing groups and four concerts a year.",
+    "source": "https://www.delbarton.org/arts/music"
+   },
+   "highlights": "Benedictine boys' day school for grades 7-12 on 187 acres, with about 144 students per high school grade and 85% of students on interscholastic teams.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.delbarton.org/admissions/tuition-and-financial-aid"
+    },
+    {
+     "label": "Home page facts (645 students, 8:1)",
+     "url": "https://www.delbarton.org/"
+    },
+    {
+     "label": "2027 Profile (PDF)",
+     "url": "https://resources.finalsite.net/images/v1785530101/delbarton/hgx3okhwltoxtkdyoaxn/2027SchoolProfile.pdf"
+    },
+    {
+     "label": "College counseling page with College Selection lists 2022-2026",
+     "url": "https://www.delbarton.org/academics/college-counseling"
+    },
+    {
+     "label": "College Selection 2026 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1782949535/delbarton/yzvnffaen5d8roqgbihl/2026CollegeMatriculationList6226.pdf"
+    },
+    {
+     "label": "College Selection 2025 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1747749986/delbarton/pkfzwjb8ptu2kqe5j90d/2025CollegesbyMatriculation51225.pdf"
+    },
+    {
+     "label": "College Selection 2024 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1722284538/delbarton/ftoa6qyvhsfxszd4ufi4/2024CollegesbyNumber61124.pdf"
+    },
+    {
+     "label": "College Selection 2023 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1687531283/delbarton/y466li2jzn0yyg1s1t1r/NUMBERS2023Colleges61323.pdf"
+    },
+    {
+     "label": "College Selection 2022 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1657818087/delbarton/wbarlmpgnxh5cqrw4enz/2022CollegeList-Numbers2.pdf"
+    },
+    {
+     "label": "College Transitions tally of Delbarton lists 2022-2026",
+     "url": "https://www.collegetransitions.com/blog/delbarton-school-college-matriculation-2022-2026/"
+    },
+    {
+     "label": "Curriculum Guide and Course Catalog 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1771342867/delbarton/yau7yxhbwkunb8cjwz5r/CurriculumGuideCourseCatalog2026-27.pdf"
+    },
+    {
+     "label": "Middle School page",
+     "url": "https://www.delbarton.org/academics/middle-school"
+    },
+    {
+     "label": "Varsity volleyball announcement",
+     "url": "https://delbartonathletics.org/news/2025/11/26/varsity-volleyball-delbarton-announces-18th-varsity-sport-coming-spring-of-2026.aspx"
+    },
+    {
+     "label": "NJ.com Delbarton boys volleyball 2025-26",
+     "url": "https://highschoolsports.nj.com/school/morristown-delbarton/boysvolleyball/season/2025-2026"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.delbarton.org/arts/music"
+    },
+    {
+     "label": "Niche 2027 best private high schools in NJ (Stacker)",
+     "url": "https://stacker.com/new-jersey/best-private-high-schools-new-jersey"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball text: added the 2026 conference-tournament first-round win shown on NJ.com; level 1 unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "nicheRank",
+     "apCount",
+     "tuition",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "religion",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nj-millburn-high-school",
+   "name": "Millburn High School",
+   "state": "NJ",
+   "city": "Millburn",
+   "metro": "New York City metro",
+   "website": "https://mhs.millburn.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district high school (Millburn Township, including Short Hills)",
+   "enrollment": 1279,
+   "enrollmentHS": 1279,
+   "gradClassSize": 341,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": null,
+    "window": "2025",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the counseling office's Report on the Graduates of the Class of 2025. Its 'Class of 2025 Enrollment' list shows Stanford once (Princeton 1, Yale 2). Harvard and MIT are not on the list, but the list names about 121 colleges while the same report says the class is attending 146, so it is not complete and their absence is recorded as unknown rather than zero. Only one class is published.",
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4079/Mtps/a5a71b72-ccce-41cb-adc4-33d882d4c06c/MHS_Class_of_2025.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1360,
+    "actAvg": 29.2,
+    "nationalMerit": {
+     "semifinalists": 20,
+     "year": 2026,
+     "source": "https://millburntownshippsnj.sites.thrillshare.com/o/mhs/page/mhs-counseling"
+    },
+    "apCount": 39,
+    "nicheGrade": "A+",
+    "nicheRank": "#157 Best Public High Schools in America (Niche 2025, as stated by the school); #20 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#15 New Jersey, #294 National (US News 2026-27, via The Digest)",
+    "text": "Level 4 on the Niche national criterion: the school's counseling page cites #157 Best Public High Schools in America (Niche 2025). On test scores alone it would be level 3: the 2026-2027 profile reports 2025-26 averages of SAT 1360 (330 students) and ACT 29.2 (171 students). 39 AP courses; 2,494 AP scores in 2026 with 97.9% at 3 or higher. The counseling page states 'National Merit 2026: 20 Semifinalists, 87 Commended'; a district news headline for the same cycle says 16 semifinalists."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Precalculus with Intro to BC Calculus, Calculus (CPA/Honors/dual enrollment), AP Calculus AB/BC, AP Statistics, Math Analysis. No multivariable calculus or linear algebra in the 2025-26 course catalog or the 2026-27 program listing.",
+    "via": null,
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4079/Mhs/c01e3234-6233-476b-aa20-722b6d0d2f94/MHS_Course_Catalog_2025-2026_.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "2025: 21-7, Essex County Tournament champion and NJSIAA North Jersey Group 3 sectional finalist (lost to Scotch Plains-Fanwood). 2026: 19-7, Essex County Tournament champion and North Jersey Group 3 sectional semifinalist. 2024: 15-9, county finalist and sectional quarterfinalist.",
+    "source": "https://highschoolsports.nj.com/school/millburn-millburn/boysvolleyball/season/2024-2025"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: band, orchestra, Honors Wind Ensemble, Honors Chamber Strings, Honors Chorale and other choirs, AP Music Theory, dance, AP Studio Art (2D and 3D), ceramics and jewelry, TV studio and video production; student theater (Limelight Players, per Wikipedia).",
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4079/Mhs/c1771c14-0af3-41d0-aa5c-22cf039a99a5/2026-MHS-Profile-%281%29.pdf"
+   },
+   "highlights": "Open-enrollment public high school of 1,279 students that offers 39 AP courses and does not rank students or count grade 9 in the GPA.",
+   "sources": [
+    {
+     "label": "Counseling department page (at-a-glance facts, profile links)",
+     "url": "https://millburntownshippsnj.sites.thrillshare.com/o/mhs/page/mhs-counseling"
+    },
+    {
+     "label": "School Profile 2026-2027 (PDF)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4079/Mhs/c1771c14-0af3-41d0-aa5c-22cf039a99a5/2026-MHS-Profile-%281%29.pdf"
+    },
+    {
+     "label": "Course Catalog 2025-2026 (PDF)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4079/Mhs/c01e3234-6233-476b-aa20-722b6d0d2f94/MHS_Course_Catalog_2025-2026_.pdf"
+    },
+    {
+     "label": "Report on the Graduates of the Class of 2025 (PDF)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4079/Mtps/a5a71b72-ccce-41cb-adc4-33d882d4c06c/MHS_Class_of_2025.pdf"
+    },
+    {
+     "label": "NJ.com Millburn boys volleyball 2024-25",
+     "url": "https://highschoolsports.nj.com/school/millburn-millburn/boysvolleyball/season/2024-2025"
+    },
+    {
+     "label": "NJ.com Millburn boys volleyball 2025-26",
+     "url": "https://highschoolsports.nj.com/school/millburn-millburn/boysvolleyball/season/2025-2026"
+    },
+    {
+     "label": "NJ.com Millburn boys volleyball 2023-24",
+     "url": "https://highschoolsports.nj.com/school/millburn-millburn/boysvolleyball/season/2023-2024"
+    },
+    {
+     "label": "US News 2026-27 NJ top 20 (The Digest)",
+     "url": "https://thedigestonline.com/new-jersey/top-20-high-schools-in-new-jersey-2026/"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NJ (Stacker)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "District news: 16 MHS students named National Merit semifinalists",
+     "url": "https://www.millburn.org/article/2410893"
+    },
+    {
+     "label": "Wikipedia: Millburn High School",
+     "url": "https://en.wikipedia.org/wiki/Millburn_High_School"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.harvard 0 -> null and hsm.mit 0 -> null: the enrollment list names about 121 colleges against the report's own total of 146, so it is not a complete list and absence cannot be recorded as zero",
+     "hsm.note rewritten: the earlier note said the list covered all 146 colleges, which it does not"
+    ],
+    "confirmed": [
+     "hsm.stanford",
+     "academics",
+     "nationalMerit",
+     "nicheRank",
+     "usNewsRank",
+     "apCount",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nj-west-windsor-plainsboro-high-school-south",
+   "name": "West Windsor-Plainsboro High School South",
+   "state": "NJ",
+   "city": "West Windsor",
+   "metro": "Trenton-Princeton",
+   "website": "https://www.ww-p.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned regional district high school (West Windsor and Plainsboro townships)",
+   "enrollment": 1627,
+   "enrollmentHS": 1627,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The joint profile lists Harvard, Stanford and MIT among colleges attended by the classes of 2024-2026 of both high schools, without counts and without separating the schools.",
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/6138/Wwps/95279bc2-f1a1-41eb-abfd-a602da8078e0/High-School-Profile-2026-2027-%281%29.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1361,
+    "actAvg": 29.9,
+    "nationalMerit": null,
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#13 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#22 New Jersey, #383 National (most recent list as cited by College Transitions; edition not stated)",
+    "text": "Level 3 on SAT. The district publishes one joint 2026-2027 profile for High School South and High School North, so the test figures are for both schools combined: Class of 2026 SAT means of 666 EBRW + 695 Math (1361) and ACT composite 29.9. The two schools together had 34 National Merit semifinalists and 152 commended students in 2026, and offer 24 AP courses. Per-school figures are not published."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, then Multivariable Calculus Honors, which the Program of Studies calls the final course in the mathematics sequence (may include differential equations and the theorems of Gauss and Stokes). Summer-only Introduction to Discrete Mathematics Honors and Discrete Mathematics Part 2 Honors; juniors and seniors who exhaust a discipline may apply to take Princeton University courses.",
+    "via": null,
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/6138/Wwps/3af955b1-1910-4015-b89c-7136d27e91bf/High-School-2026-2027-Program-of-Studies---Final-Doc-7.6.26.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "2026: 29-3, BCSL Tournament champion, NJSIAA South Jersey Group 3 sectional champion and Group 3 state finalist (lost the final to Scotch Plains-Fanwood). 2025: 22-8, BCSL Tournament champion and South Jersey Group 3 sectional finalist. 2024: 22-7, sectional semifinalist. Group 3 is not the largest-school group (Group 4).",
+    "source": "https://highschoolsports.nj.com/school/princeton-jct-west-windsor-plainsboro-south/boysvolleyball/season/2025-2026"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: the district profile cites 'acclaimed performing groups in vocal and instrumental music' and a one-year visual/performing arts requirement; district curriculum covers art, dance, music and theatre in grades 9-12. Wikipedia notes the marching band placed third at the 2007 USSBA national championships.",
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/6138/Wwps/95279bc2-f1a1-41eb-abfd-a602da8078e0/High-School-Profile-2026-2027-%281%29.pdf"
+   },
+   "highlights": "Zoned public high school whose boys' volleyball team reached the 2026 NJSIAA Group 3 state final.",
+   "sources": [
+    {
+     "label": "WW-P High School Profile 2026-2027, both schools (PDF)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/6138/Wwps/95279bc2-f1a1-41eb-abfd-a602da8078e0/High-School-Profile-2026-2027-%281%29.pdf"
+    },
+    {
+     "label": "High School 2026-2027 Program of Studies (PDF)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/6138/Wwps/3af955b1-1910-4015-b89c-7136d27e91bf/High-School-2026-2027-Program-of-Studies---Final-Doc-7.6.26.pdf"
+    },
+    {
+     "label": "District program of studies page",
+     "url": "https://westwindsorplainsbororsdnj.sites.thrillshare.com/page/program-of-studieshs"
+    },
+    {
+     "label": "District college planning page (profile link)",
+     "url": "https://westwindsorplainsbororsdnj.sites.thrillshare.com/page/college-planning"
+    },
+    {
+     "label": "District athletics page",
+     "url": "https://westwindsorplainsbororsdnj.sites.thrillshare.com/page/athletics"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NJ, enrollment and ratio (Stacker)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "Princeton-area comparison with US News ranks (College Transitions)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-princeton-new-jersey/"
+    },
+    {
+     "label": "NJSIAA boys volleyball championship history 1988-2026",
+     "url": "https://www.njsiaa.org/sites/default/files/documents/2020-11/2020-volleyball-history.pdf"
+    },
+    {
+     "label": "NJ.com WW-P South boys volleyball 2025-26",
+     "url": "https://highschoolsports.nj.com/school/princeton-jct-west-windsor-plainsboro-south/boysvolleyball/season/2025-2026"
+    },
+    {
+     "label": "NJ.com WW-P South boys volleyball 2024-25",
+     "url": "https://highschoolsports.nj.com/school/princeton-jct-west-windsor-plainsboro-south/boysvolleyball/season/2024-2025"
+    },
+    {
+     "label": "NJ.com WW-P South boys volleyball 2023-24",
+     "url": "https://highschoolsports.nj.com/school/princeton-jct-west-windsor-plainsboro-south/boysvolleyball/season/2023-2024"
+    },
+    {
+     "label": "Wikipedia: West Windsor-Plainsboro High School South",
+     "url": "https://en.wikipedia.org/wiki/West_Windsor-Plainsboro_High_School_South"
+    }
+   ],
+   "dated": [
+    "enrollment"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (confirmed not published with counts)",
+     "academics",
+     "nicheRank",
+     "usNewsRank",
+     "apCount",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nj-west-windsor-plainsboro-high-school-north",
+   "name": "West Windsor-Plainsboro High School North",
+   "state": "NJ",
+   "city": "Plainsboro",
+   "metro": "Trenton-Princeton",
+   "website": "https://www.ww-p.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned regional district high school (West Windsor and Plainsboro townships)",
+   "enrollment": 1510,
+   "enrollmentHS": 1510,
+   "gradClassSize": 384,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": 4,
+    "window": "2024",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList counts of 2023-24 graduates from college enrollment records, as reported by NJ Family (MIT 4, Princeton 3); Harvard and Stanford counts are not given there. The district's joint profile lists all three among colleges attended by the classes of 2024-2026, without counts.",
+    "source": "https://www.njfamily.com/?p=222253"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1361,
+    "actAvg": 29.9,
+    "nationalMerit": null,
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#23 Best Public High School in New Jersey (Niche 2027, via Stacker)",
+    "usNewsRank": "#24 New Jersey, #393 National (most recent list as cited by College Transitions; edition not stated)",
+    "text": "Level 3 on SAT. The district publishes one joint 2026-2027 profile for High School South and High School North, so the test figures are for both schools combined: Class of 2026 SAT means of 666 EBRW + 695 Math (1361) and ACT composite 29.9. The two schools together had 34 National Merit semifinalists and 152 commended students in 2026, and offer 24 AP courses. Per-school figures are not published."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, then Multivariable Calculus Honors, which the Program of Studies calls the final course in the mathematics sequence (may include differential equations and the theorems of Gauss and Stokes). Summer-only Introduction to Discrete Mathematics Honors and Discrete Mathematics Part 2 Honors; juniors and seniors who exhaust a discipline may apply to take Princeton University courses.",
+    "via": null,
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/6138/Wwps/3af955b1-1910-4015-b89c-7136d27e91bf/High-School-2026-2027-Program-of-Studies---Final-Doc-7.6.26.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "2025: 21-8, BCSL Tournament finalist and NJSIAA South Jersey Group 3 sectional semifinalist (lost to WW-P South). 2026: 6-20, lost in the first round of the South Jersey Group 3 tournament. 2024: 18-10, sectional quarterfinalist.",
+    "source": "https://highschoolsports.nj.com/school/plainsboro-west-windsor-plainsboro-north/boysvolleyball/season/2024-2025"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: the district profile cites 'acclaimed performing groups in vocal and instrumental music' and a one-year visual/performing arts requirement; district curriculum covers art, dance, music and theatre in grades 9-12.",
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/6138/Wwps/95279bc2-f1a1-41eb-abfd-a602da8078e0/High-School-Profile-2026-2027-%281%29.pdf"
+   },
+   "highlights": "Zoned public high school in Plainsboro sharing one district catalog with High School South, including Multivariable Calculus Honors.",
+   "sources": [
+    {
+     "label": "WW-P High School Profile 2026-2027, both schools (PDF)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/6138/Wwps/95279bc2-f1a1-41eb-abfd-a602da8078e0/High-School-Profile-2026-2027-%281%29.pdf"
+    },
+    {
+     "label": "High School 2026-2027 Program of Studies (PDF)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/6138/Wwps/3af955b1-1910-4015-b89c-7136d27e91bf/High-School-2026-2027-Program-of-Studies---Final-Doc-7.6.26.pdf"
+    },
+    {
+     "label": "District program of studies page",
+     "url": "https://westwindsorplainsbororsdnj.sites.thrillshare.com/page/program-of-studieshs"
+    },
+    {
+     "label": "District college planning page (profile link)",
+     "url": "https://westwindsorplainsbororsdnj.sites.thrillshare.com/page/college-planning"
+    },
+    {
+     "label": "District athletics page",
+     "url": "https://westwindsorplainsbororsdnj.sites.thrillshare.com/page/athletics"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NJ, enrollment and ratio (Stacker)",
+     "url": "https://stacker.com/stories/new-jersey/best-public-high-schools-new-jersey"
+    },
+    {
+     "label": "Princeton-area comparison with US News ranks (College Transitions)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-princeton-new-jersey/"
+    },
+    {
+     "label": "PolarisList 2023-24 graduates to Harvard, Princeton, MIT (NJ Family)",
+     "url": "https://www.njfamily.com/?p=222253"
+    },
+    {
+     "label": "NJ.com WW-P North boys volleyball 2024-25",
+     "url": "https://highschoolsports.nj.com/school/plainsboro-west-windsor-plainsboro-north/boysvolleyball/season/2024-2025"
+    },
+    {
+     "label": "NJ.com WW-P North boys volleyball 2025-26",
+     "url": "https://highschoolsports.nj.com/school/plainsboro-west-windsor-plainsboro-north/boysvolleyball/season/2025-2026"
+    },
+    {
+     "label": "NJ.com WW-P North boys volleyball 2023-24",
+     "url": "https://highschoolsports.nj.com/school/plainsboro-west-windsor-plainsboro-north/boysvolleyball/season/2023-2024"
+    },
+    {
+     "label": "Wikipedia: West Windsor-Plainsboro High School North",
+     "url": "https://en.wikipedia.org/wiki/West_Windsor-Plainsboro_High_School_North"
+    }
+   ],
+   "dated": [
+    "hsm",
+    "enrollment"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "nicheRank",
+     "usNewsRank",
+     "apCount",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}
