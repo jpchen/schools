@@ -1,0 +1,1487 @@
+{
+ "state": "OR",
+ "part": 1,
+ "schools": [
+  {
+   "id": "or-catlin-gabel-school",
+   "name": "Catlin Gabel School",
+   "state": "OR",
+   "city": "Portland",
+   "metro": "Portland",
+   "website": "https://www.catlin.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PS-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 792,
+   "enrollmentHS": 324,
+   "gradClassSize": 81,
+   "tuition": {
+    "day": 47600,
+    "boarding": null,
+    "lower": 38750,
+    "year": "2026-27",
+    "note": "Upper School $47,600; Middle School $44,980; Lower School (grades 1-5) $41,150; Beginning School (preschool and K) $38,750. Upper School technology $1,200-2,000 and books $60-500 are extra."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 5,
+    "mit": 2,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's College Choices page lists where graduates of \"the last four years\" matriculated, with class of 2026 entries asterisked (read as classes of 2023-2026); the college counseling FAQ calls it a full list. Harvard is listed without a number, which on that page means one student.",
+    "source": "https://www.catlin.edu/academics-more/upper-school/college-counseling/college-choices"
+   },
+   "classSize": 13.5,
+   "classSizeNote": "School publishes an Upper School average class size of 12-15; 13.5 is the midpoint of that range.",
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published; the school profile says admission is competitive and about 30% of ninth graders are new each year.",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1404,
+    "actAvg": 32,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Oregon (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on the class of 2026 mean SAT of 1404 (703 EBRW + 701 math, 74 testers) from the 2026-27 school profile; mean ACT 32 (12 testers). No AP courses (honors courses instead); in spring 2025, 95 students took 160 AP exams and 74% scored 4 or 5. National Merit counts are not published."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: Honors Calculus I, Honors Calculus II (proof-based second-year calculus), Honors Statistics. Through Global Online Academy (2026-27 list): Multivariable Calculus I and II, Linear Algebra, Number Theory",
+    "via": "Multivariable calculus, linear algebra and number theory are online through Global Online Academy; the on-campus ceiling is Honors Calculus II",
+    "source": "https://handbook.catlin.edu/handbooks/6792"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Most eighth graders take Algebra I; students at an advanced level can take an accelerated course of study in the Upper School on faculty recommendation (the Upper School course after Algebra I is Geometry).",
+    "source": "https://www.catlin.edu/academics-more/middle-school/middle-school-curriculum/grade-8"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The school lists all eight Upper School sports (cross country, soccer, volleyball in the fall, basketball, swimming, golf, tennis, track and field); volleyball is the fall girls' team. Not on OSAA's boys volleyball team lists for 2025-26 or 2026-27.",
+    "source": "https://www.catlin.edu/cocurricular/athletics/programs"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Two Main Stage theater productions a year, performance ensemble, jazz band and choir; courses in music recording, songwriting, photography, video, drawing, ceramics and woodworking. Full-size Cabell Theater, black box theater and Creative Arts Center; two arts credits required.",
+    "source": "https://www.catlin.edu/academics-more/upper-school/upper-school-curriculum/arts"
+   },
+   "highlights": "Progressive PS-12 day school with narrative reports and no AP courses; founding member of Global Online Academy; 13 state championships in the past four years per the 2026-27 profile.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.catlin.edu/admission/affording-catlin-gabel/tuition"
+    },
+    {
+     "label": "School profile 2026-27 (enrollment, SAT/ACT, courses)",
+     "url": "https://resources.finalsite.net/images/v1788991342/catlingabel/how6vkxinomcssteyz9c/26-27CatlinGabelschoolprofile.pdf"
+    },
+    {
+     "label": "College Choices (matriculation, last four classes)",
+     "url": "https://www.catlin.edu/academics-more/upper-school/college-counseling/college-choices"
+    },
+    {
+     "label": "College counseling FAQ (class of 2025 size, AP exam results)",
+     "url": "https://www.catlin.edu/academics-more/upper-school/college-counseling/college-counseling-faq"
+    },
+    {
+     "label": "Upper School quick facts (class size 12-15)",
+     "url": "https://www.catlin.edu/academics-more/upper-school/quickfacts"
+    },
+    {
+     "label": "Upper School course catalog (math, GOA offerings 2026-27)",
+     "url": "https://handbook.catlin.edu/handbooks/6792"
+    },
+    {
+     "label": "Upper School mathematics",
+     "url": "https://www.catlin.edu/academics-more/upper-school/upper-school-curriculum/mathematics"
+    },
+    {
+     "label": "8th grade curriculum",
+     "url": "https://www.catlin.edu/academics-more/middle-school/middle-school-curriculum/grade-8"
+    },
+    {
+     "label": "Athletic programs",
+     "url": "https://www.catlin.edu/cocurricular/athletics/programs"
+    },
+    {
+     "label": "Upper School arts program",
+     "url": "https://www.catlin.edu/academics-more/upper-school/upper-school-curriculum/arts"
+    },
+    {
+     "label": "College Transitions: top high schools in Portland, Oregon (Apr 27, 2026)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-portland-oregon/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Oregon (via Stacker, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/oregon/best-private-high-schools-oregon"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2025-26 (spring 2026, first sanctioned season)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2025"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2026-27 (spring 2027)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2026"
+    },
+    {
+     "label": "College counseling FAQ and Upper School quick facts re-read 2026-12-30 (home page Key Facts has no student-teacher ratio)",
+     "url": "https://www.catlin.edu/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "studentTeacherRatioNote": "Niche 2027 figure as reported by Stacker; the school does not publish a ratio on the pages checked.",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "studentTeacherRatio 7 -> 9: no school page opened gives 7:1; the only ratio found is Niche 2027 (9:1) via Stacker"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "classSize",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "or-oregon-episcopal-school",
+   "name": "Oregon Episcopal School",
+   "state": "OR",
+   "city": "Portland",
+   "metro": "Portland",
+   "website": "https://www.oes.edu",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 879,
+   "enrollmentHS": 314,
+   "gradClassSize": 91,
+   "tuition": {
+    "day": 48200,
+    "boarding": 82200,
+    "lower": 39900,
+    "year": "2026-27",
+    "note": "Grades 9-12 day $48,200; 7-day boarding $82,200; 5-day boarding $65,500; grades 6-8 $47,600; primary to grade 5 $41,500; kindergarten $39,900. Lunch and most sports fees included."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 8,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's \"Colleges Attended for the Classes of 2022-26\" list: Stanford (8), MIT listed without a number (one student). Harvard is not on the attended list (it appears only on the 2024-26 acceptance list); the list does not state that it is complete, so Harvard is left null rather than 0.",
+    "source": "https://www.oes.edu/academics/upper-school/college-counseling/college-acceptances-and-attendance"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1392,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1791301168/oregon/tq2vgqgyvmyz2ahtkfba/SchoolProfileandOfferings.pdf"
+    },
+    "apCount": 5,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Oregon (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the class of 2026 mean SAT of 1392 (73 testers, middle 50% 1300-1520; includes international students) from the 2026-27 profile; mean ACT 31 (8 testers). 9 National Merit semifinalists in a senior class of 91 (class of 2027), just under 10%. Five AP courses (math and languages); honors courses elsewhere."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB/BC, AP Statistics, Multivariable Calculus (H), Vector Calculus (H), Linear Algebra (H), Differential Equations (H), Advanced Statistics with R (H); proof-based Advanced Algebra and Precalculus",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1791301168/oregon/tq2vgqgyvmyz2ahtkfba/SchoolProfileandOfferings.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle School courses include Pre-Algebra, Algebra and Geometry.",
+    "source": "https://www.oes.edu/academics/academic-curriculum/math"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The Upper School team list has girls' varsity/JV/JV2 volleyball in the fall and no boys' volleyball in any season. Not on OSAA's boys volleyball team lists for 2025-26 or 2026-27.",
+    "source": "https://www.oes.edu/athletics/athletic-teams/upper-school-teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphonic band, jazz band, advanced strings, honor choir and a cappella; three theater productions a year; studio art, ceramics, photography, printmaking, digital art and music production; EC3 Design Center with woodshop, recording studio and media lab.",
+    "source": "https://www.oes.edu/arts/musical-arts"
+   },
+   "highlights": "PK-12 Episcopal day school with boarding in grades 9-12 (39 boarders in 2026-27); every student completes an original science research project, and students have won ISEF awards including the Grand Prize per the school profile.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.oes.edu/admissions/affording-oes"
+    },
+    {
+     "label": "School profile 2026-27 (enrollment, SAT/ACT, National Merit, courses)",
+     "url": "https://resources.finalsite.net/images/v1791301168/oregon/tq2vgqgyvmyz2ahtkfba/SchoolProfileandOfferings.pdf"
+    },
+    {
+     "label": "College acceptance and attendance lists",
+     "url": "https://www.oes.edu/academics/upper-school/college-counseling/college-acceptances-and-attendance"
+    },
+    {
+     "label": "Math curriculum (all divisions)",
+     "url": "https://www.oes.edu/academics/academic-curriculum/math"
+    },
+    {
+     "label": "Upper School teams",
+     "url": "https://www.oes.edu/athletics/athletic-teams/upper-school-teams"
+    },
+    {
+     "label": "Musical arts",
+     "url": "https://www.oes.edu/arts/musical-arts"
+    },
+    {
+     "label": "College Transitions: top high schools in Portland, Oregon (Apr 27, 2026)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-portland-oregon/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Oregon (via Stacker, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/oregon/best-private-high-schools-oregon"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2025-26 (spring 2026, first sanctioned season)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2025"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2026-27 (spring 2027)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2026"
+    },
+    {
+     "label": "Home page (7:1 student to faculty ratio)",
+     "url": "https://www.oes.edu/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics",
+     "nationalMerit",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "or-jesuit-high-school",
+   "name": "Jesuit High School",
+   "state": "OR",
+   "city": "Portland",
+   "metro": "Portland",
+   "website": "https://www.jesuitportland.org",
+   "control": "private",
+   "kind": "Jesuit",
+   "religion": "Catholic (Jesuit)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1304,
+   "enrollmentHS": 1304,
+   "gradClassSize": 314,
+   "tuition": {
+    "day": 20075,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Subsidized tuition rate; the school states the actual cost of education is $23,575. Textbooks and class fees (est. $500-700) are extra."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 school profile lists Harvard, Stanford and MIT among the colleges where the class of 2026 enrolled, without counts; each is recorded as at least 1.",
+    "source": "https://resources.finalsite.net/images/v1790621012/jesuit/k9vaffxtkhuljyq0ptsw/SchoolProfile2026-202792826.pdf"
+   },
+   "classSize": 24,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1255,
+    "actAvg": 30.8,
+    "nationalMerit": {
+     "semifinalists": 21,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1790621012/jesuit/k9vaffxtkhuljyq0ptsw/SchoolProfile2026-202792826.pdf"
+    },
+    "apCount": 23,
+    "nicheGrade": "A-",
+    "nicheRank": "#24 Best Private High School in Oregon (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 rests on the class of 2026 average ACT of 30.8, which only 12 students took; the average SAT, taken by 299 students, is 1255 (633 ERW + 622 math), which alone would be level 2. 21 National Merit semifinalists in a senior class of 314 (class of 2027, 6.7%). 1,243 AP exams in 23 subjects in 2026, 93% scoring 3 or better."
+   },
+   "math": {
+    "level": 5,
+    "courses": "AP Calculus BC, Multivariable Calculus (PSU Mth 254/255), Intro to Linear Algebra (PSU Mth 261), Number Theory (PSU Mth 346), Discrete Mathematics (PSU Mth 356), Complex Analysis, Analysis and Topology",
+    "via": null,
+    "source": "https://sites.google.com/jesuitmail.org/jhs-course-catalog/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "OSAA lists a Jesuit boys volleyball program for 2026-27 (6A/5A Special District 2, spring 2027; no contests scheduled yet). Jesuit was not on OSAA's 2025-26 list, the first sanctioned season, and boys' volleyball is not on the school's own teams page, so there is no result to report.",
+    "source": "https://www.osaa.org/teams/72409"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert and symphonic band, string orchestra, jazz studies, percussion/drumline, Cantoria and chamber choirs; drama, technical theatre and productions; studio art through AP Art and Design. Two fine arts credits required.",
+    "source": "https://sites.google.com/jesuitmail.org/jhs-course-catalog/fine-arts"
+   },
+   "highlights": "Post-AP math sequence taught on campus with Portland State dual credit, through Complex Analysis and Analysis and Topology; 21-time winner of the Oregonian Cup (OSAA 6A).",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.jesuitportland.org/admissions/financial-aid"
+    },
+    {
+     "label": "School profile 2026-27 (enrollment, SAT/ACT, National Merit, advanced courses, class of 2026 college list)",
+     "url": "https://resources.finalsite.net/images/v1790621012/jesuit/k9vaffxtkhuljyq0ptsw/SchoolProfile2026-202792826.pdf"
+    },
+    {
+     "label": "Course catalog: mathematics",
+     "url": "https://sites.google.com/jesuitmail.org/jhs-course-catalog/mathematics"
+    },
+    {
+     "label": "Course catalog: fine arts",
+     "url": "https://sites.google.com/jesuitmail.org/jhs-course-catalog/fine-arts"
+    },
+    {
+     "label": "Teams and schedules (no boys' volleyball listed)",
+     "url": "https://www.jesuitportland.org/athletics/teams-and-schedules"
+    },
+    {
+     "label": "OSAA Jesuit boys volleyball team page, 2026-27",
+     "url": "https://www.osaa.org/teams/72409"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2026-27 (spring 2027)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2026"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2025-26 (spring 2026, first sanctioned season)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2025"
+    },
+    {
+     "label": "College Transitions: top high schools in Portland, Oregon (Apr 27, 2026)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-portland-oregon/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Oregon (via Stacker, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/oregon/best-private-high-schools-oregon"
+    },
+    {
+     "label": "Home page (average class size 24, 15:1 ratio)",
+     "url": "https://www.jesuitportland.org/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics",
+     "nationalMerit",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "or-international-school-of-beaverton",
+   "name": "International School of Beaverton",
+   "state": "OR",
+   "city": "Beaverton",
+   "metro": "Portland",
+   "website": "https://isb.beaverton.k12.or.us",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Beaverton School District option school; students apply for admission",
+   "enrollment": 855,
+   "enrollmentHS": 411,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard / Stanford / MIT counts published by the school were found.",
+    "source": null
+   },
+   "classSize": 29,
+   "studentTeacherRatio": 21,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#7 Best Public High School in Oregon (Niche 2027, via Stacker)",
+    "usNewsRank": "#1 in Oregon, #77 National (US News 2026-2027)",
+    "text": "Level 4 on the US News 2026-2027 national rank of #77 (100% graduation rate, 90.5 college readiness score). IB school (Middle Years and Diploma Programme courses); College Transitions reports 92% of students took at least one IB exam. No SAT/ACT averages or National Merit counts were found."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Math Analysis and Approaches HL I/II (also AA SL, Applications and Interpretation SL, and a grade 12 IB Math Extended Study)",
+    "via": null,
+    "source": "https://isb.beaverton.k12.or.us/academics/academic-program-guide/course-descriptions"
+   },
+   "math8": {
+    "level": null,
+    "text": "Math 6, 7 and 8 by grade; Algebra 1, Geometry and the accelerated AGS III are listed with \"placement based on proficiency\", but the page does not say which of them eighth graders reach.",
+    "source": "https://isb.beaverton.k12.or.us/academics/academic-program-guide/course-descriptions"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "ISB has no athletic teams of its own; its high school students play for their home Beaverton high school. OSAA's 2026-27 boys volleyball list includes Aloha, Beaverton, Mountainside, Southridge, Sunset and Westview; none of them was on the 2025-26 list.",
+    "source": "https://isb.beaverton.k12.or.us/activities/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert band, symphonic band and wind ensemble; concert choir and advanced vocal ensemble; drawing and painting, sculpture, digital filmmaking; IB Art SL/HL and IB Music SL. No theater course is listed.",
+    "source": "https://isb.beaverton.k12.or.us/academics/academic-program-guide/course-descriptions"
+   },
+   "highlights": "Grades 6-12 all-IB option school; Oregon's top-ranked public high school in US News 2026-2027. Median core class size is 29 (ODE 2025-26).",
+   "sources": [
+    {
+     "label": "Oregon At-A-Glance school profile 2025-26 (enrollment, class size)",
+     "url": "https://resources.finalsite.net/images/v1794945420/beavertonk12orus/snqdpsxtmkxo6aavnics/25-26ISBAt-A-GlanceProfileFINAL.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://isb.beaverton.k12.or.us/about-us/school-profile"
+    },
+    {
+     "label": "Course descriptions",
+     "url": "https://isb.beaverton.k12.or.us/academics/academic-program-guide/course-descriptions"
+    },
+    {
+     "label": "Athletics (students play for home high school)",
+     "url": "https://isb.beaverton.k12.or.us/activities/athletics"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Oregon (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/oregon/best-public-high-schools-oregon"
+    },
+    {
+     "label": "College Transitions: top high schools in Portland, Oregon (Apr 27, 2026)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-portland-oregon/"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2026-27 (spring 2027)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2026"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2025-26 (spring 2026, first sanctioned season)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2025"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Oregon (state and national ranks, grades 9-12 enrollment)",
+     "url": "https://www.usnews.com/education/best-high-schools/oregon/rankings"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "usNewsRank: #55 National was the 2025-26 edition; the current US News 2026-2027 list gives #1 in Oregon, #77 National (level stays 4)",
+     "enrollmentHS 424 -> 411 (US News 2026-2027)",
+     "academics.text and highlights updated to the 2026-2027 figures"
+    ],
+    "confirmed": [
+     "academics",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "or-lincoln-high-school",
+   "name": "Lincoln High School",
+   "state": "OR",
+   "city": "Portland",
+   "metro": "Portland",
+   "website": "https://lincoln.pps.net",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Portland Public Schools district high school; open-access IB",
+   "enrollment": 1611,
+   "enrollmentHS": 1611,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard / Stanford / MIT counts published by the school were found; a current school profile could not be located.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 20,
+   "admitRate": {
+    "pct": null,
+    "note": "Public district school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Oregon (Niche 2027, via Stacker)",
+    "usNewsRank": "#9 in Oregon, #889 National (US News 2026-2027)",
+    "text": "Level 3 as Niche's #1 public high school in Oregon (2027); US News 2026-2027 ranks it #9 in Oregon and #889 nationally. IB Diploma school since 1989 with more than 55 IB courses and open access; the counseling site says diploma recipients have averaged over 32 points. No current school profile with SAT/ACT or National Merit figures could be found."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Math Analysis HL and IB Math Applications HL (also Analysis SL and Applications SL), from the school's IB course list. The full interactive course guide requires a login and could not be re-read on 2026-12-30, so a course beyond IB HL math is not ruled out.",
+    "via": null,
+    "source": "https://lincoln.pps.net/academics/ib-diploma-program/ib-courses"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Fields a boys' volleyball team: in spring 2026 it played in a league organized by PIL/Portland Public Schools with a league championship event, not in OSAA play (PPS did not join the first OSAA season, and Lincoln is not on OSAA's 2025-26 or 2026-27 lists). No results found; MaxPreps shows no recorded matches.",
+    "source": "https://sites.google.com/pps.net/lincolnathletics/spring-sports/boys-volleyball"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, choir and drama programs, each with its own site linked from the school's navigation, plus IB Visual Arts SL/HL. Course-by-course detail is in the interactive course guide, which could not be re-read on 2026-12-30.",
+    "source": "https://lincoln.pps.net/academics/ib-diploma-program/ib-courses"
+   },
+   "highlights": "Established in 1869 as the first public high school in the Northwest; the school describes its IB programme, with over 55 courses, as the most comprehensive in Oregon.",
+   "sources": [
+    {
+     "label": "Interactive course guide (embedded table requires login; not readable on 2026-12-30)",
+     "url": "https://lincoln.pps.net/academics/course-guide/interactive-course-guide"
+    },
+    {
+     "label": "Counseling: about Lincoln HS (IB programme)",
+     "url": "https://sites.google.com/pps.net/lhscounselingdepartment/about-lincoln-hs"
+    },
+    {
+     "label": "Lincoln athletics: boys volleyball",
+     "url": "https://sites.google.com/pps.net/lincolnathletics/spring-sports/boys-volleyball"
+    },
+    {
+     "label": "MaxPreps Lincoln boys volleyball",
+     "url": "https://www.maxpreps.com/or/portland/lincoln-cardinals/volleyball/boys/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Oregon (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/oregon/best-public-high-schools-oregon"
+    },
+    {
+     "label": "College Transitions: top high schools in Portland, Oregon (Apr 27, 2026)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-portland-oregon/"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2025-26 (spring 2026, first sanctioned season)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2025"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2026-27 (spring 2027)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2026"
+    },
+    {
+     "label": "IB courses offered at Lincoln",
+     "url": "https://lincoln.pps.net/academics/ib-diploma-program/ib-courses"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Oregon (state and national ranks, grades 9-12 enrollment)",
+     "url": "https://www.usnews.com/education/best-high-schools/oregon/rankings"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "usNewsRank: #5 / #709 was the 2025-26 edition; US News 2026-2027 gives #9 in Oregon, #889 National (level stays 3 on Niche #1 in state)",
+     "math: the course-guide table is login-gated and could not be opened; level 2 now rests on the IB course list (IB Math Analysis HL), source changed, and the unverifiable \"no post-calculus course\" claim removed",
+     "arts: removed the unverifiable \"36 courses\" list; text now states only what the school site shows (band, choir, drama, IB Visual Arts); level 2 kept"
+    ],
+    "confirmed": [
+     "volleyball",
+     "academics",
+     "nicheRank",
+     "studentTeacherRatio",
+     "enrollment",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "hsm (confirmed none published)"
+    ]
+   }
+  },
+  {
+   "id": "or-beaverton-academy-of-science-and-engineering",
+   "name": "Beaverton Academy of Science and Engineering",
+   "state": "OR",
+   "city": "Hillsboro",
+   "metro": "Portland",
+   "website": "https://base.beaverton.k12.or.us",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Beaverton School District option school; admission by application and lottery",
+   "enrollment": 831,
+   "enrollmentHS": 450,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard / Stanford / MIT counts published by the school were found.",
+    "source": null
+   },
+   "classSize": 31,
+   "studentTeacherRatio": 21,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 12,
+    "nicheGrade": "A",
+    "nicheRank": "#4 Best Public High School in Oregon (Niche 2027, via Stacker)",
+    "usNewsRank": "#2 in Oregon, #253 National (US News 2026-2027)",
+    "text": "Level 3 as Niche's #4 public high school in Oregon (2027); US News 2026-2027 ranks it #2 in Oregon and #253 nationally (98% graduation rate, 66.1 college readiness score), just outside the top 250. The course guide lists 12 AP courses, plus dual credit; no SAT/ACT averages or National Merit counts were found."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Data Science (no post-calculus course on the full course list)",
+    "via": null,
+    "source": "https://base.beaverton.k12.or.us/academics/course-guide"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Math 8 is the standard course; Beaverton students in grades 5-7 can take a district placement test and be placed at their level, \"which may include high school math courses\". How far eighth graders go is not stated.",
+    "source": "https://base.beaverton.k12.or.us/academics/academics-middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "BASE has no athletic teams of its own; its high school students play for their neighborhood high school. OSAA's 2026-27 boys volleyball list includes Aloha, Beaverton, Mountainside, Southridge, Sunset and Westview; none of them was on the 2025-26 list.",
+    "source": "https://base.beaverton.k12.or.us/activities/athletics"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Limited: Art 1-3, AP Studio Art, Digital Filmmaking 1-2 and middle school Fine Arts 6-8. No band, orchestra, choir or theater course on the course list.",
+    "source": "https://base.beaverton.k12.or.us/academics/course-guide"
+   },
+   "highlights": "Grades 6-12 STEM option school with biomedical, computer science and engineering pathways. The school belongs to the Beaverton School District but its campus address is 10740 NE Walker Rd, Hillsboro.",
+   "sources": [
+    {
+     "label": "Oregon At-A-Glance school profile 2025-26 (enrollment, class size)",
+     "url": "https://resources.finalsite.net/images/v1794945411/beavertonk12orus/bl9cbzoakjzfqmkrhhxs/25-26BASEAt-A-GlanceProfileFINAL.pdf"
+    },
+    {
+     "label": "School profile page (address)",
+     "url": "https://base.beaverton.k12.or.us/about-us/school-profile"
+    },
+    {
+     "label": "Course guide (full course list)",
+     "url": "https://base.beaverton.k12.or.us/academics/course-guide"
+    },
+    {
+     "label": "Advanced Placement offerings",
+     "url": "https://base.beaverton.k12.or.us/academics/academic-placement"
+    },
+    {
+     "label": "Middle school academics (math placement)",
+     "url": "https://base.beaverton.k12.or.us/academics/academics-middle-school"
+    },
+    {
+     "label": "Athletics (students play for neighborhood high school)",
+     "url": "https://base.beaverton.k12.or.us/activities/athletics"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Oregon (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/oregon/best-public-high-schools-oregon"
+    },
+    {
+     "label": "College Transitions: top high schools in Portland, Oregon (Apr 27, 2026)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-portland-oregon/"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2026-27 (spring 2027)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2026"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2025-26 (spring 2026, first sanctioned season)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2025"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Oregon (state and national ranks, grades 9-12 enrollment)",
+     "url": "https://www.usnews.com/education/best-high-schools/oregon/rankings"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "usNewsRank: #355 National was the 2025-26 edition; US News 2026-2027 gives #2 in Oregon, #253 National (level stays 3)",
+     "enrollmentHS 455 -> 450 (US News 2026-2027)",
+     "apCount 11 -> 12: the full course guide also lists AP Computer Science Principles"
+    ],
+    "confirmed": [
+     "academics",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "or-lakeridge-high-school",
+   "name": "Lakeridge High School",
+   "state": "OR",
+   "city": "Lake Oswego",
+   "metro": "Portland",
+   "website": "https://lhs.losdschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Lake Oswego School District high school",
+   "enrollment": 1210,
+   "enrollmentHS": 1210,
+   "gradClassSize": 271,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": null,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 school profile's class of 2026 matriculation list names Stanford without a count (recorded as at least 1). Harvard and MIT are not on that list; it does not state that it is complete, so they are left null.",
+    "source": "https://resources.finalsite.net/images/v1794252309/losdschoolsorg/ybwaeboqdya9ywatkteu/LakeridgeHighSchoolProfile26-27.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1231,
+    "actAvg": 27.8,
+    "nationalMerit": {
+     "semifinalists": 8,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1794252309/losdschoolsorg/ybwaeboqdya9ywatkteu/LakeridgeHighSchoolProfile26-27.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#2 Best Public High School in Oregon (Niche 2027, via Stacker)",
+    "usNewsRank": "#7 in Oregon, #797 National (US News 2026-2027)",
+    "text": "Level 3 as Niche's #2 public high school in Oregon (2027); the 2025-26 average SAT of 1231 and ACT of 27.8 from the school profile would be level 2. 8 National Merit semifinalists in 2026; 578 students took 1,270 AP exams in 2026 with 89% scoring 3 or higher."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC, then Calculus 3 (multivariable; PCC dual credit), AP Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1791323624/losdschoolsorg/ejzdp9bhkfqick4pbejc/LakeridgeHighCurriculumGuide26_27.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The 2026-27 curriculum guide and school profile list every sport and club sport; volleyball is the fall girls' team. Not on OSAA's boys volleyball team lists for 2025-26 or 2026-27.",
+    "source": "https://resources.finalsite.net/images/v1791323624/losdschoolsorg/ejzdp9bhkfqick4pbejc/LakeridgeHighCurriculumGuide26_27.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Wind ensemble, symphonic band, jazz band, symphony orchestra; treble, concert, chamber and a cappella choirs and the Company ensemble; drama; AP Music Theory, studio music production and visual arts courses.",
+    "source": "https://resources.finalsite.net/images/v1794252309/losdschoolsorg/ybwaeboqdya9ywatkteu/LakeridgeHighSchoolProfile26-27.pdf"
+   },
+   "highlights": "Calculus 3 (multivariable) is taught on campus for PCC credit and is also open to Lake Oswego High School students.",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (enrollment, SAT/ACT, National Merit, class of 2026 matriculation, courses)",
+     "url": "https://resources.finalsite.net/images/v1794252309/losdschoolsorg/ybwaeboqdya9ywatkteu/LakeridgeHighSchoolProfile26-27.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://lhs.losdschools.org/about-lhs/school-profile"
+    },
+    {
+     "label": "Curriculum guide 2026-27 (math, athletics list)",
+     "url": "https://resources.finalsite.net/images/v1791323624/losdschoolsorg/ejzdp9bhkfqick4pbejc/LakeridgeHighCurriculumGuide26_27.pdf"
+    },
+    {
+     "label": "Spring sports",
+     "url": "https://lhs.losdschools.org/activities/athletics/spring-sports"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Oregon (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/oregon/best-public-high-schools-oregon"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2025-26 (spring 2026, first sanctioned season)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2025"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2026-27 (spring 2027)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2026"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Oregon (state and national ranks, grades 9-12 enrollment)",
+     "url": "https://www.usnews.com/education/best-high-schools/oregon/rankings"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "usNewsRank: #3 / #483 was the 2025-26 edition; US News 2026-2027 gives #7 in Oregon, #797 National (level stays 3 on Niche #2 in state)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "nationalMerit",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "or-lake-oswego-high-school",
+   "name": "Lake Oswego High School",
+   "state": "OR",
+   "city": "Lake Oswego",
+   "metro": "Portland",
+   "website": "https://lohs.losdschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Lake Oswego School District high school",
+   "enrollment": 1300,
+   "enrollmentHS": 1300,
+   "gradClassSize": 317,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": null,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 school profile's class of 2026 college enrollment list names Stanford without a count (recorded as at least 1). Harvard and MIT are not on that list; it does not state that it is complete, so they are left null.",
+    "source": "https://resources.finalsite.net/images/v1790877530/losdschoolsorg/gnf5ff6nkyzn1yfmhg7m/2026-2027LOHSHighSchoolProfile.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1269,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1790877530/losdschoolsorg/gnf5ff6nkyzn1yfmhg7m/2026-2027LOHSHighSchoolProfile.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#3 Best Public High School in Oregon (Niche 2027, via Stacker)",
+    "usNewsRank": "#3 in Oregon, #391 National (US News 2026-2027)",
+    "text": "Level 3 on the class of 2025 ACT composite of 31.0 from the 2026-27 school profile, and as Niche's #3 public high school in Oregon (2027); the class of 2025 SAT average is 1269 (643 ERW + 626 math). 9 National Merit semifinalists in 2026 (11 in 2025, 12 in 2024). The profile gives about 1,300 students and about 317 in the class of 2027."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC, then Calculus 3 (multivariable; PCC dual credit), AP Statistics, Discrete Math",
+    "via": "Calculus 3 is listed as a Lakeridge High School class (same district) open to LOHS students",
+    "source": "https://resources.finalsite.net/images/v1791323573/losdschoolsorg/bd31wdohrwoadmcjxicb/2026-27LOHSCurriculumGuide.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The 2026-27 curriculum guide lists every sport and club sport; only girls' volleyball appears. Not on OSAA's boys volleyball team lists for 2025-26 or 2026-27.",
+    "source": "https://resources.finalsite.net/images/v1791323573/losdschoolsorg/bd31wdohrwoadmcjxicb/2026-27LOHSCurriculumGuide.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, orchestra, choir and drama programs, each with its own page on the school site; one fine arts credit required.",
+    "source": "https://lohs.losdschools.org/activities/performing-arts"
+   },
+   "highlights": "Highest ACT average found among the Oregon publics in this set (31.0, class of 2025); some advanced courses, including Calculus 3 and Organic Chemistry, are taken at Lakeridge.",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (enrollment, SAT/ACT, National Merit, class of 2026 colleges, courses)",
+     "url": "https://resources.finalsite.net/images/v1790877530/losdschoolsorg/gnf5ff6nkyzn1yfmhg7m/2026-2027LOHSHighSchoolProfile.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://lohs.losdschools.org/about-lohs/school-profile"
+    },
+    {
+     "label": "Curriculum guide 2026-27 (math, athletics list)",
+     "url": "https://resources.finalsite.net/images/v1791323573/losdschoolsorg/bd31wdohrwoadmcjxicb/2026-27LOHSCurriculumGuide.pdf"
+    },
+    {
+     "label": "Spring sports",
+     "url": "https://lohs.losdschools.org/activities/athletics/spring-sports"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://lohs.losdschools.org/activities/performing-arts"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Oregon (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/oregon/best-public-high-schools-oregon"
+    },
+    {
+     "label": "College Transitions: top high schools in Portland, Oregon (Apr 27, 2026)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-portland-oregon/"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2025-26 (spring 2026, first sanctioned season)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2025"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2026-27 (spring 2027)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2026"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Oregon (state and national ranks, grades 9-12 enrollment)",
+     "url": "https://www.usnews.com/education/best-high-schools/oregon/rankings"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "usNewsRank: #7 / #770 was the 2025-26 edition; US News 2026-2027 gives #3 in Oregon, #391 National (level stays 3)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "nationalMerit",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "or-riverdale-high-school",
+   "name": "Riverdale High School",
+   "state": "OR",
+   "city": "Portland",
+   "metro": "Portland",
+   "website": "https://www.riverdalehs.com",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Riverdale School District residents attend free; out-of-district students enter by enrollment lottery with an inter-district transfer, or pay tuition",
+   "enrollment": 159,
+   "enrollmentHS": 159,
+   "gradClassSize": 46,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition for district residents and released inter-district transfers. Out-of-district students without a release pay tuition: $15,903 for grades 9-12 in 2026-27."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": null,
+    "window": "2026",
+    "years": 1,
+    "kind": "admit",
+    "floor": false,
+    "note": "The school's \"Class of 2026 College Acceptances\" list names Stanford University once (schools with more than one acceptance are marked, e.g. \"x 2\"). These are acceptances, not enrollments. Harvard and MIT are not on the list; it does not state that it is complete, so they are left null. The school's \"Selected List of College Acceptances 2019-2025\" also names Stanford and neither Harvard nor MIT.",
+    "source": "https://resources.finalsite.net/images/v1775765783/riverdalek12orus/wvd3tgtvewqq63w9ggp8/2026Acceptances.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#6 Best Public High School in Oregon (Niche 2027, via Stacker)",
+    "usNewsRank": "#4 in Oregon, #397 National (US News 2026-2027)",
+    "text": "Level 3 as Niche's #6 public high school in Oregon (2027); US News 2026-2027 ranks it #4 in Oregon and #397 nationally (100% graduation rate, 46.4 college readiness score). \"IB for All\" school: every student takes IB English and Global Politics; dual credit through PSU, PCC and Western Oregon. No SAT/ACT averages or National Merit counts were found."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Mathematics: Analysis and Approaches SL/HL; electives listed as \"current and historic\" include Core Calculus and Advanced Calculus",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1793910718/riverdalek12orus/tlb2ggoni9nauzwmu29r/RHSMathSubjectBrief.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The district athletics page lists every sport (spring: tennis, track and field, golf, club lacrosse); volleyball is a fall sport. Not on OSAA's boys volleyball team lists for 2025-26 or 2026-27.",
+    "source": "https://www.riverdaleschool.com/athletics"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Small program: ninth-grade Art Survey, IB Visual Arts and studio electives (drawing, printmaking, sculpture, photography), vocal and instrumental ensembles (Bella Voci, Creative Ensemble), music theory; drama is a club. No band or orchestra listed.",
+    "source": "https://resources.finalsite.net/images/v1793910740/riverdalek12orus/zwtarp6a19fkqi0jmst6/RHSVisualArtandMusicSubjectBrief.pdf"
+   },
+   "highlights": "Very small public high school (about 160 students, 9:1 student-teacher ratio per Niche) with IB coursework for every student; competes in the OSAA 3A Coastal Range League.",
+   "sources": [
+    {
+     "label": "About Riverdale High School",
+     "url": "https://www.riverdalehs.com/contact-us/about-rhs"
+    },
+    {
+     "label": "Mathematics subject brief",
+     "url": "https://resources.finalsite.net/images/v1793910718/riverdalek12orus/tlb2ggoni9nauzwmu29r/RHSMathSubjectBrief.pdf"
+    },
+    {
+     "label": "Visual arts and music subject brief",
+     "url": "https://resources.finalsite.net/images/v1793910740/riverdalek12orus/zwtarp6a19fkqi0jmst6/RHSVisualArtandMusicSubjectBrief.pdf"
+    },
+    {
+     "label": "IB at Riverdale",
+     "url": "https://www.riverdaleschool.com/academics/international-baccalaureate"
+    },
+    {
+     "label": "College credit courses",
+     "url": "https://www.riverdalehs.com/academics/course-guide/college-credit-courses"
+    },
+    {
+     "label": "College acceptances",
+     "url": "https://www.riverdalehs.com/college/college-acceptances"
+    },
+    {
+     "label": "District athletics (sports list)",
+     "url": "https://www.riverdaleschool.com/athletics"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Oregon (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/oregon/best-public-high-schools-oregon"
+    },
+    {
+     "label": "College Transitions: top high schools in Portland, Oregon (Apr 27, 2026)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-portland-oregon/"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2025-26 (spring 2026, first sanctioned season)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2025"
+    },
+    {
+     "label": "OSAA boys volleyball teams and leagues, 2026-27 (spring 2027)",
+     "url": "https://www.osaa.org/activities/bvb/teams-leagues?year=2026"
+    },
+    {
+     "label": "Class of 2026 college acceptances (PDF)",
+     "url": "https://resources.finalsite.net/images/v1775765783/riverdalek12orus/wvd3tgtvewqq63w9ggp8/2026Acceptances.pdf"
+    },
+    {
+     "label": "Selected list of college acceptances 2019-2025 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1752022350/riverdalek12orus/kkbkzmxlarbubsls2wrc/RHSSelectedCollegeAcceptances2019_2025.pdf"
+    },
+    {
+     "label": "District tuition and financial aid (2026-27 out-of-district rates)",
+     "url": "https://www.riverdaleschool.com/enrollment/tuition-financial-aid"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Oregon (state and national ranks, grades 9-12 enrollment)",
+     "url": "https://www.usnews.com/education/best-high-schools/oregon/rankings"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm added: the class of 2026 acceptance list (PDF linked from the College Acceptances page) names Stanford once; recorded as 1 admit, Harvard and MIT null",
+     "usNewsRank: #534 National was the 2025-26 edition; US News 2026-2027 gives #4 in Oregon, #397 National (level stays 3)",
+     "selective filled in and tuition note added: out-of-district students without a transfer release pay $15,903 (grades 9-12, 2026-27)"
+    ],
+    "confirmed": [
+     "academics",
+     "math",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "nicheRank"
+    ]
+   }
+  },
+  {
+   "id": "or-st-marys-academy",
+   "name": "St. Mary's Academy",
+   "state": "OR",
+   "city": "Portland",
+   "metro": "Portland",
+   "website": "https://www.stmaryspdx.org",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Sisters of the Holy Names of Jesus and Mary)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Girls",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 545,
+   "enrollmentHS": 545,
+   "gradClassSize": 142,
+   "tuition": {
+    "day": 21660,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "The school states the actual cost to educate each student is $27,150. $500 family discount with more than one daughter enrolled."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": null,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 college admission profile's \"College Matriculation 2022-2026\" list names Harvard without a count (recorded as at least 1, and not marked as a 2026 destination). Stanford and MIT are not on the list; it does not state that it is complete, so they are left null.",
+    "source": "https://resources.finalsite.net/images/v1793292108/stmarysacademy/uzqboo8me4hdqhymusgr/CollegeAdmissionProfile26-2710.pdf"
+   },
+   "classSize": 18,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "note": "Published as a five-year average of 5 semifinalists",
+     "source": "https://resources.finalsite.net/images/v1793292108/stmarysacademy/uzqboo8me4hdqhymusgr/CollegeAdmissionProfile26-2710.pdf"
+    },
+    "apCount": 13,
+    "nicheGrade": "A",
+    "nicheRank": "#6 Best Private High School in Oregon (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 as Niche's #6 private high school in Oregon (2027). The school publishes only middle-50% scores for the class of 2026: SAT math 550-680 and EBRW 540-730 (81% tested), ACT 26-32 (13% tested). National Merit semifinalists average 5 a year in classes of about 140; 104 students took 153 AP exams, 87% scoring 3 or better. 13 AP courses counted from the profile list (Physics 1 and 2 counted separately)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus, then PSU Challenge Calculus 2 & 3 (PSU MTH 252, 253: single-variable calculus through series), AP Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1741645923/stmarysacademy/r9v1yd5bnbk1vbqnad3k/2025-2026CourseCatalog-FINALEDIT_2.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "All-girls school; no boys' teams.",
+    "source": "https://www.stmaryspdx.org/athletics"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Choral program is the distinction: the auditioned Marian Singers were the first treble choir to win the Oregon state choir title (2015) and performed twice at the White House (2012, 2013), per the school. Also Rose Choir (about 65 singers), orchestra and the Camerata string ensemble, piano ensemble, show choir and a cappella, music theory and composition, dance, AP Studio Art; over 30% of students are in music.",
+    "source": "https://www.stmaryspdx.org/beyond-the-classroom/arts/music"
+   },
+   "highlights": "Catholic girls' school founded in 1859 in downtown Portland; the school says it is the only all-girls school competing in OSAA 6A sports. PSU dual-credit courses are taught on site.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.stmaryspdx.org/admissions/tuition-financial-aid-scholarships"
+    },
+    {
+     "label": "College admission profile 2026-27 (enrollment, test ranges, National Merit, matriculation 2022-2026)",
+     "url": "https://resources.finalsite.net/images/v1793292108/stmarysacademy/uzqboo8me4hdqhymusgr/CollegeAdmissionProfile26-2710.pdf"
+    },
+    {
+     "label": "Course catalog 2025-26 (math)",
+     "url": "https://resources.finalsite.net/images/v1741645923/stmarysacademy/r9v1yd5bnbk1vbqnad3k/2025-2026CourseCatalog-FINALEDIT_2.pdf"
+    },
+    {
+     "label": "Math department",
+     "url": "https://www.stmaryspdx.org/academics/academic-departments/math"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.stmaryspdx.org/athletics"
+    },
+    {
+     "label": "Music program",
+     "url": "https://www.stmaryspdx.org/beyond-the-classroom/arts/music"
+    },
+    {
+     "label": "College Transitions: top high schools in Portland, Oregon (Apr 27, 2026)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-portland-oregon/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Oregon (via Stacker, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/oregon/best-private-high-schools-oregon"
+    },
+    {
+     "label": "Home page By the Numbers (average class size 18, 17:1 ratio)",
+     "url": "https://www.stmaryspdx.org/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics",
+     "nationalMerit",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES",
+     "nicheRank"
+    ]
+   }
+  }
+ ]
+}

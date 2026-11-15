@@ -1,0 +1,87 @@
+{
+  "state": "OR",
+  "target": 10,
+  "schools": [
+    {
+      "name": "Catlin Gabel School",
+      "city": "Portland",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Oregon (A+, via Stacker). College Transitions' count of the school's College Choices page for the last four classes (read as 2023-2026) shows 1 Harvard, 5 Stanford and 2 MIT enrollments, the only Oregon school found with all three. Independent PK-12 day school; class of 2025 had 81 students."
+    },
+    {
+      "name": "Oregon Episcopal School",
+      "city": "Portland",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Oregon (A+, via Stacker). School's 'Colleges Attended for the Classes of 2022-26' list, as counted by College Transitions, shows 8 Stanford and 1 MIT enrollments (Harvard not on the list). Class of 2025 mean SAT 1411 and upper school average class size 14 per College Transitions (Apr 2026). Independent Episcopal PK-12 day school with boarding in the upper grades."
+    },
+    {
+      "name": "Jesuit High School",
+      "city": "Portland",
+      "control": "private",
+      "why": "School profile 2023-24 lists 21 National Merit semifinalists in a senior class of 312 (dated; newer profile not found), and a math sequence that runs past AP Calculus BC to Multivariable Calculus, Linear Algebra, Number Theory, Discrete Math and Analysis and Topology (PSU credit). Stanford appears on its class of 2023 enrollment list; Harvard and MIT do not. Niche 2027 ranks it only #24 private in Oregon (A-), and College Transitions reports a class of 2025 average SAT of 1255, so its case rests on the top of the class rather than the average. Catholic (Jesuit) coed 9-12."
+    },
+    {
+      "name": "International School of Beaverton",
+      "city": "Beaverton",
+      "control": "public",
+      "why": "#1 public high school in Oregon in U.S. News 2025-26 (55th nationally per the Statesman Journal list; College Transitions in Apr 2026 cites #1 Oregon / #77 national). Niche 2027 #7 public high school in Oregon (A). Beaverton School District IB option school."
+    },
+    {
+      "name": "Lincoln High School",
+      "city": "Portland",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Oregon and the only public with an A+ (via Stacker). U.S. News 2025-26 #5 in Oregon (709th nationally). Portland Public Schools IB school; College Transitions names Stanford, Penn, Cornell and Dartmouth among alumni destinations without counts."
+    },
+    {
+      "name": "Beaverton Academy of Science and Engineering",
+      "city": "Beaverton",
+      "control": "public",
+      "why": "U.S. News 2025-26 #2 in Oregon (355th nationally) and Niche 2027 #4 public high school in Oregon (A). Beaverton School District STEM option school; U.S. News lists it under Beaverton while College Transitions places the campus in Hillsboro."
+    },
+    {
+      "name": "Lakeridge High School",
+      "city": "Lake Oswego",
+      "control": "public",
+      "why": "Niche 2027 #2 public high school in Oregon (A) and U.S. News 2025-26 #3 in Oregon (483rd nationally). Lake Oswego School District zoned school."
+    },
+    {
+      "name": "Lake Oswego High School",
+      "city": "Lake Oswego",
+      "control": "public",
+      "why": "Niche 2027 #3 public high school in Oregon (A) and U.S. News 2025-26 #7 in Oregon (770th nationally; College Transitions in Apr 2026 cites #3 Oregon / #391 national). Lake Oswego School District zoned school."
+    },
+    {
+      "name": "Riverdale High School",
+      "city": "Portland",
+      "control": "public",
+      "why": "U.S. News 2025-26 #4 in Oregon (534th nationally) and Niche 2027 #6 public high school in Oregon (A). Very small district high school (46 seniors and 100% graduation per College Transitions)."
+    },
+    {
+      "name": "St. Mary's Academy",
+      "city": "Portland",
+      "control": "private",
+      "why": "#6 on Niche's 2027 Best Private High Schools in Oregon (A) and one of four private schools on College Transitions' Apr 2026 list of top Portland high schools (555 students in 2025-26, average class size 18). Catholic all-girls 9-12, so no boys' volleyball."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Oregon School Activities Association (OSAA)",
+    "since": "Spring 2026 season (OSAA Delegate Assembly vote of October 6, 2025, 29-14, amending Rule 6.1)",
+    "season": "Spring",
+    "note": "Boys volleyball was an OSAA Emerging Activity from October 2023, with two emerging seasons (Spring 2024 and Spring 2025) that had culminating state championships not administered by OSAA (June 1, 2024 and May 25, 2025 in Hillsboro; Summit of Bend won both, per OPB). OSAA's proposal reported 974 students, 78 schools and 68 official varsity teams in Spring 2025. OPB (Nov 16, 2025) reported that Portland Public Schools and Beaverton School District chose not to offer the sport in 2025-26, which affects Lincoln, International School of Beaverton and Beaverton Academy of Science and Engineering on this list.",
+    "source": "https://www.osaa.org/docs/delegate/20251006Summary.pdf"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Oregon (via Stacker, Sept 29, 2026)", "url": "https://stacker.com/stories/oregon/best-private-high-schools-oregon" },
+    { "label": "Niche 2027 Best Public High Schools in Oregon (via Stacker, Oct 16, 2026)", "url": "https://stacker.com/stories/oregon/best-public-high-schools-oregon" },
+    { "label": "U.S. News 2025-26 top 25 Oregon public high schools (Statesman Journal via Yahoo, Dec 31, 2025)", "url": "https://www.yahoo.com/news/articles/top-25-high-schools-oregon-120121958.html" },
+    { "label": "College Transitions: top high schools in Portland, Oregon (Apr 27, 2026)", "url": "https://www.collegetransitions.com/blog/top-high-schools-portland-oregon/" },
+    { "label": "Catlin Gabel college matriculation, last four classes (College Transitions, Dec 18, 2026)", "url": "https://www.collegetransitions.com/blog/catlin-gabel-college-matriculation-tufts-leads-california-outdraws-oregon/" },
+    { "label": "Oregon Episcopal School college matriculation, classes of 2022-26 (College Transitions, Dec 15, 2026)", "url": "https://www.collegetransitions.com/blog/oregon-episcopal-school-college-matriculation-2022-2026/" },
+    { "label": "Jesuit High School profile 2023-24 (National Merit, courses, class of 2023 college list; dated)", "url": "https://www.jesuitportland.org/uploaded/Academics/Counseling/2023-24_Counseling/School_Profile_2023-24.pdf" },
+    { "label": "Valley Catholic National Merit honors, 2026 program (SSMO, Oct 6, 2025)", "url": "https://ssmo.org/?p=60703" },
+    { "label": "OSAA Delegate Assembly summary, Oct 6, 2025: boys volleyball sanctioned from Spring 2026", "url": "https://www.osaa.org/docs/delegate/20251006Summary.pdf" },
+    { "label": "OPB on boys volleyball becoming an OSAA sport (Nov 16, 2025)", "url": "https://www.opb.org/article/2025/11/16/boys-volleyball-oregon-high-school-sports/" }
+  ],
+  "selectionNotes": "Niche.com was not opened directly; Niche ranks come from Stacker's republication of the 2027 lists. U.S. News state ranks are the 2025-26 edition as listed by the Statesman Journal; the 2026-27 Oregon list was not found (usnews.com timed out), and College Transitions' Apr 2026 article cites different U.S. News ranks for the same schools without naming an edition (for example Lake Oswego #3, Riverdale #4, Grant #5, Cleveland #8, Lincoln #9). No statewide National Merit semifinalist list by school was found for the 2026 or 2027 programs; the only school-level counts opened were Jesuit (21, class of 2024) and Valley Catholic (2, 2026 program). Harvard/Stanford/MIT counts were found only for Catlin Gabel and Oregon Episcopal, both third-party counts of the schools' own lists, which do not claim to be complete. Order below the top two is a judgement across these sources, not a published ranking. Considered and left out: Delphian School (Niche #3 private, A+; no second source opened), St. Mary's School in Medford (Niche #4 private, A+; no second source opened), Islamic School of MET (Niche #5 private, 191 students PK-12), Sunset High School (Niche #5 public; no National Merit count found), West Linn (Niche #8, U.S. News #9), Cleveland (U.S. News #6), Grant (U.S. News #10, Niche #16), Westview (Niche #10, U.S. News #25), Valley Catholic (Niche #13 private), Early College High School in Salem (Niche #9 public)."
+}
