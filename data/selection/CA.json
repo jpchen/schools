@@ -1,0 +1,332 @@
+{
+  "state": "CA",
+  "target": 40,
+  "schools": [
+    {
+      "name": "Harvard-Westlake School",
+      "city": "Los Angeles (Studio City)",
+      "control": "private",
+      "why": "Niche 2027 #1 private high school in California (search excerpt of Niche national page: #7 in America); PolarisList #1 in California for Harvard/Princeton/MIT matriculation (2015-2026); 38 National Merit semifinalists in class of 2026 (school newspaper); College Transitions reading of HW at a Glance: Harvard 52 and Stanford 39 over five years."
+    },
+    {
+      "name": "The Harker School",
+      "city": "San Jose",
+      "control": "private",
+      "why": "Record 84 National Merit semifinalists = 45% of the class of 2027 (school news, 2026-09-09); PolarisList #2 in California; classes of 2024-2026: Stanford 32, MIT 12, Harvard 4 matriculations (College Transitions reading of Harker's list)."
+    },
+    {
+      "name": "The Nueva School",
+      "city": "San Mateo",
+      "control": "private",
+      "why": "Niche 2027 #9 private high school in California; PolarisList #8 in California; about 27 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list), very high for a small class."
+    },
+    {
+      "name": "The College Preparatory School",
+      "city": "Oakland",
+      "control": "private",
+      "why": "Niche 2027 #3 private high school in California (search excerpt of Niche national list: #20 in America); about 12 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list); 374 students, 7:1."
+    },
+    {
+      "name": "Castilleja School",
+      "city": "Palo Alto",
+      "control": "private",
+      "why": "Girls' school, grades 6-12. Niche 2027 #5 private high school in California; about 6 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list) from a class of roughly 60."
+    },
+    {
+      "name": "Menlo School",
+      "city": "Atherton",
+      "control": "private",
+      "why": "Niche 2027 #13 private high school in California; class of 2026 sent 17 graduates to Stanford (College Transitions reading of Menlo's list); about 12 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Lick-Wilmerding High School",
+      "city": "San Francisco",
+      "control": "private",
+      "why": "Niche 2027 #6 private high school in California; last four classes: Stanford 21, Harvard 5, MIT 3 listed enrollments (College Transitions reading of the school's list)."
+    },
+    {
+      "name": "Head-Royce School",
+      "city": "Oakland",
+      "control": "private",
+      "why": "K-12. Niche 2027 #4 private high school in California; 6:1 student-teacher ratio per Niche via Stacker."
+    },
+    {
+      "name": "The Bishop's School",
+      "city": "La Jolla",
+      "control": "private",
+      "why": "Grades 6-12. Niche 2027 #7 private high school in California; PolarisList #6 in California; about 20 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Polytechnic School",
+      "city": "Pasadena",
+      "control": "private",
+      "why": "K-12. Niche 2027 #17 private high school in California; classes of 2022-2026: Stanford 19, MIT 4, Harvard 3 listed enrollments (College Transitions reading of Poly's list)."
+    },
+    {
+      "name": "Henry M. Gunn High School",
+      "city": "Palo Alto",
+      "control": "public",
+      "why": "Zoned district public. Niche 2027 #10 public high school in California; US News 2025-26 #24 in California; classes of 2022-2026: Stanford 58, MIT 10 matriculations (College Transitions reading of Gunn's table); about 47 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Palo Alto High School",
+      "city": "Palo Alto",
+      "control": "public",
+      "why": "Zoned district public. Niche 2027 #8 public high school in California; PolarisList #5 in California; classes of 2023-2026: Stanford 52, MIT 5 matriculations (College Transitions reading of Paly's summary); about 39 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Cate School",
+      "city": "Carpinteria",
+      "control": "private",
+      "why": "Boarding and day, grades 9-12. Niche 2027 #2 private high school in California; 308 students, 6:1."
+    },
+    {
+      "name": "Lynbrook High School",
+      "city": "San Jose",
+      "control": "public",
+      "why": "Zoned district public. US News 2025-26 #10 in California; PolarisList #9 in California; about 40 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Mission San Jose High School",
+      "city": "Fremont",
+      "control": "public",
+      "why": "Zoned district public. US News 2025-26 #12 in California; about 81 National Merit semifinalists in class of 2023, the most in the state that year (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Whitney High School",
+      "city": "Cerritos",
+      "control": "public",
+      "why": "Selective-admission public, grades 7-12. US News 2026-27 #11 in the nation (Time Out LA, Aug 2026); US News 2025-26 #1 in California; Niche 2027 #22 public high school in California."
+    },
+    {
+      "name": "Marlborough School",
+      "city": "Los Angeles",
+      "control": "private",
+      "why": "Girls' school, grades 7-12. Niche 2027 #10 private high school in California; PolarisList #7 in California."
+    },
+    {
+      "name": "Crystal Springs Uplands School",
+      "city": "Hillsborough",
+      "control": "private",
+      "why": "Grades 6-12. Niche 2027 #14 private high school in California; about 18 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "The Thacher School",
+      "city": "Ojai",
+      "control": "private",
+      "why": "Boarding and day, grades 9-12. Niche 2027 #19 private high school in California; 254 students, 6:1."
+    },
+    {
+      "name": "BASIS Independent Silicon Valley",
+      "city": "San Jose",
+      "control": "private",
+      "why": "35 National Merit semifinalists in a class of 94 for the class of 2027 (school blog) = about 37% of the class; about 31 in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Monta Vista High School",
+      "city": "Cupertino",
+      "control": "public",
+      "why": "Zoned district public. US News 2025-26 #15 in California; about 44 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Canyon Crest Academy",
+      "city": "San Diego",
+      "control": "public",
+      "why": "District choice school (San Dieguito). Niche 2027 #5 public high school in California; US News 2025-26 #14 in California; PolarisList #3 in California; about 48 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Oxford Academy",
+      "city": "Cypress",
+      "control": "public",
+      "why": "Selective-admission public, grades 7-12. US News 2025-26 #2 in California; search excerpt of OC Department of Education: #3 in California and #17 nationally in 2026-27."
+    },
+    {
+      "name": "Science Academy STEM Magnet",
+      "city": "Los Angeles (North Hollywood)",
+      "control": "public",
+      "why": "LAUSD magnet. US News 2026-27 #10 in the nation and #1 in California (Time Out LA, Aug 2026); #3 in California in 2025-26."
+    },
+    {
+      "name": "The Quarry Lane School",
+      "city": "Dublin",
+      "control": "private",
+      "why": "PK-12. Niche 2027 #8 private high school in California; about 6 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "California Academy of Mathematics and Science",
+      "city": "Carson",
+      "control": "public",
+      "why": "Selective STEM public on the CSU Dominguez Hills campus (Long Beach Unified). Niche 2027 #1 public high school in California; US News 2025-26 #5 in California."
+    },
+    {
+      "name": "Saratoga High School",
+      "city": "Saratoga",
+      "control": "public",
+      "why": "Zoned district public. Niche 2027 #19 public high school in California; US News 2025-26 #25 in California; about 28 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Troy High School",
+      "city": "Fullerton",
+      "control": "public",
+      "why": "District public with the Troy Tech magnet. Niche 2027 #4 public high school in California; US News 2025-26 #23 in California; about 21 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Sacred Heart Preparatory",
+      "city": "Atherton",
+      "control": "private",
+      "why": "Catholic. Class of 2026: 13 Stanford enrollments, 2 MIT, 1 Harvard from 159 seniors (College Transitions reading of the school's data); about 7 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list). Not in Niche's 2027 California top 24."
+    },
+    {
+      "name": "Westridge School",
+      "city": "Pasadena",
+      "control": "private",
+      "why": "Girls' school, grades 4-12. Niche 2027 #18 private high school in California; 550 students, 7:1."
+    },
+    {
+      "name": "Brentwood School",
+      "city": "Los Angeles",
+      "control": "private",
+      "why": "K-12. Niche 2027 #11 private high school in California."
+    },
+    {
+      "name": "Windward School",
+      "city": "Los Angeles",
+      "control": "private",
+      "why": "Grades 7-12. Niche 2027 #12 private high school in California; 5:1 student-teacher ratio per Niche via Stacker."
+    },
+    {
+      "name": "The Branson School",
+      "city": "Ross",
+      "control": "private",
+      "why": "Grades 9-12. Niche 2027 #15 private high school in California; 420 students."
+    },
+    {
+      "name": "Dougherty Valley High School",
+      "city": "San Ramon",
+      "control": "public",
+      "why": "Zoned district public. PolarisList #4 in California; about 57 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list); search excerpt: US News 2026-27 #25 in California."
+    },
+    {
+      "name": "University High School",
+      "city": "Irvine",
+      "control": "public",
+      "why": "Zoned district public. Niche 2027 #18 public high school in California; PolarisList #10 in California; about 27 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Lowell High School",
+      "city": "San Francisco",
+      "control": "public",
+      "why": "Selective-admission public (SFUSD). Niche 2027 #6 public high school in California; US News 2025-26 #11 in California; about 11 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Crossroads School for Arts & Sciences",
+      "city": "Santa Monica",
+      "control": "private",
+      "why": "K-12, arts emphasis. Niche 2027 #16 private high school in California."
+    },
+    {
+      "name": "Chadwick School",
+      "city": "Palos Verdes Peninsula",
+      "control": "private",
+      "why": "K-12. Niche 2027 #20 private high school in California."
+    },
+    {
+      "name": "Torrey Pines High School",
+      "city": "San Diego",
+      "control": "public",
+      "why": "Zoned district public (San Dieguito). Niche 2027 #14 public high school in California; about 14 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list)."
+    },
+    {
+      "name": "Sage Hill School",
+      "city": "Newport Coast",
+      "control": "private",
+      "why": "Niche 2027 #22 private high school in California; about 10 National Merit semifinalists in class of 2023 (approx. count parsed from the NMSC class-of-2023 California semifinalist list); 2025 CIF State Division 3 boys' volleyball finalist (SI)."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "California Interscholastic Federation (CIF)",
+    "since": "Section championships since 1974 (CIF Southern Section); first CIF State championship in 2025",
+    "season": "Spring (state finals at the end of May)",
+    "note": "Boys' volleyball is a CIF-sanctioned varsity sport. The CIF Southern Section record book lists section champions from 1974. The first CIF State boys' volleyball tournament finished May 30-31, 2025 at Fresno City College with four divisions (D1 final: Mira Costa vs Archbishop Mitty). A search-result excerpt of a CIF State notebook says the Federated Council approved state championships on April 5, 2024 for the 2024-25 school year and that CIF ran only regional championships before that; the CIF page itself returned 403 and was not opened.",
+    "source": "https://www.si.com/high-school/california/california-cif-state-boys-volleyball-high-school-championship-title-games-are-here-5-29-2025-01jwctwfv313"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in California, top 24 (republished by Stacker/KEYT, 2026-09-30; niche.com itself returned 403)",
+      "url": "https://keyt.com/news/california/stacker-california/2026/09/30/best-private-high-schools-in-california-3/"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in California, top 24 (republished by Stacker/KEYT, 2026-11-03)",
+      "url": "https://keyt.com/news/california/stacker-california/2026/11/03/best-public-high-schools-in-california-3/"
+    },
+    {
+      "label": "US News 2025-26 top 25 California public high schools (Patch)",
+      "url": "https://new.patch.com/california/across-ca/top-25-high-schools-ca-2025-26-u-s-news-world-report"
+    },
+    {
+      "label": "US News 2026-27 national ranks for Science Academy STEM Magnet and Whitney (Time Out Los Angeles)",
+      "url": "https://www.timeout.com/los-angeles/news/this-los-angeles-high-school-was-just-named-one-of-the-10-best-in-america-082026"
+    },
+    {
+      "label": "PolarisList California top 10 by Harvard/Princeton/MIT matriculation, 2015-2026 (Stanford not counted)",
+      "url": "https://www.polarislist.com/best-high-schools-in-california"
+    },
+    {
+      "label": "NMSC class-of-2023 California semifinalist list (dated; per-school counts parsed from the PDF and approximate)",
+      "url": "https://ca-times.brightspotcdn.com/50/81/1bcf0332446387ebb3b7e23c0df5/2023-ca-national-merit-scholarship-semifinalists.pdf"
+    },
+    {
+      "label": "Harker: 84 National Merit semifinalists, class of 2027",
+      "url": "https://news.harker.org/?p=46692"
+    },
+    {
+      "label": "Harvard-Westlake: 38 National Merit semifinalists, class of 2026",
+      "url": "https://hwchronicle.com/111944/news/2026-national-merit-semifinalists-announced/"
+    },
+    {
+      "label": "BASIS Independent Silicon Valley: 35 National Merit semifinalists, class of 2027",
+      "url": "https://basisindependent.com/schools/ca/silicon-valley/about/blog/celebrating-our-2027-national-merit-scholars/"
+    },
+    {
+      "label": "Harvard-Westlake matriculation, class of 2026 and five-year totals (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/harvard-westlake-college-matriculation-2026/"
+    },
+    {
+      "label": "Harker matriculation 2024-2026 (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/harker-school-college-matriculation-2024-2026/"
+    },
+    {
+      "label": "Gunn matriculation 2022-2026 (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/gunn-high-school-college-matriculation-2022-2026/"
+    },
+    {
+      "label": "Palo Alto High matriculation 2023-2026 (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/palo-alto-high-school-college-matriculation-2023-2026/"
+    },
+    {
+      "label": "Menlo School matriculation 2026 (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/menlo-school-college-matriculation-2026/"
+    },
+    {
+      "label": "Polytechnic School matriculation 2022-2026 (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/polytechnic-school-college-matriculation-2022-2026/"
+    },
+    {
+      "label": "Lick-Wilmerding matriculation, four years (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/lick-wilmerding-high-school-college-matriculation-four-years/"
+    },
+    {
+      "label": "Sacred Heart Prep matriculation, class of 2026 (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/sacred-heart-prep-atherton-college-matriculation-stanford-admits-13/"
+    },
+    {
+      "label": "CIF Southern Section boys' volleyball record book (champions from 1974)",
+      "url": "https://cifss.org/wp-content/uploads/2016/09/Boys-Volleyball-2024.pdf"
+    },
+    {
+      "label": "First CIF State boys' volleyball championships, May 2025 (SI)",
+      "url": "https://www.si.com/high-school/california/california-cif-state-boys-volleyball-high-school-championship-title-games-are-here-5-29-2025-01jwctwfv313"
+    }
+  ]
+}

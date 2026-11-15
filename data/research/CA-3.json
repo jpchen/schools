@@ -1,0 +1,1487 @@
+{
+ "state": "CA",
+ "part": 3,
+ "schools": [
+  {
+   "state": "CA",
+   "religion": null,
+   "boarding": "day",
+   "selective": "Zoned district school (Fremont Union High School District)",
+   "gradClassSize": 353,
+   "classSize": 32.5,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": null,
+   "dated": [],
+   "id": "ca-monta-vista-high-school",
+   "name": "Monta Vista High School",
+   "city": "Cupertino",
+   "metro": "San Francisco Bay Area",
+   "website": "https://mvhs.fuhsd.org",
+   "control": "public",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "enrollment": 1513,
+   "enrollmentHS": 1513,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "source": null,
+    "note": "No counts published. The 2026-27 school profile names colleges where recent graduates matriculated without numbers and without claiming to be complete; MIT is on that list, Harvard and Stanford are not."
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1389,
+    "actAvg": 30.6,
+    "nationalMerit": {
+     "semifinalists": 32,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1789503895/fuhsdorg/zxlueixu5rupukgwell9/MVHS26-27SchoolProfile.pdf"
+    },
+    "apCount": 18,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": "#134 National, #17 in California (2026-27)",
+    "text": "Level 4 on US News: #134 nationally and #17 in California in the 2026-27 rankings (US News list, and the school's own Honors and Accolades page, which also cites #25 nationally among STEM high schools). The 2026-27 school profile reports 1,513 students in grades 9-12, a class of 2027 of 353 with 32 National Merit semifinalists (9%) and 95 commended, average class size 32.5, mean SAT 1389 (277 students, spring 2026) and mean ACT 30.6 (46 students); 906 students took 2,824 AP exams with 93% at 3 or higher. The profile and school site list 18 AP courses. On SAT or ACT alone the level would be 3."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC and AP Statistics are the top math courses on the 2027-28 MVHS course offerings sheet; no post-BC course is listed there or in the FUHSD course guide's math section",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1vnVHoU9thsLFa9czNEJlojbJoNhtuz4kwECy6oPVk2s/edit?tab=t.0"
+   },
+   "volleyball": {
+    "level": 3,
+    "text": "CCS Division II champion in 2024 (beat Aragon 3-0) and Division II runner-up in 2025 (lost the final to Harbor). In 2026 went 23-8 and was seeded 6th in the CCS Open Division, losing the quarterfinal to Archbishop Mitty. Earlier: CCS Division I champion in 2019 and 2022.",
+    "source": "https://www.cifccs.org/ccs_sports/sport_history/CCS_Boys_Volleyball_History.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Symphonic Band, Wind Ensemble, Orchestra, Chamber Orchestra, four choirs, guitar, marching band, color guard and winter percussion; Drama, Advanced Drama (Honors) and Stagecraft; Art 1-4, photography, 3D sculpture, film and animation.",
+    "source": "https://docs.google.com/document/d/1vnVHoU9thsLFa9czNEJlojbJoNhtuz4kwECy6oPVk2s/edit?tab=t.0"
+   },
+   "highlights": "Cupertino district school ranked #25 nationally by US News for STEM, with 32 National Merit semifinalists in the class of 2027 and a boys' volleyball team that won the CCS Division II title in 2024.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1789503895/fuhsdorg/zxlueixu5rupukgwell9/MVHS26-27SchoolProfile.pdf"
+    },
+    {
+     "label": "MVHS course offerings 2027-28 (math ceiling, AP list, arts, sports list)",
+     "url": "https://docs.google.com/document/d/1vnVHoU9thsLFa9czNEJlojbJoNhtuz4kwECy6oPVk2s/edit?tab=t.0"
+    },
+    {
+     "label": "FUHSD course selection guide 2027-28",
+     "url": "https://docs.google.com/document/d/1BUbHdQk04203ouvI-8ViAqb4_bT6RcLW/edit?tab=t.0"
+    },
+    {
+     "label": "Honors and Accolades (US News ranks)",
+     "url": "https://mvhs.fuhsd.org/about-us/who-we-are/honors-and-accolades"
+    },
+    {
+     "label": "School home page (18 AP courses)",
+     "url": "https://mvhs.fuhsd.org/"
+    },
+    {
+     "label": "School profile page (links the profile PDF)",
+     "url": "https://mvhs.fuhsd.org/about-us/accountability/school-profile"
+    },
+    {
+     "label": "US News 2026-27 Best California High Schools",
+     "url": "https://www.usnews.com/education/best-high-schools/california/rankings"
+    },
+    {
+     "label": "Monta Vista athletics: boys volleyball 2026 schedule and record",
+     "url": "https://www.matadorathletics.org/varsity/volleyball-boys/schedule-results"
+    },
+    {
+     "label": "CCS boys volleyball championship history",
+     "url": "https://www.cifccs.org/ccs_sports/sport_history/CCS_Boys_Volleyball_History.pdf"
+    },
+    {
+     "label": "CCS 2026 Open Division bracket",
+     "url": "https://www.cifccs.org/Playoffs/results/25-26/Boys_Volleyball_Open_2026.pdf"
+    },
+    {
+     "label": "CCS 2025 Division II bracket",
+     "url": "https://www.cifccs.org/Playoffs/results/24-25/Boys_Volleyball_D2_2025.pdf"
+    },
+    {
+     "label": "Music department page",
+     "url": "https://mvhs.fuhsd.org/academics/departments/music"
+    }
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "Found the 2026-27 school profile PDF the researcher could not load and added from it: SAT mean 1389, ACT mean 30.6, 32 National Merit semifinalists (class of 2027), senior class 353, average class size 32.5",
+     "Enrollment corrected from 1,630 (US News, older data) to 1,513 (2026-27 profile)",
+     "hsm note rewritten: profile opened; it lists matriculation destinations without counts (MIT named, Harvard and Stanford not), so counts stay null",
+     "Academics text and highlights updated; level stays 4 on US News #134 national"
+    ],
+    "confirmed": [
+     "academics.usNewsRank",
+     "academics.apCount",
+     "academics.level",
+     "volleyball",
+     "math",
+     "arts",
+     "tuition",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES",
+     "selective"
+    ]
+   }
+  },
+  {
+   "state": "CA",
+   "religion": null,
+   "boarding": "day",
+   "selective": "District school of choice: any San Dieguito Union High School District student can select it (no exam)",
+   "gradClassSize": 475,
+   "classSize": null,
+   "studentTeacherRatio": 26,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": null,
+   "dated": [],
+   "id": "ca-canyon-crest-academy",
+   "name": "Canyon Crest Academy",
+   "city": "San Diego",
+   "metro": "San Diego",
+   "website": "https://cc.sduhsd.net",
+   "control": "public",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "enrollment": 1850,
+   "enrollmentHS": 1850,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "source": null,
+    "note": "Not published in the school profile; only National Student Clearinghouse percentages are given."
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 56,
+     "year": 2027,
+     "source": "https://drive.google.com/file/d/1AHjKei1YBsa4JZ4pHV1eN0Win3v1LLCH/view?usp=sharing"
+    },
+    "apCount": 27,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Public High School in California (Niche 2027, via Stacker)",
+    "usNewsRank": "#106 National, #12 in California (2026-27)",
+    "text": "Level 4: US News 2026-27 #106 nationally, and 56 National Merit semifinalists for 2026-27 against the roughly 475 seniors the 2026-27 profile reports (about 12%). The profile gives enrollment as approximately 1,850 and labels the 475 seniors 'Class of 2026'; US News and Niche list 2,147 from older data. AP count is a tally of the 27 AP courses on the profile; 98% of 4,373 AP exams in 2026 earned qualifying scores. No SAT average is published. Student-teacher ratio is Niche's figure via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC and AP Statistics on campus; Calculus III and Linear Algebra are listed on the 2026-27 profile under Early College Credit Options",
+    "via": "early college credit (college-credit courses listed on the school profile; the partner college for these two courses is not named there)",
+    "source": "https://drive.google.com/file/d/1AHjKei1YBsa4JZ4pHV1eN0Win3v1LLCH/view?usp=sharing"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Fields varsity boys' volleyball (Coastal League, CIF San Diego Section). 2026: 22-14 overall, 4-4 and 2nd in league; won two playoff matches (Scripps Ranch 3-2, Del Norte 3-1) before losing to Eastlake. MaxPreps does not name the division or round. 2024 and 2025 results were not checked.",
+    "source": "https://www.maxpreps.com/ca/san-diego/canyon-crest-academy-ravens/volleyball/boys/spring/25-26/schedule/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Envision, the school's arts program, runs sequenced day classes in cinema, dance, visual art, humanities, instrumental music, theatre and vocal music, plus Envision Conservatory: an audition-only extracurricular program with professional teaching artists.",
+    "source": "https://sites.google.com/view/cca-envision/"
+   },
+   "highlights": "Open-enrollment district school on a 4x4 block schedule with 56 National Merit semifinalists and an audition-only arts conservatory.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27",
+     "url": "https://drive.google.com/file/d/1AHjKei1YBsa4JZ4pHV1eN0Win3v1LLCH/view?usp=sharing"
+    },
+    {
+     "label": "School home page",
+     "url": "https://cc.sduhsd.net/"
+    },
+    {
+     "label": "Envision arts program",
+     "url": "https://sites.google.com/view/cca-envision/"
+    },
+    {
+     "label": "US News 2026-27 Best California High Schools",
+     "url": "https://www.usnews.com/education/best-high-schools/california/rankings"
+    },
+    {
+     "label": "Niche 2027 California public high schools via Stacker",
+     "url": "https://stacker.com/california/best-public-high-schools-california"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ca/san-diego/canyon-crest-academy-ravens/volleyball/boys/spring/25-26/schedule/"
+    }
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (confirmed not published: profile gives only Clearinghouse percentages)",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "CA",
+   "religion": null,
+   "boarding": "day",
+   "selective": "Entry at 7th grade only, by application, academic record and entrance exam: over 650 students test for roughly 270 seats (top 25 from each of 8 AUHSD feeder areas plus 70 from outside the district)",
+   "gradClassSize": null,
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Profile: over 650 students test each year for roughly 270 openings (about 4 in 10 of those who test); not a formal admit rate.",
+    "source": "https://oxford.auhsd.us//files/user/1529/file/OA-School-Profile-25-26-(2).pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "The profile lists Integrated Math 1-2 Honors and Integrated Math 2-3 Honors but does not say which grades take them",
+    "source": "https://oxford.auhsd.us//files/user/1529/file/OA-School-Profile-25-26-(2).pdf"
+   },
+   "dated": [
+    "academics"
+   ],
+   "id": "ca-oxford-academy",
+   "name": "Oxford Academy",
+   "city": "Cypress",
+   "metro": "Los Angeles / Orange County",
+   "website": "https://oxford.auhsd.us",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "enrollment": 1348,
+   "enrollmentHS": 817,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "source": null,
+    "note": "Not published; the profile gives only the 4-year / 2-year split for the class of 2025."
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1356,
+    "actAvg": 30.5,
+    "nationalMerit": null,
+    "apCount": 22,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": "#17 National, #3 in California (2026-27)",
+    "text": "Level 5 on US News: #17 nationally and #3 in California for 2026-27. The newest school profile on the site is 2025-26: mean SAT 1356 and mean ACT 30.5 for 2024-25, enrollment 1,348 in grades 7-12. Every student takes an honors curriculum and must take at least four APs. AP count is a tally of the 22 AP courses on the profile's course list; grades 9-12 enrollment is the US News figure."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC and AP Statistics are the top math courses on the profile's course list. The profile also lists Cypress College dual-enrollment course MATH 250, but its content was not confirmed, so it is not counted.",
+    "via": null,
+    "source": "https://oxford.auhsd.us//files/user/1529/file/OA-School-Profile-25-26-(2).pdf"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Fields boys' volleyball (605 League, CIF Southern Section). Playoff qualifier in all three years: 2024 Division 5 first round; 2025 Division 6 quarterfinalist (beat Tarbut V'Torah and La Quinta/Westminster, lost to Village Christian); 2026 Division 5 first round (lost to St. Anthony).",
+    "source": "https://cifss.org/brackets/2025-boys-volleyball/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Symphonic Band, Wind Ensemble, Orchestra, three choirs, Music Composition, Drawing and Painting, AP Drawing and AP 2-D Art and Design. No theater course appears on the profile's course list.",
+    "source": "https://oxford.auhsd.us//files/user/1529/file/OA-School-Profile-25-26-(2).pdf"
+   },
+   "highlights": "Grades 7-12 exam school ranked #17 in the nation by US News, where every student takes honors courses and at least four APs.",
+   "sources": [
+    {
+     "label": "School Profile 2025-26",
+     "url": "https://oxford.auhsd.us//files/user/1529/file/OA-School-Profile-25-26-(2).pdf"
+    },
+    {
+     "label": "OA Profile page",
+     "url": "https://oxford.auhsd.us/Oxford/Department/14222-Oxford-Academy/78240-OA-Profile.html"
+    },
+    {
+     "label": "Admissions information",
+     "url": "https://oxford.auhsd.us/Oxford/Department/14223-Admissions/9315-Admissions-Information.html"
+    },
+    {
+     "label": "Athletics coaches list 2025-26 (sports offered)",
+     "url": "https://oxford.auhsd.us/view/58873.pdf"
+    },
+    {
+     "label": "Athletics page",
+     "url": "https://oxford.auhsd.us/Oxford/Department/11859-Athletics"
+    },
+    {
+     "label": "Cypress College dual enrollment page",
+     "url": "https://oxford.auhsd.us/Oxford/74449-Cypress-College-Dual-Enrollment.html"
+    },
+    {
+     "label": "US News 2026-27 Best California High Schools",
+     "url": "https://www.usnews.com/education/best-high-schools/california/rankings"
+    },
+    {
+     "label": "CIF-SS 2026 boys volleyball brackets",
+     "url": "https://cifss.org/brackets/2026-boys-volleyball/?_sports=boys-volleyball"
+    },
+    {
+     "label": "CIF-SS 2025 boys volleyball brackets",
+     "url": "https://cifss.org/brackets/2025-boys-volleyball/"
+    },
+    {
+     "label": "CIF-SS 2024 boys volleyball brackets",
+     "url": "https://cifss.org/brackets/2024-boys-volleyball/"
+    }
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (confirmed not published)",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.level",
+     "enrollment",
+     "enrollmentHS",
+     "math",
+     "volleyball",
+     "arts",
+     "admitRate.note",
+     "selective",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "CA",
+   "religion": null,
+   "boarding": "day",
+   "selective": "LAUSD magnet: applicants must pass a mandatory assessment, then seats are assigned by the magnet lottery",
+   "gradClassSize": 66,
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": {
+    "level": 4,
+    "text": "Curriculum guide: 8th grade takes Honors Geometry or Honors Algebra 2 (7th grade: Honors Algebra 1 or Honors Geometry)",
+    "source": "https://www.thescienceacademystemmagnet.org/apps/pages/index.jsp?uREC_ID=4367065&type=d"
+   },
+   "dated": [],
+   "id": "ca-science-academy-stem-magnet",
+   "name": "Science Academy STEM Magnet",
+   "city": "Los Angeles (North Hollywood)",
+   "metro": "Los Angeles",
+   "website": "https://www.thescienceacademystemmagnet.org",
+   "control": "public",
+   "kind": "Magnet",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "enrollment": 543,
+   "enrollmentHS": 292,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "source": null,
+    "note": "The 2026-27 profile lists Harvard, Stanford and MIT among 2022-2026 college acceptances (Stanford marked for the class of 2026) but gives no counts."
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1371,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2027,
+     "source": "https://4.files.edl.io/eb22/10/01/26/202758-cfb14674-a810-4781-9ae4-9e7a4507756c.pdf"
+    },
+    "apCount": 16,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": "#10 National, #1 in California (2026-27)",
+    "text": "Level 5 on US News: #10 in the nation and #1 in California for 2026-27. The 2026-27 profile reports 543 students (292 in high school), a senior class of 66, mean SAT 1371 (school-day SAT, spring 2026), 4 National Merit semifinalists and 28 commended students, 16 AP courses and a 97% AP pass rate on 852 exams."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Honors Linear Algebra and Honors Multivariable Calculus (school courses named in the profile); MATH 263 Calculus III and MATH 275 Ordinary Differential Equations through Los Angeles Valley College, first offered in 2026-27",
+    "via": "Linear algebra on campus; Calculus III and Differential Equations by dual enrollment at Los Angeles Valley College",
+    "source": "https://4.files.edl.io/eb22/10/01/26/202758-cfb14674-a810-4781-9ae4-9e7a4507756c.pdf"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "No team of its own: Science Academy students play on co-located East Valley High School's teams under a joint EVHS/STEM athletics program, and East Valley lists boys' volleyball. That East Valley team went 25-20 in 2026 and split two playoff matches (MaxPreps). Rated as 'fields a team' rather than on the East Valley result.",
+    "source": "https://www.eastvalleyhs.net/apps/pages/index.jsp?uREC_ID=1019029&type=d&pREC_ID=1325774"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Limited: electives are Intro to Theater, Dance and a video production pathway in high school, and General Art and dance in middle school. No band, orchestra or choir appears in the curriculum guide.",
+    "source": "https://www.thescienceacademystemmagnet.org/apps/pages/index.jsp?uREC_ID=4367065&type=d"
+   },
+   "highlights": "Small LAUSD magnet (66 seniors) that US News ranks #1 in California, with AP Biology in 9th grade and math through linear algebra and differential equations.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27",
+     "url": "https://4.files.edl.io/eb22/10/01/26/202758-cfb14674-a810-4781-9ae4-9e7a4507756c.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://www.thescienceacademystemmagnet.org/apps/pages/index.jsp?uREC_ID=4366638&type=d&pREC_ID=2567271"
+    },
+    {
+     "label": "Curriculum guide",
+     "url": "https://www.thescienceacademystemmagnet.org/apps/pages/index.jsp?uREC_ID=4367065&type=d"
+    },
+    {
+     "label": "High school athletics",
+     "url": "https://www.thescienceacademystemmagnet.org/apps/pages/index.jsp?uREC_ID=4367066&type=d"
+    },
+    {
+     "label": "Admissions FAQ",
+     "url": "https://www.thescienceacademystemmagnet.org/apps/pages/index.jsp?uREC_ID=4366641&type=d&pREC_ID=2567965"
+    },
+    {
+     "label": "East Valley HS athletics (joint program sports list)",
+     "url": "https://www.eastvalleyhs.net/apps/pages/index.jsp?uREC_ID=1019029&type=d&pREC_ID=1325774"
+    },
+    {
+     "label": "MaxPreps East Valley boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ca/north-hollywood/east-valley-falcons/volleyball/boys/spring/25-26/schedule/"
+    },
+    {
+     "label": "US News 2026-27 Best California High Schools",
+     "url": "https://www.usnews.com/education/best-high-schools/california/rankings"
+    }
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (confirmed: colleges named without counts)",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.level",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "CA",
+   "religion": null,
+   "boarding": "day",
+   "selective": null,
+   "gradClassSize": 74,
+   "classSize": 20,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": {
+    "level": 4,
+    "text": "Pre-Algebra starts in 5th grade; middle schoolers have direct access to Geometry, Algebra 2 / Algebra 2 Honors and Pre-Calculus / AP Pre-Calculus",
+    "source": "https://www.quarrylane.org/middle-school/academics"
+   },
+   "dated": [],
+   "id": "ca-quarry-lane-school",
+   "name": "The Quarry Lane School",
+   "city": "Dublin",
+   "metro": "San Francisco Bay Area",
+   "website": "https://www.quarrylane.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "enrollment": 1084,
+   "enrollmentHS": null,
+   "tuition": {
+    "day": 52384,
+    "boarding": null,
+    "lower": 36550,
+    "year": "2026-27",
+    "note": "Grades 9-12 $52,384; grades 6-8 $42,655; K-5 $36,550; Junior Kindergarten $26,930. Additional fees not itemized on the tuition page."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 11,
+    "mit": 2,
+    "window": "past 5 years, through the class of 2026",
+    "years": 5,
+    "kind": "admit",
+    "floor": false,
+    "note": "Acceptances, not enrollments, from the school's college acceptances table ('past 5 years' column; all-time: Harvard 1, Stanford 13, MIT 2). The page does not name the five classes; the class of 2026 alone (74 graduates) had MIT 2, Harvard 1, Stanford 3 acceptances, which shows the table runs through 2026.",
+    "source": "https://www.quarrylane.org/upper-school/college-counseling/college-acceptances"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "source": "https://www.quarrylane.org/about/academic-highlights"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Private High School in California (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #8 private high school in California for 2027 (via Stacker); no national Niche rank or test averages were found. The school reports 5 National Merit semifinalists in 2025-26 (class of 2026, 74 graduates, about 7%) and 17 finalists in 2024-25. It offers 20 AP courses plus the IB Diploma Programme. Total enrollment (1,084) is on the school's At a Glance page and in Niche via Stacker; the school gives an average class size of 20 (range 12-26) and a 7:1 student-to-staff ratio, and Niche lists 7:1 student-teacher."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC, AP Statistics, IB Math Analysis and Approaches SL/HL, Multivariable Calculus Honors and Linear Algebra Honors (the last two rotate on a two-year cycle)",
+    "via": null,
+    "source": "https://www.quarrylane.org/upper-school/academics"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Boys' volleyball is on the school's spring sports list (North Coast Section). 2026: 14-12 overall, 4-7 and 4th in the Bay Counties league, and two playoff matches (beat Windsor 3-1, lost at Miramonte 0-3) per MaxPreps, which does not name the round. 2024 and 2025 were not checked.",
+    "source": "https://www.maxpreps.com/ca/dublin/quarry-lane-cougars/volleyball/boys/spring/25-26/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Visual art, theatre arts and dance, and a music program that runs from lower-school violin, ukulele and 5th-grade concert band to upper-school instrumental study, music history and theory; 9 Scholastic art awards in 2025-26.",
+    "source": "https://www.quarrylane.org/student-life/vapa"
+   },
+   "highlights": "The only private school in the East Bay with the IB Diploma Programme, alongside 20 APs and math through multivariable calculus and linear algebra.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.quarrylane.org/admissions/tuition"
+    },
+    {
+     "label": "College acceptances (5-year and all-time counts)",
+     "url": "https://www.quarrylane.org/upper-school/college-counseling/college-acceptances"
+    },
+    {
+     "label": "Class of 2026 highlights",
+     "url": "https://www.quarrylane.org/upper-school/college-counseling/class-of-2026-highights"
+    },
+    {
+     "label": "Academic highlights (National Merit)",
+     "url": "https://www.quarrylane.org/about/academic-highlights"
+    },
+    {
+     "label": "Upper school academics (math courses)",
+     "url": "https://www.quarrylane.org/upper-school/academics"
+    },
+    {
+     "label": "Middle school academics",
+     "url": "https://www.quarrylane.org/middle-school/academics"
+    },
+    {
+     "label": "At a Glance (AP count, class size range)",
+     "url": "https://www.quarrylane.org/admissions/at-a-glance"
+    },
+    {
+     "label": "Athletics (sports list)",
+     "url": "https://www.quarrylane.org/student-life/athletics"
+    },
+    {
+     "label": "Visual and performing arts",
+     "url": "https://www.quarrylane.org/student-life/vapa"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.quarrylane.org/student-life/vapa/music"
+    },
+    {
+     "label": "Niche 2027 California private high schools via Stacker",
+     "url": "https://stacker.com/california/best-private-high-schools-california"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/ca/dublin/quarry-lane-cougars/volleyball/boys/spring/25-26/schedule/"
+    }
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "Added average class size 20 from the school's At a Glance page (was null)",
+     "Volleyball text corrected: league record 4-7, 4th in the Bay Counties league per MaxPreps",
+     "hsm note clarified that the five-year window is not spelled out on the page"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "CA",
+   "religion": null,
+   "boarding": "day",
+   "selective": "Application in 8th grade with transcripts and state test scores; draws from Long Beach Unified and a consortium of Los Angeles-area districts",
+   "gradClassSize": 162,
+   "classSize": null,
+   "studentTeacherRatio": 25,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": null,
+   "dated": [
+    "hsm",
+    "academics",
+    "gradClassSize"
+   ],
+   "id": "ca-california-academy-of-mathematics-and-science",
+   "name": "California Academy of Mathematics and Science",
+   "city": "Carson",
+   "metro": "Los Angeles",
+   "website": "https://cams.lbschools.net",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "enrollment": 685,
+   "enrollmentHS": 685,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 9,
+    "mit": 4,
+    "window": "2020-23",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Tallied from the school's Post-Secondary Enrollment Data, which lists every destination with a count for the classes of 2020-2023: Stanford 3, 2, 2, 2; MIT 2 each in 2021 and 2022; Harvard does not appear in any of the four classes. No newer list is posted.",
+    "source": "https://drive.google.com/file/d/1R-ZgwcuTgNJhlurxaUNJuuZyUPqbFPMY/view?usp=sharing"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 19,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in California (Niche 2027, via Stacker)",
+    "usNewsRank": "#69 National, #7 in California (2026-27)",
+    "text": "Level 4 on US News: #69 nationally and #7 in California for 2026-27; Niche 2027 ranks it the #1 public high school in California (via Stacker; its national Niche rank was not seen). The newest profile posted is 2024-25: 19 AP courses, 162 graduates in the class of 2024 with 4 National Merit finalists, and graduates average 22 college units from CSU Dominguez Hills. Enrollment (685) is from the school's pathways page; ratio is Niche's via Stacker. No SAT average is published."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC and AP Statistics are the top math courses named in the school profile. Juniors and seniors can also take lower-division courses at CSU Dominguez Hills, but no specific post-BC math course was confirmed.",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1-DvMjhox0vo45Brs_fgiGxNpFSovjoB8/view?usp=sharing"
+   },
+   "volleyball": {
+    "level": 3,
+    "text": "CIF Southern Section Division 9 champion in 2025 (beat Calvary Chapel/Downey 3-0). Division 8 semifinalist in 2026 (lost 2-3 to eventual champion Temescal Canyon) and reached the third round of Division 7 in 2024.",
+    "source": "https://cifss.org/wp-content/uploads/2016/09/boys-volleyball.pdf"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Limited: the staff directory lists one music teacher (instrumental music) and a P.E. teacher who also teaches dance; it shows no visual art, theater or choir teacher, and the 2024-25 profile lists no AP arts course. No arts course list is published.",
+    "source": "https://cams.lbschools.net/our-school/staff"
+   },
+   "highlights": "STEM high school on the CSU Dominguez Hills campus whose students earn university credit, ranked #1 public high school in California by Niche.",
+   "sources": [
+    {
+     "label": "School Profile 2024-25",
+     "url": "https://drive.google.com/file/d/1-DvMjhox0vo45Brs_fgiGxNpFSovjoB8/view?usp=sharing"
+    },
+    {
+     "label": "Post-Secondary Enrollment Data, classes of 2020-2023",
+     "url": "https://drive.google.com/file/d/1R-ZgwcuTgNJhlurxaUNJuuZyUPqbFPMY/view?usp=sharing"
+    },
+    {
+     "label": "CAMS pathways page (enrollment)",
+     "url": "https://cams.lbschools.net/pathway/cams-pathway"
+    },
+    {
+     "label": "Mission and history",
+     "url": "https://cams.lbschools.net/our-school/mission-vision"
+    },
+    {
+     "label": "Academic counseling (profile links)",
+     "url": "https://cams.lbschools.net/counseling/academic-counseling"
+    },
+    {
+     "label": "Consortium admissions",
+     "url": "https://cams.lbschools.net/our-school/consortium-admissions-24"
+    },
+    {
+     "label": "Athletics (sports list)",
+     "url": "https://cams.lbschools.net/athletics"
+    },
+    {
+     "label": "US News 2026-27 Best California High Schools",
+     "url": "https://www.usnews.com/education/best-high-schools/california/rankings"
+    },
+    {
+     "label": "Niche 2027 California public high schools via Stacker",
+     "url": "https://stacker.com/california/best-public-high-schools-california"
+    },
+    {
+     "label": "CIF-SS boys volleyball record book (2025 champions)",
+     "url": "https://cifss.org/wp-content/uploads/2016/09/boys-volleyball.pdf"
+    },
+    {
+     "label": "CIF-SS 2026 boys volleyball brackets",
+     "url": "https://cifss.org/brackets/2026-boys-volleyball/?_sports=boys-volleyball"
+    },
+    {
+     "label": "CIF-SS 2024 boys volleyball brackets",
+     "url": "https://cifss.org/brackets/2024-boys-volleyball/"
+    },
+    {
+     "label": "Staff directory (instrumental music, dance)",
+     "url": "https://cams.lbschools.net/our-school/staff"
+    }
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: arts.level null -> 1 from the staff directory"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "selective"
+    ]
+   }
+  },
+  {
+   "state": "CA",
+   "religion": null,
+   "boarding": "day",
+   "selective": "Zoned district school (Los Gatos-Saratoga Union High School District)",
+   "gradClassSize": 294,
+   "classSize": 24.9,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": null,
+   "dated": [],
+   "id": "ca-saratoga-high-school",
+   "name": "Saratoga High School",
+   "city": "Saratoga",
+   "metro": "San Francisco Bay Area",
+   "website": "https://www.saratogahigh.org",
+   "control": "public",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "enrollment": 1071,
+   "enrollmentHS": 1071,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "source": null,
+    "note": "Not published; the profile gives only category percentages for the class of 2026."
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1409,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 38,
+     "year": 2027,
+     "source": "https://www.lgsuhsd.org/uploaded/Saratoga_High_School/School_Profile_2026-2027_09.2026.pdf"
+    },
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#19 Best Public High School in California (Niche 2027, via Stacker)",
+    "usNewsRank": "#265 National, #37 in California (as stated in the school's 2026-27 profile)",
+    "text": "Level 4 on two measures from the 2026-27 profile: mean SAT 1409 for 2026 (305 test takers; 1430 in 2025) and 38 National Merit semifinalists in a class of 294 (13%). The profile also reports 1,071 students, an average class size of 24.9 and 94% qualifying scores on 2,043 AP exams. AP count is a tally of the profile's AP list, counting Physics 1, 2, C: Mechanics and C: E&M separately. Ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC and AP Statistics are the top math courses in the course catalog. Seniors in the College Advantage program can instead enroll full time at West Valley College.",
+    "via": null,
+    "source": "https://docs.google.com/document/d/16lIfm5gLzdGaq57bJmFuQ5H3SCSl7d15WvTFww1HVY4/edit?tab=t.0"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Fields varsity boys' volleyball (SCVAL, Central Coast Section). 2026: 23-7, seeded 8th in CCS Division II, beat Burlingame 3-0 and lost the quarterfinal to Carmel. Earlier: CCS Division II champion in 2015 and 2016. Not in the 2025 Open or Division II brackets; the 2025 Division I bracket and 2024 were not checked.",
+    "source": "https://www.cifccs.org/Playoffs/results/25-26/Boys_Volleyball_D2_2026.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphonic Band, Wind Ensemble, Jazz Ensemble, Orchestra, Choir, AP Music Theory, four levels of drama and stage tech, AP Art History and three AP studio art courses, plus the Media Arts Program academy; the profile cites an award-winning marching band, color guard and winter percussion.",
+    "source": "https://www.saratogahigh.org/academics/departments/peforming-arts"
+   },
+   "highlights": "Silicon Valley district school with 38 National Merit semifinalists in a class of 294 and honors-level band, orchestra and choir.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27",
+     "url": "https://www.lgsuhsd.org/uploaded/Saratoga_High_School/School_Profile_2026-2027_09.2026.pdf"
+    },
+    {
+     "label": "Course catalog",
+     "url": "https://docs.google.com/document/d/16lIfm5gLzdGaq57bJmFuQ5H3SCSl7d15WvTFww1HVY4/edit?tab=t.0"
+    },
+    {
+     "label": "Music / performing arts department",
+     "url": "https://www.saratogahigh.org/academics/departments/peforming-arts"
+    },
+    {
+     "label": "Saratoga athletics (sports list)",
+     "url": "https://www.shs-athletics.com/"
+    },
+    {
+     "label": "Niche 2027 California public high schools via Stacker",
+     "url": "https://stacker.com/california/best-public-high-schools-california"
+    },
+    {
+     "label": "CCS 2026 Division II bracket",
+     "url": "https://www.cifccs.org/Playoffs/results/25-26/Boys_Volleyball_D2_2026.pdf"
+    },
+    {
+     "label": "CCS boys volleyball championship history",
+     "url": "https://www.cifccs.org/ccs_sports/sport_history/CCS_Boys_Volleyball_History.pdf"
+    }
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (confirmed not published)",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "CA",
+   "religion": null,
+   "boarding": "day",
+   "selective": "District high school; the Troy Tech magnet (about 73% of students) admits 8th graders by application with math and English testing",
+   "gradClassSize": null,
+   "classSize": null,
+   "studentTeacherRatio": 23,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": null,
+   "dated": [],
+   "id": "ca-troy-high-school",
+   "name": "Troy High School",
+   "city": "Fullerton",
+   "metro": "Los Angeles / Orange County",
+   "website": "https://www.troyhigh.com",
+   "control": "public",
+   "kind": "Magnet",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "enrollment": 2394,
+   "enrollmentHS": 2394,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "source": null,
+    "note": "No counts published. The class of 2026 acceptance list linked from the profile names colleges only, with no numbers; Stanford is on it, Harvard and MIT are not."
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 33,
+     "year": 2027,
+     "source": "https://files.smartsites.parentsquare.com/7745/trhs_2026-2027_school_profile_v2.pdf"
+    },
+    "apCount": 27,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in California (Niche 2027, via Stacker); #52 College Prep Public High School in the nation per the school profile",
+    "usNewsRank": "#28 in California (as stated in the school's 2026-27 profile)",
+    "text": "Level 4 on Niche: the 2026-27 profile cites Niche's #52 college-prep public high school in the nation, and Stacker's Niche 2027 list has Troy #4 among California public high schools. The profile reports 2,394 students, 33 National Merit semifinalists for 2027 (33 in 2026, 34 in 2025), 27 AP courses with 12 IB and 13 Cambridge courses, and 4,291 AP exams in 2026 averaging 4.13. No SAT average or senior class size is published. Ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Multivariable Calculus Honors, after AP Calculus BC; also AP Statistics and IB Math Analysis and Approaches",
+    "via": null,
+    "source": "https://files.smartsites.parentsquare.com/7745/troy_course_offerings_sheet_26-27_1.pdf"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Fields varsity boys' volleyball (CIF Southern Section). 2025: qualified for the Division 4 playoffs and lost the first round 2-3 to Poly/Pasadena. Not in the 2026 brackets; not found in the 2024 brackets that loaded.",
+    "source": "https://cifss.org/brackets/2025-boys-volleyball/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Marching, concert and symphonic bands, orchestra, jazz ensemble, guitar and color guard; three show choirs and AP Music Theory; three levels of theatre plus tech theatre with three productions a year; dance; drawing/painting, 3D design and AP studio art.",
+    "source": "https://files.smartsites.parentsquare.com/7745/vapa_flyer_troy_high_school_2024-25_final.pdf"
+   },
+   "highlights": "Home of the Troy Tech STEM magnet, with AP, IB and Cambridge A Level programs side by side and 28 state Science Olympiad titles.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27",
+     "url": "https://files.smartsites.parentsquare.com/7745/trhs_2026-2027_school_profile_v2.pdf"
+    },
+    {
+     "label": "Course offerings sheet 2026-27",
+     "url": "https://files.smartsites.parentsquare.com/7745/troy_course_offerings_sheet_26-27_1.pdf"
+    },
+    {
+     "label": "Honors, AP, IB and Cambridge course list",
+     "url": "https://files.smartsites.parentsquare.com/7745/troy_high_school_honors_ap_ib_cambridge_course_list_2024-25.pdf"
+    },
+    {
+     "label": "VAPA flyer 2024-25",
+     "url": "https://files.smartsites.parentsquare.com/7745/vapa_flyer_troy_high_school_2024-25_final.pdf"
+    },
+    {
+     "label": "Troy athletics (sports list)",
+     "url": "https://www.troywarriorsathletics.org/"
+    },
+    {
+     "label": "Niche 2027 California public high schools via Stacker",
+     "url": "https://stacker.com/california/best-public-high-schools-california"
+    },
+    {
+     "label": "CIF-SS 2025 boys volleyball brackets",
+     "url": "https://cifss.org/brackets/2025-boys-volleyball/"
+    },
+    {
+     "label": "CIF-SS 2026 boys volleyball brackets",
+     "url": "https://cifss.org/brackets/2026-boys-volleyball/?_sports=boys-volleyball"
+    },
+    {
+     "label": "Class of 2026 acceptances (names only, no counts)",
+     "url": "https://www.troyhigh.com/154454_3"
+    }
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm note corrected: the class of 2026 acceptance list the researcher did not open was opened; it has no counts (Stanford named, Harvard and MIT absent), so counts stay null; source added"
+    ],
+    "confirmed": [
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "selective"
+    ]
+   }
+  },
+  {
+   "state": "CA",
+   "religion": "Catholic (Society of the Sacred Heart)",
+   "boarding": "day",
+   "selective": null,
+   "gradClassSize": 149,
+   "classSize": 15,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": {
+    "level": null,
+    "text": "Grade 8 math course not found on the middle school curriculum page",
+    "source": "https://www.shschools.org/academics/middle-school-6-8"
+   },
+   "dated": [],
+   "id": "ca-sacred-heart-preparatory",
+   "name": "Sacred Heart Preparatory",
+   "city": "Atherton",
+   "metro": "San Francisco Bay Area",
+   "website": "https://www.shschools.org",
+   "control": "private",
+   "kind": "Catholic",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "enrollment": 1190,
+   "enrollmentHS": 638,
+   "tuition": {
+    "day": 59565,
+    "boarding": null,
+    "lower": 44256,
+    "year": "2026-27",
+    "note": "Grades 6-12 $59,565; K-5 $44,256; preschool $36,149 half day / $40,509 full day. Sacred Heart Preparatory is the grades 9-12 division of Sacred Heart Schools, Atherton."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 20,
+    "mit": 3,
+    "window": "2025-26",
+    "years": 2,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Enrollments from the school's 'Where Do Gators Go?' reports: class of 2026 Stanford 13, MIT 2, Harvard 1 (159 seniors); class of 2025 Stanford 7, MIT 1, Harvard 1 (160 seniors).",
+    "source": "https://drive.google.com/file/d/1-6dJBumBG4ajEKpYYC2c1DxzdeKA-jDN/view?usp=sharing"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2027,
+     "source": "https://shschools.myschoolapp.com/ftpimages/783/download/download_2023011.pdf"
+    },
+    "apCount": 27,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": null,
+    "text": "Level 3 is a floor: the school publishes only middle-50% ranges for the class of 2027 (ACT composite 30-34 for 48 students; SAT EBRW 620-710 and Math 610-730 for 110 students), so the median ACT is at least 30, but no average is given. The 2026-27 profile reports 638 students in grades 9-12, 149 seniors, average class size 15, 6 National Merit semifinalists and 20 commended, and 98% of the class's 536 AP exams at 3 or above. AP count is a tally of 27 distinct AP subjects on the profile. It is not in Niche's California top 24 as republished by Stacker."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Multivariable Calculus Honors (post-AP) and Advanced Topics in Math Honors (post-AP), after AP Calculus BC and AP Statistics",
+    "via": null,
+    "source": "https://shschools.myschoolapp.com/ftpimages/783/download/download_2023011.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's full list of SHP teams has girls' volleyball (varsity, JV, freshman) but no boys' volleyball; boys' spring sports are baseball, golf, lacrosse, swimming and diving, tennis and track and field.",
+    "source": "https://www.shschools.org/athletics/shp-sports"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert band, jazz band, symphony, strings, auditioned and open chorus, drama and technical theatre, dance and a competitive dance team, ceramics, photography, digital art and film, with AP Music Theory and AP 2-D and 3-D Art; facilities include a 346-seat performing arts center and a black box theatre.",
+    "source": "https://www.shschools.org/arts/shp-arts"
+   },
+   "highlights": "Catholic independent school on a 63-acre Atherton campus that sent 20 graduates to Stanford in the last two classes.",
+   "sources": [
+    {
+     "label": "SHP School Profile 2026-27",
+     "url": "https://shschools.myschoolapp.com/ftpimages/783/download/download_2023011.pdf"
+    },
+    {
+     "label": "Where Do Gators Go? Class of 2026",
+     "url": "https://drive.google.com/file/d/1-6dJBumBG4ajEKpYYC2c1DxzdeKA-jDN/view?usp=sharing"
+    },
+    {
+     "label": "Where Do Gators Go? Class of 2025",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/783/misc/misc_228662.pdf"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.shschools.org/academics/college-counseling"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.shschools.org/admission/tuition-and-affordability"
+    },
+    {
+     "label": "Fast Facts",
+     "url": "https://www.shschools.org/about/fast-facts"
+    },
+    {
+     "label": "SHP teams list",
+     "url": "https://www.shschools.org/athletics/shp-sports"
+    },
+    {
+     "label": "SHP arts",
+     "url": "https://www.shschools.org/arts/shp-arts"
+    },
+    {
+     "label": "Middle school curriculum",
+     "url": "https://www.shschools.org/academics/middle-school-6-8"
+    },
+    {
+     "label": "Niche 2027 California private high schools via Stacker (school not in top 24)",
+     "url": "https://stacker.com/california/best-private-high-schools-california"
+    }
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "No values changed. Note: academics.level 3 is not a literal rubric match; it is a floor inferred from the published middle-50% ACT range (30-34), since no SAT/ACT average, state top-10 Niche rank or national rank was found"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "math",
+     "volleyball (confirmed none: full team list has no boys' volleyball)",
+     "arts",
+     "grades",
+     "gender",
+     "religion",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "CA",
+   "religion": null,
+   "boarding": "day",
+   "selective": null,
+   "gradClassSize": 77,
+   "classSize": 13,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": {
+    "level": 2,
+    "text": "Middle school (grades 7-8) math is Pre-Algebra or Advanced Pre-Algebra, then Algebra I or Advanced Algebra I",
+    "source": "https://www.westridge.org/academics/middle-school"
+   },
+   "dated": [],
+   "id": "ca-westridge-school",
+   "name": "Westridge School",
+   "city": "Pasadena",
+   "metro": "Los Angeles",
+   "website": "https://www.westridge.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "4-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Girls",
+   "enrollment": 550,
+   "enrollmentHS": 300,
+   "tuition": {
+    "day": 54350,
+    "boarding": null,
+    "lower": 42100,
+    "year": "2026-27",
+    "note": "Grades 9-12 $54,350; grades 7-8 $48,300; grades 4-6 $42,100. One-time new student fee $2,000; upper school books $150-$200 a year."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the class of 2026 matriculation map, which lists all 43 destinations of the 62 graduates: Stanford 1, MIT 1, Harvard not on the list. The profile adds that five or more students enrolled at Stanford over the past five years.",
+    "source": "https://westridge.sharepoint.com/:b:/s/ParentPortal/IQDcE8At06lOTohLLlfovM1oAZoCfiWhFPyejDcjwmDw510?e=VzeDsk"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1435,
+    "actAvg": 32.5,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2026,
+     "source": "https://www.westridge.org/news/post/~board/public-news/post/national-merit-semi"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#18 Best Private High School in California (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 rests on averages of SAT 1435 and ACT 32.5 listed by the third-party directory FindingSchool (undated, not school-published); Private School Review lists a higher SAT average, 1490, which was not used. The 2026-27 school profile publishes no SAT or ACT figures. The school named 3 National Merit semifinalists in the 2026 program. Niche's #18 among California private high schools (2027, via Stacker) meets no rubric threshold. The profile reports 550 students (300 in high school), 77 seniors, average class size 13 and an 8:1 student-faculty ratio. Westridge retired its last AP courses after 2024-25 and now offers 35 of its own Westridge Advanced Courses."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Calculus I/II Advanced is the top math course (a Westridge Advanced Course, read here as the Calculus BC level), with Advanced Statistics. The profile says study beyond the curriculum is by independent study or an approved One Schoolhouse course; no specific post-calculus course is named.",
+    "via": null,
+    "source": "https://www.westridge.org/academics/upper-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Girls' school; no boys' teams.",
+    "source": "https://www.westridge.org/athletics/teams-schedules"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra and Chamber Orchestra, choir, the auditioned Glee Club, strings from 5th grade, four theatre productions a year, dance (modern, ballet, jazz, hip-hop) and visual arts through Advanced Art Studio; two years of arts are required to graduate.",
+    "source": "https://www.westridge.org/arts"
+   },
+   "highlights": "Girls' school for grades 4-12 that replaced AP with its own advanced courses, including four years of aerospace engineering.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27",
+     "url": "https://westridge.sharepoint.com/:b:/s/ParentPortal/ES2mOOXb6AZOsvUBq5KMpPoBHwgHn6C4-aioA6sdDUyaQQ?e=OKHrb5"
+    },
+    {
+     "label": "Class of 2026 matriculation map",
+     "url": "https://westridge.sharepoint.com/:b:/s/ParentPortal/IQDcE8At06lOTohLLlfovM1oAZoCfiWhFPyejDcjwmDw510?e=VzeDsk"
+    },
+    {
+     "label": "Info for college representatives (profile link, AP note)",
+     "url": "https://www.westridge.org/academics/college-counseling/representatives"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.westridge.org/admission/affording"
+    },
+    {
+     "label": "Upper School courses",
+     "url": "https://www.westridge.org/academics/upper-school"
+    },
+    {
+     "label": "Middle School courses",
+     "url": "https://www.westridge.org/academics/middle-school"
+    },
+    {
+     "label": "Advanced Courses",
+     "url": "https://www.westridge.org/academics/advanced-courses"
+    },
+    {
+     "label": "Teams and schedules",
+     "url": "https://www.westridge.org/athletics/teams-schedules"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.westridge.org/arts"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.westridge.org/arts/music"
+    },
+    {
+     "label": "Niche 2027 California private high schools via Stacker",
+     "url": "https://stacker.com/california/best-private-high-schools-california"
+    },
+    {
+     "label": "FindingSchool profile (average SAT/ACT, third-party)",
+     "url": "https://www.findingschool.com/westridge-school"
+    },
+    {
+     "label": "Private School Review profile (conflicting SAT average)",
+     "url": "https://www.privateschoolreview.com/westridge-school-profile"
+    },
+    {
+     "label": "2026 National Merit semifinalists",
+     "url": "https://www.westridge.org/news/post/~board/public-news/post/national-merit-semi"
+    }
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "Math text trimmed to what the course list and profile state (level unchanged at 2)",
+     "2026-12-31: academics.level null -> 4, satAvg and actAvg from FindingSchool (third-party, undated); added 2026 National Merit semifinalists from the school"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level (null: no rubric criterion met)",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "math",
+     "math8",
+     "volleyball (girls' school)",
+     "arts",
+     "grades",
+     "gender",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}
