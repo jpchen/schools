@@ -1,0 +1,1181 @@
+{
+ "state": "PA",
+ "part": 3,
+ "schools": [
+  {
+   "id": "pa-north-allegheny-high-school",
+   "name": "North Allegheny High School",
+   "state": "PA",
+   "city": "Wexford",
+   "metro": "Pittsburgh",
+   "website": "https://www.northallegheny.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district school (North Allegheny School District); grades 9-10 at North Allegheny Intermediate, grades 11-12 at North Allegheny Senior High",
+   "enrollment": 2711,
+   "enrollmentHS": 2711,
+   "gradClassSize": 707,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile publishes no college-by-college matriculation or admit counts.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1320,
+    "actAvg": 31,
+    "nationalMerit": null,
+    "apCount": 28,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Public High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by the school profile's class of 2025 averages: SAT 1320 (660 EBRW / 660 Math) and ACT 31; also #5 public in Pennsylvania on Niche 2027. The profile lists National Merit Finalists (16 in the class of 2024, 17 in 2023, 19 in 2022) but not semifinalists, so no semifinalist count is recorded. 28 AP courses and 63 honors courses. Not in the US News 2026-27 Pennsylvania top 20 (it was 8th among Pittsburgh-area schools in the 2025-26 edition per CBS Pittsburgh)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC, AP Statistics, Honors Linear Algebra (College in High School)",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1pRfNqU2W0CdMMcyPZQRZSzgSn6zCYA4pKC3LDiCixpc/edit?tab=t.0"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "PIAA Class 3A (top division) state champion 2026: beat Hempfield 3-1 at Penn State on June 13, 2026 to finish 17-0, the program's 10th PIAA title. PIAA Class 3A runner-up 2025 (lost final to Cumberland Valley 0-3). Entered both state brackets as the WPIAL (District 7) No. 1 seed; lost in the 2024 state first round.",
+    "source": "https://athletics.northallegheny.org/news/110763/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District music page describes an award-winning grade 3-12 orchestra program with NAI and NASH orchestras and school musicals; honors-level courses are offered in visual arts and music per the school profile. Band and choir details were not opened.",
+    "source": "https://www.northallegheny.org/academics/music"
+   },
+   "highlights": "Large western Pennsylvania district high school whose boys' volleyball team won its 10th PIAA title in 2026 with an undefeated season.",
+   "sources": [
+    {
+     "label": "North Allegheny Senior High Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787767603/northalleghenyorg/qwmgfsmidkym0tlskzvy/UPDATEDNASHProfile2026-2027-compressed_b_AOD.pdf"
+    },
+    {
+     "label": "School profile page for college admissions counselors",
+     "url": "https://nash.northallegheny.org/resources/school-counseling/school-profile-for-college-admissions-counselors"
+    },
+    {
+     "label": "North Allegheny 2026-27 Program of Studies (Google Doc)",
+     "url": "https://docs.google.com/document/d/1pRfNqU2W0CdMMcyPZQRZSzgSn6zCYA4pKC3LDiCixpc/edit?tab=t.0"
+    },
+    {
+     "label": "District mathematics curriculum page",
+     "url": "https://www.northallegheny.org/academics/mathematics/curriculum"
+    },
+    {
+     "label": "NA Captures 10th PIAA Crown (North Allegheny Sports Network, 2026-06-13)",
+     "url": "https://athletics.northallegheny.org/news/110763/"
+    },
+    {
+     "label": "North Allegheny boys' volleyball team page",
+     "url": "https://athletics.northallegheny.org/boys-volleyball/"
+    },
+    {
+     "label": "PIAA 2026 Class 3A boys' volleyball bracket (PIAA PDF)",
+     "url": "http://www.piaa.org/assets/web/documents/2026_3A_BVB.pdf"
+    },
+    {
+     "label": "PIAA 2025 Class 3A boys' volleyball bracket (MaxPreps)",
+     "url": "https://www.maxpreps.com/tournament/hgh2r7pH9UCImGIciUAFlw/6kT5_ts9-0OI3vLdlX3n0g/boys-volleyball-25/2025-piaa-boys-volleyball-championships-3a.htm"
+    },
+    {
+     "label": "PIAA 2024 Class 3A boys' volleyball bracket (MaxPreps)",
+     "url": "https://www.maxpreps.com/tournament/Hl2B5rF5Ee6A1Aqb9tl3hA/Hl2B6LF5Ee6A1Aqb9tl3hA/boys-volleyball-24/2024-piaa-boys-volleyball-championships-3a.htm"
+    },
+    {
+     "label": "District music page",
+     "url": "https://www.northallegheny.org/academics/music"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Pennsylvania, top 25 (Stacker, 2026-10-16)",
+     "url": "https://stacker.com/stories/pennsylvania/best-public-high-schools-pennsylvania"
+    },
+    {
+     "label": "Niche profile (Wayback snapshot 2025-10-19): Wexford, PA; A+; grades 9-12",
+     "url": "https://web.archive.org/web/20251019161745/https://www.niche.com/k12/north-allegheny-high-school-wexford-pa/"
+    },
+    {
+     "label": "US News 2026-27 Best High Schools in Pennsylvania (Wayback snapshot 2026-12-17)",
+     "url": "https://web.archive.org/web/20261217031507/https://www.usnews.com/education/best-high-schools/pennsylvania/rankings"
+    },
+    {
+     "label": "US News 2025-26 Pennsylvania and Pittsburgh-area top 15 (CBS Pittsburgh, 2025-08-21)",
+     "url": "https://www.cbsnews.com/pittsburgh/news/best-high-schools-pittsburgh-us-news-and-world-report"
+    },
+    {
+     "label": "North Allegheny falls to Cumberland Valley in 2025 PIAA boys volleyball final (TribLive HSSN)",
+     "url": "https://tribhssn.triblive.com/north-allegheny-falls-to-cumberland-valley-in-piaa-boys-volleyball-final"
+    },
+    {
+     "label": "2025 PIAA Class 3A boys' volleyball bracket (PIAA PDF copy hosted by Cumberland Valley boys volleyball)",
+     "url": "https://media.hometeamsonline.com/photos/htosports/CVBVB/2025_BVB_3A_Brax_(3).pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "Removed 'academics.nationalMerit' from dated: the field is null (profile lists finalists only; no 2027-program semifinalist count found), so there is nothing to label as dated",
+     "Added two sources that independently confirm the 2025 PIAA 3A runner-up finish"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "pa-central-high-school",
+   "name": "Central High School",
+   "state": "PA",
+   "city": "Philadelphia",
+   "metro": "Philadelphia",
+   "website": "https://centralhs.philasd.org",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Criteria-based magnet: A or B in reading, math and science, 95% attendance and 80th percentile or higher on math and ELA standardized tests, then the School District of Philadelphia's centralized lottery; Philadelphia residents only",
+   "enrollment": 2329,
+   "enrollmentHS": 2329,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school-published matriculation or admit counts were found on the school or counseling sites.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 26,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published; admission is by criteria plus lottery",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1290,
+    "actAvg": 28,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "source": "https://patch.com/pennsylvania/philadelphia/see-philadelphias-national-merit-scholarship-semifinalists"
+    },
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#16 Best Public High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": "#119 National, #3 in Pennsylvania (2026-27)",
+    "text": "Level set by US News 2026-27: #119 nationally and #3 in Pennsylvania. Average SAT 1290 and ACT 28 are Niche user-reported figures (snapshot October 2025), not school-published. 5 National Merit semifinalists in the 2026 program. The school's AP FAQ page (undated) says it offers 25 AP courses; it also runs the IB Diploma Programme. Student-teacher ratio 26:1 is from Niche 2027 via Stacker (the October 2025 Niche snapshot showed 20:1)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC, AP Statistics, IB Mathematics: Analysis and Approaches HL, Applied Mathematics Honors",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1e2g4IZn1bMAYRxOlJ4u5tK8yC3k5WB7-m8xkdcnhGO8/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Fields boys' varsity volleyball. Philadelphia Public League runner-up in 2026 as the No. 1 seed (lost the May 21 final to Northeast 2-3). In 2025, as the No. 6 seed, won a Public League play-in match over Abraham Lincoln 3-0, then lost 1-3 to No. 3 Academy at Palumbo in the round of eight. Did not appear in the 2025 or 2026 PIAA state brackets.",
+    "source": "https://www.maxpreps.com/tournament/3y7cUtFe8k6GDHYfnxnKuw/3QMl-XVFukCOQkDPLAdGIg/boys-volleyball-26/2026-philadelphia-public-league-boys-volleyball-playoffs-playoff-bracket.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Fine and Performing Arts department with orchestra, string orchestra, concert band, jazz band, auditioned choir, a theater arts sequence, music theory and music technology; the school has announced plans for a new performing arts center.",
+    "source": "https://sites.google.com/philasd.org/chsmusicdepartment"
+   },
+   "highlights": "Founded in 1836, the second-oldest continuously public high school in the United States; a Philadelphia magnet offering both AP and the IB Diploma.",
+   "sources": [
+    {
+     "label": "US News 2026-27 Best High Schools in Pennsylvania (Wayback snapshot 2026-12-17)",
+     "url": "https://web.archive.org/web/20261217031507/https://www.usnews.com/education/best-high-schools/pennsylvania/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Pennsylvania, top 25 (Stacker, 2026-10-16)",
+     "url": "https://stacker.com/stories/pennsylvania/best-public-high-schools-pennsylvania"
+    },
+    {
+     "label": "Niche profile (Wayback snapshot 2025-10-20): A+, average SAT 1290, ACT 28",
+     "url": "https://web.archive.org/web/20251020125931/https://www.niche.com/k12/central-high-school-philadelphia-pa/"
+    },
+    {
+     "label": "National Merit semifinalists, 2026 program, Philadelphia (Patch, 2025-09-12)",
+     "url": "https://patch.com/pennsylvania/philadelphia/see-philadelphias-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Central High School admission criteria",
+     "url": "https://centralhs.philasd.org/about-central-high-school/admission-requirements/"
+    },
+    {
+     "label": "Central High School Subject Selection Guide (Google Doc)",
+     "url": "https://docs.google.com/document/d/1e2g4IZn1bMAYRxOlJ4u5tK8yC3k5WB7-m8xkdcnhGO8/edit?usp=sharing"
+    },
+    {
+     "label": "Subject selection process page",
+     "url": "https://centralhs.philasd.org/academics/subject-selection-guide-2/subject-selection-process-for-the-2023-2024-school-year/"
+    },
+    {
+     "label": "Advanced Placement FAQ",
+     "url": "https://centralhs.philasd.org/academics/subject-selection-guide-2/advanced-placement-faq/"
+    },
+    {
+     "label": "Math department site",
+     "url": "https://sites.google.com/philasd.org/chsmath"
+    },
+    {
+     "label": "Fine and Performing Arts department site",
+     "url": "https://sites.google.com/philasd.org/chsmusicdepartment"
+    },
+    {
+     "label": "Athletic team pages (lists Volleyball - Boys Varsity)",
+     "url": "https://centralhs.philasd.org/athletics/chs-athletic-team-pages/"
+    },
+    {
+     "label": "2026 Philadelphia Public League boys' volleyball playoff bracket (MaxPreps)",
+     "url": "https://www.maxpreps.com/tournament/3y7cUtFe8k6GDHYfnxnKuw/3QMl-XVFukCOQkDPLAdGIg/boys-volleyball-26/2026-philadelphia-public-league-boys-volleyball-playoffs-playoff-bracket.htm"
+    },
+    {
+     "label": "2025 Philadelphia Public League boys' volleyball bracket (MaxPreps)",
+     "url": "https://www.maxpreps.com/tournament/DRYaPq-vGUuwQ24KPWTNTA/82h-74p7wkaAMY-Ix-IF2A/boys-volleyball-25/2025-ppl-boys-volleyball-championship-ppl-bracket.htm"
+    },
+    {
+     "label": "PIAA 2026 Class 3A boys' volleyball bracket (PIAA PDF)",
+     "url": "http://www.piaa.org/assets/web/documents/2026_3A_BVB.pdf"
+    },
+    {
+     "label": "PIAA 2026 Class 2A boys' volleyball bracket (PIAA PDF)",
+     "url": "http://www.piaa.org/assets/web/documents/2026_2A_BVB.pdf"
+    },
+    {
+     "label": "PIAA 2025 Class 3A boys' volleyball bracket (MaxPreps)",
+     "url": "https://www.maxpreps.com/tournament/hgh2r7pH9UCImGIciUAFlw/6kT5_ts9-0OI3vLdlX3n0g/boys-volleyball-25/2025-piaa-boys-volleyball-championships-3a.htm"
+    },
+    {
+     "label": "PIAA 2025 Class 2A boys' volleyball bracket (MaxPreps)",
+     "url": "https://www.maxpreps.com/tournament/hgh2r7pH9UCImGIciUAFlw/ddDjzuh1XECpOkeeIXQu9A/boys-volleyball-25/2025-piaa-boys-volleyball-championships-2a.htm"
+    },
+    {
+     "label": "School history",
+     "url": "https://centralhs.philasd.org/about-central-high-school/about-us/"
+    },
+    {
+     "label": "US News 2025-26 Pennsylvania and Pittsburgh-area top 15 (CBS Pittsburgh, 2025-08-21)",
+     "url": "https://www.cbsnews.com/pittsburgh/news/best-high-schools-pittsburgh-us-news-and-world-report"
+    },
+    {
+     "label": "College Transitions: top Philadelphia-area high schools (2025-12-01)",
+     "url": "https://www.collegetransitions.com/blog/top-philadelphia-area-high-schools-for-college-admissions/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: corrected the 2025 Public League account (Central was the No. 6 seed, won a play-in over Abraham Lincoln, then lost 1-3 to Academy at Palumbo); level unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.usNewsRank",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "selective",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "pa-william-penn-charter-school",
+   "name": "William Penn Charter School",
+   "state": "PA",
+   "city": "Philadelphia",
+   "metro": "Philadelphia",
+   "website": "https://www.penncharter.com",
+   "control": "private",
+   "kind": "Quaker",
+   "religion": "Quaker (Religious Society of Friends)",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1000,
+   "enrollmentHS": 462,
+   "gradClassSize": 108,
+   "tuition": {
+    "day": 51075,
+    "boarding": null,
+    "lower": 33750,
+    "year": "2026-27",
+    "note": "Grades 9-12 $51,075; grades 6-8 $46,375; grades 4-5 $40,250; grades 1-3 $36,850; kindergarten $33,750; pre-K $31,325"
+   },
+   "hsm": {
+    "harvard": 5,
+    "stanford": 2,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Five-year college matriculation list (classes of 2022-2026) in the 2026-27 school profile; colleges with no number shown enrolled one student.",
+    "source": "https://resources.finalsite.net/images/v1785951543/penn/a3mu6x87p5klbpncpu42/PC_2026SchoolProfile_final.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 5.5,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1330,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2026,
+     "source": "https://patch.com/pennsylvania/philadelphia/see-philadelphias-national-merit-scholarship-semifinalists"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#13 Best Private High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by Niche user-reported averages (SAT 1330, ACT 30; Niche snapshot April 2025); the 2026-27 school profile publishes no test scores. 3 National Merit semifinalists in the 2026 program. The school has replaced AP with its own Advanced Studies courses, so no AP courses are offered. Average Upper School class size 14 and 5.5:1 student-teacher ratio are from the profile."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Advanced Studies: Calculus BC, Advanced Studies: Linear Algebra, Advanced Studies: Statistics and Data Science",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1CXc3oLQIoentSBWgD1Dckrm7-LRIaltR/view"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math sequence not found on the pages opened. The Upper School course chart lists Algebra II as a grade 9 option, which implies some students finish Geometry before 9th grade, but the school does not state this directly.",
+    "source": "https://drive.google.com/file/d/1CXc3oLQIoentSBWgD1Dckrm7-LRIaltR/view"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No volleyball of any kind on the school's published team list (fall, winter and spring).",
+    "source": "https://www.penncharter.com/student-life/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "625-seat theater in the Kurtz Center for the Performing Arts, seven studio spaces, 12 Upper School instrumental and choral ensembles, two Upper School theater productions a year, band, string ensemble and chorus; more than 200 Upper School students active in performing arts.",
+    "source": "https://www.penncharter.com/student-life/arts"
+   },
+   "highlights": "Founded in 1689 by William Penn; describes itself as the oldest Quaker school in the world and plays in the Inter-Academic League.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.penncharter.com/admissions/tuition"
+    },
+    {
+     "label": "2026-27 School Profile (PDF)",
+     "url": "https://resources.finalsite.net/images/v1785951543/penn/a3mu6x87p5klbpncpu42/PC_2026SchoolProfile_final.pdf"
+    },
+    {
+     "label": "College counseling page",
+     "url": "https://www.penncharter.com/academics/college-counseling"
+    },
+    {
+     "label": "Upper School Course of Study 2026-2027",
+     "url": "https://drive.google.com/file/d/1CXc3oLQIoentSBWgD1Dckrm7-LRIaltR/view"
+    },
+    {
+     "label": "Upper School academics (moving beyond AP)",
+     "url": "https://www.penncharter.com/academics/upper-school"
+    },
+    {
+     "label": "Mathematics department page",
+     "url": "https://www.penncharter.com/academics/departments-curriculum/mathematics"
+    },
+    {
+     "label": "Athletics page with full team list",
+     "url": "https://www.penncharter.com/student-life/athletics"
+    },
+    {
+     "label": "Arts page",
+     "url": "https://www.penncharter.com/student-life/arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Pennsylvania, top 25 (Stacker via WPXI, 2026-09-29)",
+     "url": "https://www.wpxi.com/news/best-private-high/F35FFFLCXEYSNI24PX6SBOJAJI/?outputType=amp"
+    },
+    {
+     "label": "Niche profile (Wayback snapshot 2025-04-27): A+, average SAT 1330, ACT 30",
+     "url": "https://web.archive.org/web/20250427005838/https://www.niche.com/k12/william-penn-charter-school-philadelphia-pa/"
+    },
+    {
+     "label": "National Merit semifinalists, 2026 program, Philadelphia (Patch, 2025-09-12)",
+     "url": "https://patch.com/pennsylvania/philadelphia/see-philadelphias-national-merit-scholarship-semifinalists"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "pa-friends-select-school",
+   "name": "Friends Select School",
+   "state": "PA",
+   "city": "Philadelphia",
+   "metro": "Philadelphia",
+   "website": "https://www.friends-select.org",
+   "control": "private",
+   "kind": "Quaker",
+   "religion": "Quaker (Religious Society of Friends)",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 665,
+   "enrollmentHS": 200,
+   "gradClassSize": 52,
+   "tuition": {
+    "day": 53000,
+    "boarding": null,
+    "lower": 34500,
+    "year": "2026-27",
+    "note": "Grades 9-12 $53,000; grades 5-8 $48,000; grades 1-4 $43,000; kindergarten $34,500; pre-K $29,750. A required $1,675 meal plan is added for pre-K through grade 4."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2020-24",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's 5-Year College Matriculation list (classes of 2020-2024), the newest matriculation list on the college planning page (the link is labelled '2025 College Matriculation List' but opens this 2020-2024 list). Stanford and MIT do not appear on it; the list includes single-enrollee colleges and its counts total 246, in line with five senior classes of about 50, so it is treated as complete. The class of 2025 acceptance list (as of May 2025) includes Harvard but is acceptances, not enrollments.",
+    "source": "https://www.friends-select.org/ams/5_year_college_matrics__for_Classes_of_20202024_-637.pdf?version=638604675742800000"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1370,
+    "actAvg": 30,
+    "nationalMerit": null,
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#11 Best Private High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by Niche user-reported averages (SAT 1370, ACT 30; Niche snapshot January 2026); the school's newest posted college profile (2023-24) publishes no test averages. No AP courses are offered, though the profile says 82% of students who sat AP exams in 2019-2023 scored 3 or higher. No Friends Select students appear on the 2026-program National Merit semifinalist list for Philadelphia. Total enrollment 665 is from Niche 2027; upper school enrollment (200) and senior class (52) are from the 2023-24 profile."
+   },
+   "math": {
+    "level": null,
+    "courses": "Calculus is the highest course named on the Upper School academics page (level not specified); Statistics and Discrete Mathematics also offered. No course catalog found.",
+    "via": null,
+    "source": "https://www.friends-select.org/upper-school-academics"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Standard path is pre-algebra in 7th and algebra in 8th; students who complete pre-algebra by independent study in 6th take Algebra 1 in 7th and Geometry in 8th.",
+    "source": "https://www.friends-select.org/middle-school-academics"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's published team list has one varsity volleyball team, played in the fall with opponents including the all-girls Baldwin School; no boys' volleyball appears among the spring sports (baseball, boys' tennis, crew, golf, softball).",
+    "source": "https://www.friends-select.org/athletic-schedules"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choir, orchestra, jazz band, lab band and percussion ensemble; two mainstage productions a year in the Blauvelt Theatre; visual arts electives including metalsmithing, glass, printmaking and portfolio preparation. Ranked #1 Best High School for the Arts in Pennsylvania on Niche (2026).",
+    "source": "https://www.friends-select.org/upper-school-arts"
+   },
+   "highlights": "The only Quaker school in Center City Philadelphia, on the Benjamin Franklin Parkway, with a required senior internship and a city-based curriculum.",
+   "sources": [
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://www.friends-select.org/tuition"
+    },
+    {
+     "label": "College planning page",
+     "url": "https://www.friends-select.org/college"
+    },
+    {
+     "label": "5-Year College Matriculation, classes of 2020-2024 (PDF)",
+     "url": "https://www.friends-select.org/ams/5_year_college_matrics__for_Classes_of_20202024_-637.pdf?version=638604675742800000"
+    },
+    {
+     "label": "College Acceptances for the Class of 2025 (PDF)",
+     "url": "https://www.friends-select.org/ams/College_Acceptances_for_Friends_Selects_Class_of_2025-862.pdf?version=638836117443700000"
+    },
+    {
+     "label": "College Planning Profile 2023-24 (PDF)",
+     "url": "https://www.friends-select.org/ams/webFSS_College_Profile_2324_1-636.pdf?version=638604549473870000"
+    },
+    {
+     "label": "Upper school academics",
+     "url": "https://www.friends-select.org/upper-school-academics"
+    },
+    {
+     "label": "Middle school academics",
+     "url": "https://www.friends-select.org/middle-school-academics"
+    },
+    {
+     "label": "Athletic schedules and team list",
+     "url": "https://www.friends-select.org/athletic-schedules"
+    },
+    {
+     "label": "Varsity volleyball schedule (fall)",
+     "url": "https://www.friends-select.org/varsity-volleyball"
+    },
+    {
+     "label": "Upper school visual arts, drama and music",
+     "url": "https://www.friends-select.org/upper-school-arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Pennsylvania, top 25 (Stacker via WPXI, 2026-09-29)",
+     "url": "https://www.wpxi.com/news/best-private-high/F35FFFLCXEYSNI24PX6SBOJAJI/?outputType=amp"
+    },
+    {
+     "label": "Niche profile (Wayback snapshot 2026-01-04): A+, average SAT 1370, ACT 30",
+     "url": "https://web.archive.org/web/20260104083552/https://www.niche.com/k12/friends-select-school-philadelphia-pa/"
+    },
+    {
+     "label": "National Merit semifinalists, 2026 program, Philadelphia (Patch, 2025-09-12)",
+     "url": "https://patch.com/pennsylvania/philadelphia/see-philadelphias-national-merit-scholarship-semifinalists"
+    }
+   ],
+   "dated": [
+    "hsm",
+    "enrollmentHS",
+    "gradClassSize"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.note: recorded the basis for treating the list as complete (246 enrollments at 111 colleges, single-enrollee colleges included) and that the page's '2025' link opens the 2020-2024 list; counts unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "pa-unionville-high-school",
+   "name": "Unionville High School",
+   "state": "PA",
+   "city": "Kennett Square",
+   "metro": "Philadelphia",
+   "website": "https://uhs.ucfsd.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district school (Unionville-Chadds Ford School District)",
+   "enrollment": 1236,
+   "enrollmentHS": 1236,
+   "gradClassSize": 345,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2025-26 school profile gives only a sampling of colleges where 2025 graduates were accepted, with no counts; Harvard, Stanford and MIT are not on that sample.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1259,
+    "actAvg": 28.5,
+    "nationalMerit": {
+     "semifinalists": 16,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1785443615/ucfsdorg/xfvfr1poqjzprxkfjfvl/uhs-school-profile25-26.pdf"
+    },
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#17 Best Public High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": "#403 National, #10 in Pennsylvania (2026-27)",
+    "text": "Level set by the class of 2025 ACT composite average of 28.5 in the school's 2025-26 profile; the same profile gives SAT averages of 637 Reading and Writing and 622 Math (1259 total). 16 National Merit semifinalists and 27 commended in the class of 2026, under 5% of a class of 345. In May 2025, 530 students took 1,274 AP exams and 92% scored 3 or higher. AP count of 24 is counted from the profile's list with Macro and Micro Economics as two courses."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC, AP Statistics; dual enrollment for seniors through West Chester University (no specific math courses listed)",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1789758365/ucfsdorg/n7fvja6tt8wzjjwuq9id/UHSCourseSelectionGuide2026-2027.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Fields boys' varsity volleyball (spring). Qualified for the PIAA Class 3A state tournament as the District 1 No. 3 seed in both 2024 and 2025, losing in the first round each year (to Central York and Cumberland Valley). Not in the 2026 state bracket.",
+    "source": "https://www.maxpreps.com/tournament/hgh2r7pH9UCImGIciUAFlw/6kT5_ts9-0OI3vLdlX3n0g/boys-volleyball-25/2025-piaa-boys-volleyball-championships-3a.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choir, band and orchestra at academic and honors levels with audition-based advanced ensembles; drama department stages multiple productions a year; AP Music Theory and AP Art History offered.",
+    "source": "https://resources.finalsite.net/images/v1785443615/ucfsdorg/xfvfr1poqjzprxkfjfvl/uhs-school-profile25-26.pdf"
+   },
+   "highlights": "Chester County district high school ranked #10 in Pennsylvania by US News (2026-27), with 92% of 2025 AP exams scored 3 or higher.",
+   "sources": [
+    {
+     "label": "Unionville High School 2025-26 School Profile (PDF)",
+     "url": "https://resources.finalsite.net/images/v1785443615/ucfsdorg/xfvfr1poqjzprxkfjfvl/uhs-school-profile25-26.pdf"
+    },
+    {
+     "label": "Course Selection Guide 2026-2027 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1789758365/ucfsdorg/n7fvja6tt8wzjjwuq9id/UHSCourseSelectionGuide2026-2027.pdf"
+    },
+    {
+     "label": "Athletics teams list (includes Volleyball (Boys))",
+     "url": "https://uhs.ucfsd.org/activities/athletics/teams"
+    },
+    {
+     "label": "PIAA 2025 Class 3A boys' volleyball bracket (MaxPreps)",
+     "url": "https://www.maxpreps.com/tournament/hgh2r7pH9UCImGIciUAFlw/6kT5_ts9-0OI3vLdlX3n0g/boys-volleyball-25/2025-piaa-boys-volleyball-championships-3a.htm"
+    },
+    {
+     "label": "PIAA 2024 Class 3A boys' volleyball bracket (MaxPreps)",
+     "url": "https://www.maxpreps.com/tournament/Hl2B5rF5Ee6A1Aqb9tl3hA/Hl2B6LF5Ee6A1Aqb9tl3hA/boys-volleyball-24/2024-piaa-boys-volleyball-championships-3a.htm"
+    },
+    {
+     "label": "PIAA 2026 Class 3A boys' volleyball bracket (PIAA PDF)",
+     "url": "http://www.piaa.org/assets/web/documents/2026_3A_BVB.pdf"
+    },
+    {
+     "label": "US News 2026-27 Best High Schools in Pennsylvania (Wayback snapshot 2026-12-17)",
+     "url": "https://web.archive.org/web/20261217031507/https://www.usnews.com/education/best-high-schools/pennsylvania/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Pennsylvania, top 25 (Stacker, 2026-10-16)",
+     "url": "https://stacker.com/stories/pennsylvania/best-public-high-schools-pennsylvania"
+    },
+    {
+     "label": "Niche profile (Wayback snapshot 2024-07-20): Kennett Square, PA; A+",
+     "url": "https://web.archive.org/web/20240720134507/https://www.niche.com/k12/unionville-high-school-kennett-square-pa/"
+    },
+    {
+     "label": "College Transitions: top Philadelphia-area high schools (2025-12-01)",
+     "url": "https://www.collegetransitions.com/blog/top-philadelphia-area-high-schools-for-college-admissions/"
+    },
+    {
+     "label": "US News 2025-26 Pennsylvania and Pittsburgh-area top 15 (CBS Pittsburgh, 2025-08-21)",
+     "url": "https://www.cbsnews.com/pittsburgh/news/best-high-schools-pittsburgh-us-news-and-world-report"
+    },
+    {
+     "label": "2025 PIAA Class 3A boys' volleyball bracket (PIAA PDF copy hosted by Cumberland Valley boys volleyball)",
+     "url": "https://media.hometeamsonline.com/photos/htosports/CVBVB/2025_BVB_3A_Brax_(3).pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "pa-germantown-academy",
+   "name": "Germantown Academy",
+   "state": "PA",
+   "city": "Fort Washington",
+   "metro": "Philadelphia",
+   "website": "https://www.germantownacademy.net",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1228,
+   "enrollmentHS": 566,
+   "gradClassSize": 139,
+   "tuition": {
+    "day": 45960,
+    "boarding": null,
+    "lower": 30110,
+    "year": "2026-27",
+    "note": "Grades 9-12 $45,960; grades 6-8 $42,200; 5th $39,530; 4th $39,050; 3rd $34,860; 2nd $33,600; 1st $33,590; kindergarten $30,110; pre-K $28,975. Activity and technology fees included."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 2,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Five-Year Matriculations list (classes of 2022-2026) in the 2026-27 school profile, covering 694 graduates at 193 colleges; Harvard and MIT do not appear on it.",
+    "source": "https://resources.finalsite.net/images/v1790163517/germantownacademy/cgyhpnh4nktb6ohn6ool/GASchoolProfile2026-27.pdf"
+   },
+   "classSize": 13,
+   "classSizeNote": "School quick facts give an Upper School average class size of 12-14",
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1360,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1790163517/germantownacademy/cgyhpnh4nktb6ohn6ool/GASchoolProfile2026-27.pdf"
+    },
+    "apCount": 9,
+    "nicheGrade": "A+",
+    "nicheRank": "#21 Best Private High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by Niche user-reported averages (SAT 1360, ACT 31; Niche snapshot April 2025). The school itself publishes only middle-50% ranges for the class of 2027: SAT 1160-1400 and ACT 26-32. 7 National Merit semifinalists and 10 commended in the class of 2026, about 5% of a senior class of 139. 9 AP classes and 34 honors classes; no AP in English or history."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC, AP Statistics, Advanced Applied Math Honors (a single one-credit post-BC course whose topics include complex variables, linear algebra, differential equations, multivariable calculus, vector analysis, Fourier series and partial differential equations; no separate multivariable calculus or linear algebra course is offered)",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1786649290/germantownacademy/ho0obcmbqrcltpkuxkyj/US_Course_Booklet_2025-2026_Posted.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Two-year algebra sequence: Algebra A in 7th and Algebra B in 8th (regular and honors); the slower sequence reaches Algebra A in 8th. No geometry in middle school per the placement policy.",
+    "source": "https://resources.finalsite.net/images/v1787860272/germantownacademy/mej4h3e0pyzcyti8pdzx/MSMathPlacementPolicyupdatedAugust2026.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's published team list has volleyball only in the fall (girls' season) and no volleyball among spring sports (baseball, crew, lacrosse, softball, boys' tennis, track and field).",
+    "source": "https://www.germantownacademy.net/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, orchestra, choir and jazz bands in every division, honors ensembles in Upper School (including 1759 Singers and Academy String Orchestra), on-campus private lessons, theatre through the Belfry Club and visual arts; 67% of students take arts courses.",
+    "source": "https://www.germantownacademy.net/arts/music"
+   },
+   "highlights": "Founded in 1759; describes itself as the oldest nonsectarian, continuously run independent day school in America, and its Belfry Club as the nation's oldest continuously run high school dramatic club.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.germantownacademy.net/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "GA Quick Facts",
+     "url": "https://www.germantownacademy.net/about/ga-quick-facts"
+    },
+    {
+     "label": "2026-27 School Profile (PDF)",
+     "url": "https://resources.finalsite.net/images/v1790163517/germantownacademy/cgyhpnh4nktb6ohn6ool/GASchoolProfile2026-27.pdf"
+    },
+    {
+     "label": "College counseling page",
+     "url": "https://www.germantownacademy.net/academics/college-counseling"
+    },
+    {
+     "label": "Upper School Course Booklet 2025-2026 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1786649290/germantownacademy/ho0obcmbqrcltpkuxkyj/US_Course_Booklet_2025-2026_Posted.pdf"
+    },
+    {
+     "label": "Upper School curriculum page",
+     "url": "https://www.germantownacademy.net/academics/upper-school/upper-school-curriculum"
+    },
+    {
+     "label": "Middle School Mathematics Placement Policy, updated August 2026 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787860272/germantownacademy/mej4h3e0pyzcyti8pdzx/MSMathPlacementPolicyupdatedAugust2026.pdf"
+    },
+    {
+     "label": "Middle School page",
+     "url": "https://www.germantownacademy.net/academics/middle-school"
+    },
+    {
+     "label": "Athletics teams list",
+     "url": "https://www.germantownacademy.net/athletics/teams"
+    },
+    {
+     "label": "Music program page",
+     "url": "https://www.germantownacademy.net/arts/music"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Pennsylvania, top 25 (Stacker via WPXI, 2026-09-29)",
+     "url": "https://www.wpxi.com/news/best-private-high/F35FFFLCXEYSNI24PX6SBOJAJI/?outputType=amp"
+    },
+    {
+     "label": "Niche profile (Wayback snapshot 2025-04-27): A+, average SAT 1360, ACT 31",
+     "url": "https://web.archive.org/web/20250427005903/https://www.niche.com/k12/germantown-academy-fort-washington-pa/"
+    },
+    {
+     "label": "College Transitions: top Philadelphia-area high schools (2025-12-01)",
+     "url": "https://www.collegetransitions.com/blog/top-philadelphia-area-high-schools-for-college-admissions/"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.level 4 -> 3: the catalog has one post-AP-Calculus-BC course (Advanced Applied Math Honors), not separate multivariable calculus and linear algebra courses, which is level 3 on a literal reading of the rubric",
+     "classSize 13 kept but note that it is the midpoint of the school's published 12-14 Upper School range, not a published figure (see classSizeNote)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math.courses",
+     "math8",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "pa-winchester-thurston-school",
+   "name": "Winchester Thurston School",
+   "state": "PA",
+   "city": "Pittsburgh",
+   "metro": "Pittsburgh",
+   "website": "https://www.winchesterthurston.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 686,
+   "enrollmentHS": 301,
+   "gradClassSize": 77,
+   "tuition": {
+    "day": 40400,
+    "boarding": null,
+    "lower": 25000,
+    "year": "2026-27",
+    "note": "Grades 9-12 $40,400; grades 6-8 $35,200; grades 1-5 $30,500; kindergarten $25,000; junior pre-K and pre-K $22,500"
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 3,
+    "mit": 0,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "All-matriculations list for the classes of 2023-2026 in the 2026-27 school profile (110 colleges, 266 total enrollments); MIT does not appear on it.",
+    "source": "https://resources.finalsite.net/images/v1793198112/winchester/ltylhk8oa8tk61fvbqkz/WT_Profile_2627_Final.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1333,
+    "actAvg": 29,
+    "nationalMerit": null,
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#19 Best Private High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by the 2026-27 school profile: class of 2027 average SAT 1333 (67 test-takers; middle 50% 1240-1470) and average ACT 29 (14 test-takers), as of September 2026 under test-optional reporting. AP courses were phased out by 2024-25 in favor of the school's own Advanced Topics courses. No National Merit counts are published in the profile."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Calculus 2, Linear Algebra, Multivariable Calculus, Differential Equations, Discrete Mathematics (all Advanced Topics); Malone Schools Online Network courses are also open to 11th and 12th graders",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1793198112/winchester/ltylhk8oa8tk61fvbqkz/WT_Profile_2627_Final.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Middle School math sequence is Math 6, Math 7 and Algebra 1.",
+    "source": "https://www.winchesterthurston.org/academics/middle-school/mscurriculum/mathematics"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's published sports list has girls' volleyball in the fall and no boys' volleyball (spring sports are boys' and girls' lacrosse, boys' tennis and track and field).",
+    "source": "https://www.winchesterthurston.org/life-at-wt/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School jazz band, orchestra, choir, guitar ensemble and dance ensemble; Upper School musical, play and one-act plays; visual arts in drawing, painting, sculpture and mixed media; a two-semester arts requirement.",
+    "source": "https://www.winchesterthurston.org/academics/arts/performing-arts"
+   },
+   "highlights": "Malone Scholars school in Pittsburgh's Shadyside neighborhood with a City as Our Campus program and post-calculus courses in linear algebra, multivariable calculus and differential equations.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.winchesterthurston.org/admission/tuition"
+    },
+    {
+     "label": "School Profile 2026-2027 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1793198112/winchester/ltylhk8oa8tk61fvbqkz/WT_Profile_2627_Final.pdf"
+    },
+    {
+     "label": "College list, classes of 2023-2026",
+     "url": "https://www.winchesterthurston.org/academics/upper-school/college-counseling/college-list"
+    },
+    {
+     "label": "Resources for admissions officers",
+     "url": "https://www.winchesterthurston.org/academics/upper-school/college-counseling/for-college-admissions-officers"
+    },
+    {
+     "label": "Upper School mathematics",
+     "url": "https://www.winchesterthurston.org/academics/upper-school/uscurriculum/mathematics"
+    },
+    {
+     "label": "Middle School mathematics",
+     "url": "https://www.winchesterthurston.org/academics/middle-school/mscurriculum/mathematics"
+    },
+    {
+     "label": "Athletics page with sports list",
+     "url": "https://www.winchesterthurston.org/life-at-wt/athletics"
+    },
+    {
+     "label": "Arts page",
+     "url": "https://www.winchesterthurston.org/academics/arts"
+    },
+    {
+     "label": "Performing arts page",
+     "url": "https://www.winchesterthurston.org/academics/arts/performing-arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Pennsylvania, top 25 (Stacker via WPXI, 2026-09-29)",
+     "url": "https://www.wpxi.com/news/best-private-high/F35FFFLCXEYSNI24PX6SBOJAJI/?outputType=amp"
+    },
+    {
+     "label": "Niche profile (Wayback snapshot 2024-04-18): A+",
+     "url": "https://web.archive.org/web/20240418005813/https://www.niche.com/k12/winchester-thurston-school-pittsburgh-pa/"
+    },
+    {
+     "label": "Middle School mathematics (Wayback snapshot 2026-08-10, used for verification)",
+     "url": "https://web.archive.org/web/20260810104129/https://www.winchesterthurston.org/academics/middle-school/mscurriculum/mathematics"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "Added the Wayback snapshot (2026-08-10) through which the Middle School math sequence was re-read; value unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  }
+ ]
+}

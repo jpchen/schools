@@ -1,0 +1,1590 @@
+{
+ "state": "PA",
+ "part": 2,
+ "schools": [
+  {
+   "id": "pa-radnor-high-school",
+   "name": "Radnor High School",
+   "state": "PA",
+   "city": "Radnor",
+   "metro": "Philadelphia",
+   "website": "https://rhs.rtsd.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned: Radnor Township School District's only public high school",
+   "enrollment": 1134,
+   "enrollmentHS": 1134,
+   "gradClassSize": 291,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's 'Post-Secondary Matriculation for Classes 2022 - 2026' list (described in the 2026-27 profile as the complete matriculation list) names Harvard University, Stanford University and Massachusetts Institute of Technology without per-college counts, so each is recorded as a floor of 1.",
+    "source": "https://resources.finalsite.net/images/v1788275884/radnorcom/pklcihs1jqtnfognqmyi/PostSecondaryMatriculation2022-26.pdf"
+   },
+   "classSize": 17,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1301,
+    "actAvg": 27,
+    "nationalMerit": {
+     "semifinalists": 15,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1790362680/radnorcom/yq5ynmxsrn0ucbjasmza/RHSSchoolProfile2026-27V231.pdf"
+    },
+    "apCount": 28,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Pennsylvania (Niche 2027, via Stacker); also #3 in Pennsylvania on Niche 2026 (Patch)",
+    "usNewsRank": "#6 in Pennsylvania, #379 National (2025-26, via Patch)",
+    "text": "Level 3: mean SAT 1301 for the class of 2026 (220 test takers; school profile 2026-27) and #3 public high school in Pennsylvania on Niche 2027. The profile also gives a class-of-2026 ACT composite mean of 27 (only 28 test takers), 15 National Merit Finalists in 2026 ('all Radnor semifinalists were named finalists') plus 16 Commended, 28 AP courses, and 1,334 AP exams by 561 students in May 2026 with over 92% scoring 3+. US News 2025-26: #6 in Pennsylvania, #379 nationally (Patch)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, Multivariable Calculus, Linear Algebra H, AP Statistics",
+    "via": "Linear Algebra H is taught at Radnor as a dual-enrollment course with the University of Pittsburgh (Math 0280); Multivariable Calculus is a regular Radnor course",
+    "source": "https://resources.finalsite.net/images/v1790362680/radnorcom/yq5ynmxsrn0ucbjasmza/RHSSchoolProfile2026-27V231.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's athletics page lists every team by season and the spring list (baseball, boys' and girls' lacrosse, softball, boys' tennis, boys' and girls' track & field) has no volleyball; the only volleyball team is the fall (girls' season) team, and the club sports listed are squash and ice hockey. Radnor is also absent from PIAA District One's 2026 boys' volleyball rankings (33 teams) and the 2025 and 2026 District One 3A brackets.",
+    "source": "https://rhs.rtsd.org/student-life/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band H (marching and concert), Full Orchestra H, Jazz Ensemble H, Chorus and guitar classes; a Theater Arts department and annual spring musical; AP Studio Art (2D, 3D, Drawing) and AP Music Theory.",
+    "source": "https://rhs.rtsd.org/academics/music"
+   },
+   "highlights": "Niche's #3 public high school in Pennsylvania for 2027; class-of-2026 mean SAT 1301, 15 National Merit Finalists, 28 AP courses, and math through Multivariable Calculus and dual-enrollment Linear Algebra.",
+   "sources": [
+    {
+     "label": "NCES school detail, 2025-26 (enrollment by grade, ratio, address)",
+     "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=421992001921"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Pennsylvania via Stacker",
+     "url": "https://stacker.com/stories/pennsylvania/best-public-high-schools-pennsylvania"
+    },
+    {
+     "label": "Patch: Niche 2026 rank (Sept 30, 2025)",
+     "url": "https://patch.com/pennsylvania/radnor/radnor-senior-high-school-soars-new-school-rankings"
+    },
+    {
+     "label": "Patch: US News 2025-26 ranks (Aug 20, 2025)",
+     "url": "https://patch.com/pennsylvania/radnor/see-how-radnor-high-school-ranks-statewide-nationally"
+    },
+    {
+     "label": "College Transitions: Top High Schools in Delaware County (mean SAT class of 2025, AP count, National Merit 2024)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-delaware-county-pennsylvania/"
+    },
+    {
+     "label": "College Transitions: Top Philadelphia-Area High Schools",
+     "url": "https://www.collegetransitions.com/blog/top-philadelphia-area-high-schools-for-college-admissions/"
+    },
+    {
+     "label": "Philadelphia magazine 2026 suburban public high school ranking (#5 PA suburbs)",
+     "url": "https://www.phillymag.com/news/best-high-schools-philadephia-suburbs-2026/"
+    },
+    {
+     "label": "PIAA District One boys' volleyball 2026 rankings (full team list)",
+     "url": "https://www.piaad1.org/sports/spring-sports/volleyball-b/scores-and-rankings/"
+    },
+    {
+     "label": "PIAA District One boys' volleyball championship history (brackets 2024-2026)",
+     "url": "https://www.piaad1.org/sports/spring-sports/volleyball-b/championship-history/"
+    },
+    {
+     "label": "MaxPreps Radnor boys' volleyball (empty schedules)",
+     "url": "https://www.maxpreps.com/pa/radnor/radnor-raiders/volleyball/boys/"
+    },
+    {
+     "label": "Public School Review profile",
+     "url": "https://www.publicschoolreview.com/radnor-senior-high-school-profile"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Radnor_High_School"
+    },
+    {
+     "label": "Radnor High School Profile 2026-27 (enrollment, class size, SAT/ACT, National Merit, AP list, math pathway)",
+     "url": "https://resources.finalsite.net/images/v1790362680/radnorcom/yq5ynmxsrn0ucbjasmza/RHSSchoolProfile2026-27V231.pdf"
+    },
+    {
+     "label": "Post-Secondary Matriculation for Classes 2022-2026 (school PDF)",
+     "url": "https://resources.finalsite.net/images/v1788275884/radnorcom/pklcihs1jqtnfognqmyi/PostSecondaryMatriculation2022-26.pdf"
+    },
+    {
+     "label": "RHS Athletics (teams by season)",
+     "url": "https://rhs.rtsd.org/student-life/athletics"
+    },
+    {
+     "label": "RHS Program of Studies page (2026-27 PDF linked)",
+     "url": "https://rhs.rtsd.org/academics/program-of-studies"
+    },
+    {
+     "label": "RHS Music course page",
+     "url": "https://rhs.rtsd.org/academics/music"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "enrollment 1144 -> 1134 and gradClassSize 282 -> 291 (school profile 2026-27)",
+     "hsm null -> Harvard/Stanford/MIT each a floor of 1 for classes 2022-26 from the school's matriculation PDF (researcher missed it)",
+     "classSize null -> 17 (profile)",
+     "actAvg null -> 27 (class of 2026, profile)",
+     "nationalMerit null -> 15 (2026, profile)",
+     "SAT 1301 relabelled as class of 2026 (profile) instead of class of 2025",
+     "math null -> level 4 (Multivariable Calculus + Linear Algebra H, dual enrollment noted)",
+     "volleyball source replaced with the school's own sports list; level 0 kept",
+     "arts null -> level 2 from school course pages"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "tuition",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "pa-harriton-high-school",
+   "name": "Harriton High School",
+   "state": "PA",
+   "city": "Rosemont",
+   "metro": "Philadelphia",
+   "website": "https://www.lmsd.org/harritonhs",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Lower Merion School District public high school (district residents)",
+   "enrollment": 1362,
+   "enrollmentHS": 1362,
+   "gradClassSize": 299,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts published. The school profile 2026-27 gives only 'A Sampling of Colleges Attended by Harriton students (2026)', and Harvard, Stanford and MIT are not in that sampling; because it is a sampling, no zero is recorded.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1293,
+    "actAvg": 28.9,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2026,
+     "source": "https://patch.com/pennsylvania/brynmawr/see-bryn-mawrs-national-merit-scholarship-semifinalists"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Public High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": "#12 in Pennsylvania (2025-26, via CBS Pittsburgh); national rank not reported",
+    "text": "Level 3: class-of-2026 ACT composite mean 28.9 and SAT mean 1293 (641 EBRW, 652 Math) per the school profile 2026-27, and #6 public high school in Pennsylvania on Niche 2027 (#14 on Niche 2026). 10 National Merit semifinalists in the class of 2026 (Patch; the profile lists 9 Finalists, 1 Semifinalist and 26 Commended for 2026) and 19 in the class of 2025 (Patch). Offers AP and the IB Diploma: 93 students took 413 IB exams in 2026 (average 4.98). US News 2025-26: #12 in Pennsylvania (CBS Pittsburgh)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC; post-BC: Mathematics Seminar H (topics from differential equations, linear algebra, complex numbers, logic), Advanced Topics in Linear Algebra & Discrete Mathematics H. No multivariable calculus course is listed.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1769098228/lmsdorg/lmsdorg/g8dnmblapxysdw4zzmz1/hs_program_planning_2627.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: Harriton's own spring sports page lists baseball, crew, boys' and girls' lacrosse, boys' and girls' outdoor track, softball, boys' tennis and ultimate frisbee, with no volleyball. Harriton is also absent from PIAA District One's 2026 boys' volleyball rankings (33 teams) and the 2025 and 2026 District One 3A brackets.",
+    "source": "https://www.lmsd.org/harritonhs/athletics/spring-sports"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Chorus, Concert Band, Concert Choir, Jazz Band and Orchestra plus chamber groups (Brass Ensemble, Chorale, String Quartet, Woodwind Quintet); Harriton Theatre Company stages two shows a year; visual arts courses in studio art, art history, metal arts, ceramics, photography and film up to AP.",
+    "source": "https://www.lmsd.org/harritonhs/arts"
+   },
+   "highlights": "Offers both AP and the IB Diploma; class-of-2026 mean SAT 1293 and ACT 28.9, with 10 National Merit semifinalists in the class of 2026 and 19 in the class of 2025.",
+   "sources": [
+    {
+     "label": "NCES school detail, 2025-26 (enrollment by grade, ratio, address)",
+     "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=421416003296"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Pennsylvania via Stacker",
+     "url": "https://stacker.com/stories/pennsylvania/best-public-high-schools-pennsylvania"
+    },
+    {
+     "label": "Patch: National Merit semifinalists, class of 2026",
+     "url": "https://patch.com/pennsylvania/brynmawr/see-bryn-mawrs-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Patch: National Merit semifinalists, class of 2025",
+     "url": "https://patch.com/pennsylvania/ardmore/dozens-lower-merion-students-named-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "CBS Pittsburgh: US News 2025-26 Pennsylvania top 15",
+     "url": "https://www.cbsnews.com/pittsburgh/news/best-high-schools-pittsburgh-us-news-and-world-report"
+    },
+    {
+     "label": "Philadelphia magazine 2026 suburban public high school ranking",
+     "url": "https://www.phillymag.com/news/best-high-schools-philadephia-suburbs-2026/"
+    },
+    {
+     "label": "College Transitions: Top Philadelphia-Area High Schools (AP/IB and SAT ranges)",
+     "url": "https://www.collegetransitions.com/blog/top-philadelphia-area-high-schools-for-college-admissions/"
+    },
+    {
+     "label": "PIAA District One boys' volleyball 2026 rankings (full team list)",
+     "url": "https://www.piaad1.org/sports/spring-sports/volleyball-b/scores-and-rankings/"
+    },
+    {
+     "label": "PIAA District One boys' volleyball championship history (brackets 2024-2026)",
+     "url": "https://www.piaad1.org/sports/spring-sports/volleyball-b/championship-history/"
+    },
+    {
+     "label": "MaxPreps school page (sports list)",
+     "url": "https://www.maxpreps.com/pa/rosemont/harriton-rams/"
+    },
+    {
+     "label": "Public School Review profile",
+     "url": "https://www.publicschoolreview.com/harriton-senior-high-school-profile"
+    },
+    {
+     "label": "Wikipedia (music program)",
+     "url": "https://en.wikipedia.org/wiki/Harriton_High_School"
+    },
+    {
+     "label": "Harriton School Profile 2026-27 (enrollment, ratio, SAT/ACT, National Merit, IB, college sampling)",
+     "url": "https://www.lmsd.org/harritonhs/about/school-profile"
+    },
+    {
+     "label": "LMSD High School Program Planning Guide 2026-27 (math courses)",
+     "url": "https://resources.finalsite.net/images/v1769098228/lmsdorg/lmsdorg/g8dnmblapxysdw4zzmz1/hs_program_planning_2627.pdf"
+    },
+    {
+     "label": "Harriton spring sports (school page)",
+     "url": "https://www.lmsd.org/harritonhs/athletics/spring-sports"
+    },
+    {
+     "label": "Harriton arts (school page)",
+     "url": "https://www.lmsd.org/harritonhs/arts"
+    },
+    {
+     "label": "Patch: Niche 2026 ranks for nearby schools (Sept 30, 2025)",
+     "url": "https://patch.com/pennsylvania/radnor/radnor-senior-high-school-soars-new-school-rankings"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "website URL fixed (/harriton returns 404; /harritonhs is the school site)",
+     "enrollment 1314 -> 1362 and ratio 11 -> 10 (school profile 2026-27)",
+     "satAvg null -> 1293 and actAvg null -> 28.9 (class of 2026, profile)",
+     "math null -> level 3 from the district planning guide",
+     "volleyball and arts sources replaced with the school's own pages (levels unchanged)",
+     "hsm stays null: profile publishes only a sampling of colleges"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "tuition",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "pa-moravian-academy",
+   "name": "Moravian Academy",
+   "state": "PA",
+   "city": "Bethlehem",
+   "metro": "Lehigh Valley",
+   "website": "https://www.moravianacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": "Moravian heritage (founded 1742 with roots in the Moravian Church)",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 867,
+   "enrollmentHS": 252,
+   "gradClassSize": 53,
+   "tuition": {
+    "day": 39851,
+    "boarding": null,
+    "lower": 30093,
+    "year": "2026-27",
+    "note": "Grades 9-12 $39,851; grades 6-8 $34,477; grades 1-5 $30,961; kindergarten $30,093. Required lunch fee is extra ($1,933 in grades 9-12, $1,360 in grades 1-8)."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 2,
+    "mit": 0,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 Upper School Profile lists matriculations for the classes of 2023-2026 and stars Harvard and Stanford as 'more than one student matriculated', so each is recorded as a floor of 2. The school's web matriculation list for the classes of 2024-2026 gives counts: Stanford 1, with Harvard and MIT not listed. MIT appears on neither list, so it is recorded as 0.",
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/414/misc/misc_300403.pdf"
+   },
+   "classSize": 16,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": 66,
+    "note": "Private School Review listing; not confirmed on a school page",
+    "source": "https://www.privateschoolreview.com/moravian-academy-profile"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1330,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/414/misc/misc_300403.pdf"
+    },
+    "apCount": 16,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Pennsylvania (Niche 2027, via Stacker); #171 nationally in Niche 2026 (Patch)",
+    "usNewsRank": null,
+    "text": "Level 4 on Niche: ranked 171st among private high schools nationally in Niche 2026 (Patch) and #3 in Pennsylvania in Niche 2027. The school's 2026-27 profile gives class-of-2026 SAT means of 672 EBRW and 658 Math (1330 combined) and 5 National Merit finalists/semifinalists plus 5 commended (the school says the 5 are 6.5% of that class); 116 students took 280 AP exams in May 2026. The school states it offers 16 AP courses (the profile names 18 AP subjects counting Calculus AB and BC separately and Computer Science A, which is not offered in 2026-27)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB/BC, then Linear Algebra Honors, Multivariable Calculus Honors, Numerical Analysis A and B Honors; Calculus II Honors (not offered 2026-27)",
+    "via": null,
+    "source": "https://moravianacademy.myschoolapp.com/ftpimages/414/download/download_11239364.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: the middle school pages do not name math courses",
+    "source": null
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Boys' volleyball is offered only through a cooperative program hosted with Notre Dame Green Pond (the school's team list reads 'Boys' Volleyball (with Notre Dame Green Pond)'); Moravian does not field its own team and no result is credited to it.",
+    "source": "https://www.moravianacademy.org/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Wind ensemble, jazz band, string orchestra, chamber music, three handbell ensembles, Chorale and auditioned Camerata, a theater sequence (acting, technical theatre), plus photography, ceramics, woodworking, drawing and painting, AP 2-D Art and Filmmaking Honors; two arts credits required.",
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/414/misc/misc_300403.pdf"
+   },
+   "highlights": "Founded in 1742; post-AP math through Linear Algebra, Multivariable Calculus and Numerical Analysis, and a Lehigh University scholars program for invited seniors.",
+   "sources": [
+    {
+     "label": "Tuition & Affordability 2026-27",
+     "url": "https://www.moravianacademy.org/admissions/tuition-and-affordability"
+    },
+    {
+     "label": "Upper School Profile 2026-27 (SAT, National Merit, AP, courses, matriculation list 2023-26)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/414/misc/misc_300403.pdf"
+    },
+    {
+     "label": "College matriculation list with counts, classes of 2024-2026",
+     "url": "https://www.moravianacademy.org/admissions/college-matriculation"
+    },
+    {
+     "label": "Upper School Program of Studies 2026-27",
+     "url": "https://moravianacademy.myschoolapp.com/ftpimages/414/download/download_11239364.pdf"
+    },
+    {
+     "label": "About Us (enrollment by campus, class size, ratio)",
+     "url": "https://www.moravianacademy.org/about-us"
+    },
+    {
+     "label": "Athletics teams list",
+     "url": "https://www.moravianacademy.org/athletics/teams"
+    },
+    {
+     "label": "Music program",
+     "url": "https://www.moravianacademy.org/arts/music"
+    },
+    {
+     "label": "College counseling page (profile link)",
+     "url": "https://www.moravianacademy.org/merle-smith-campus/college-counseling"
+    },
+    {
+     "label": "Private School Review profile (per-grade enrollment, acceptance rate)",
+     "url": "https://www.privateschoolreview.com/moravian-academy-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Pennsylvania via Stacker",
+     "url": "https://stacker.com/stories/pennsylvania/best-private-high-schools-pennsylvania"
+    },
+    {
+     "label": "Patch: Niche 2026 top 10 Pennsylvania private high schools with national ranks",
+     "url": "https://patch.com/pennsylvania/across-pa/top-10-private-high-schools-pa-revealed-new-ranking"
+    },
+    {
+     "label": "MaxPreps school page",
+     "url": "https://www.maxpreps.com/pa/bethlehem/moravian-academy-lions/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "apCount 18 -> 16 (the school's own stated count; profile list explained in text)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "pa-shipley-school",
+   "name": "The Shipley School",
+   "state": "PA",
+   "city": "Bryn Mawr",
+   "metro": "Philadelphia",
+   "website": "https://www.shipleyschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 691,
+   "enrollmentHS": 321,
+   "gradClassSize": 64,
+   "tuition": {
+    "day": 49105,
+    "boarding": null,
+    "lower": 33190,
+    "year": "2026-27",
+    "note": "School's 'Tuition 2026-2027' table: Pre-K $28,885; Kindergarten $33,190; Grades 1-2 $37,365; Grades 3-5 $40,145; Grades 6-8 $45,335; Grades 9-12 $49,105. Books, supplies, uniforms and meal plans are extra (required Middle/Upper School lunch fee $1,300)."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "The School Profile 2026-2027 prints the 'College Matriculation, Classes of 2022-2026' list (about 200 institutions, bold for four or more enrolled). Harvard, Stanford and MIT do not appear on it, so each is recorded as 0 for those five classes. (College Transitions, Feb 2025, named Harvard and MIT for an earlier five-class window.)",
+    "source": "https://shipleyschool.static.amais.com/School_Profile_20262027__1_-1409.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1280,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2026,
+     "source": "https://shipleyschool.static.amais.com/School_Profile_20262027__1_-1409.pdf"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#10 Best Private High School in Pennsylvania (Niche 2027, via Stacker); #8 in Pennsylvania and #279 nationally in Niche 2026 (Patch)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: top-10 private high school in Pennsylvania in both the 2026 (#8, 279th nationally) and 2027 (#10) lists. The School Profile 2026-2027 reports a mean SAT of 1280 for the class of 2027 (57 test takers) and a mean ACT of 29 for the class of 2026 (19 test takers), and 6 National Merit semifinalists plus 5 commended in the class of 2026. Shipley does not offer AP courses; honors courses are its highest level."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Calculus Honors (formerly Calculus AB Honors), Advanced Calculus Honors (formerly Calculus BC Honors), Multivariable Calculus Honors",
+    "via": null,
+    "source": "https://shipleyschool.static.amais.com/School_Profile_20262027__1_-1409.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: the Middle School page says only that math courses are 'leveled, non-track'",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's athletic teams page lists every team by season; volleyball appears only as Girls Volleyball in the fall, and the spring list (baseball, golf, boys' and girls' lacrosse, softball, boys' tennis, track & field) has none.",
+    "source": "https://www.shipleyschool.org/athletic-teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School ensembles include Orchestra Strings, Orchestra Winds, Percussion Ensemble, Jazz Band, Honors Jazz Combo, Chamber Ensemble, Glee Club and Shipley Singers; three theater productions a year (fall plays, winter musical, spring Shakespeare); studio art, ceramics and digital photography through advanced levels.",
+    "source": "https://www.shipleyschool.org/music"
+   },
+   "highlights": "Coeducational PK-12 day school on the Main Line with an all-honors (no AP) upper school; top-10 Pennsylvania private high school on Niche in 2026 and 2027.",
+   "sources": [
+    {
+     "label": "Niche 2027 Best Private High Schools in Pennsylvania via Stacker (rank, enrollment, ratio)",
+     "url": "https://stacker.com/stories/pennsylvania/best-private-high-schools-pennsylvania"
+    },
+    {
+     "label": "Patch: Niche 2026 top 10 Pennsylvania private high schools with national ranks",
+     "url": "https://patch.com/pennsylvania/across-pa/top-10-private-high-schools-pa-revealed-new-ranking"
+    },
+    {
+     "label": "Private School Review profile (per-grade enrollment, class size, sports)",
+     "url": "https://www.privateschoolreview.com/the-shipley-school-profile"
+    },
+    {
+     "label": "College Transitions: Best Private Schools in Philadelphia (Feb 2025: SAT/ACT, tuition, colleges)",
+     "url": "https://www.collegetransitions.com/blog/best-private-schools-in-philadelphia/"
+    },
+    {
+     "label": "Patch: National Merit semifinalists, class of 2026",
+     "url": "https://patch.com/pennsylvania/brynmawr/see-bryn-mawrs-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Patch: National Merit semifinalists, class of 2025",
+     "url": "https://patch.com/pennsylvania/ardmore/dozens-lower-merion-students-named-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Wikipedia (tuition citation, class size)",
+     "url": "https://en.wikipedia.org/wiki/Shipley_School"
+    },
+    {
+     "label": "MaxPreps school page (sports list)",
+     "url": "https://www.maxpreps.com/pa/bryn-mawr/shipley/"
+    },
+    {
+     "label": "School Profile 2026-2027 (enrollment, SAT/ACT, National Merit, courses, matriculation list 2022-26)",
+     "url": "https://shipleyschool.static.amais.com/School_Profile_20262027__1_-1409.pdf"
+    },
+    {
+     "label": "Affording Shipley: Tuition 2026-2027",
+     "url": "https://www.shipleyschool.org/admissions-affording-shipley"
+    },
+    {
+     "label": "College Counseling page (profile link)",
+     "url": "https://www.shipleyschool.org/college-counseling"
+    },
+    {
+     "label": "Athletic teams by season",
+     "url": "https://www.shipleyschool.org/athletic-teams"
+    },
+    {
+     "label": "Music program",
+     "url": "https://www.shipleyschool.org/music"
+    },
+    {
+     "label": "Theater program",
+     "url": "https://www.shipleyschool.org/theater"
+    },
+    {
+     "label": "Who We Are (7:1 ratio)",
+     "url": "https://www.shipleyschool.org/who-we-are"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition $47,215 (2025-26, via Wikipedia) -> $49,105 for 2026-27 from the school's page; lower (K) $33,190 added",
+     "hsm null -> Harvard 0, Stanford 0, MIT 0 for classes 2022-26 from the school profile's matriculation list",
+     "enrollment 730 -> 691, enrollmentHS 368 -> 321, gradClassSize 83 -> 64 (school profile 2026-27)",
+     "actAvg 29.3 -> 29 (profile, class of 2026); SAT 1280 now sourced to the profile (class of 2027)",
+     "apCount null -> 0 (school does not offer AP)",
+     "studentTeacherRatio 5 -> 7 (school site)",
+     "math null -> level 3 (Multivariable Calculus Honors)",
+     "volleyball null -> 0 from the school's full team list",
+     "arts null -> level 2 from school pages",
+     "removed the claim that the school site was unreachable"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "pa-lower-merion-high-school",
+   "name": "Lower Merion High School",
+   "state": "PA",
+   "city": "Ardmore",
+   "metro": "Philadelphia",
+   "website": "https://www.lmsd.org/lower-merion",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Lower Merion School District public high school (district residents)",
+   "enrollment": 1506,
+   "enrollmentHS": 1506,
+   "gradClassSize": 418,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": null,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The School Profile 2026-2027 gives only 'A Sampling of Colleges Attended by Lower Merion students (2026)'. Harvard University is in that sampling (recorded as a floor of 1 for the class of 2026); Stanford and MIT are not named, and because the list is a sampling they are left null rather than 0.",
+    "source": "https://www.lmsd.org/lower-merion/about/profile"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1275,
+    "actAvg": 29.2,
+    "nationalMerit": {
+     "semifinalists": 17,
+     "year": 2026,
+     "source": "https://www.lmsd.org/lower-merion/about/profile"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Public High School in Pennsylvania (Niche 2027, via Stacker); also #7 in Pennsylvania on Niche 2026 (Patch)",
+    "usNewsRank": "#11 in Pennsylvania (2025-26, via CBS Pittsburgh); national rank not reported",
+    "text": "Level 3: class-of-2026 ACT composite mean 29.2 and SAT mean 1275 (636 EBRW, 640 Math) per the School Profile 2026-2027, and #7 public high school in Pennsylvania on Niche 2027 and 2026. The profile lists 17 National Merit semifinalists (plus 2 finalists and 32 commended) for 2026; 8 were named for the class of 2025 (Patch). 609 students took 1,515 AP exams in 2026, 90% scoring 3+ (average 3.90). US News 2025-26: #11 in Pennsylvania (CBS Pittsburgh)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC; post-BC: Mathematics Seminar H (topics from differential equations, linear algebra, complex numbers, logic), Advanced Topics in Linear Algebra & Discrete Mathematics H. No multivariable calculus course is listed.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1769098228/lmsdorg/lmsdorg/g8dnmblapxysdw4zzmz1/hs_program_planning_2627.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "The school's spring sports page lists 'Volleyball (boys)'. PIAA District One Class 3A playoff qualifier as the #3 seed in both 2025 and 2026: beat Upper Dublin 3-2, then lost to Spring-Ford 3-0 in the 2025 quarterfinals; lost 3-2 to CB West in the 2026 first round after a 15-2 regular season.",
+    "source": "https://www.piaad1.org/sports/spring-sports/volleyball-b/championship-history/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Chorus, Concert Band, Concert Choir, Jazz Band and Orchestra plus chamber groups and a cappella ensembles; ensembles regularly earn excellent and superior ratings at adjudicated festivals; Players, the student-run theatre society, produces three shows a year; visual arts courses in studio art, metal arts, ceramics, photography and film up to AP.",
+    "source": "https://www.lmsd.org/lower-merion/arts"
+   },
+   "highlights": "Fields a playoff-level boys' volleyball team (15-2 and the #3 District One 3A seed in 2026) at one of Pennsylvania's highest-ranked public high schools.",
+   "sources": [
+    {
+     "label": "NCES school detail, 2025-26 (enrollment by grade, ratio, address)",
+     "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=421416003295"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Pennsylvania via Stacker",
+     "url": "https://stacker.com/stories/pennsylvania/best-public-high-schools-pennsylvania"
+    },
+    {
+     "label": "Patch: Niche 2026 ranks for nearby schools (Sept 30, 2025)",
+     "url": "https://patch.com/pennsylvania/radnor/radnor-senior-high-school-soars-new-school-rankings"
+    },
+    {
+     "label": "Patch: National Merit semifinalists, class of 2025",
+     "url": "https://patch.com/pennsylvania/ardmore/dozens-lower-merion-students-named-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "CBS Pittsburgh: US News 2025-26 Pennsylvania top 15",
+     "url": "https://www.cbsnews.com/pittsburgh/news/best-high-schools-pittsburgh-us-news-and-world-report"
+    },
+    {
+     "label": "Philadelphia magazine 2026 suburban public high school ranking",
+     "url": "https://www.phillymag.com/news/best-high-schools-philadephia-suburbs-2026/"
+    },
+    {
+     "label": "College Transitions: Top Philadelphia-Area High Schools",
+     "url": "https://www.collegetransitions.com/blog/top-philadelphia-area-high-schools-for-college-admissions/"
+    },
+    {
+     "label": "PIAA District One boys' volleyball championship history (bracket index)",
+     "url": "https://www.piaad1.org/sports/spring-sports/volleyball-b/championship-history/"
+    },
+    {
+     "label": "PIAA District One 2026 boys' volleyball bracket",
+     "url": "https://www.piaad1.org/assets/Uploads/BOYS-VB-2026.pdf"
+    },
+    {
+     "label": "PIAA District One 2025 boys' volleyball bracket",
+     "url": "https://www.piaad1.org/assets/Uploads/BVB-2025.pdf"
+    },
+    {
+     "label": "PIAA District One 2024 boys' volleyball bracket",
+     "url": "https://www.piaad1.org/assets/Uploads/BVB-2024-FINAL.pdf"
+    },
+    {
+     "label": "PIAA District One boys' volleyball 2026 rankings (record 15-2, seed 3)",
+     "url": "https://www.piaad1.org/sports/spring-sports/volleyball-b/scores-and-rankings/"
+    },
+    {
+     "label": "MaxPreps boys' volleyball",
+     "url": "https://www.maxpreps.com/pa/ardmore/lower-merion-aces/volleyball/boys/"
+    },
+    {
+     "label": "Public School Review profile",
+     "url": "https://www.publicschoolreview.com/lower-merion-high-school-profile"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lower_Merion_High_School"
+    },
+    {
+     "label": "LMHS School Profile 2026-2027 (enrollment, ratio, SAT/ACT, National Merit, AP exams, college sampling)",
+     "url": "https://www.lmsd.org/lower-merion/about/profile"
+    },
+    {
+     "label": "LMSD High School Program Planning Guide 2026-27 (math courses)",
+     "url": "https://resources.finalsite.net/images/v1769098228/lmsdorg/lmsdorg/g8dnmblapxysdw4zzmz1/hs_program_planning_2627.pdf"
+    },
+    {
+     "label": "LMHS spring sports (school page; lists boys volleyball)",
+     "url": "https://www.lmsd.org/lower-merion/athletics/spring-sports"
+    },
+    {
+     "label": "LMHS arts (school page)",
+     "url": "https://www.lmsd.org/lower-merion/arts"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm null -> Harvard floor of 1 for the class of 2026 (profile's college sampling); Stanford and MIT stay null",
+     "satAvg null -> 1275 and actAvg null -> 29.2 (class of 2026, school profile)",
+     "nationalMerit 8 (2025) -> 17 (2026, school profile)",
+     "enrollment 1507 -> 1506 (profile 2026-27)",
+     "math null -> level 3 from the district planning guide",
+     "arts text and source replaced with the school's own page",
+     "volleyball: boys' team confirmed on the school's spring sports page and 2025/2026 District One 3A brackets re-read"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "tuition",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "pa-agnes-irwin-school",
+   "name": "The Agnes Irwin School",
+   "state": "PA",
+   "city": "Rosemont",
+   "metro": "Philadelphia",
+   "website": "https://www.agnesirwin.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Girls",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 674,
+   "enrollmentHS": 303,
+   "gradClassSize": 71,
+   "tuition": {
+    "day": 49075,
+    "boarding": null,
+    "lower": 30700,
+    "year": "2026-27",
+    "note": "School's 'Tuition for the 2026-2027 academic year': PreKindergarten $27,300; Kindergarten $30,700; 1st $35,950; 2nd-4th $37,625; 5th-8th $43,475; 9th-12th $49,075. International tuition (grades 9-12) $52,650 plus $1,500 meals. Meal plans, textbooks and uniforms are extra."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "The 2026-27 School Profile's '2022-2026 College Matriculation' list gives counts in parentheses for colleges with more than one student: Harvard University (2); Stanford University and MIT are listed without a number (one each).",
+    "source": "https://resources.finalsite.net/images/v1792528476/agnesirwin/monfgy4vvhylbdtwwiw6/AIS113-AIS-Class-of-2026-27-School-Profile-85x11-FNL113.pdf"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": 50,
+    "note": "Private School Review listing; not confirmed on a school page",
+    "source": "https://www.privateschoolreview.com/the-agnes-irwin-school-profile"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1310,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2026,
+     "source": "https://patch.com/pennsylvania/brynmawr/see-bryn-mawrs-national-merit-scholarship-semifinalists"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Private High School in Pennsylvania (Niche 2027, via Stacker); #7 in Pennsylvania and #270 nationally in Niche 2026 (Patch)",
+    "usNewsRank": null,
+    "text": "Level 3: #7 private high school in Pennsylvania on Niche 2026 and 2027 (270th nationally in 2026), and average SAT in the 1300s: Private School Review lists SAT 1310 / ACT 29 (year not stated), while College Transitions quotes 1350; the school's own profile publishes no test averages. 4 National Merit semifinalists in the class of 2026 and 1 in the class of 2025 (Patch). The school dropped AP in 2017-18; Honors and Honors Capstone courses are its top level. Senior class of 71 (class of 2027), 77% in calculus or beyond."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Calculus, Calculus Accelerated, Calculus I Honors, Calculus II Honors, Statistics and Probability Honors (no AP; nothing beyond Calculus II is listed in the 2026-27 profile)",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1792528476/agnesirwin/monfgy4vvhylbdtwwiw6/AIS113-AIS-Class-of-2026-27-School-Profile-85x11-FNL113.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: the Middle School page does not name math courses",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Girls' school; no boys' teams (the school's volleyball teams are girls' teams).",
+    "source": "https://www.agnesirwin.org/athletics/team-sports"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School arts in studio art, ceramics, photography, textiles, media arts, theatre and music; Upper School Chorus, the auditioned Bel Cantos a cappella group and an instrumental ensemble; an Upper School musical and play; student work shown in the Moran Gallery.",
+    "source": "https://www.agnesirwin.org/arts/upper-school-arts"
+   },
+   "highlights": "All-girls PK-12 day school founded in 1869, with an Honors Capstone research program and the Center for the Advancement of Girls.",
+   "sources": [
+    {
+     "label": "Private School Review profile (enrollment by grade, tuition range, class size, SAT/ACT, acceptance rate, sports)",
+     "url": "https://www.privateschoolreview.com/the-agnes-irwin-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Pennsylvania via Stacker (rank, ratio)",
+     "url": "https://stacker.com/stories/pennsylvania/best-private-high-schools-pennsylvania"
+    },
+    {
+     "label": "Patch: Niche 2026 top 10 Pennsylvania private high schools with national ranks",
+     "url": "https://patch.com/pennsylvania/across-pa/top-10-private-high-schools-pa-revealed-new-ranking"
+    },
+    {
+     "label": "Patch: National Merit semifinalists, class of 2026",
+     "url": "https://patch.com/pennsylvania/brynmawr/see-bryn-mawrs-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Patch: National Merit semifinalists, class of 2025",
+     "url": "https://patch.com/pennsylvania/ardmore/dozens-lower-merion-students-named-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "College Transitions: Top High Schools in Delaware County (SAT 1350, programs)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-delaware-county-pennsylvania/"
+    },
+    {
+     "label": "Wikipedia (arts, sports)",
+     "url": "https://en.wikipedia.org/wiki/Agnes_Irwin_School"
+    },
+    {
+     "label": "MaxPreps school page",
+     "url": "https://www.maxpreps.com/pa/rosemont/agnes-irwin-owls/"
+    },
+    {
+     "label": "School Profile 2026-27 (enrollment, courses, 2022-2026 college matriculation with counts)",
+     "url": "https://resources.finalsite.net/images/v1792528476/agnesirwin/monfgy4vvhylbdtwwiw6/AIS113-AIS-Class-of-2026-27-School-Profile-85x11-FNL113.pdf"
+    },
+    {
+     "label": "Tuition for the 2026-2027 academic year",
+     "url": "https://www.agnesirwin.org/admissions/tuition"
+    },
+    {
+     "label": "College Counseling (profile link)",
+     "url": "https://www.agnesirwin.org/academics/college-counseling"
+    },
+    {
+     "label": "About (6:1 student-faculty ratio)",
+     "url": "https://www.agnesirwin.org/about"
+    },
+    {
+     "label": "Upper School Arts",
+     "url": "https://www.agnesirwin.org/arts/upper-school-arts"
+    },
+    {
+     "label": "Team sports",
+     "url": "https://www.agnesirwin.org/athletics/team-sports"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm null -> Harvard 2, Stanford 1, MIT 1 matriculations for classes 2022-26 from the school profile (researcher missed it)",
+     "tuition year null -> 2026-27 confirmed on the school's page; lower changed from the PreK rate ($27,300) to Kindergarten ($30,700)",
+     "city Bryn Mawr -> Rosemont (school's address)",
+     "studentTeacherRatio 7 -> 6 (school site)",
+     "enrollment 673 -> 674 (profile)",
+     "apCount null -> 0 (AP dropped in 2017-18)",
+     "math null -> level 2 (Calculus II Honors is the top course listed)",
+     "arts and volleyball sources replaced with school pages",
+     "removed the claim that the school site was unreachable"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "pa-friends-central-school",
+   "name": "Friends' Central School",
+   "state": "PA",
+   "city": "Wynnewood",
+   "metro": "Philadelphia",
+   "website": "https://www.friendscentral.org",
+   "control": "private",
+   "kind": "Quaker",
+   "religion": "Quaker (Society of Friends)",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 874,
+   "enrollmentHS": 403,
+   "gradClassSize": 103,
+   "tuition": {
+    "day": 52800,
+    "boarding": null,
+    "lower": 33645,
+    "year": "2026-27",
+    "note": "School's '2026-2027 Tuition' table: Nursery $29,785; Pre-K $30,930; Kindergarten $33,645; Grade 1 $35,945; Grade 5 $41,900; Grade 6 $45,340; Grade 8 $47,420; Grade 9 $49,780; Grade 10 $50,815; Grade 11 $51,800; Grade 12 $52,800."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-2027 profile lists '2022-2026 College Acceptances & Matriculations'; bold names are colleges where at least one student enrolled, with a count in parentheses where more than one did. Harvard University and Stanford University are bold with no count, so each is recorded as a floor of 1. MIT does not appear on the list at all (not even as an acceptance), so it is recorded as 0.",
+    "source": "https://resources.finalsite.net/images/v1787671571/friendscentral/lkvmpxahfvzazixrz8ep/2026-2027-FCS-Profile-for-Colleges.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": 38,
+    "note": "Private School Review listing; not confirmed on a school page",
+    "source": "https://www.privateschoolreview.com/friends-central-school-profile"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1330,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2025,
+     "source": "https://patch.com/pennsylvania/ardmore/dozens-lower-merion-students-named-merit-scholarship-semifinalists"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3: average SAT 1330 and average ACT 31 per the school's 2026-2027 profile, and #6 private high school in Pennsylvania on Niche 2027. 4 National Merit semifinalists in the class of 2025 (Patch). The school does not offer AP courses; 'Advanced' is its highest level. Upper School enrollment 403, class of 2027 has 103 students."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Calculus I Adv, Calculus II Adv, Multivariable Calculus, Linear Algebra Adv, Statistics Adv",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1787671571/friendscentral/lkvmpxahfvzazixrz8ep/2026-2027-FCS-Profile-for-Colleges.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle School math includes Advanced Algebra I, Algebra I and Advanced Geometry; all students complete Algebra by the end of eighth grade, with some accelerating into Upper School math courses.",
+    "source": "https://www.friendscentral.org/academics/middle-school/middle-school-curriculum"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's Teams & Schedules page lists every team by season; volleyball appears only as Varsity and JV Girls in the fall, and the spring list (baseball, boys' golf, girls' lacrosse, boys' tennis, softball, track, ultimate) has none.",
+    "source": "https://www.friendscentral.org/athletics/schedules"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School orchestra, string quartets, wind ensembles, jazz band and Chorus (which has performed at Carnegie Hall and Lincoln Center), with parallel Middle School chorus, orchestra and jazz ensemble; drama and visual arts departments.",
+    "source": "https://www.friendscentral.org/arts/music"
+   },
+   "highlights": "Quaker day school founded in 1845 with an all-Advanced (no AP) curriculum reaching Multivariable Calculus and Linear Algebra; graduates of 2022-26 enrolled at both Harvard and Stanford.",
+   "sources": [
+    {
+     "label": "Private School Review profile (enrollment by grade, tuition range, class size, SAT/ACT, acceptance rate, arts, sports)",
+     "url": "https://www.privateschoolreview.com/friends-central-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Pennsylvania via Stacker (rank, enrollment, ratio)",
+     "url": "https://stacker.com/stories/pennsylvania/best-private-high-schools-pennsylvania"
+    },
+    {
+     "label": "College Transitions: Best Private Schools in Philadelphia (Feb 2025)",
+     "url": "https://www.collegetransitions.com/blog/best-private-schools-in-philadelphia/"
+    },
+    {
+     "label": "Patch: National Merit semifinalists, class of 2025",
+     "url": "https://patch.com/pennsylvania/ardmore/dozens-lower-merion-students-named-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Wikipedia (2026-27 enrollment and tuition citation)",
+     "url": "https://en.wikipedia.org/wiki/Friends%27_Central_School"
+    },
+    {
+     "label": "MaxPreps school page (sports list)",
+     "url": "https://www.maxpreps.com/pa/wynnewood/friends-central/"
+    },
+    {
+     "label": "2026-2027 Friends' Central Profile for College & University Admissions (enrollment, SAT/ACT, courses, acceptances & matriculations 2022-26)",
+     "url": "https://resources.finalsite.net/images/v1787671571/friendscentral/lkvmpxahfvzazixrz8ep/2026-2027-FCS-Profile-for-Colleges.pdf"
+    },
+    {
+     "label": "Affording FCS: 2026-2027 Tuition",
+     "url": "https://www.friendscentral.org/admission/affording-fcs"
+    },
+    {
+     "label": "College Counseling (profile link)",
+     "url": "https://www.friendscentral.org/academics/college-counseling"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://www.friendscentral.org/academics/middle-school/middle-school-curriculum"
+    },
+    {
+     "label": "Teams & Schedules",
+     "url": "https://www.friendscentral.org/athletics/schedules"
+    },
+    {
+     "label": "Music program",
+     "url": "https://www.friendscentral.org/arts/music"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm null -> Harvard 1+, Stanford 1+, MIT 0 for classes 2022-26 from the school profile (researcher missed it)",
+     "satAvg 1340 -> 1330 and actAvg 32 -> 31 (school profile 2026-27 instead of Private School Review)",
+     "tuition confirmed on the school's own page; lower changed from Nursery ($29,785) to Kindergarten ($33,645)",
+     "enrollmentHS 401 -> 403, gradClassSize 102 -> 103 (profile)",
+     "apCount null -> 0 (no AP courses)",
+     "math null -> level 4 (Multivariable Calculus + Linear Algebra Adv)",
+     "math8 null -> level 3 (Advanced Geometry in Middle School)",
+     "volleyball null -> 0 from the school's full team list",
+     "arts source replaced with the school's music page",
+     "removed the claim that the school site was unreachable"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "pa-george-school",
+   "name": "George School",
+   "state": "PA",
+   "city": "Newtown",
+   "metro": "Philadelphia",
+   "website": "https://www.georgeschool.org",
+   "control": "private",
+   "kind": "Quaker",
+   "religion": "Quaker (Society of Friends)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 544,
+   "enrollmentHS": 544,
+   "gradClassSize": 138,
+   "tuition": {
+    "day": 53000,
+    "boarding": 79900,
+    "lower": null,
+    "year": "2026-27",
+    "note": "School's '2026-27 Tuition and Fees': boarding $79,900, day $53,000. Health insurance ($2,495-3,195) and books (about $900) are extra. Boarding School Review and Private School Review still list $47,900 / $73,100."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's College Matriculation page lists where 'the Classes of 2023-2026 matriculated', with bold for colleges that enrolled three or more graduates. Stanford University and Massachusetts Institute of Technology are listed, not in bold (one or two graduates each, recorded as a floor of 1). Harvard does not appear on the list and is recorded as 0.",
+    "source": "https://www.georgeschool.org/academics/college-counseling/college-matriculation"
+   },
+   "classSize": 13,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": 34,
+    "note": "Private School Review listing; not confirmed on a school page",
+    "source": "https://www.privateschoolreview.com/george-school-profile"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1275,
+    "actAvg": 31,
+    "nationalMerit": null,
+    "apCount": 18,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Private High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3: #8 private high school in Pennsylvania on Niche 2027 and median ACT 31; median SAT is 1275 (both medians, College Transitions, Feb 2025; the school's own pages publish no test averages). IB Diploma school: Boarding School Review lists 43 IB and 18 AP courses and 46% boarding. The school describes a student body of over 500 from 50 countries and 20 states."
+   },
+   "math": {
+    "level": 5,
+    "courses": "AP Calculus AB, AP Calculus BC, IB HL Math Analysis, Proof and Advanced Topics in Mathematics, Advanced Math: Linear Algebra (proof-based; alternate years), Advanced Math: Number Theory (proof-based; alternate years), Discrete Math, AP Statistics. No multivariable calculus course is listed.",
+    "via": null,
+    "source": "https://www.georgeschool.org/academics/course-catalog"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's Teams page lists all 36 teams by season; volleyball appears only as Girls Volleyball in the fall, and the spring list (baseball, boys' lacrosse, boys' rowing, boys' tennis, boys' and girls' track & field, equestrian, girls' lacrosse, golf, softball, ultimate frisbee) has none.",
+    "source": "https://www.georgeschool.org/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Arts courses in theater, dance, music, film and visual arts, including IB Dance and IB Film; Vocal Ensemble, Community Chorus, String Ensemble and Wind Ensemble. The school says students have recently won awards at the Tribeca Film Festival, national medals in the Scholastic Art and Writing Awards, and exhibited at the National K-12 Ceramics Exhibition.",
+    "source": "https://www.georgeschool.org/arts"
+   },
+   "highlights": "Quaker boarding and day school offering the IB Diploma alongside AP courses; roughly half of students board.",
+   "sources": [
+    {
+     "label": "Boarding School Review profile (enrollment, % boarding, tuition, class size, AP/IB counts)",
+     "url": "https://www.boardingschoolreview.com/george-school-profile"
+    },
+    {
+     "label": "Private School Review profile (enrollment by grade, tuition, acceptance rate, sports)",
+     "url": "https://www.privateschoolreview.com/george-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Pennsylvania via Stacker",
+     "url": "https://stacker.com/stories/pennsylvania/best-private-high-schools-pennsylvania"
+    },
+    {
+     "label": "College Transitions: Best Private Schools in Philadelphia (Feb 2025: median SAT/ACT, AP/IB)",
+     "url": "https://www.collegetransitions.com/blog/best-private-schools-in-philadelphia/"
+    },
+    {
+     "label": "College Transitions: Top Philadelphia-Area High Schools",
+     "url": "https://www.collegetransitions.com/blog/top-philadelphia-area-high-schools-for-college-admissions/"
+    },
+    {
+     "label": "TABS / boardingschools.com listing",
+     "url": "https://www.boardingschools.com/school/george-school/"
+    },
+    {
+     "label": "Wikipedia (arts, athletics by season)",
+     "url": "https://en.wikipedia.org/wiki/George_School"
+    },
+    {
+     "label": "MaxPreps school page (sports list)",
+     "url": "https://www.maxpreps.com/pa/newtown/george-school-cougars/"
+    },
+    {
+     "label": "Tuition and Affordability: 2026-27 Tuition and Fees",
+     "url": "https://www.georgeschool.org/admission/tuition-and-affordability"
+    },
+    {
+     "label": "College Matriculation, Classes of 2023-2026",
+     "url": "https://www.georgeschool.org/academics/college-counseling/college-matriculation"
+    },
+    {
+     "label": "Course Catalog (mathematics)",
+     "url": "https://www.georgeschool.org/academics/course-catalog"
+    },
+    {
+     "label": "Teams at George School",
+     "url": "https://www.georgeschool.org/athletics/teams"
+    },
+    {
+     "label": "Arts at GS",
+     "url": "https://www.georgeschool.org/arts"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.georgeschool.org/arts/music"
+    },
+    {
+     "label": "Why GS (student body)",
+     "url": "https://www.georgeschool.org/about/why-gs"
+    }
+   ],
+   "dated": [
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition $47,900 / $73,100 (third-party) -> $53,000 day / $79,900 boarding for 2026-27 from the school's own page",
+     "hsm null -> Stanford 1+, MIT 1+, Harvard 0 for classes 2023-26 from the school's matriculation page (researcher missed it)",
+     "math null -> level 5 (proof-based Number Theory and Linear Algebra beyond AP Calculus BC; no multivariable course)",
+     "volleyball null -> 0 from the school's full team list",
+     "arts text and source replaced with the school's own pages",
+     "removed the claim that the school site was unreachable"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "pa-shady-side-academy",
+   "name": "Shady Side Academy",
+   "state": "PA",
+   "city": "Pittsburgh",
+   "metro": "Pittsburgh",
+   "website": "https://www.shadysideacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 1270,
+   "enrollmentHS": 467,
+   "gradClassSize": 134,
+   "tuition": {
+    "day": 42700,
+    "boarding": 67300,
+    "lower": 26400,
+    "year": null,
+    "note": "School's tuition page as read on 2026-12-30: Early Learning (pre-k & kindergarten) $26,400; Grades 1-5 $31,700; Grades 6-8 $37,200; Grades 9-12 $42,700; boarding (grades 9-12) $67,300 domestic, $71,300 international. 'Inclusive Tuition' covers textbooks, lunch, supplies and field trips. The page does not label the school year; an October 2025 archived copy showed $40,900 for grades 9-12, so these are newer rates."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's Outcomes page lists '2022-2026 College Matriculations' without counts; Harvard University, Massachusetts Institute of Technology and Stanford University are all on it, so each is recorded as a floor of 1.",
+    "source": "https://www.shadysideacademy.org/think-expansively/outcomes"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1330,
+    "actAvg": 29,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#12 Best Private High School in Pennsylvania (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on test scores: Private School Review lists average SAT 1330 and ACT 29 (year not stated; the school's own pages publish no averages). Ranked #12 among Pennsylvania private high schools on Niche 2027, the highest in western Pennsylvania on that list. Private School Review shows an 'AP Classes: 6' field that could not be checked against a school catalog, so the AP count is left empty. The school states an 8:1 classroom ratio and 1,270 students."
+   },
+   "math": {
+    "level": null,
+    "courses": "The Senior School page's sample pathways run Math II, Math III, Trigonometry, Function Analysis, then 'CHS Statistics' or 'CHS Calculus, AP' in grade 12. It does not say AB or BC or whether anything follows calculus, and no full course catalog was found, so the ceiling is not confirmed.",
+    "via": null,
+    "source": "https://www.shadysideacademy.org/think-expansively/how-we-learn/senior-school"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: no middle school math course list was located",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's Teams page lists every team by season; volleyball (varsity and JV) appears only under fall sports, the PIAA girls' season, and the spring list (baseball, boys' and girls' lacrosse, softball, boys' tennis, track & field, ultimate frisbee) has no volleyball.",
+    "source": "https://www.shadysideacademy.org/teams"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Hillman Center for Performing Arts on the Senior School campus with the 650-seat Richard E. Rauh Theater (Wikipedia); the school's Senior School page lists Concert Choir, Chamber Choir, Concert Band, Symphonic Band, String Orchestra, Jazz Ensemble, Acting, Music Theory and an Electronic Sound Studio.",
+    "source": "https://en.wikipedia.org/wiki/Shady_Side_Academy"
+   },
+   "highlights": "Western Pennsylvania's top-ranked private school on Niche 2027; PK-12 on multiple Pittsburgh-area campuses with boarding in grades 9-12, and graduates of 2022-26 enrolled at Harvard, Stanford and MIT.",
+   "sources": [
+    {
+     "label": "Private School Review profile (enrollment by grade, class size, SAT/ACT, tuition notes, arts, sports)",
+     "url": "https://www.privateschoolreview.com/shady-side-academy-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Pennsylvania via Stacker (rank, ratio)",
+     "url": "https://stacker.com/stories/pennsylvania/best-private-high-schools-pennsylvania"
+    },
+    {
+     "label": "Wikipedia (2024-25 tuition citation, Hillman Center, campuses)",
+     "url": "https://en.wikipedia.org/wiki/Shady_Side_Academy"
+    },
+    {
+     "label": "MaxPreps school page (sports list)",
+     "url": "https://www.maxpreps.com/pa/pittsburgh/shady-side-academy-bulldogs/"
+    },
+    {
+     "label": "Tuition (school page, read 2026-12-30)",
+     "url": "https://www.shadysideacademy.org/explore-admission/tuition"
+    },
+    {
+     "label": "Outcomes: 2022-2026 College Matriculations",
+     "url": "https://www.shadysideacademy.org/think-expansively/outcomes"
+    },
+    {
+     "label": "Teams by season",
+     "url": "https://www.shadysideacademy.org/teams"
+    },
+    {
+     "label": "Our Story (1,270 students, 8:1 classroom ratio)",
+     "url": "https://www.shadysideacademy.org/meet-us/our-story"
+    },
+    {
+     "label": "Senior School (course pathways, performing arts courses)",
+     "url": "https://www.shadysideacademy.org/think-expansively/how-we-learn/senior-school"
+    },
+    {
+     "label": "Archived tuition page, Oct 2025 (prior-year rates)",
+     "url": "https://web.archive.org/web/20251001/https://www.shadysideacademy.org/explore-admission/tuition"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition $39,000 / $66,500 (2024-25, via Wikipedia) -> $42,700 day / $67,300 boarding / $26,400 lower from the school's live page; year set to null because the page does not label it",
+     "hsm null -> Harvard, Stanford, MIT each a floor of 1 for classes 2022-26 from the school's Outcomes page (researcher missed it)",
+     "enrollment 1221 -> 1270 and studentTeacherRatio 6 -> 8 (school site)",
+     "volleyball null -> 0 from the school's full team list",
+     "arts ensembles now sourced to the school's Senior School page",
+     "removed the claim that the school site was unreachable",
+     "2026-12-31: math.courses filled from the Senior School page's sample pathways; level left null (no full catalog found)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "arts",
+     "classSize",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+  "state": "PA",
+  "target": 25,
+  "schools": [
+    {
+      "name": "Julia R. Masterman Laboratory and Demonstration School",
+      "city": "Philadelphia",
+      "control": "public",
+      "why": "Selective Philadelphia magnet; #1 public in PA and #3 nationally in US News 2026-27 (Fox29); #2 PA public on Niche 2027 (Stacker); 3 National Merit semifinalists in class of 2026 (Patch)."
+    },
+    {
+      "name": "Conestoga High School",
+      "city": "Berwyn",
+      "control": "public",
+      "why": "#1 PA public on Niche 2027 (Stacker) and #2 nationally on Niche 2026 per Patch; 41 National Merit semifinalists in class of 2027 (MyChesCo), the largest count found for any PA school; PolarisList coverage (2015-18 classes) tied it for most PA students at Harvard/Princeton/MIT with 15."
+    },
+    {
+      "name": "The Hill School",
+      "city": "Pottstown",
+      "control": "private",
+      "why": "Boarding/day 9-12; #1 PA private on Niche 2027 and #2 (101st nationally) on Niche 2026; 2018 PolarisList coverage ranked it top in PA for Harvard/Princeton/MIT matriculation (13)."
+    },
+    {
+      "name": "Germantown Friends School",
+      "city": "Philadelphia",
+      "control": "private",
+      "why": "Quaker PK-12 day; 15 National Merit semifinalists in class of 2026, most of any Philadelphia school (Patch); median SAT 1410 / ACT 33 (College Transitions, Dec 2025); #6 PA private (181st nationally) on Niche 2026."
+    },
+    {
+      "name": "The Episcopal Academy",
+      "city": "Newtown Square",
+      "control": "private",
+      "why": "PK-12 day; #4 PA private (143rd nationally) on Niche 2026, #5 on Niche 2027; 13 National Merit Finalists in class of 2025 (College Transitions); tied for most PA students at Harvard/Princeton/MIT (15) in PolarisList 2015-18 coverage."
+    },
+    {
+      "name": "The Haverford School",
+      "city": "Haverford",
+      "control": "private",
+      "why": "Boys PK-12 day; #9 PA private on Niche 2026 and 2027; tied for most PA students at Harvard/Princeton/MIT (15) in PolarisList 2015-18 coverage; National Merit recognition up to 18% of class in some years (College Transitions)."
+    },
+    {
+      "name": "Mercersburg Academy",
+      "city": "Mercersburg",
+      "control": "private",
+      "why": "Boarding/day 9-12; #1 PA private (66th nationally) on Niche 2026, #2 on Niche 2027."
+    },
+    {
+      "name": "The Baldwin School",
+      "city": "Bryn Mawr",
+      "control": "private",
+      "why": "Girls PK-12 day; #3 PA private (124th nationally) on Niche 2026, #4 on Niche 2027; 12 National Merit semifinalists in class of 2025 and 3 in class of 2026 (Patch)."
+    },
+    {
+      "name": "Downingtown STEM Academy",
+      "city": "Downingtown",
+      "control": "public",
+      "why": "Application-based IB public; #2 PA public and #19 nationally in US News 2026-27 (Fox29); #4 PA public on Niche 2027; 16 National Merit semifinalists in class of 2027 (tally of MyChesCo list)."
+    },
+    {
+      "name": "Radnor High School",
+      "city": "Radnor",
+      "control": "public",
+      "why": "#3 PA public on Niche 2027 (Stacker) and #3 nationally on Niche 2026 per Patch; #6 PA in US News 2025-26 (CBS Pittsburgh); 2024 National Merit: 11 Finalists, 32 Commended (College Transitions)."
+    },
+    {
+      "name": "Harriton High School",
+      "city": "Rosemont",
+      "control": "public",
+      "why": "Lower Merion SD, AP + IB; #6 PA public on Niche 2027; #1 PA-suburb public in Philadelphia magazine 2026; 19 National Merit semifinalists in class of 2025 and 10 in class of 2026 (Patch)."
+    },
+    {
+      "name": "Moravian Academy",
+      "city": "Bethlehem",
+      "control": "private",
+      "why": "PK-12 day; #5 PA private (171st nationally) on Niche 2026, #3 on Niche 2027."
+    },
+    {
+      "name": "The Shipley School",
+      "city": "Bryn Mawr",
+      "control": "private",
+      "why": "PK-12 day; #8 PA private on Niche 2026, #10 on Niche 2027; 6 National Merit semifinalists in class of 2026 (Patch)."
+    },
+    {
+      "name": "Lower Merion High School",
+      "city": "Ardmore",
+      "control": "public",
+      "why": "#7 PA public on Niche 2027; #2 PA-suburb public in Philadelphia magazine 2026; 8 National Merit semifinalists in class of 2025 (Patch); in Niche 2026 national top 50 per Patch."
+    },
+    {
+      "name": "The Agnes Irwin School",
+      "city": "Bryn Mawr",
+      "control": "private",
+      "why": "Girls PK-12 day; #7 PA private on Niche 2026 and 2027; 4 National Merit semifinalists in class of 2026 (Patch)."
+    },
+    {
+      "name": "Friends' Central School",
+      "city": "Wynnewood",
+      "control": "private",
+      "why": "Quaker PK-12 day; #6 PA private on Niche 2027; 4 National Merit semifinalists in class of 2025 (Patch)."
+    },
+    {
+      "name": "George School",
+      "city": "Newtown",
+      "control": "private",
+      "why": "Quaker boarding/day 9-12 with IB (38 IB courses per College Transitions); #8 PA private on Niche 2027."
+    },
+    {
+      "name": "Shady Side Academy",
+      "city": "Pittsburgh",
+      "control": "private",
+      "why": "PK-12 day with boarding; #12 PA private on Niche 2027, the highest-ranked western PA private on that list."
+    },
+    {
+      "name": "North Allegheny High School",
+      "city": "Wexford",
+      "control": "public",
+      "why": "#5 PA public on Niche 2027 (Stacker), the top-ranked western PA public on that list."
+    },
+    {
+      "name": "Central High School",
+      "city": "Philadelphia",
+      "control": "public",
+      "why": "Selective Philadelphia magnet; #3 PA in US News 2025-26 (CBS Pittsburgh); #16 PA public on Niche 2027; 5 National Merit semifinalists in class of 2026 (Patch)."
+    },
+    {
+      "name": "William Penn Charter School",
+      "city": "Philadelphia",
+      "control": "private",
+      "why": "Quaker PK-12 day; #13 PA private on Niche 2027; 3 National Merit semifinalists in class of 2026 (Patch)."
+    },
+    {
+      "name": "Friends Select School",
+      "city": "Philadelphia",
+      "control": "private",
+      "why": "Quaker PK-12 day; #10 PA private (292nd nationally) on Niche 2026, #11 on Niche 2027."
+    },
+    {
+      "name": "Unionville High School",
+      "city": "Kennett Square",
+      "control": "public",
+      "why": "#5 PA in US News 2025-26 (CBS Pittsburgh); #17 PA public on Niche 2027; 24 National Merit semifinalists in 2025 cohort and SAT averages 635 ERW / 636 Math (College Transitions)."
+    },
+    {
+      "name": "Germantown Academy",
+      "city": "Fort Washington",
+      "control": "private",
+      "why": "PK-12 day; #21 PA private on Niche 2027; 94% of AP scores 3+ (College Transitions)."
+    },
+    {
+      "name": "Winchester Thurston School",
+      "city": "Pittsburgh",
+      "control": "private",
+      "why": "PK-12 day; #19 PA private on Niche 2027; second Pittsburgh independent day school on that list after Shady Side."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Pennsylvania Interscholastic Athletic Association (PIAA)",
+    "since": "1936",
+    "season": "spring",
+    "note": "PIAA has held boys' volleyball state championships since 1936 (Pittsburgh Post-Gazette, Apr 2024). Spring season; state finals in mid-June at Penn State's Rec Hall (2024 Class 3A final: Shaler d. Parkland, June 15, 2024). Coverage refers to Class 2A and 3A; Wikipedia's PIAA article says the sport has only two classifications. piaa.org itself returned HTTP 403 and was not opened.",
+    "source": "https://www.post-gazette.com/sports/hsother/2024/04/10/wpial-boys-volleyball-growth-obama-city-league/stories/202404080107/"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Pennsylvania, top 25 (Stacker via WPXI, 2026-09-29)",
+      "url": "https://www.wpxi.com/news/best-private-high/F35FFFLCXEYSNI24PX6SBOJAJI/?outputType=amp"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Pennsylvania, top 25 (Stacker, 2026-10-16)",
+      "url": "https://stacker.com/stories/pennsylvania/best-public-high-schools-pennsylvania"
+    },
+    {
+      "label": "Niche 2026 top 10 PA private high schools with national ranks (Patch, 2025-10-01)",
+      "url": "https://patch.com/pennsylvania/across-pa/top-10-private-high-schools-pa-revealed-new-ranking"
+    },
+    {
+      "label": "US News 2026-27: Masterman #3, Downingtown STEM #19 nationally (Fox29)",
+      "url": "https://fox29.com/news/best-public-high-schools-pa-nj-de-2026-us-news"
+    },
+    {
+      "label": "US News 2025-26 PA top 15 (CBS Pittsburgh, 2025-08-21)",
+      "url": "https://www.cbsnews.com/pittsburgh/news/best-high-schools-pittsburgh-us-news-and-world-report"
+    },
+    {
+      "label": "Philadelphia magazine top public high schools 2026",
+      "url": "https://www.phillymag.com/news/best-high-schools-philadephia-suburbs-2026/"
+    },
+    {
+      "label": "National Merit semifinalists class of 2027, Chester County (MyChesCo)",
+      "url": "https://www.mychesco.com/a/education/90-chester-county-area-students-reach-national-merit-semifinals/"
+    },
+    {
+      "label": "National Merit semifinalists class of 2026, Philadelphia (Patch)",
+      "url": "https://patch.com/pennsylvania/philadelphia/see-philadelphias-national-merit-scholarship-semifinalists"
+    },
+    {
+      "label": "National Merit semifinalists class of 2026, Bryn Mawr/Rosemont (Patch)",
+      "url": "https://patch.com/pennsylvania/brynmawr/see-bryn-mawrs-national-merit-scholarship-semifinalists"
+    },
+    {
+      "label": "National Merit semifinalists class of 2025, Lower Merion area (Patch)",
+      "url": "https://patch.com/pennsylvania/ardmore/dozens-lower-merion-students-named-merit-scholarship-semifinalists"
+    },
+    {
+      "label": "College Transitions: top Philadelphia-area high schools (2025-12-01)",
+      "url": "https://www.collegetransitions.com/blog/top-philadelphia-area-high-schools-for-college-admissions/"
+    },
+    {
+      "label": "PolarisList Harvard/Princeton/MIT coverage, classes 2015-18 (Montco.Today 2020; search-result summary only, page returned 403)",
+      "url": "https://montco.today/2020/02/five-montgomery-county-schools-among-philadelphia-area-high-schools-that-send-most-students-to-elite-universities"
+    },
+    {
+      "label": "Hill School top in PA for Harvard/Princeton/MIT (Montco.Today 2018; search-result summary only)",
+      "url": "https://montco.today/2018/08/hill-school-pottstown-a-leader-in-sending-grads-to-harvard-princeton-mit/"
+    }
+  ],
+  "notes": "Niche.com, usnews.com and piaa.org blocked direct fetches (403/timeout); rankings were taken from news/Stacker republications. No current school-published Harvard/Stanford/MIT counts were opened at selection stage; the only HSM evidence is dated PolarisList coverage (Harvard/Princeton/MIT, classes 2015-18) seen in search-result summaries. Cities for North Allegheny (Wexford), Unionville (Kennett Square) and Radnor High School were not shown on the pages opened and must be confirmed in the per-school research. Near misses: Mt. Lebanon, Fox Chapel Area, New Hope-Solebury, Upper St. Clair, State College Area (publics); Sewickley Academy, Springside Chestnut Hill, Abington Friends, Wyoming Seminary, Lancaster Country Day, Kiski, Linden Hall (privates)."
+}
