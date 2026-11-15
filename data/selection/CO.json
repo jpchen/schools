@@ -1,0 +1,95 @@
+{
+  "state": "CO",
+  "target": 10,
+  "schools": [
+    {
+      "name": "Kent Denver School",
+      "city": "Englewood",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Colorado (A+, via Stacker). School-published matriculation lists for the classes of 2022-2026, as tallied by College Transitions, show 6 to Stanford, 1 to MIT and 0 to Harvard, plus 34 to seven other Ivy League schools, out of 616 enrollments."
+    },
+    {
+      "name": "Colorado Academy",
+      "city": "Denver",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Colorado (A+, via Stacker). The school's 2026-27 Upper School profile list for the classes of 2023-2026, as tallied by College Transitions, shows 1 to Harvard, 5 to Stanford and 0 to MIT, plus 31 to the other seven Ivies, out of 420 enrollments."
+    },
+    {
+      "name": "Cherry Creek High School",
+      "city": "Greenwood Village",
+      "control": "public",
+      "why": "#2 on Niche's 2027 Best Public High Schools in Colorado (A+, via Stacker). Four of its students were 2026 U.S. Presidential Scholars semifinalists (U.S. Department of Education list, as reported in search results). Colorado Department of Education profile: 3,762 students in 2025-26, 'over 50 AP and Honors courses', 3,380 AP exams taken in 2024 with 89% scoring 3 or higher; all-student grade 11 SAT average 1132 (2025-26). Zoned Cherry Creek School District school. No National Merit count or Harvard/Stanford/MIT list was found."
+    },
+    {
+      "name": "Fairview High School",
+      "city": "Boulder",
+      "control": "public",
+      "why": "#6 on Niche's 2027 Best Public High Schools in Colorado (A+, via Stacker) and U.S. News #8 in Colorado in both the 2024 and 2025-26 editions. Its Colorado Department of Education school message (2024-25) says it has 'the highest number of National Merit Finalists in Colorado'; a dated Patch roundup (Sept 2018) counted 15 semifinalists, the most in Boulder County. IB Diploma plus AP. Grade 11 SAT average 1198 (CDE, 2025-26). Zoned Boulder Valley school."
+    },
+    {
+      "name": "Peak to Peak Charter School",
+      "city": "Lafayette",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Colorado (A+, via Stacker); U.S. News #5 in Colorado (2025-26 edition) and #4 in Colorado / #182 nationally (2024 edition). K-12 Boulder Valley charter. Grade 11 SAT average 1199 (CDE 2024-25, per search result)."
+    },
+    {
+      "name": "D'Evelyn Junior/Senior High School",
+      "city": "Denver",
+      "control": "public",
+      "why": "U.S. News #1 public high school in Colorado in both the 2024 edition (#59 nationally) and the 2025-26 edition; #4 on Niche's 2027 Best Public High Schools in Colorado (A+, via Stacker). 2024 SAT average 1249, 4th in the state (Piqosity, from CDE data). Jefferson County option school, grades 7-12. Also the 2026 CHSAA Class 4A boys volleyball state runner-up as the No. 1 seed."
+    },
+    {
+      "name": "Stargate Charter School",
+      "city": "Thornton",
+      "control": "public",
+      "why": "#3 on Niche's 2027 Best Public High Schools in Colorado (A+, via Stacker); U.S. News #4 in Colorado (2025-26 edition) and #2 in Colorado / #104 nationally (2024 edition). 2024 SAT average 1273, 2nd in the state (Piqosity, from CDE data). Adams 12 charter."
+    },
+    {
+      "name": "Liberty Common Charter School",
+      "city": "Fort Collins",
+      "control": "public",
+      "why": "U.S. News #2 in Colorado in the 2025-26 edition (#3 in Colorado / #145 nationally in the 2024 edition). 2024 SAT average 1278, the highest in the state (Piqosity, from CDE data). Poudre School District charter. Not in Niche's 2027 public top 25."
+    },
+    {
+      "name": "St. Mary's Academy",
+      "city": "Englewood",
+      "control": "private",
+      "why": "#3 on Niche's 2027 Best Private High Schools in Colorado (A+, via Stacker). Single source: no National Merit, test-score or matriculation figures were found in this pass."
+    },
+    {
+      "name": "Fountain Valley School of Colorado",
+      "city": "Colorado Springs",
+      "control": "private",
+      "why": "#5 on Niche's 2027 Best Private High Schools in Colorado (A+, via Stacker) and the highest-ranked boarding school on that list. A FindingSchool aggregator table surfaced in search (page itself could not be opened) lists a few Harvard, Stanford and MIT enrollments over roughly the last decade; treat as unverified until the school's own list is read."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Colorado High School Activities Association (CHSAA)",
+    "since": "Sanctioned by Legislative Council vote on April 24, 2019 (after pilot seasons); first sanctioned season played in spring 2021",
+    "season": "Spring (state championships in early-to-mid May)",
+    "note": "CHSAA's Legislative Council approved boys volleyball, girls wrestling and unified bowling as sanctioned sports on April 24, 2019, with inaugural seasons in the 2020-21 school year (Lyons Recorder; CHSAA's Feb 2019 committee notebook gave the same timeline). The Gazette (May 1, 2019) said official play would begin in spring 2021, and MaxPreps (June 2, 2021) described spring 2021 as the first sanctioned season, with 35 or 36 teams. CHSAA said in April 2024 it would expand to two classifications for 2025. 2025 champions: Eaglecrest (5A), Regis Groff (4A). 2026 champions (May 9, 2026, Fountain-Fort Carson HS): Grandview beat Eaglecrest 3-1 in 5A; Lutheran swept No. 1 seed D'Evelyn in 4A.",
+    "source": "https://www.maxpreps.com/news/T9o3-p8tZUe_8PWxulzd8g/colorado-boys-volleyball-hoping-to-build-on-first-sanctioned-high-school-season.htm"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Colorado (via Stacker, top 25, Sept 29, 2026)", "url": "https://stacker.com/stories/colorado/best-private-high-schools-colorado" },
+    { "label": "Niche 2027 Best Public High Schools in Colorado (via Stacker, top 25, Oct 16, 2026)", "url": "https://stacker.com/stories/colorado/best-public-high-schools-colorado" },
+    { "label": "U.S. News 2025-26 Colorado top 10 (Colorado League of Charter Schools release, Aug 2025)", "url": "https://coloradoleague.org/resource-report/usnwr-2025-high-school-rankings-release-2025.html" },
+    { "label": "U.S. News 2024 Colorado top 10 with national ranks (KDVR via Yahoo, Apr 24, 2024; dated)", "url": "https://www.yahoo.com/news/best-public-high-schools-colorado-163659826.html" },
+    { "label": "Top 10 Colorado high schools by 2024 average SAT, from CDE data (Piqosity, Nov 8, 2024; dated)", "url": "https://www.piqosity.com/?p=14216" },
+    { "label": "Kent Denver matriculation, classes of 2022-2026 (College Transitions tally of the school's lists)", "url": "https://www.collegetransitions.com/blog/kent-denver-school-college-matriculation-2022-2026/" },
+    { "label": "Colorado Academy matriculation, classes of 2023-2026 (College Transitions tally of the school profile)", "url": "https://www.collegetransitions.com/blog/colorado-academy-college-matriculation-2023-2026/" },
+    { "label": "Fairview High School profile, CDE SchoolView (2025-26 data, 2024-25 school message)", "url": "https://www.cde.state.co.us/schoolview/explore/profile/0480/2892" },
+    { "label": "Cherry Creek High School profile, CDE SchoolView (2025-26)", "url": "https://www.cde.state.co.us/schoolview/explore/profile/0130/1570" },
+    { "label": "Boulder County National Merit semifinalists by school (Patch, Sept 26, 2018; dated)", "url": "https://patch.com/colorado/boulder/42-boco-students-honored-national-merit-semifinalists" },
+    { "label": "Denver National Merit semifinalists by school (Patch, Sept 15, 2021; dated)", "url": "https://patch.com/colorado/denver/denvers-national-merit-scholarship-semifinalists-announced" },
+    { "label": "Regis Jesuit: 2 semifinalists in the 2026 National Merit program (school news, Sept 12, 2025)", "url": "https://www.regisjesuit.com/news-detail?pk=1390676" },
+    { "label": "Boys volleyball first sanctioned season, spring 2021 (MaxPreps, June 2, 2021)", "url": "https://www.maxpreps.com/news/T9o3-p8tZUe_8PWxulzd8g/colorado-boys-volleyball-hoping-to-build-on-first-sanctioned-high-school-season.htm" },
+    { "label": "CHSAA sanctions three new sports, vote of April 24, 2019 (Lyons Recorder, May 1, 2019)", "url": "https://lhvc.com/story/2019/05/01/sports/chsaa-sanctions-three-new-sports/3092.html" },
+    { "label": "Boys volleyball official play to begin spring 2021 (The Gazette, May 1, 2019)", "url": "https://gazette.com/2019/05/01/existing-cheyenne-mountain-vanguard-boys-club-volleyball-programs-should-make-for-smooth-transition-b4aad686-6863-11e9-8cbf-2ff6810b4ad0/" },
+    { "label": "CHSAA committee notebook on pilot sports (CHSAANow, Feb 26, 2019)", "url": "https://chsaanow.com/news/2019/02/26/cloc-notebook-unified-bowling-girls-wrestling-and-boys-volleyball-gets-thumbs-up" },
+    { "label": "Boys volleyball growth, two classifications from 2025 (CHSAANow, Apr 11, 2024)", "url": "https://chsaanow.com/news/2024/04/11/boys-volleyball-continues-growth" },
+    { "label": "2026 boys volleyball state championships: Grandview (5A), Lutheran (4A) (CHSAANow, May 9, 2026)", "url": "https://chsaanow.com/news/2026/05/09/boys-volleyball-state-championships-awarded" }
+  ],
+  "selectionNotes": "Niche.com was not opened directly; Niche ranks come from Stacker's republication of the 2027 lists, which gives districts rather than cities for public schools (cities are from U.S. News coverage and CDE). No U.S. News 2026-27 Colorado list was found; state ranks are from the 2025-26 and 2024 editions. No statewide school-by-school National Merit list was found for the 2026 or 2027 programs; the only per-school counts found were Regis Jesuit (2 in the 2026 program) and dated Patch roundups (2018 Boulder County, 2021 Denver). D'Evelyn's own '6 semifinalists' page returned 403, year unverified. Harvard/Stanford/MIT evidence exists only for Kent Denver and Colorado Academy (third-party tallies of school-published lists); none was found for any public school. CDE SAT averages cover all 11th graders on the state-administered SAT and are not comparable to self-reported private school averages. Order below the two privates at the top is a judgement across these sources, not a single published ranking. Cherry Creek is placed third on its Niche rank, scale of AP programme and Presidential Scholars semifinalists, but its all-student SAT average is lower than the charter and option schools below it. St. Mary's Academy and Fountain Valley rest on a single ranking each. Considered and left out: Dawson School, Lafayette (Niche #4 private, no second source), Regis Jesuit (Niche #10 private; 2 semifinalists), The Vanguard School, Colorado Springs (U.S. News #3 in 2025-26, 2024 SAT 1265, Niche #18 public), Grandview HS (Niche #5 public; 2026 5A boys volleyball champion), Denver School of the Arts (U.S. News #6), STEM School Highlands Ranch, Shining Mountain Waldorf, Crescent View Academy, Colorado Rocky Mountain School, Vail Mountain School (Niche #6-#9 private)."
+}

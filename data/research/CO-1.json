@@ -1,0 +1,1596 @@
+{
+ "state": "CO",
+ "part": 1,
+ "schools": [
+  {
+   "id": "co-kent-denver-school",
+   "name": "Kent Denver School",
+   "state": "CO",
+   "city": "Englewood",
+   "metro": "Denver",
+   "website": "https://www.kentdenver.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 789,
+   "enrollmentHS": 544,
+   "gradClassSize": 141,
+   "tuition": {
+    "day": 43250,
+    "boarding": null,
+    "lower": 43250,
+    "year": "2026-27",
+    "note": "One rate for grades 6-12. Extra: class retreats and fees $300 (grades 9-12) or $360 (6-8), textbooks about $200-$500, optional laptop package, optional busing $2,150-$3,350."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 6,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Counted from the school's own College Matriculations page, which lists every college attended by each class with counts: Stanford 2 (2026), 1 (2025), 1 (2024), 0 (2023), 2 (2022); MIT 1 (2022); Harvard does not appear in any of the five class lists. College Transitions' tally of the same lists gives the same numbers.",
+    "source": "https://www.kentdenver.org/fs/pages/1881"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 22,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Colorado (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #1 on Niche's 2027 Best Private High Schools in Colorado list (A+), read through Stacker. The 2026-27 school profile publishes no SAT/ACT averages and no National Merit count, and no national Niche rank was verified, so a higher level could not be confirmed. AP count is a tally of the AP courses in the 2026-27 Curriculum Guide (AP Calculus C counted with BC); 8:1 ratio is from the tuition page."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Honors Multivariable Calculus I-II (post-AP); no linear algebra or differential equations course in the 2026-27 guide",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1EAgWTnKx40hWKWAEYEAAKUt9wTY8H1eOKK8dS06hZV0/edit?usp=sharing"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Honors Geometry (8) is offered in the Middle School; other 8th graders take Algebra IA or IB",
+    "source": "https://docs.google.com/document/d/1EAgWTnKx40hWKWAEYEAAKUt9wTY8H1eOKK8dS06hZV0/edit?usp=sharing"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's full team list has a single Volleyball entry, which is the fall girls' program; no boys' volleyball team is listed.",
+    "source": "https://www.kentdenver.org/athletics-wellness/our-teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Contemporary Music Program with student bands, on-campus recording studio and individual lessons; theater (Anschutz Family Theater), dance and visual arts; two years of arts credit required.",
+    "source": "https://www.kentdenver.org/arts/music"
+   },
+   "highlights": "Grades 6-12 day school on a 200-acre campus; 148 independent-study courses completed last year and post-AP multivariable calculus.",
+   "sources": [
+    {
+     "label": "Tuition and financial aid 2026-27",
+     "url": "https://www.kentdenver.org/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "School Profile 2026-27 (enrollment, senior class, course list)",
+     "url": "https://resources.finalsite.net/images/v1787597446/kentdenver/dfeo74ujpdkmax4xgc33/KDS2026-27Profile.pdf"
+    },
+    {
+     "label": "For College Admission Officers (links the profile)",
+     "url": "https://www.kentdenver.org/academics/college-counseling/for-college-admission-officers"
+    },
+    {
+     "label": "College Matriculations, classes of 2022-2026",
+     "url": "https://www.kentdenver.org/fs/pages/1881"
+    },
+    {
+     "label": "College Transitions tally of the matriculation lists",
+     "url": "https://www.collegetransitions.com/blog/kent-denver-school-college-matriculation-2022-2026/"
+    },
+    {
+     "label": "Curriculum Guide 2026-27 (math sequence, AP list)",
+     "url": "https://docs.google.com/document/d/1EAgWTnKx40hWKWAEYEAAKUt9wTY8H1eOKK8dS06hZV0/edit?usp=sharing"
+    },
+    {
+     "label": "Our Teams (full sports list)",
+     "url": "https://www.kentdenver.org/athletics-wellness/our-teams"
+    },
+    {
+     "label": "Volleyball team page",
+     "url": "https://www.kentdenver.org/athletics-wellness/our-teams/volleyball"
+    },
+    {
+     "label": "Music at Kent Denver",
+     "url": "https://www.kentdenver.org/arts/music"
+    },
+    {
+     "label": "Upper School (graduation requirements)",
+     "url": "https://www.kentdenver.org/academics/upper-school"
+    },
+    {
+     "label": "Niche 2027 Colorado private high schools via Stacker",
+     "url": "https://stacker.com/stories/colorado/best-private-high-schools-colorado"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "volleyball",
+     "math",
+     "math8",
+     "academics.nicheRank",
+     "academics.apCount",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "co-colorado-academy",
+   "name": "Colorado Academy",
+   "state": "CO",
+   "city": "Denver",
+   "metro": "Denver",
+   "website": "https://www.coloradoacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1041,
+   "enrollmentHS": 455,
+   "gradClassSize": 107,
+   "tuition": {
+    "day": 43420,
+    "boarding": null,
+    "lower": 39700,
+    "year": "2026-27",
+    "note": "Grades 6-12 $43,420; Kindergarten-Grade 5 $39,700; Pre-Kindergarten $34,870. Tuition includes lunch, field trips and team uniforms; books about $150-$280 a year in grades 6-12 and a laptop from Grade 9."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 5,
+    "mit": 0,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the \"Colleges Attended by Graduates in Classes 2023-2026\" list in the 2026-27 Upper School Profile: Harvard (1), Stanford (5); MIT is not on the list. The previous profile (classes 2022-2025) showed Harvard (3), Stanford (5) and no MIT.",
+    "source": "https://resources.finalsite.net/images/v1791295355/coloradoacademyorg/ux40bkoresksnaax1gvr/2025-2026CAUpperSchoolProfile.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1347,
+    "actAvg": 30,
+    "nationalMerit": null,
+    "apCount": 10,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Colorado (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on test scores: class of 2026 mean SAT 1347 (middle 50% 1240-1470) and mean ACT 30 (28-34), from the 2026-27 Upper School Profile; also #2 private high school in Colorado on Niche 2027. The school has dropped AP in English and social studies in favour of its own Advanced Studies and Research courses; 10 AP courses remain on the profile. No National Merit count is published."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Cryptography in History & Mathematics (ASR), Advanced Topics alternating yearly between Calculus 3 and Linear Algebra",
+    "via": "CU Denver credit courses taught on the Colorado Academy campus (Calculus 3 and Linear Algebra alternate by year)",
+    "source": "https://docs.google.com/document/d/1fZejUslZ-o7oVo5LmImu-Qz6luVFEeYJRCwY1YumNYM/edit?usp=sharing"
+   },
+   "math8": {
+    "level": 3,
+    "text": "8th Grade Geometry is offered alongside 8th Grade Algebra",
+    "source": "https://www.coloradoacademy.org/academics/middle-school/middle-school-curriculum"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The All Teams list has Girls Volleyball only; no boys' volleyball team.",
+    "source": "https://www.coloradoacademy.org/athletics/all-teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Leach Center for the Performing Arts and Ponzio Arts Center; vocal and instrumental music, theater, dance, studio art, ceramics, photography; 77% of students exceed the two-year arts requirement (2026-27 profile).",
+    "source": "https://www.coloradoacademy.org/arts"
+   },
+   "highlights": "Pre-K to 12 day school founded in 1906 that has replaced humanities APs with its own Advanced Studies and Research courses.",
+   "sources": [
+    {
+     "label": "Tuition and financial access 2026-27",
+     "url": "https://www.coloradoacademy.org/admission/tuition-and-financial-access"
+    },
+    {
+     "label": "Upper School Profile 2026-27 (class size, test means, colleges attended 2023-2026)",
+     "url": "https://resources.finalsite.net/images/v1791295355/coloradoacademyorg/ux40bkoresksnaax1gvr/2025-2026CAUpperSchoolProfile.pdf"
+    },
+    {
+     "label": "Earlier Upper School Profile (classes 2022-2025 list)",
+     "url": "https://coloradoacademy.myschoolapp.com/ftpimages/438/download/download_9348924.pdf"
+    },
+    {
+     "label": "College counseling page (links the profiles)",
+     "url": "https://www.coloradoacademy.org/beyond-the-classroom/college-counseling"
+    },
+    {
+     "label": "College Transitions tally of the 2023-2026 list",
+     "url": "https://www.collegetransitions.com/blog/colorado-academy-college-matriculation-2023-2026/"
+    },
+    {
+     "label": "Who We Are (enrollment by division, ratio)",
+     "url": "https://www.coloradoacademy.org/who-we-are"
+    },
+    {
+     "label": "Upper School Curriculum Guide 2026-27",
+     "url": "https://docs.google.com/document/d/1fZejUslZ-o7oVo5LmImu-Qz6luVFEeYJRCwY1YumNYM/edit?usp=sharing"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://www.coloradoacademy.org/academics/middle-school/middle-school-curriculum"
+    },
+    {
+     "label": "All Teams",
+     "url": "https://www.coloradoacademy.org/athletics/all-teams"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.coloradoacademy.org/arts"
+    },
+    {
+     "label": "Niche 2027 Colorado private high schools via Stacker",
+     "url": "https://stacker.com/stories/colorado/best-private-high-schools-colorado"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "arts.text: removed '500-seat main stage, opened 2021', which is not on the arts page or profile I opened"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "math",
+     "math8",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "co-cherry-creek-high-school",
+   "name": "Cherry Creek High School",
+   "state": "CO",
+   "city": "Greenwood Village",
+   "metro": "Denver",
+   "website": "https://cherrycreek.cherrycreekschools.org",
+   "control": "public",
+   "religion": null,
+   "gender": "Coed",
+   "boarding": "day",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "selective": "Zoned Cherry Creek School District high school",
+   "enrollment": 3680,
+   "enrollmentHS": 3680,
+   "gradClassSize": 950,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Floors only. The 2026-27 school profile lists the colleges the top 25 graduates of the class of 2026 are attending, and Harvard, Stanford and MIT are each on it; no counts are given and the school publishes no full matriculation list.",
+    "source": "https://resources.finalsite.net/images/v1786568621/cherrycreekschoolsorg/ikzuqhnnznogvxkgxfdu/26-27CherryCreekHighSchoolProfilecompressed.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 20,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1172,
+    "actAvg": 28,
+    "nationalMerit": {
+     "semifinalists": 26,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1786568621/cherrycreekschoolsorg/ikzuqhnnznogvxkgxfdu/26-27CherryCreekHighSchoolProfilecompressed.pdf"
+    },
+    "apCount": 39,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Colorado (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#2 public high school in Colorado, 2027). Class of 2026 means from the 2026-27 profile: SAT 592 reading/writing + 580 math (1172), ACT composite 28; 26 National Merit semifinalists and 24 finalists in a class of about 950; 1,553 students took 3,643 AP exams with 94% scoring 3 or better. Colorado's grade 11 state SAT average for the school was 1132 in 2025-26 (CDE). 39 AP and 38 honors classes."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB/BC, AP Statistics, Calculus 3 Honors, Differential Equations Honors, Advanced Differential Equations Honors (post-AP), Abstract Math/Linear Algebra Honors, Seminar in Advanced Math Topics Honors",
+    "via": "several are dual-enrollment (DE) sections taught at Cherry Creek",
+    "source": "https://resources.finalsite.net/images/v1786568621/cherrycreekschoolsorg/ikzuqhnnznogvxkgxfdu/26-27CherryCreekHighSchoolProfilecompressed.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Fields boys' volleyball (spring). Class 5A regional qualifier in 2025 (No. 20 seed) and 2026 (No. 12 seed, lost the Region 5 final to Discovery Canyon in four sets); did not reach the eight-team state tournament.",
+    "source": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2026-class-5a-regional-tournament-results-state-qualifiers/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Marching band, wind ensembles and percussion ensemble; three string orchestras including an auditioned Chamber Orchestra; seven-plus choirs with touring auditioned groups; AP Music Theory, AP Art History and three AP Art & Design courses.",
+    "source": "https://cherrycreek.cherrycreekschools.org/academics/fine-arts/bands-choirs-and-orchestras"
+   },
+   "highlights": "Colorado's largest comprehensive high school, with 39 AP classes and a post-AP math sequence through differential equations and linear algebra.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (enrollment, National Merit, SAT/ACT, AP, course lists, top-25 colleges)",
+     "url": "https://resources.finalsite.net/images/v1786568621/cherrycreekschoolsorg/ikzuqhnnznogvxkgxfdu/26-27CherryCreekHighSchoolProfilecompressed.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://cherrycreek.cherrycreekschools.org/our-school/school-profile"
+    },
+    {
+     "label": "Math department and master schedule listing",
+     "url": "https://cherrycreek.cherrycreekschools.org/academics/math"
+    },
+    {
+     "label": "Athletics (boys' volleyball listed)",
+     "url": "https://cherrycreek.cherrycreekschools.org/athletics"
+    },
+    {
+     "label": "Bands, choirs and orchestras",
+     "url": "https://cherrycreek.cherrycreekschools.org/academics/fine-arts/bands-choirs-and-orchestras"
+    },
+    {
+     "label": "CDE SchoolView profile 2025-26 (ratio, state SAT)",
+     "url": "https://www.cde.state.co.us/schoolview/explore/profile/0130/1570"
+    },
+    {
+     "label": "CDE enrollment by grade 2025-26",
+     "url": "https://www.cde.state.co.us/schoolview/explore/enrollment/0130/1570"
+    },
+    {
+     "label": "2026 Class 5A boys volleyball regional results (Sentinel Colorado)",
+     "url": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2026-class-5a-regional-tournament-results-state-qualifiers/"
+    },
+    {
+     "label": "2025 Class 5A boys volleyball regional results (Sentinel Colorado)",
+     "url": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2025-class-5a-regional-tournament-results-schedule/"
+    },
+    {
+     "label": "Niche 2027 Colorado public high schools via Stacker",
+     "url": "https://stacker.com/stories/colorado/best-public-high-schools-colorado"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "math",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "co-fairview-high-school",
+   "name": "Fairview High School",
+   "state": "CO",
+   "city": "Boulder",
+   "metro": "Boulder",
+   "website": "https://fah.bvsd.org",
+   "control": "public",
+   "religion": null,
+   "gender": "Coed",
+   "boarding": "day",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "selective": "Zoned Boulder Valley School District high school",
+   "enrollment": 1867,
+   "enrollmentHS": 1867,
+   "gradClassSize": 425,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No matriculation list or Harvard/Stanford/MIT counts found on the school site. The school links a 2026/2027 School Profile hosted on Adobe Acrobat (acrobat.adobe.com), which sits behind a sign-in wall and could not be read.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 23,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1198,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Public High School in Colorado (Niche 2027, via Stacker)",
+    "usNewsRank": "#8 in Colorado, #358 national (2025-26 edition, per Westword); #8 in Colorado, #425 national (2024 edition)",
+    "text": "Level 3 on Niche (#6 public high school in Colorado, 2027). SAT is the state-administered grade 11 average for all students, 1198 in 2025-26 (CDE), not a self-reported senior average. IB Diploma school that also offers AP: the school says 94% of AP students scored 3 or higher in 2025 on more than 1,500 exams and about 15% of seniors are IB diploma candidates. Its CDE message claims the most National Merit Finalists in Colorado but gives no count, so none is recorded."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB/BC, IB Math Analysis HL, AP Statistics, Discrete Math, Calculus 2, Calculus 3 (multivariable and vector calculus)",
+    "via": null,
+    "source": "https://fah.bvsd.org/academics/courses/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The Athletics Sports Teams list has Girls Volleyball only; no boys' volleyball team is listed, and Fairview does not appear in the 2025 or 2026 CHSAA regional fields.",
+    "source": "https://fah.bvsd.org/athletics/athletics-sports-teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Three levels of band plus two jazz bands, three orchestras and a Chamber Orchestra, six choirs including select and show/jazz choirs, three levels of theatre plus technical theatre, a musical and spring play, ceramics, photography, IB Visual Art and IB Film, AP Music Theory.",
+    "source": "https://fah.bvsd.org/academics/courses/visual-and-performing-arts"
+   },
+   "highlights": "Boulder's IB Diploma and AP high school; Calculus 3 is taught on campus.",
+   "sources": [
+    {
+     "label": "CDE SchoolView profile 2025-26 (enrollment, ratio, state SAT, school message)",
+     "url": "https://www.cde.state.co.us/schoolview/explore/profile/0480/2892"
+    },
+    {
+     "label": "CDE enrollment by grade 2025-26",
+     "url": "https://www.cde.state.co.us/schoolview/explore/enrollment/0480/2892"
+    },
+    {
+     "label": "Mathematics courses",
+     "url": "https://fah.bvsd.org/academics/courses/mathematics"
+    },
+    {
+     "label": "Fairview Honors Program: IB and AP",
+     "url": "https://fah.bvsd.org/academics/ib-and-ap-program"
+    },
+    {
+     "label": "Athletics sports teams",
+     "url": "https://fah.bvsd.org/athletics/athletics-sports-teams"
+    },
+    {
+     "label": "Visual and performing arts courses",
+     "url": "https://fah.bvsd.org/academics/courses/visual-and-performing-arts"
+    },
+    {
+     "label": "Arts overview",
+     "url": "https://fah.bvsd.org/performing-arts/arts-overview"
+    },
+    {
+     "label": "Niche 2027 Colorado public high schools via Stacker",
+     "url": "https://stacker.com/stories/colorado/best-public-high-schools-colorado"
+    },
+    {
+     "label": "U.S. News 2025-26 Colorado top 10 (Colorado League of Charter Schools release)",
+     "url": "https://coloradoleague.org/resource-report/usnwr-2025-high-school-rankings-release-2025.html"
+    },
+    {
+     "label": "U.S. News 2024 Colorado top 10 with national ranks (KDVR via Yahoo)",
+     "url": "https://www.yahoo.com/news/best-public-high-schools-colorado-163659826.html"
+    },
+    {
+     "label": "2026 Class 5A boys volleyball regional results (Sentinel Colorado)",
+     "url": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2026-class-5a-regional-tournament-results-state-qualifiers/"
+    },
+    {
+     "label": "U.S. News 2025-26 Colorado top 10 with national ranks (Westword, Aug 27 2025)",
+     "url": "https://www.westword.com/news/only-one-colorado-high-school-among-best-in-the-us-25406350"
+    },
+    {
+     "label": "School Profile page (links an Adobe-hosted 2026/2027 profile that could not be opened)",
+     "url": "https://fah.bvsd.org/about/school-profile"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.usNewsRank: added 2025-26 national rank #358 (Westword); the file only had the 2024 national rank",
+     "hsm.note: recorded that a 2026/2027 school profile exists but is behind an Adobe sign-in wall"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "volleyball",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "grades",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "co-peak-to-peak-charter-school",
+   "name": "Peak to Peak Charter School",
+   "state": "CO",
+   "city": "Lafayette",
+   "metro": "Boulder",
+   "website": "https://www.peaktopeak.org",
+   "control": "public",
+   "religion": null,
+   "gender": "Coed",
+   "boarding": "day",
+   "kind": "Charter",
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "selective": "Boulder Valley charter; computer-generated lottery through BVSD Choice Enrollment, with preference for district residents",
+   "enrollment": 1450,
+   "enrollmentHS": 595,
+   "gradClassSize": 152,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public charter school, no tuition."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 4,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's yearly \"List of Colleges Admitted to and Attending (# attending)\" PDFs. Attended colleges are set in bold, with a count when more than one student attends: Harvard bold in 2025 and 2026; Stanford bold in 2023, 2024 (2) and 2025; MIT bold in 2022. Reading bold as attending is an inference from the list format, since the PDFs carry no legend.",
+    "source": "https://www.peaktopeak.org/academics/college-planning-and-counseling-center/high-school-class-pages/matriculation"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1211,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 8,
+     "year": 2027,
+     "source": "https://www.peaktopeak.org/about-us/aboutus/accomplishments"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Colorado (Niche 2027)",
+    "usNewsRank": "#5 in Colorado, #218 national (2025-26 edition, per Westword); #4 in Colorado, #182 national (2024 edition)",
+    "text": "Level 4 on U.S. News: #218 nationally and #5 in Colorado in the 2025-26 edition (Westword, Aug 2025); the school says its AP data was excluded from the following edition. Also #1 public high school in Colorado on Niche 2027; the school reports Niche's #5 Best K-12 Public School in the United States, which is a K-12 list and not the national high school list the rubric uses. SAT is the state grade 11 average for all students, 1211 in 2025-26 (CDE). 8 National Merit semifinalists in the class of 2027 (about 150 seniors); 188 AP Scholars in 2026."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB/BC, AP Statistics, Discrete Math, Differential Equations Honors, Multivariable Calculus 3 Honors",
+    "via": null,
+    "source": "https://www.peaktopeak.org/academics/k-12-curriculum/high-school-curriculum/curricular-pathways"
+   },
+   "math8": {
+    "level": 4,
+    "text": "Four placement pathways; the Advanced Level 3 pathway (about 7% of students) takes Algebra 2/Trig Honors in 8th grade, Level 2 takes Geometry Honors, others Algebra 1 Honors or MSM 8",
+    "source": "https://www.peaktopeak.org/academics/k-12-curriculum/middle-school-curriculum/curricular-pathways"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The high school team list has girls' volleyball (fall) only; spring sports are baseball, girls' golf, girls' soccer, girls' tennis and track.",
+    "source": "https://www.peaktopeak.org/athletics-activities/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert and jazz bands (including Advanced Jazz Band), Concert and Chamber Orchestra, Concert Choir and Puma Pride Choir, theater and technical theater, studio art sequence, digital photography, AP Drawing, AP 2-D Art and Design and AP Art History.",
+    "source": "https://docs.google.com/spreadsheets/d/1k4qL0qa2bYdnmDr196qFE9xdvW4xYGj_KQDSYOzNnGs/preview"
+   },
+   "highlights": "K-12 charter that publishes a college list for every graduating class and teaches differential equations and multivariable calculus on campus.",
+   "sources": [
+    {
+     "label": "Accomplishments (Niche, U.S. News, National Merit, AP Scholars)",
+     "url": "https://www.peaktopeak.org/about-us/aboutus/accomplishments"
+    },
+    {
+     "label": "College matriculation page (class lists 2008-2026)",
+     "url": "https://www.peaktopeak.org/academics/college-planning-and-counseling-center/high-school-class-pages/matriculation"
+    },
+    {
+     "label": "Class of 2026 matriculation list",
+     "url": "https://resources.finalsite.net/images/v1786985623/peaktopeakorg/brgltyusf0zqd5oqcvnc/2026matriculation.pdf"
+    },
+    {
+     "label": "Class of 2025 matriculation list",
+     "url": "https://resources.finalsite.net/images/v1762453958/peaktopeakorg/peaktopeakorg/u4vucysyy1znisxqi4rt/2025_Matriculation.pdf"
+    },
+    {
+     "label": "Class of 2024 matriculation list",
+     "url": "https://resources.finalsite.net/images/v1724347745/peaktopeakorg/b07higxa8v4p2l1srice/2024_Matriculation.pdf"
+    },
+    {
+     "label": "Class of 2023 matriculation list",
+     "url": "https://resources.finalsite.net/images/v1724347295/peaktopeakorg/wrqx9oo7pcxuminp2ngb/2023_Matriculation.pdf"
+    },
+    {
+     "label": "Class of 2022 matriculation list",
+     "url": "https://resources.finalsite.net/images/v1720190484/peaktopeakorg/wnte6i4zrlmz2vdkqi0s/2022_Matriculation.pdf"
+    },
+    {
+     "label": "High school curricular pathways (math)",
+     "url": "https://www.peaktopeak.org/academics/k-12-curriculum/high-school-curriculum/curricular-pathways"
+    },
+    {
+     "label": "Middle school curricular pathways (math)",
+     "url": "https://www.peaktopeak.org/academics/k-12-curriculum/middle-school-curriculum/curricular-pathways"
+    },
+    {
+     "label": "Course offerings 2026-27",
+     "url": "https://docs.google.com/spreadsheets/d/1k4qL0qa2bYdnmDr196qFE9xdvW4xYGj_KQDSYOzNnGs/preview"
+    },
+    {
+     "label": "Advanced Placement program (20 AP courses)",
+     "url": "https://www.peaktopeak.org/academics/advanced-placement-program"
+    },
+    {
+     "label": "Athletics (team list)",
+     "url": "https://www.peaktopeak.org/athletics-activities/athletics"
+    },
+    {
+     "label": "Enrollment and lottery",
+     "url": "https://www.peaktopeak.org/enrollment/open-enrollment"
+    },
+    {
+     "label": "CDE SchoolView profile 2025-26 (enrollment, ratio, state SAT)",
+     "url": "https://www.cde.state.co.us/schoolview/explore/profile/0480/6816"
+    },
+    {
+     "label": "CDE enrollment by grade 2025-26",
+     "url": "https://www.cde.state.co.us/schoolview/explore/enrollment/0480/6816"
+    },
+    {
+     "label": "U.S. News 2024 Colorado top 10 with national ranks (KDVR via Yahoo)",
+     "url": "https://www.yahoo.com/news/best-public-high-schools-colorado-163659826.html"
+    },
+    {
+     "label": "U.S. News 2025-26 Colorado top 10 (Colorado League of Charter Schools release)",
+     "url": "https://coloradoleague.org/resource-report/usnwr-2025-high-school-rankings-release-2025.html"
+    },
+    {
+     "label": "Niche 2027 Colorado public high schools via Stacker",
+     "url": "https://stacker.com/stories/colorado/best-public-high-schools-colorado"
+    },
+    {
+     "label": "U.S. News 2025-26 Colorado top 10 with national ranks (Westword, Aug 27 2025)",
+     "url": "https://www.westword.com/news/only-one-colorado-high-school-among-best-in-the-us-25406350"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.usNewsRank: national rank corrected to the 2025-26 edition, #218 (was the 2024 edition's #182 presented as newest); level stays 4",
+     "dated: removed 'academics' now that the 2025-26 national rank is sourced"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "math",
+     "math8",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "selective",
+     "grades",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "co-develyn-junior-senior-high-school",
+   "name": "D'Evelyn Junior/Senior High School",
+   "state": "CO",
+   "city": "Denver",
+   "metro": "Denver",
+   "website": "https://develyn.jeffcopublicschools.org",
+   "control": "public",
+   "religion": null,
+   "gender": "Coed",
+   "boarding": "day",
+   "kind": "Magnet",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "selective": "Jeffco option school; admission by lottery through EnrollJeffco (new students in grades 6-9 only), with priority for Dennison Elementary, siblings and staff children",
+   "enrollment": 1206,
+   "enrollmentHS": 617,
+   "gradClassSize": 136,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No matriculation list or Harvard/Stanford/MIT counts found on the school site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 21,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1292,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Colorado (Niche 2027, via Stacker)",
+    "usNewsRank": "#1 in Colorado, #53 national (2025-26 edition, per Westword and the school's CDE message); #1 in Colorado, #59 national (2024 edition)",
+    "text": "Level 4 on U.S. News: the school's 2025-26 message on CDE SchoolView gives #1 in Colorado and #53 in the nation (it was #59 nationally in the 2024 edition). SAT is the state grade 11 average for all students, 1292 in 2025-26 (CDE); the school says 96% of its AP students scored 3 or higher. AP count is a tally of the AP courses in the 2026-27 Course Planning Guide. The school's National Merit page could not be opened, so no count is recorded."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC and AP Statistics on campus; students who finish BC before senior year may take Multivariate Calculus (1st semester) and Differential Equations (2nd semester)",
+    "via": "Jeffco Virtual or Red Rocks Community College (on-campus ceiling is AP Calculus BC)",
+    "source": "https://resources.finalsite.net/images/v1778598052/jeffcopublicschoolsorg/jeffcopublicschoolsorg/jfa5a2pnh2iuiksro7xr/CoursePlanningGuidefor2026-2027.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Grade-level 8th graders take Pre-Algebra; a placement test puts students one or more years above grade level, so accelerated 8th graders take Algebra/Geometry 1 (an integrated Saxon sequence) or higher. The guide does not say how many go further.",
+    "source": "https://resources.finalsite.net/images/v1778598052/jeffcopublicschoolsorg/jeffcopublicschoolsorg/jfa5a2pnh2iuiksro7xr/CoursePlanningGuidefor2026-2027.pdf"
+   },
+   "volleyball": {
+    "level": 3,
+    "text": "CHSAA Class 4A state runner-up in 2026 as the No. 1 seed (22-3 entering state; lost the final 3-0 to Lutheran). 4A regional champion in 2025 and 2026; No. 2 seed and 4A semifinalist in 2025. 4A is the lower of Colorado's two classes.",
+    "source": "https://chsaanow.com/news/2026/05/09/boys-volleyball-state-championships-awarded"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Marching band the school describes as a multiple-time state champion, concert bands, three orchestras plus chamber ensembles, four choirs, theater courses and a spring musical, visual arts through AP 2-D, 3-D and Drawing, AP Music Theory.",
+    "source": "https://develyn.jeffcopublicschools.org/learning/academic-departments/music"
+   },
+   "highlights": "Lottery-admission liberal arts school with one required curriculum for all students; 2026 Class 4A boys' volleyball state runner-up.",
+   "sources": [
+    {
+     "label": "CDE SchoolView profile 2025-26 (enrollment, ratio, state SAT, school message with U.S. News rank)",
+     "url": "https://www.cde.state.co.us/schoolview/explore/profile/1420/2120"
+    },
+    {
+     "label": "CDE enrollment by grade 2025-26",
+     "url": "https://www.cde.state.co.us/schoolview/explore/enrollment/1420/2120"
+    },
+    {
+     "label": "Course Planning Guide 2026-27",
+     "url": "https://resources.finalsite.net/images/v1778598052/jeffcopublicschoolsorg/jeffcopublicschoolsorg/jfa5a2pnh2iuiksro7xr/CoursePlanningGuidefor2026-2027.pdf"
+    },
+    {
+     "label": "Mathematics department",
+     "url": "https://develyn.jeffcopublicschools.org/learning/academic-departments/mathematics"
+    },
+    {
+     "label": "Music department",
+     "url": "https://develyn.jeffcopublicschools.org/learning/academic-departments/music"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://develyn.jeffcopublicschools.org/student-life/athletics"
+    },
+    {
+     "label": "Enroll (lottery and priorities)",
+     "url": "https://develyn.jeffcopublicschools.org/enroll"
+    },
+    {
+     "label": "Advanced Placement",
+     "url": "https://develyn.jeffcopublicschools.org/learning/college-credit-opportunities/advanced-placement"
+    },
+    {
+     "label": "2026 boys volleyball state championships (CHSAANow)",
+     "url": "https://chsaanow.com/news/2026/05/09/boys-volleyball-state-championships-awarded"
+    },
+    {
+     "label": "2026 state tournament opening day (CHSAANow)",
+     "url": "https://chsaanow.com/news/2026/05/07/boys-volleyball-first-round-of-the-state-championships-completed-2"
+    },
+    {
+     "label": "2025 state tournament first round and semifinal pairings (CHSAANow)",
+     "url": "https://chsaanow.com/news/2025/05/08/boys-volleyball-first-round-of-the-state-championships-completed"
+    },
+    {
+     "label": "2026 Class 4A regional results (Sentinel Colorado)",
+     "url": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2026-class-4a-regional-tournament-results-state-qualifiers/"
+    },
+    {
+     "label": "2025 Class 4A regional results (Sentinel Colorado)",
+     "url": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2025-class-4a-regional-tournament-results-schedule/"
+    },
+    {
+     "label": "U.S. News 2024 Colorado top 10 with national ranks (KDVR via Yahoo)",
+     "url": "https://www.yahoo.com/news/best-public-high-schools-colorado-163659826.html"
+    },
+    {
+     "label": "U.S. News 2025-26 Colorado top 10 (Colorado League of Charter Schools release)",
+     "url": "https://coloradoleague.org/resource-report/usnwr-2025-high-school-rankings-release-2025.html"
+    },
+    {
+     "label": "Niche 2027 Colorado public high schools via Stacker",
+     "url": "https://stacker.com/stories/colorado/best-public-high-schools-colorado"
+    },
+    {
+     "label": "U.S. News 2025-26 Colorado top 10 with national ranks (Westword, Aug 27 2025)",
+     "url": "https://www.westword.com/news/only-one-colorado-high-school-among-best-in-the-us-25406350"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.usNewsRank: #53 national now also sourced to Westword's report of the 2025-26 edition (value unchanged)"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.apCount",
+     "volleyball",
+     "math",
+     "math8",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "selective",
+     "grades",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "co-stargate-charter-school",
+   "name": "Stargate Charter School",
+   "state": "CO",
+   "city": "Thornton",
+   "metro": "Denver",
+   "website": "https://www.stargateschool.org",
+   "control": "public",
+   "religion": null,
+   "gender": "Coed",
+   "boarding": "day",
+   "kind": "Charter",
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "selective": "Adams 12 charter for identified gifted learners; application with an admissions process to determine placement",
+   "enrollment": 1586,
+   "enrollmentHS": 559,
+   "gradClassSize": 145,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public charter school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2019-26",
+    "years": 8,
+    "kind": "admit",
+    "floor": true,
+    "note": "Floors only. The 2026-27 school profile gives a \"sampling of post secondary acceptances\" for 2019-2026 that includes Stanford and MIT without counts; Harvard is not on the sampling, which is not a complete list.",
+    "source": "https://drive.google.com/file/d/1VbYpZtTyYQ3eTyvMaX6uxjckNYM4pLyI/view?usp=sharing"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 20,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1238,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Colorado (Niche 2027, via Stacker)",
+    "usNewsRank": "#4 in Colorado, #189 national (2025-26 edition, per Westword); #2 in Colorado, #104 national (2024 edition)",
+    "text": "Level 4 on U.S. News: #189 nationally and #4 in Colorado in the 2025-26 edition (Westword, Aug 2025). SAT is the state grade 11 average for all students, 1238 in 2025-26 (CDE); the school profile gives no SAT figures. In 2026, 372 AP students took 769 exams and 87% scored 3 or higher. 25 AP courses on the 2026-27 profile; all other courses are taught at honors level."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB/BC, AP Statistics; concurrent enrollment Calculus III, Linear Algebra and Differential Equations",
+    "via": "concurrent enrollment (college-credit courses listed on the school profile)",
+    "source": "https://drive.google.com/file/d/1VbYpZtTyYQ3eTyvMaX6uxjckNYM4pLyI/view?usp=sharing"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement not found",
+    "source": null
+   },
+   "volleyball": {
+    "level": 3,
+    "text": "CHSAA Class 4A regional champion and state qualifier in 2025 (Region 7, No. 7 seed) and 2026 (Region 7, No. 10 seed, beat Denver Waldorf in five sets); lost to D'Evelyn in the state first round both years. Colorado regionals are three-team qualifiers for the eight-team state tournament, and 4A is the lower of two classes.",
+    "source": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2026-class-4a-regional-tournament-results-state-qualifiers/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band and orchestra for all levels, choir, rock band, music composition and applied music courses, theatre (comedies, dramas, musicals, one-acts), visual arts including AP Drawing and AP 3D Art and Design, AP Music Theory.",
+    "source": "https://www.stargateschool.org/apps/pages/index.jsp?uREC_ID=4362610&type=d&pREC_ID=2560713"
+   },
+   "highlights": "K-12 charter for identified gifted students; all high school courses are honors level or above.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (AP list, concurrent enrollment, AP results, acceptances sampling)",
+     "url": "https://drive.google.com/file/d/1VbYpZtTyYQ3eTyvMaX6uxjckNYM4pLyI/view?usp=sharing"
+    },
+    {
+     "label": "High School page",
+     "url": "https://www.stargateschool.org/apps/pages/index.jsp?uREC_ID=4361481&type=d&pREC_ID=2560035"
+    },
+    {
+     "label": "High School athletics (boys' volleyball listed in spring)",
+     "url": "https://www.stargateschool.org/apps/pages/index.jsp?uREC_ID=4361431&type=d&pREC_ID=2559847"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://www.stargateschool.org/apps/pages/index.jsp?uREC_ID=4362610&type=d&pREC_ID=2560713"
+    },
+    {
+     "label": "Admissions",
+     "url": "https://www.stargateschool.org/apps/pages/index.jsp?uREC_ID=4359036&type=d&pREC_ID=2557490"
+    },
+    {
+     "label": "CDE SchoolView profile 2025-26 (enrollment, ratio, state SAT)",
+     "url": "https://www.cde.state.co.us/schoolview/explore/profile/0020/1519"
+    },
+    {
+     "label": "CDE enrollment by grade 2025-26",
+     "url": "https://www.cde.state.co.us/schoolview/explore/enrollment/0020/1519"
+    },
+    {
+     "label": "2026 Class 4A regional results (Sentinel Colorado)",
+     "url": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2026-class-4a-regional-tournament-results-state-qualifiers/"
+    },
+    {
+     "label": "2025 Class 4A regional results (Sentinel Colorado)",
+     "url": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2025-class-4a-regional-tournament-results-schedule/"
+    },
+    {
+     "label": "2026 state tournament opening day (CHSAANow)",
+     "url": "https://chsaanow.com/news/2026/05/07/boys-volleyball-first-round-of-the-state-championships-completed-2"
+    },
+    {
+     "label": "2025 state tournament first round (CHSAANow)",
+     "url": "https://chsaanow.com/news/2025/05/08/boys-volleyball-first-round-of-the-state-championships-completed"
+    },
+    {
+     "label": "U.S. News 2024 Colorado top 10 with national ranks (KDVR via Yahoo)",
+     "url": "https://www.yahoo.com/news/best-public-high-schools-colorado-163659826.html"
+    },
+    {
+     "label": "U.S. News 2025-26 Colorado top 10 (Colorado League of Charter Schools release)",
+     "url": "https://coloradoleague.org/resource-report/usnwr-2025-high-school-rankings-release-2025.html"
+    },
+    {
+     "label": "Niche 2027 Colorado public high schools via Stacker",
+     "url": "https://stacker.com/stories/colorado/best-public-high-schools-colorado"
+    },
+    {
+     "label": "U.S. News 2025-26 Colorado top 10 with national ranks (Westword, Aug 27 2025)",
+     "url": "https://www.westword.com/news/only-one-colorado-high-school-among-best-in-the-us-25406350"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.usNewsRank: national rank corrected to the 2025-26 edition, #189 (was the 2024 edition's #104 presented as newest); level stays 4",
+     "dated: removed 'academics'"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "math",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "co-liberty-common-charter-school",
+   "name": "Liberty Common Charter School",
+   "state": "CO",
+   "city": "Fort Collins",
+   "metro": "Fort Collins",
+   "website": "https://www.libertycommon.org",
+   "control": "public",
+   "religion": null,
+   "gender": "Coed",
+   "boarding": "day",
+   "kind": "Charter",
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "selective": "Poudre School District charter, tuition-free; admission process not verified in this pass",
+   "enrollment": 1607,
+   "enrollmentHS": 329,
+   "gradClassSize": 74,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public charter school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile has no college list and no Harvard/Stanford/MIT counts.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1258,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 18,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": "#2 in Colorado, #173 national (U.S. News, class of 2025 data, per the school's awards page); #3 in Colorado, #145 national (2024 edition)",
+    "text": "Level 4 on U.S. News: #173 nationally and #2 in Colorado, as listed on the school's awards page. SAT 1258 is the 2026 school average on the 2026-27 profile (645 reading/writing, 613 math), which matches the state grade 11 figure on CDE for 2025-26; it covers all juniors. The profile reports National Merit Finalists only: 3 in 2026 and 3 in 2025. 18 AP, 22 honors and 6 college-level courses; May 2026 AP average score 3.70. Not in Niche's 2027 Colorado public top 25."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Pre-Calculus, AP Calculus AB, AP Calculus BC, AP Statistics, Calculus 3 (college-level, MAT 2430)",
+    "via": "Calculus 3 is a college-level (CL) dual-credit course taught at the high school",
+    "source": "https://resources.finalsite.net/images/v1788191399/libertycommonorg/q1ce2s2atqsv9lfzqqhs/SchoolProfile.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Junior high (grades 7-8) math runs Pre-Algebra, Introductory Algebra, Algebra 1 and Geometry",
+    "source": "https://www.libertycommon.org/our-school/junior-high/department-and-curriculum"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics site lists women's volleyball only; men's teams are baseball, basketball, golf and soccer, plus cross country and track.",
+    "source": "https://athletics.libertycommon.org/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Jazz Band, String Orchestra, Liberty Singers choir, musical theatre and play production, studio art, graphic design, 3-D design, photography, AP Art & Design, AP Art History and AP Music Theory.",
+    "source": "https://resources.finalsite.net/images/v1788191399/libertycommonorg/q1ce2s2atqsv9lfzqqhs/SchoolProfile.pdf"
+   },
+   "highlights": "Classical Core Knowledge charter with a small high school (about 330 students) that requires Latin and an engineering course.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (enrollment, SAT, National Merit Finalists, course list)",
+     "url": "https://resources.finalsite.net/images/v1788191399/libertycommonorg/q1ce2s2atqsv9lfzqqhs/SchoolProfile.pdf"
+    },
+    {
+     "label": "College Center (links the profile)",
+     "url": "https://www.libertycommon.org/our-school/high-school/college-center"
+    },
+    {
+     "label": "Awards and recognition (U.S. News ranks)",
+     "url": "https://www.libertycommon.org/about/awards"
+    },
+    {
+     "label": "High School Curriculum Guide 2026-27",
+     "url": "https://resources.finalsite.net/images/v1769551704/libertycommonorg/libertycommonorg/i3wxphikjn9n78kopyel/2026-27LCHSHighSchoolCurriculumGuide.pdf"
+    },
+    {
+     "label": "LCHS departments and curriculum",
+     "url": "https://www.libertycommon.org/our-school/high-school/academics/department-and-curriculum"
+    },
+    {
+     "label": "Junior high departments and curriculum",
+     "url": "https://www.libertycommon.org/our-school/junior-high/department-and-curriculum"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://athletics.libertycommon.org/"
+    },
+    {
+     "label": "CDE SchoolView profile 2025-26 (enrollment, ratio, state SAT)",
+     "url": "https://www.cde.state.co.us/schoolview/explore/profile/1550/5120"
+    },
+    {
+     "label": "CDE enrollment by grade 2025-26",
+     "url": "https://www.cde.state.co.us/schoolview/explore/enrollment/1550/5120"
+    },
+    {
+     "label": "U.S. News 2024 Colorado top 10 with national ranks (KDVR via Yahoo)",
+     "url": "https://www.yahoo.com/news/best-public-high-schools-colorado-163659826.html"
+    },
+    {
+     "label": "U.S. News 2025-26 Colorado top 10 (Colorado League of Charter Schools release)",
+     "url": "https://coloradoleague.org/resource-report/usnwr-2025-high-school-rankings-release-2025.html"
+    },
+    {
+     "label": "Niche 2027 Colorado public high schools via Stacker (school not in top 25)",
+     "url": "https://stacker.com/stories/colorado/best-public-high-schools-colorado"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (none published)",
+     "academics.satAvg",
+     "academics.usNewsRank",
+     "academics.apCount",
+     "volleyball",
+     "math",
+     "math8",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "co-st-marys-academy",
+   "name": "St. Mary's Academy",
+   "state": "CO",
+   "city": "Englewood",
+   "metro": "Denver",
+   "website": "https://www.stmarys.academy",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Sisters of Loretto), independent",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Girls",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 720,
+   "enrollmentHS": 252,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 31800,
+    "boarding": null,
+    "lower": 29400,
+    "year": "2026-27",
+    "note": "High School $31,800; Middle School $30,450; Lower School $29,400; Preschool and Pre-K $27,800. Extra: $350 yearly security fee per family, one-time $600 facilities fee for new families, books about $200-$500."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "admit",
+    "floor": true,
+    "note": "Floor only. The 2026-27 High School Profile gives \"a sampling of colleges and universities granting admission\" to seniors from the classes of 2022-2026, without counts: MIT is on it, Harvard and Stanford are not. It is a sampling of admissions, not a complete or matriculation list, so Harvard and Stanford are left null.",
+    "source": "https://issuu.com/stmarys.academy/docs/2026_sma_college_counseling_profile"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1211,
+    "actAvg": 25.3,
+    "nationalMerit": null,
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Colorado (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #3 on the 2027 Best Private High Schools in Colorado list (A+). The 2026-27 High School Profile gives class of 2025 means of SAT 620.9 reading/writing + 590.0 math (1211) and ACT composite 25.3, which alone would be level 2. No National Merit count by year is published (the counseling page gives 2019-2026 totals only). 25 AP courses on the profile's course list. The high school is all-girls (252 students); preschool to grade 8 is coeducational; total enrollment and the 6:1 ratio are Niche figures via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Pre-AP Calculus, Calculus, AP Calculus AB, AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1TgMrIo85smjlgL2Nq08xnTjlfT_A-4NCLcfKxfznvyI/"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Grade 8 students take Pre-Algebra or Algebra 1",
+    "source": "https://www.stmarys.academy/academics-and-arts/middle-school/middle-school-curriculum"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "All-girls high school; no boys' varsity teams.",
+    "source": "https://www.stmarys.academy/athletics/high-school-athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra and an auditioned Chamber Orchestra, select choir, jazz band, theater and musical theatre, ceramics and studio art through AP Studio Art (2D, 3D, Drawing), AP Music Theory; two fine arts credits required.",
+    "source": "https://docs.google.com/document/d/1TgMrIo85smjlgL2Nq08xnTjlfT_A-4NCLcfKxfznvyI/"
+   },
+   "highlights": "Founded in 1864 by the Sisters of Loretto; coeducational through grade 8 with an all-girls high school on a block schedule.",
+   "sources": [
+    {
+     "label": "Tuition and financial aid 2026-27",
+     "url": "https://www.stmarys.academy/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "High School Course Catalog",
+     "url": "https://docs.google.com/document/d/1TgMrIo85smjlgL2Nq08xnTjlfT_A-4NCLcfKxfznvyI/"
+    },
+    {
+     "label": "All-Girls High School",
+     "url": "https://www.stmarys.academy/academics-and-arts/all-girls-high-school"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.stmarys.academy/academics-and-arts/all-girls-high-school/college-counseling"
+    },
+    {
+     "label": "About us",
+     "url": "https://www.stmarys.academy/about-us"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://www.stmarys.academy/academics-and-arts/middle-school/middle-school-curriculum"
+    },
+    {
+     "label": "High School athletics",
+     "url": "https://www.stmarys.academy/athletics/high-school-athletics"
+    },
+    {
+     "label": "Niche 2027 Colorado private high schools via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/colorado/best-private-high-schools-colorado"
+    },
+    {
+     "label": "High School Profile 2026-2027 (Issuu; HS enrollment, SAT/ACT class of 2025, AP list, admissions sampling 2022-2026)",
+     "url": "https://issuu.com/stmarys.academy/docs/2026_sma_college_counseling_profile"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.satAvg: added 1211 (class of 2025 means 620.9 + 590.0) from the 2026-27 High School Profile the researcher missed; the file said no averages were published",
+     "academics.actAvg: added 25.3 (class of 2025) from the same profile",
+     "hsm: added MIT floor of 1 (admit, sampling, classes 2022-26) from the profile; Harvard and Stanford stay null",
+     "enrollmentHS: added 252 from the profile",
+     "classSize: added 14 from the high school page",
+     "academics.apCount: 23 corrected to 25 per the profile's 2026-27 course list",
+     "academics.text rewritten to match; level stays 3 on the Niche state rank"
+    ],
+    "confirmed": [
+     "tuition",
+     "academics.nicheRank",
+     "volleyball",
+     "math",
+     "math8",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "co-fountain-valley-school-of-colorado",
+   "name": "Fountain Valley School of Colorado",
+   "state": "CO",
+   "city": "Colorado Springs",
+   "metro": "Colorado Springs",
+   "website": "https://www.fvs.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "8-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 220,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 40700,
+    "boarding": 75900,
+    "lower": null,
+    "year": "2026-27",
+    "note": "2026-27 figures from the school's tuition page as archived on 2026-05-11: day $40,700, boarding $75,900; no separate 8th-grade rate was shown. The live page now lists 2027-28 only: day grades 9-12 $42,400, day 8th grade $36,900, 5-day boarding $68,900, 7-day boarding $78,900. Extra: interim and programming fees, $2,500 international student fee."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2020-24",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "From the school's \"Five-Year College Matriculation List, Class of 2020 - Class of 2024\", which names colleges without counts: Harvard is on it (so at least one), Stanford and MIT are not. No newer list is posted.",
+    "source": "https://www.fvs.edu/academics/college-counseling/matriculation"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in Colorado (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #5 on the 2027 Best Private High Schools in Colorado list (A+), the highest-ranked boarding school on it. No SAT/ACT averages or National Merit counts are published. The school labels its top courses \"Advanced\" rather than AP, though several prepare for AP exams, so no AP count is recorded. Average class size 12 is the school's figure; the 6:1 ratio is Niche's via Stacker; about 220 students, 70% boarding."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Advanced Calculus AB, Advanced Calculus BC, Advanced Statistics, Honors Linear Algebra, Honors Discrete Mathematics, Honors Differential Equations, Honors Multivariable Calculus (some offered in alternate years)",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1FqX5pYwgjbFEc7crfDNPpYQ1ph5IcBVD/view?usp=sharing"
+   },
+   "math8": {
+    "level": 3,
+    "text": "8th graders are placed by readiness in Algebra 1 or higher, in classes with upper school students",
+    "source": "https://www.fvs.edu/academics/8th-grade/curriculum"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Boys' Volleyball is on the school's team list. FVS does not appear in the 2025 or 2026 CHSAA Class 4A or 5A regional fields, and no notable result was found.",
+    "source": "https://www.fvs.edu/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choir and instrumental music with an improvisation and composition focus, AP Music Theory preparation, theater and theater tech, visual arts in the Art Barn.",
+    "source": "https://www.fvs.edu/arts/performing-arts"
+   },
+   "highlights": "Boarding and day school on a 1,100-acre prairie campus with a separate mountain campus; about 70% of students board.",
+   "sources": [
+    {
+     "label": "Tuition and aid (live page, 2027-28 figures)",
+     "url": "https://www.fvs.edu/admission/tuition-aid"
+    },
+    {
+     "label": "FVS at a Glance (enrollment, boarding share, class size)",
+     "url": "https://www.fvs.edu/about/facts"
+    },
+    {
+     "label": "Five-year college matriculation list, classes of 2020-2024",
+     "url": "https://www.fvs.edu/academics/college-counseling/matriculation"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.fvs.edu/academics/college-counseling"
+    },
+    {
+     "label": "Course Catalog 2026-27",
+     "url": "https://drive.google.com/file/d/1FqX5pYwgjbFEc7crfDNPpYQ1ph5IcBVD/view?usp=sharing"
+    },
+    {
+     "label": "8th grade program",
+     "url": "https://www.fvs.edu/academics/8th-grade"
+    },
+    {
+     "label": "8th grade curriculum (math placement)",
+     "url": "https://www.fvs.edu/academics/8th-grade/curriculum"
+    },
+    {
+     "label": "Athletic teams",
+     "url": "https://www.fvs.edu/athletics/teams"
+    },
+    {
+     "label": "Boys' volleyball team page",
+     "url": "https://www.fvs.edu/athletics/teams/boys-volleyball"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://www.fvs.edu/arts/performing-arts"
+    },
+    {
+     "label": "2026 Class 4A regional results (Sentinel Colorado)",
+     "url": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2026-class-4a-regional-tournament-results-state-qualifiers/"
+    },
+    {
+     "label": "2025 Class 4A regional results (Sentinel Colorado)",
+     "url": "https://sentinelcolorado.com/sports/preps/boys-volleyball/boys-volleyball-2025-class-4a-regional-tournament-results-schedule/"
+    },
+    {
+     "label": "Niche 2027 Colorado private high schools via Stacker (rank, grade, ratio)",
+     "url": "https://stacker.com/stories/colorado/best-private-high-schools-colorado"
+    },
+    {
+     "label": "Tuition and aid 2026-27 (Wayback snapshot 2026-05-11)",
+     "url": "https://web.archive.org/web/20260511084652/https://www.fvs.edu/admission/tuition-aid"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition.day: 42400 (a 2027-28 figure) corrected to 40700 for 2026-27, from the archived tuition page",
+     "tuition.boarding: 78900 (2027-28) corrected to 75900 for 2026-27",
+     "tuition.year: 2027-28 corrected to 2026-27",
+     "tuition.lower: 36900 (2027-28 8th-grade rate) set to null; no 2026-27 8th-grade rate could be confirmed",
+     "volleyball.text: removed 'with a varsity coaching staff', which the team page did not show when opened"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.nicheRank",
+     "volleyball",
+     "math",
+     "math8",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}
