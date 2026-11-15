@@ -1,0 +1,124 @@
+{
+  "state": "SD",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Lincoln High School",
+      "city": "Sioux Falls",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in South Dakota (A-; 1,954 students, 17:1; via Stacker, 16 Oct 2026). Sioux Falls School District 9-12; Wikipedia lists 1,937 students in 2025-26 and a roughly 250-member marching band that was a Bands of America Super Regional finalist in 2015, 2017, 2021, 2023 and 2024 and marched in the Macy's parade in 2024. Sioux Falls district seniors accounted for 13 of the 19 Sioux Falls-area National Merit finalists in the class of 2026 (Sioux Falls Live, 18 May 2026), but the article does not split them by school. No average ACT/SAT, per-school National Merit count, current U.S. News rank or Harvard/Stanford/MIT counts could be opened in this session (U.S. News timed out; the district site blocks automated fetches)."
+    },
+    {
+      "name": "O'Gorman High School",
+      "city": "Sioux Falls",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in South Dakota (A-; 637 students, 16:1; via Stacker, 29 Sep 2026) and named first among the state's top-ranked private schools by Private School Review (grades 9-12, 788 students). Catholic, coed, Diocese of Sioux Falls; Wikipedia records National Blue Ribbon awards in 1985, 2005, 2014 and 2021 and a competitive show choir. Its sports list on Wikipedia shows girls' volleyball only. The school's own site (ogknights.org) blocked automated fetches, so no ACT average, National Merit count or Harvard/Stanford/MIT counts were verified."
+    },
+    {
+      "name": "Washington High School",
+      "city": "Sioux Falls",
+      "control": "public",
+      "why": "#4 on Niche's 2027 Best Public High Schools in South Dakota (A-; 1,819 students, 15:1; via Stacker). Sioux Falls School District 9-12, 1,810 students in 2025-26 per Wikipedia, which also lists 16 AP courses (figure cited from 2009, dated). Ranked #3 in South Dakota in the U.S. News list reported by ESPN Sioux Falls on 26 Apr 2022 (dated; current U.S. News page did not load). No current ACT average, National Merit count or Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "St. Thomas More High School",
+      "city": "Rapid City",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in South Dakota (A-; listed as 'St. Thomas More', 809 students, 9:1; via Stacker - the enrollment figure may cover more than grades 9-12). Catholic, coed, Diocese of Rapid City; Wikipedia says grades 6-12 attend the St. Thomas More campus (rccss.org). The top-rated school in western South Dakota on either Niche list. No ACT average, National Merit count or Harvard/Stanford/MIT counts found in this session."
+    },
+    {
+      "name": "Brandon Valley High School",
+      "city": "Brandon",
+      "control": "public",
+      "why": "#5 on Niche's 2027 Best Public High Schools in South Dakota (A-; 1,381 students, 21:1; via Stacker). Two National Merit finalists in the class of 2026 (Sioux Falls Live, 18 May 2026). Appeared in the U.S. News South Dakota top 10 in both the 2019 (#8, KKRC) and 2022 (#9, ESPN Sioux Falls) reports (both dated). District has an 800-seat performing arts center (Wikipedia). No ACT average or Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Red Cloud Indian School (Maȟpíya Lúta)",
+      "city": "Pine Ridge",
+      "control": "private",
+      "why": "#3 on Niche's 2027 Best Private High Schools in South Dakota (A-; 470 students, 8:1; via Stacker), one of only three A- privates in the state. Jesuit Catholic K-12 on the Pine Ridge Reservation with a high school since 1937; the board adopted Maȟpíya Lúta as the primary name effective 2023 (Wikipedia). Day school (dormitories closed 1980). No ACT average, National Merit count or Harvard/Stanford/MIT counts found in this session."
+    },
+    {
+      "name": "Parkston High School",
+      "city": "Parkston",
+      "control": "public",
+      "why": "#2 on Niche's 2027 Best Public High Schools in South Dakota (A-; 112 students, 10:1; via Stacker), ahead of every large-district school except Lincoln, and #9 in South Dakota in the U.S. News list reported by KKRC on 30 Apr 2019 (dated). Very small rural district public; no ACT average, AP list, National Merit count or Harvard/Stanford/MIT counts found, so its course ceiling is unverified."
+    },
+    {
+      "name": "Sioux Falls Christian School",
+      "city": "Sioux Falls",
+      "control": "private",
+      "why": "#4 on Niche's 2027 Best Private High Schools in South Dakota (B+; 1,627 students PK-12, 18:1; via Stacker), the highest-rated non-Catholic private in the state. School site lists preschool through high school, accreditation by Christian Schools International and the State of South Dakota, and fine arts in instrumental, vocal, theatre, oral interp and debate; its high school sports page lists girls' volleyball only. No ACT average, National Merit count or Harvard/Stanford/MIT counts published on the pages opened. Near miss for this slot: Harrisburg High School (3 National Merit finalists in the class of 2026 per Sioux Falls Live, but only #25 / B on Niche's 2027 public list)."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "South Dakota High School Activities Association (SDHSAA)",
+    "since": null,
+    "season": null,
+    "note": "Boys' volleyball is not an SDHSAA sport. The SDHSAA athletics page lists a single fall 'Volleyball' and its 2026-27 volleyball handbook states the NFHS rule book 'shall govern girls' volleyball in member schools'; the state tournament is in November and all classes are girls' teams. No boys' division, emerging-sport status or school club league was found in this session (web search budget ran out before a dedicated search for club boys' volleyball could be completed), so treat any SD boys' program as absent unless a school itself lists one.",
+    "source": "https://www.sdhsaa.com/Handbook/ATH-Volleyball.pdf"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Public High Schools in South Dakota (via Stacker, 16 Oct 2026)",
+      "url": "https://stacker.com/stories/south-dakota/best-public-high-schools-south-dakota"
+    },
+    {
+      "label": "Niche 2027 Best Private High Schools in South Dakota (via Stacker, 29 Sep 2026)",
+      "url": "https://stacker.com/stories/south-dakota/best-private-high-schools-south-dakota"
+    },
+    {
+      "label": "Sioux Falls Live: 19 Sioux Falls-area seniors named National Merit finalists (18 May 2026)",
+      "url": "https://www.siouxfallslive.com/news/sioux-falls/19-sioux-falls-area-seniors-named-national-merit-finalists"
+    },
+    {
+      "label": "Compass Prep: National Merit semifinalists by state (46 in SD, class of 2026)",
+      "url": "https://www.compassprep.com/national-merit-semifinalists-by-state/"
+    },
+    {
+      "label": "ESPN Sioux Falls: U.S. News South Dakota top 10 (26 Apr 2022, dated)",
+      "url": "https://espnsiouxfalls.com/which-is-south-dakotas-best-public-high-school/"
+    },
+    {
+      "label": "KKRC: U.S. News South Dakota top 10 (30 Apr 2019, dated)",
+      "url": "https://973kkrc.com/no-sioux-falls-public-high-schools-in-list-of-south-dakotas-ten-best/"
+    },
+    {
+      "label": "Private School Review: South Dakota private schools",
+      "url": "https://www.privateschoolreview.com/south-dakota"
+    },
+    {
+      "label": "Wikipedia: Lincoln High School (Sioux Falls)",
+      "url": "https://en.wikipedia.org/wiki/Lincoln_High_School_(Sioux_Falls,_South_Dakota)"
+    },
+    {
+      "label": "Wikipedia: O'Gorman Catholic High School",
+      "url": "https://en.wikipedia.org/wiki/O%27Gorman_Catholic_High_School_(Sioux_Falls,_South_Dakota)"
+    },
+    {
+      "label": "Wikipedia: Washington High School (Sioux Falls)",
+      "url": "https://en.wikipedia.org/wiki/Washington_High_School_(Sioux_Falls,_South_Dakota)"
+    },
+    {
+      "label": "Wikipedia: St. Thomas More High School (South Dakota)",
+      "url": "https://en.wikipedia.org/wiki/St._Thomas_More_High_School_(South_Dakota)"
+    },
+    {
+      "label": "Wikipedia: Red Cloud Indian School",
+      "url": "https://en.wikipedia.org/wiki/Red_Cloud_Indian_School"
+    },
+    {
+      "label": "Sioux Falls Christian: high school athletics",
+      "url": "https://www.siouxfallschristian.org/athletics-clubs/high-school-athletics.cfm"
+    },
+    {
+      "label": "SDHSAA athletics (sports by season)",
+      "url": "https://www.sdhsaa.com/athletics/"
+    },
+    {
+      "label": "SDHSAA Volleyball handbook 2026-27",
+      "url": "https://www.sdhsaa.com/Handbook/ATH-Volleyball.pdf"
+    }
+  ]
+}

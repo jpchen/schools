@@ -1,0 +1,1140 @@
+{
+ "state": "SD",
+ "part": 1,
+ "schools": [
+  {
+   "id": "sd-lincoln-high-school",
+   "name": "Lincoln High School",
+   "state": "SD",
+   "city": "Sioux Falls",
+   "metro": "Sioux Falls",
+   "website": "https://www.sf.k12.sd.us/o/lhs",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district high school (Sioux Falls School District)",
+   "enrollment": 1923,
+   "enrollmentHS": 1923,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school or district on the pages opened; no school profile for college counselors was found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": null,
+     "finalists": 10,
+     "year": null,
+     "note": "The school's home page (archived 11 Oct 2026) shows a tile reading 'National Merit Scholar Finalists: 10'; the class year is not stated and the semifinalist count is not published.",
+     "source": "https://web.archive.org/web/20261011210030/https://www.sf.k12.sd.us/o/lhs"
+    },
+    "apCount": 27,
+    "nicheGrade": "A-",
+    "nicheRank": "#1 Best Public High School in South Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": "#1 in South Dakota, #956 National (2026-2027)",
+    "text": "Level 3 on Niche: #1 public high school in South Dakota on the 2027 list (A-). U.S. News 2026-2027 ranks it #1 in South Dakota and #956 nationally (college readiness index 52.9, graduation rate 88%), which is outside the national top 250. apCount is the number of distinct AP courses described in the 2026-27 Sioux Falls course book that are open to Lincoln (27, including AP Spanish Literature, offered only at Lincoln); not every course necessarily runs each year. No school average ACT is published; the state reports only a district figure (Sioux Falls 49-5: 22.4 composite, 732 graduates tested, class of 2026), so actAvg stays null."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus (the course book says it prepares students for the Calculus AB exam), AP Statistics, Accelerated Precalculus, dual-credit College Algebra",
+    "via": null,
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2765/Curriculum/2b81c2a7-5d6e-491b-85f0-be809255bd81/Course_Book_2026-27.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The 2026-27 Sioux Falls School District course book lists the sports programs at its high schools: girls' volleyball is the only volleyball team, and the non-school-sponsored club sports are bowling and baseball. No boys' volleyball. Boys' volleyball is not sanctioned by the SDHSAA, whose 2026-27 volleyball handbook governs girls' volleyball only.",
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2765/Curriculum/2b81c2a7-5d6e-491b-85f0-be809255bd81/Course_Book_2026-27.pdf"
+   },
+   "arts": {
+    "level": 3,
+    "text": "The Patriot Marching Band has about 250 members and, per Wikipedia, marched in the Rose Parade (1992, 1998, 2005, 2013) and the Macy's Thanksgiving Day Parade (most recently 2024). The district course book lists concert band, marching band, jazz ensemble, orchestra and chamber orchestra, concert choir and auditioned vocal ensembles, drama club and one-act play, plus AP 2D/3D art and AP Music Theory district-wide.",
+    "source": "https://en.wikipedia.org/wiki/Lincoln_High_School_(South_Dakota)"
+   },
+   "highlights": "Top-ranked South Dakota public high school on both Niche (2027) and U.S. News (2026-2027), with a nationally travelled 250-member marching band.",
+   "sources": [
+    {
+     "label": "Lincoln High School home page, archived 11 Oct 2026 (enrollment 1,923; National Merit finalists tile)",
+     "url": "https://web.archive.org/web/20261011210030/https://www.sf.k12.sd.us/o/lhs"
+    },
+    {
+     "label": "Sioux Falls School District High School Course Book 2026-27 (math, AP list, sports and activities by school)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2765/Curriculum/2b81c2a7-5d6e-491b-85f0-be809255bd81/Course_Book_2026-27.pdf"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in South Dakota, archived 17 Dec 2026",
+     "url": "https://web.archive.org/web/20261217233148/https://www.usnews.com/education/best-high-schools/south-dakota/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in South Dakota (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/south-dakota/best-public-high-schools-south-dakota"
+    },
+    {
+     "label": "Wikipedia: Lincoln High School (South Dakota) (marching band history; enrollment 1,937 in 2025-26)",
+     "url": "https://en.wikipedia.org/wiki/Lincoln_High_School_(South_Dakota)"
+    },
+    {
+     "label": "Lincoln High School Student Handbook 2026-27",
+     "url": "https://5il.co/14i2n"
+    },
+    {
+     "label": "SDHSAA Volleyball handbook 2026-27",
+     "url": "https://www.sdhsaa.com/Handbook/ATH-Volleyball.pdf"
+    },
+    {
+     "label": "SD DOE: 2025-26 ACT results by public school district (updated 15 Oct 2026)",
+     "url": "https://doe.sd.gov/assessment/documents/ACTdt-26.xlsx"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "apCount 25 -> 27 (counted course by course in the 2026-27 course book)",
+     "added district-level ACT context from SD DOE; actAvg left null because no per-school figure exists"
+    ],
+    "confirmed": [
+     "enrollment",
+     "grades",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "sd-ogorman-high-school",
+   "name": "O'Gorman High School",
+   "state": "SD",
+   "city": "Sioux Falls",
+   "metro": "Sioux Falls",
+   "website": "https://oghs.ogknights.org/o/oghs",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Diocese of Sioux Falls)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 700,
+   "enrollmentHS": 700,
+   "gradClassSize": 166,
+   "tuition": {
+    "day": 9140,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "High school 'tuition rate' of $9,140 and Catholic (parish-supported) rate of $7,045, taken from the tuition calculator embedded in the Bishop O'Gorman Catholic Schools prospective-families page (archived 20 Dec 2026). The calculator does not label the school year; the page says enrollment for 2026-2027 is open. Junior high rates $7,340 / $5,330 and elementary $6,560 / $4,700 are for the system's separate schools."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-2027 school profile gives only aggregate placement (class of 2026: 166 graduates, 90% to four-year colleges, 49% out of state); it has no college-by-college list, so no Harvard/Stanford/MIT counts are published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 25.7,
+    "nationalMerit": {
+     "semifinalists": null,
+     "finalists": 5,
+     "year": 2026,
+     "note": "The 2026-2027 school profile states '5 National Merit Finalists in 2026'; semifinalist count not published.",
+     "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5363/Oghs/6a17a900-14f0-41fe-9f3f-cd614e37076e/2026-2027-OGHS-School-PROFILE-Flyer-%281%29.pdf"
+    },
+    "apCount": 13,
+    "nicheGrade": "A-",
+    "nicheRank": "#1 Best Private High School in South Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #1 private high school in South Dakota on the 2027 list (A-). The school's 2026-2027 profile reports an average ACT composite of 25.7 for 2026 (25.5-25.8 in each year 2022-2025; state 21.1), which alone would be level 2; the principal's page gives 25.9 for the class of 2027. Class of 2026: 166 graduates, 5 National Merit finalists, 155 AP students sat 203 exams with 95% scoring 3 or higher. The profile marks 13 courses as AP for 2026-27 and notes that AP Physics is no longer offered and German is online only this year. Four-time National Blue Ribbon School (1985, 2005, 2014, 2021)."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus AB, AP Statistics, College Algebra (dual credit), Precalculus; a dual-credit Intro to Discrete Mathematics is offered in the computer science sequence",
+    "via": null,
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5363/Oghs/89b1c01c-9665-461f-b9b5-7ce8b9659f44/2026-2027-Final.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's athletics page lists every fall, winter and spring sport; the only volleyball team is the girls' fall team (freshman A/B, sophomore, JV and varsity). No boys' volleyball among its 23 sports or its listed club sports (bowling, baseball). Boys' volleyball is not sanctioned by the SDHSAA, whose 2026-27 volleyball handbook governs girls' volleyball only.",
+    "source": "https://web.archive.org/web/20260809132220/https://oghs.ogknights.org/o/oghs/page/athletics"
+   },
+   "arts": {
+    "level": 3,
+    "text": "1,000-seat performing arts center opened in 2011 (the school describes it as a $12 million facility). Concert and symphonic bands, marching band with color guard, two jazz bands, brass choir, orchestra, five choirs including the competitive Ovation! show choir, a spring musical with 100-130 students, a one-act play rated superior at the state festival every year for over two decades, and oral interpretation and debate programs the school says rank in the top 2% nationally. Four levels of drawing and painting, pottery and photography in the course book.",
+    "source": "https://web.archive.org/web/20260611033439/https://oghs.ogknights.org/o/oghs/page/performing-arts"
+   },
+   "highlights": "Four-time National Blue Ribbon Catholic high school of about 700 students competing in South Dakota's largest activities class; the smallest school in Class AA with 129 state athletic titles claimed.",
+   "sources": [
+    {
+     "label": "O'Gorman High School Profile, academic year 2026-2027 (ACT, AP, National Merit, class of 2026 placement)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5363/Oghs/6a17a900-14f0-41fe-9f3f-cd614e37076e/2026-2027-OGHS-School-PROFILE-Flyer-%281%29.pdf"
+    },
+    {
+     "label": "2026-2027 Course Description Book",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5363/Oghs/89b1c01c-9665-461f-b9b5-7ce8b9659f44/2026-2027-Final.pdf"
+    },
+    {
+     "label": "Tuition calculator on Bishop O'Gorman Catholic Schools prospective-families page, archived 20 Dec 2026",
+     "url": "https://web.archive.org/web/20261220203012/https://www.ogknights.org/page/prospective-families"
+    },
+    {
+     "label": "Athletics page, archived 9 Aug 2026",
+     "url": "https://web.archive.org/web/20260809132220/https://oghs.ogknights.org/o/oghs/page/athletics"
+    },
+    {
+     "label": "Performing arts page, archived 11 Jun 2026",
+     "url": "https://web.archive.org/web/20260611033439/https://oghs.ogknights.org/o/oghs/page/performing-arts"
+    },
+    {
+     "label": "School information page, archived 9 Aug 2026 (history, Blue Ribbon awards, performing arts center)",
+     "url": "https://web.archive.org/web/20260809133508/https://oghs.ogknights.org/o/oghs/page/school-information"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in South Dakota (via Stacker, 29 Sep 2026)",
+     "url": "https://stacker.com/stories/south-dakota/best-private-high-schools-south-dakota"
+    },
+    {
+     "label": "SDHSAA Volleyball handbook 2026-27",
+     "url": "https://www.sdhsaa.com/Handbook/ATH-Volleyball.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "added class of 2027 ACT figure (25.9) to academics text; no values changed",
+     "classSize left null: Private School Review shows 24, but that profile is stale (tuition $6,200, 788 students)"
+    ],
+    "confirmed": [
+     "enrollment",
+     "grades",
+     "gradClassSize",
+     "tuition.day",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "sd-washington-high-school",
+   "name": "Washington High School",
+   "state": "SD",
+   "city": "Sioux Falls",
+   "metro": "Sioux Falls",
+   "website": "https://www.sf.k12.sd.us/o/whs",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district high school (Sioux Falls School District)",
+   "enrollment": 1819,
+   "enrollmentHS": 1819,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school or district on the pages opened.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 26,
+    "nicheGrade": "A-",
+    "nicheRank": "#4 Best Public High School in South Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": "#9 in South Dakota, #4,239 National (2026-2027)",
+    "text": "Level 3 on Niche: #4 public high school in South Dakota on the 2027 list (A-). U.S. News 2026-2027 ranks it #9 in South Dakota and #4,239 nationally (college readiness index 37.0, graduation rate 86%). No per-school National Merit count was found; the Sioux Falls district as a whole had 13 National Merit finalists in the class of 2026. O'Gorman's site notes Washington earned Bronze on the College Board's 2023 AP School Honor Roll. apCount is the number of distinct AP courses described in the 2026-27 course book that are open to Washington (26; AP Spanish Literature is Lincoln only); not every course necessarily runs each year. No school average ACT is published; the state reports only a district figure (Sioux Falls 49-5: 22.4 composite, 732 graduates tested, class of 2026), so actAvg stays null."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus (the course book says it prepares students for the Calculus AB exam), AP Statistics, Accelerated Precalculus, dual-credit College Algebra",
+    "via": null,
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2765/Curriculum/2b81c2a7-5d6e-491b-85f0-be809255bd81/Course_Book_2026-27.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The 2026-27 Sioux Falls School District course book lists the sports programs at its high schools: girls' volleyball is the only volleyball team, and the non-school-sponsored club sports are bowling and baseball. No boys' volleyball. Boys' volleyball is not sanctioned by the SDHSAA, whose 2026-27 volleyball handbook governs girls' volleyball only.",
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2765/Curriculum/2b81c2a7-5d6e-491b-85f0-be809255bd81/Course_Book_2026-27.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "The district course book lists Washington's band, marching band, orchestra and chamber orchestra, chorus, jazz choir, show choir, one-act play, oral interpretation and visual arts, plus AP 2D/3D art and AP Music Theory district-wide. No nationally recognized ensemble was verified.",
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2765/Curriculum/2b81c2a7-5d6e-491b-85f0-be809255bd81/Course_Book_2026-27.pdf"
+   },
+   "highlights": "The oldest Sioux Falls public high school, 1,819 students, sharing the district's AP program of more than 25 courses.",
+   "sources": [
+    {
+     "label": "Washington High School athletics page, archived 13 Jul 2026 (enrollment tile: 1,819)",
+     "url": "https://web.archive.org/web/20260713145314/https://www.sf.k12.sd.us/o/whs/page/athletics"
+    },
+    {
+     "label": "Sioux Falls School District High School Course Book 2026-27 (math, AP list, sports and activities by school)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2765/Curriculum/2b81c2a7-5d6e-491b-85f0-be809255bd81/Course_Book_2026-27.pdf"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in South Dakota, archived 17 Dec 2026",
+     "url": "https://web.archive.org/web/20261217233148/https://www.usnews.com/education/best-high-schools/south-dakota/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in South Dakota (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/south-dakota/best-public-high-schools-south-dakota"
+    },
+    {
+     "label": "Sioux Falls Live: 19 Sioux Falls-area seniors named National Merit finalists (class of 2026, by district)",
+     "url": "https://www.siouxfallslive.com/news/sioux-falls/19-sioux-falls-area-seniors-named-national-merit-finalists"
+    },
+    {
+     "label": "O'Gorman school information page (2023 AP School Honor Roll: Washington Bronze)",
+     "url": "https://web.archive.org/web/20260809133508/https://oghs.ogknights.org/o/oghs/page/school-information"
+    },
+    {
+     "label": "Wikipedia: Washington High School (Sioux Falls) (history)",
+     "url": "https://en.wikipedia.org/wiki/Washington_High_School_(Sioux_Falls,_South_Dakota)"
+    },
+    {
+     "label": "SDHSAA Volleyball handbook 2026-27",
+     "url": "https://www.sdhsaa.com/Handbook/ATH-Volleyball.pdf"
+    },
+    {
+     "label": "SD DOE: 2025-26 ACT results by public school district (updated 15 Oct 2026)",
+     "url": "https://doe.sd.gov/assessment/documents/ACTdt-26.xlsx"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "apCount 25 -> 26 (counted in the 2026-27 course book, excluding the Lincoln-only course)",
+     "added district-level ACT context from SD DOE; actAvg left null because no per-school figure exists"
+    ],
+    "confirmed": [
+     "enrollment",
+     "grades",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "sd-st-thomas-more-high-school",
+   "name": "St. Thomas More High School",
+   "state": "SD",
+   "city": "Rapid City",
+   "metro": "Rapid City",
+   "website": "https://www.rccss.org",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Diocese of Rapid City)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": null,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 10080,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Full-pay rate for grades 9-12; the Active Catholic rate is $8,580 (a $1,500 parish grant). Non-refundable registration fee $250. The Rapid City Catholic School System's separate schools charge $8,290 (grades 6-8) and $7,330 (K-5) at full pay."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No matriculation list or school profile is published on the school's site; no Harvard/Stanford/MIT counts found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 10,
+    "nicheGrade": "A-",
+    "nicheRank": "#2 Best Private High School in South Dakota (Niche 2027, via Stacker; listed as 'St. Thomas More', PK-12)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #2 private high school in South Dakota on the 2027 list (A-); Niche lists the whole Rapid City Catholic School System (PK-12, 809 students, 9:1), so those figures are not the high school's own and enrollment is left null. No average ACT, National Merit count or school profile was found. The 2026-2027 course description book names 10 AP courses taught by AP-certified teachers this year (English Language, English Literature, World History, US History, US Government, Psychology, Computer Science Principles, Cybersecurity, Spanish, French); calculus, physics, chemistry and English are offered as dual credit through Black Hills State University or South Dakota Mines."
+   },
+   "math": {
+    "level": 1,
+    "courses": "Dual-credit Calculus (Black Hills State University or South Dakota Mines), Pre-Calculus, Trigonometry. The course book still describes AP Calculus and AP Statistics, but neither is on its 2026-27 AP list or the 2026-27 senior scheduling form",
+    "via": "dual credit through Black Hills State University or South Dakota School of Mines & Technology",
+    "source": "https://4.files.edl.io/cd0d/07/13/26/223217-b03c892d-b8d1-4e2c-9fa2-b1ee60201570.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The 2026-2027 high school handbook lists every activity by season for girls and boys: volleyball appears only in the girls' column. Boys' fall sports are cheer, cross-country, golf, football and soccer. Boys' volleyball is not sanctioned by the SDHSAA, whose 2026-27 volleyball handbook governs girls' volleyball only.",
+    "source": "https://4.files.edl.io/44ef/08/19/26/214126-567a444f-2075-4145-a586-fb7b75bd8969.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, jazz band, choir, drama and orchestra are listed as fine arts activities in the handbook; the course book adds art courses through Art Portfolio, Explorations in Drama and a one-act play. One fine arts credit is required to graduate.",
+    "source": "https://4.files.edl.io/44ef/08/19/26/214126-567a444f-2075-4145-a586-fb7b75bd8969.pdf"
+   },
+   "highlights": "The Catholic high school of the Black Hills, sharing a campus and a 6-12 math sequence with St. Thomas More Middle School inside the PK-12 Rapid City Catholic School System.",
+   "sources": [
+    {
+     "label": "K-12 2026/2027 tuition rates (Rapid City Catholic School System)",
+     "url": "https://4.files.edl.io/a592/07/10/26/014539-02d001db-2568-48d6-8840-e4bfdce9dcdc.pdf"
+    },
+    {
+     "label": "Tuition & Assistance page",
+     "url": "https://www.rccss.org/apps/pages/index.jsp?uREC_ID=4474518&type=d&pREC_ID=2752500"
+    },
+    {
+     "label": "Course Description Book 2026-2027",
+     "url": "https://4.files.edl.io/5ec8/07/13/26/223216-a6a63e87-2afa-4a6c-b37e-bb48f35d97a4.pdf"
+    },
+    {
+     "label": "2026-2027 STM High School Handbook (activities by season)",
+     "url": "https://4.files.edl.io/44ef/08/19/26/214126-567a444f-2075-4145-a586-fb7b75bd8969.pdf"
+    },
+    {
+     "label": "St. Thomas More High School (9-12) page",
+     "url": "https://www.rccss.org/apps/pages/index.jsp?uREC_ID=4474522&type=d&pREC_ID=2752556"
+    },
+    {
+     "label": "High school curriculum page",
+     "url": "https://www.rccss.org/apps/pages/index.jsp?uREC_ID=4474522&type=d&pREC_ID=2760761"
+    },
+    {
+     "label": "Academic Corner (counseling downloads)",
+     "url": "https://www.rccss.org/apps/pages/index.jsp?uREC_ID=4475082&type=d&pREC_ID=2753299"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in South Dakota (via Stacker, 29 Sep 2026)",
+     "url": "https://stacker.com/stories/south-dakota/best-private-high-schools-south-dakota"
+    },
+    {
+     "label": "SDHSAA Volleyball handbook 2026-27",
+     "url": "https://www.sdhsaa.com/Handbook/ATH-Volleyball.pdf"
+    },
+    {
+     "label": "Senior Scheduling form 2026-2027 (math and dual-credit offerings)",
+     "url": "https://4.files.edl.io/cd0d/07/13/26/223217-b03c892d-b8d1-4e2c-9fa2-b1ee60201570.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math courses: AP Calculus/AP Statistics replaced by dual-credit Calculus via BHSU or SDSM&T per the 2026-27 senior scheduling form; via and source updated, level stays 1",
+     "enrollment left null: Private School Review shows 376, but its own grade table mixes in grades 5 and 8 and conflicts with it"
+    ],
+    "confirmed": [
+     "grades",
+     "tuition",
+     "academics.level",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "math.level",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "sd-brandon-valley-high-school",
+   "name": "Brandon Valley High School",
+   "state": "SD",
+   "city": "Brandon",
+   "metro": "Sioux Falls",
+   "website": "https://brandonvalley.k12.sd.us/BVHS/",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district high school (Brandon Valley School District 49-2)",
+   "enrollment": 1381,
+   "enrollmentHS": 1381,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school or district on the pages opened.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 21,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 23.2,
+    "nationalMerit": {
+     "semifinalists": null,
+     "finalists": 2,
+     "year": 2026,
+     "note": "Two National Merit finalists in the class of 2026 per Sioux Falls Live (18 May 2026); semifinalist count not found.",
+     "source": "https://www.siouxfallslive.com/news/sioux-falls/19-sioux-falls-area-seniors-named-national-merit-finalists"
+    },
+    "apCount": 2,
+    "nicheGrade": "A-",
+    "nicheRank": "#5 Best Public High School in South Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": "#2 in South Dakota, #2,113 National (2026-2027)",
+    "text": "Level 3 on Niche: #5 public high school in South Dakota on the 2027 list (A-). U.S. News 2026-2027 ranks it #2 in South Dakota and #2,113 nationally (college readiness index 27.8, graduation rate 95%). Average ACT composite 23.2 for 217 tested graduates in 2025-26 (SD DOE figure for Brandon Valley 49-2, whose only high school is BVHS), which alone would be level 1. The state's 2024-25 report card gives 1,381 students, 67 teachers, 99% high school completion and 75% college and career readiness. The registration booklet lists only two AP courses (AP Chemistry, AP World History); advanced work is mostly honors and Northern State University 'Rising Scholars' dual-credit courses taught at the school."
+   },
+   "math": {
+    "level": 1,
+    "courses": "MATH 123 Calculus I and MATH 114 College Algebra (Northern State University Rising Scholars dual credit, taught at BVHS)",
+    "via": "dual credit through Northern State University (Rising Scholars), taught on campus",
+    "source": "https://docs.google.com/document/d/13e98o809hYT4VXprn5tzMlkwWt5z6G4cl2Ddydp1z-o/edit"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The district activities handbook (2025-2026 edition) lists the sponsored high school athletics with boys' and girls' teams named separately; volleyball appears once, unqualified, and is the SDHSAA girls' fall sport. No boys' volleyball. Boys' volleyball is not sanctioned by the SDHSAA, whose 2026-27 volleyball handbook governs girls' volleyball only.",
+    "source": "https://brandonvalley.k12.sd.us/district%20documents/Handbooks/@ActivitiesHandbook.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band and symphonic band, orchestra and chamber orchestra, three choirs (BV Choir, Lynx Choir, Concert Choir), theater courses and productions, and studio art including a dual-credit design course, per the registration booklet. Art Club, Creative Minds and Drama Club are listed among clubs.",
+    "source": "https://docs.google.com/document/d/13e98o809hYT4VXprn5tzMlkwWt5z6G4cl2Ddydp1z-o/edit"
+   },
+   "highlights": "Suburban Sioux Falls district high school ranked #2 in South Dakota by U.S. News for 2026-2027; college-level work runs mainly through on-campus dual credit rather than AP.",
+   "sources": [
+    {
+     "label": "Brandon Valley High School home page",
+     "url": "https://brandonvalley.k12.sd.us/BVHS/"
+    },
+    {
+     "label": "SD Department of Education accountability report card, BVHS 2024-25 (enrollment, teachers)",
+     "url": "https://brandonvalley.k12.sd.us/CO/Documents/Accountablilty/2024-2025/2025%20BVHS%20Report%20Card.pdf"
+    },
+    {
+     "label": "BVHS Registration Booklet, sophomores-seniors, 2026-2027",
+     "url": "https://docs.google.com/document/d/13e98o809hYT4VXprn5tzMlkwWt5z6G4cl2Ddydp1z-o/edit"
+    },
+    {
+     "label": "BVHS counseling: Rising Scholars dual-credit courses",
+     "url": "https://sites.google.com/k12.sd.us/bvhscounseling/home/rising-scholars"
+    },
+    {
+     "label": "BVHS counseling: registration page",
+     "url": "https://sites.google.com/k12.sd.us/bvhscounseling/registration"
+    },
+    {
+     "label": "Brandon Valley School District Activities Handbook 2025-2026",
+     "url": "https://brandonvalley.k12.sd.us/district%20documents/Handbooks/@ActivitiesHandbook.pdf"
+    },
+    {
+     "label": "Clubs and organizations",
+     "url": "https://brandonvalley.k12.sd.us/BVHS/clubsOrg.html"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in South Dakota, archived 17 Dec 2026",
+     "url": "https://web.archive.org/web/20261217233148/https://www.usnews.com/education/best-high-schools/south-dakota/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in South Dakota (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/south-dakota/best-public-high-schools-south-dakota"
+    },
+    {
+     "label": "Sioux Falls Live: National Merit finalists, class of 2026",
+     "url": "https://www.siouxfallslive.com/news/sioux-falls/19-sioux-falls-area-seniors-named-national-merit-finalists"
+    },
+    {
+     "label": "SDHSAA Volleyball handbook 2026-27",
+     "url": "https://www.sdhsaa.com/Handbook/ATH-Volleyball.pdf"
+    },
+    {
+     "label": "SD DOE: 2025-26 ACT results by public school district (updated 15 Oct 2026)",
+     "url": "https://doe.sd.gov/assessment/documents/ACTdt-26.xlsx"
+    }
+   ],
+   "dated": [
+    "enrollment"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "actAvg null -> 23.2 (SD DOE, 2025-26 graduates; level unchanged, set by Niche)"
+    ],
+    "confirmed": [
+     "enrollment",
+     "grades",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "sd-red-cloud-indian-school",
+   "name": "Red Cloud Indian School (Maȟpíya Lúta)",
+   "state": "SD",
+   "city": "Pine Ridge",
+   "metro": null,
+   "website": "https://schools.mahpiyaluta.org",
+   "control": "private",
+   "kind": "Jesuit",
+   "religion": "Catholic (Jesuit)",
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 470,
+   "enrollmentHS": 160,
+   "gradClassSize": null,
+   "tuition": {
+    "day": null,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "No tuition charge is published. The 2026-27 district handbook sets an enrollment fee of $100 per student, or $200 for two or more students of the same parent or guardian, and says these fees do not cover the cost of education. Tuition is left null because the handbook does not state that tuition is zero."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No matriculation list is published. The school says 72 students have earned Gates Millennium Scholarships and that about 98% of seniors (five-year average) are accepted to a post-secondary institution.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published. High school applicants must live on the Pine Ridge Reservation (children of staff excepted) and qualify on an admission test; places depend on vacancies.",
+    "source": "https://schools.mahpiyaluta.org/enrollment/admissions-policies/"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 2,
+    "nicheGrade": "A-",
+    "nicheRank": "#3 Best Private High School in South Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 only by the rubric's Niche criterion: #3 private high school in South Dakota on the 2027 list (A-). The school's own 2024-2025 scorecard shows 36% of students above the ACT college-readiness benchmark and, district-wide, 33% above benchmark in NWEA MAP reading and 19% in math; no average ACT is published. The high school curriculum page lists two AP courses (AP Literature, AP Environmental Science). High school enrollment was 160 at the start of 2024-25 and 114 at the end; the scorecard's three sites total 435 at the start of that year, against Niche's undated 470."
+   },
+   "math": {
+    "level": 1,
+    "courses": "Calculus (not designated AP), Pre-Calculus, Algebra 2, Geometry, Algebra 1",
+    "via": null,
+    "source": "https://schools.mahpiyaluta.org/high-school-curriculum/"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school curriculum maps are posted but the 8th grade math placement was not confirmed.",
+    "source": "https://schools.mahpiyaluta.org/curriculum-reports/"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics page lists boys' sports (basketball, cross country, football, track and field, wrestling, golf) and girls' sports separately; volleyball is listed only for girls. Boys' volleyball is not sanctioned by the SDHSAA, whose 2026-27 volleyball handbook governs girls' volleyball only.",
+    "source": "https://schools.mahpiyaluta.org/athletics/"
+   },
+   "arts": {
+    "level": 1,
+    "text": "The high school curriculum lists visual art only: Art, Creative Art Comprehensive (grade 10), Art Portfolio (grade 11) and Native American Art. No band, choir, orchestra or theater course appears on the curriculum page; one fine art credit is required. The parent organization runs the Čhatkú Arts Center.",
+    "source": "https://schools.mahpiyaluta.org/high-school-curriculum/"
+   },
+   "highlights": "Jesuit, Lakota-Catholic K-12 system on the Pine Ridge Reservation with Lakota language courses in every high school grade, K-8 dual-language immersion and high school admission limited to reservation residents and children of staff.",
+   "sources": [
+    {
+     "label": "Maȟpíya Lúta high school curriculum page",
+     "url": "https://schools.mahpiyaluta.org/high-school-curriculum/"
+    },
+    {
+     "label": "School Scorecard 2024-2025 (enrollment, ACT readiness, alumni outcomes)",
+     "url": "https://drive.google.com/file/d/13At9EMBAb9XEWhkgSv3A8m_jfucgWolk/view?usp=sharing"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://schools.mahpiyaluta.org/athletics/"
+    },
+    {
+     "label": "Admissions and transfer policies",
+     "url": "https://schools.mahpiyaluta.org/enrollment/admissions-policies/"
+    },
+    {
+     "label": "About Red Cloud High School",
+     "url": "https://schools.mahpiyaluta.org/rchs-about/"
+    },
+    {
+     "label": "RCHS student activities",
+     "url": "https://schools.mahpiyaluta.org/rchs-student-support/"
+    },
+    {
+     "label": "District handbook 2026-27 (graduation credits, AP and dual enrollment policy)",
+     "url": "https://docs.google.com/document/d/127W6MlE21Ni5Sx4etroR1stVs4YVi7SC2pdTwofj2lg/edit?tab=t.0"
+    },
+    {
+     "label": "Curriculum & reports",
+     "url": "https://schools.mahpiyaluta.org/curriculum-reports/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in South Dakota (via Stacker, 29 Sep 2026)",
+     "url": "https://stacker.com/stories/south-dakota/best-private-high-schools-south-dakota"
+    },
+    {
+     "label": "SDHSAA Volleyball handbook 2026-27",
+     "url": "https://www.sdhsaa.com/Handbook/ATH-Volleyball.pdf"
+    }
+   ],
+   "dated": [
+    "enrollmentHS"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "tuition note corrected: the 2026-27 handbook does publish a $100 per student / $200 per family enrollment fee",
+     "admission note: children of staff are exempt from the residency rule",
+     "noted scorecard total of 435 against Niche's 470"
+    ],
+    "confirmed": [
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "enrollment",
+     "enrollmentHS",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "sd-parkston-high-school",
+   "name": "Parkston High School",
+   "state": "SD",
+   "city": "Parkston",
+   "metro": null,
+   "website": "https://www.parkston.k12.sd.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district high school (Parkston School District 33-3)",
+   "enrollment": 112,
+   "enrollmentHS": 112,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school or district on the pages opened.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 21.9,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A-",
+    "nicheRank": "#2 Best Public High School in South Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #2 public high school in South Dakota on the 2027 list (A-; 112 students, 10:1). It does not appear among the schools shown on the first page of U.S. News's 2026-2027 South Dakota list, and its U.S. News rank was not found. Average ACT composite 21.9 for 14 tested graduates in 2025-26 (SD DOE figure for Parkston 33-3), which alone would be level 1. No National Merit count was found. No AP course is taught on campus per the 2026-2027 master schedule; the handbook says AP courses are available through the South Dakota Virtual High School and dual credit through state universities."
+   },
+   "math": {
+    "level": 1,
+    "courses": "Calculus (not designated AP), Statistics, Pre-Calculus; AP courses only online through the South Dakota Virtual High School",
+    "via": null,
+    "source": "https://aptg.co/LsvP1J"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The 2026-27 high school handbook's list of activities has a single volleyball program (the SDHSAA girls' fall sport) alongside basketball, football, track/cross country, golf, wrestling, cheer and gymnastics. No boys' volleyball. Boys' volleyball is not sanctioned by the SDHSAA, whose 2026-27 volleyball handbook governs girls' volleyball only.",
+    "source": "https://aptg.co/_bx2c4"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band and vocal music (concerts and contests), drama, and high school art courses (Art I/II, Painting I/II, Sculpture) appear in the handbook's activity list and the 2026-2027 master schedule. No orchestra.",
+    "source": "https://aptg.co/_bx2c4"
+   },
+   "highlights": "A 112-student rural high school sharing a junior/senior high building, ranked #2 among South Dakota public high schools by Niche for 2027.",
+   "sources": [
+    {
+     "label": "Parkston HS Student Handbook 2026-27 (activities list, AP and dual credit policy)",
+     "url": "https://aptg.co/_bx2c4"
+    },
+    {
+     "label": "Parkston Master Schedule 2026-2027 (courses taught)",
+     "url": "https://aptg.co/LsvP1J"
+    },
+    {
+     "label": "Parkston School District home page, archived 6 Sep 2026",
+     "url": "https://web.archive.org/web/20260906152504/https://www.parkston.k12.sd.us/"
+    },
+    {
+     "label": "Dual credit enrollment information",
+     "url": "https://aptg.co/6Fkv9s"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in South Dakota (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/south-dakota/best-public-high-schools-south-dakota"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in South Dakota, archived 17 Dec 2026",
+     "url": "https://web.archive.org/web/20261217233148/https://www.usnews.com/education/best-high-schools/south-dakota/rankings"
+    },
+    {
+     "label": "SDHSAA Volleyball handbook 2026-27",
+     "url": "https://www.sdhsaa.com/Handbook/ATH-Volleyball.pdf"
+    },
+    {
+     "label": "SD DOE: 2025-26 ACT results by public school district (updated 15 Oct 2026)",
+     "url": "https://doe.sd.gov/assessment/documents/ACTdt-26.xlsx"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "actAvg null -> 21.9 (SD DOE, 14 graduates tested in 2025-26; level unchanged, set by Niche)"
+    ],
+    "confirmed": [
+     "enrollment",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "sd-sioux-falls-christian-school",
+   "name": "Sioux Falls Christian School",
+   "state": "SD",
+   "city": "Sioux Falls",
+   "metro": "Sioux Falls",
+   "website": "https://www.siouxfallschristian.org",
+   "control": "private",
+   "kind": "Christian",
+   "religion": "Christian (Reformed; Christian Schools International member)",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1627,
+   "enrollmentHS": 429,
+   "gradClassSize": 106,
+   "tuition": {
+    "day": 10735,
+    "boarding": null,
+    "lower": 6825,
+    "year": "2026-27",
+    "note": "High school (9-12) $10,735; middle school (6-8) $9,715; grades 1-5 $8,520; kindergarten $6,825. Fine arts, marching band, lunch and online-class fees are extra."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No matriculation list or school profile is published on the school's site; no Harvard/Stanford/MIT counts found.",
+    "source": null
+   },
+   "classSize": 23,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 9,
+    "nicheGrade": "B+",
+    "nicheRank": "#4 Best Private High School in South Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #4 private high school in South Dakota on the 2027 list (B+; 1,627 students PK-12, 18:1). No average ACT or National Merit count is published on the pages opened. The 2026-2027 course description book lists nine AP or AP/dual-credit courses (English, Pre-Calculus, Statistics, Calculus AB, Physics 1, Biology, US History, Government, Spanish), several carrying Augustana University credit."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus (state code AP Calculus AB; Augustana MATH 1501 dual credit), AP/dual-credit Statistics, AP/dual-credit Pre-Calculus",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1euxl3dhmOet-ZM2z1LH-fj4mf39Pl5tggPdkkIsjQeQ/edit?tab=t.0"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The 2026-2027 course description book lists Algebra I for 'Grades 8 or 9', and freshmen take Algebra 1 or Geometry; Geometry itself is listed for grades 9-12.",
+    "source": "https://docs.google.com/document/d/1euxl3dhmOet-ZM2z1LH-fj4mf39Pl5tggPdkkIsjQeQ/edit?tab=t.0"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The high school athletics page lists the school's ten sports by team: boys' basketball, golf, soccer and tennis, football, cross country, track and field, and girls' volleyball. Volleyball is girls only. Boys' volleyball is not sanctioned by the SDHSAA, whose 2026-27 volleyball handbook governs girls' volleyball only.",
+    "source": "https://www.siouxfallschristian.org/athletics-clubs/high-school-athletics.cfm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert band, marching band with color guard, jazz band/jazz lab, vocal music from kindergarten up, theatre, oral interpretation and debate, and an annual variety show; art is supported by the fine arts booster club.",
+    "source": "https://www.siouxfallschristian.org/fine-arts/"
+   },
+   "highlights": "The highest-rated non-Catholic private school on Niche's 2027 South Dakota list: one PK-12 campus of about 1,600 students with Augustana University dual credit attached to its AP courses.",
+   "sources": [
+    {
+     "label": "2026-2027 Tuition & Fees",
+     "url": "https://www.siouxfallschristian.org/editoruploads/files/School%20Documents/26-27%20Tuition%20%26%20Fees.pdf"
+    },
+    {
+     "label": "Tuition page",
+     "url": "https://www.siouxfallschristian.org/admissions/tuition.cfm"
+    },
+    {
+     "label": "High School Course Description Book 2026-2027",
+     "url": "https://docs.google.com/document/d/1euxl3dhmOet-ZM2z1LH-fj4mf39Pl5tggPdkkIsjQeQ/edit?tab=t.0"
+    },
+    {
+     "label": "High school academics page",
+     "url": "https://www.siouxfallschristian.org/academics/high-school.cfm"
+    },
+    {
+     "label": "High school athletics",
+     "url": "https://www.siouxfallschristian.org/athletics-clubs/high-school-athletics.cfm"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://www.siouxfallschristian.org/fine-arts/"
+    },
+    {
+     "label": "Instrumental music",
+     "url": "https://www.siouxfallschristian.org/fine-arts/instrumental.cfm"
+    },
+    {
+     "label": "Middle school page",
+     "url": "https://www.siouxfallschristian.org/academics/middle-school.cfm"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in South Dakota (via Stacker, 29 Sep 2026)",
+     "url": "https://stacker.com/stories/south-dakota/best-private-high-schools-south-dakota"
+    },
+    {
+     "label": "SDHSAA Volleyball handbook 2026-27",
+     "url": "https://www.sdhsaa.com/Handbook/ATH-Volleyball.pdf"
+    },
+    {
+     "label": "Private School Review profile (average class size 23; NCES enrollment by grade, year not stated: grades 9-12 total 429, grade 12 106)",
+     "url": "https://www.privateschoolreview.com/sioux-falls-christian-schools-profile"
+    }
+   ],
+   "dated": [
+    "enrollmentHS",
+    "gradClassSize",
+    "classSize"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math8 null -> level 2 (Algebra I open to grade 8 per the course book)",
+     "enrollmentHS null -> 429 and gradClassSize null -> 106 (NCES grade counts via Private School Review, undated, flagged as dated)",
+     "classSize null -> 23 (Private School Review, undated, flagged as dated)"
+    ],
+    "confirmed": [
+     "enrollment",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "tuition",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  }
+ ]
+}
