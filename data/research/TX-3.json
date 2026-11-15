@@ -1,0 +1,1143 @@
+{
+ "state": "TX",
+ "part": 3,
+ "schools": [
+  {
+   "id": "tx-westlake-high-school",
+   "name": "Westlake High School",
+   "state": "TX",
+   "city": "Austin",
+   "metro": "Austin",
+   "website": "https://whs.eanesisd.net",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned: the only high school in Eanes ISD (per school profile); no selective admission",
+   "enrollment": 2838,
+   "enrollmentHS": 2838,
+   "gradClassSize": 691,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published. The 2026-27 school profile says only that the class of 2026 is attending 174 colleges and that at least one senior was admitted to six of the eight Ivy League colleges; no per-college counts.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14.6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1277,
+    "actAvg": 28.6,
+    "nationalMerit": {
+     "semifinalists": 19,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 38,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Public High School in Texas (Niche 2027, via Stacker); #59 of 20,446 Best Public High Schools in America (Niche 2024, archived 2024-05-08; newer national rank not retrievable)",
+    "usNewsRank": "#376 National, #53 in Texas (US News 2026-27)",
+    "text": "Level 4 set by Niche's national list: #59 of 20,446 Best Public High Schools in America in the 2024 edition (archived page, dated; the current national rank could not be opened), with the school still #6 in Texas in Niche 2027. US News 2026-27: #376 national. Average SAT 1277 and ACT 28.6 are the TEA 2025-26 TAPR figures for class of 2025 graduates (level 3 on ACT alone). 19 National Merit semifinalists in the class of 2027 (statewide list); the school profile reports 33 for the class of 2026, 27 for 2025 and 35 for 2024. 38 AP courses plus 16 post-AP courses per the 2026-27 profile."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Multivariable Calculus (fall) and Linear Algebra (spring) after AP Calculus BC; also Stats 2: Beyond AP Statistics",
+    "via": null,
+    "source": "https://whs.eanesisd.net/coursecatalog/courses/math"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the athletics site's team list has only (girls') volleyball, the school's club list (which includes rugby and men's lacrosse) has no boys' volleyball club, and the school is not in MaxPreps' Texas boys' volleyball directory. Boys' volleyball is not a UIL sport.",
+    "source": "https://www.westlakenation.com/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Course catalog lists band, choir, orchestra, color guard, dance, theatre arts, technical theatre, visual arts and art history; the profile cites dedicated performing-arts facilities and post-AP Art Historical Methods courses.",
+    "source": "https://whs.eanesisd.net/coursecatalog/courses/fine-arts"
+   },
+   "highlights": "Eanes ISD's only high school; 38 AP and 16 post-AP courses including Multivariable Calculus, Linear Algebra and Organic Chemistry. TEA reports average class sizes of 14.6 (English) to 18.6 (math) for 2025-26.",
+   "sources": [
+    {
+     "label": "School Profile 2026-2027 (PDF)",
+     "url": "https://drive.google.com/file/d/12OAe-FX9rcB5m5-3M-FoqZGNjlV6rTeP/view"
+    },
+    {
+     "label": "Course catalog: Mathematics",
+     "url": "https://whs.eanesisd.net/coursecatalog/courses/math"
+    },
+    {
+     "label": "Course catalog: Fine Arts",
+     "url": "https://whs.eanesisd.net/coursecatalog/courses/fine-arts"
+    },
+    {
+     "label": "TEA 2025-26 Texas Academic Performance Report, campus 227909001",
+     "url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_service=marykay&_program=perfrept.perfmast.sas&_debug=0&ccyy=2026&lev=C&id=227909001&prgopt=reports/tapr/paper_tapr.sas"
+    },
+    {
+     "label": "Westlake athletics team list",
+     "url": "https://www.westlakenation.com/"
+    },
+    {
+     "label": "Westlake HS club list",
+     "url": "https://whs.eanesisd.net/fs/pages/432"
+    },
+    {
+     "label": "US News Best High Schools search result",
+     "url": "https://www.usnews.com/education/best-high-schools/texas/districts/eanes-independent-school-district/westlake-high-school-18991"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Texas (Stacker republication)",
+     "url": "https://stacker.com/texas/best-public-high-schools-texas"
+    },
+    {
+     "label": "2027 National Merit semifinalists, Texas table by school (General Academic)",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+     "label": "MaxPreps Texas boys volleyball team directory",
+     "url": "https://www.maxpreps.com/tx/volleyball/boys/schools/"
+    },
+    {
+     "label": "UIL status of boys' volleyball (Kingwood Park Times, 2026-01-20)",
+     "url": "https://kptimes.com/21207/sports/opinion-uil-needs-to-embrace-change-by-adding-boys-volleyball-girls-flag-football/"
+    },
+    {
+     "label": "Niche 2024 rankings page for Westlake HS (Wayback snapshot 2024-05-08)",
+     "url": "https://web.archive.org/web/20240508221104/https://www.niche.com/k12/westlake-high-school-austin-tx/rankings/"
+    },
+    {
+     "label": "US News 2026-27 page (Wayback snapshot 2026-11-21)",
+     "url": "https://web.archive.org/web/20261121001554/https://www.usnews.com/education/best-high-schools/texas/districts/eanes-independent-school-district/westlake-high-school-18991"
+    }
+   ],
+   "dated": [
+    "academics"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 4: Niche national rank #59 (2024 edition, archived) falls in the national 51-250 band; the researcher had only checked the state rank. Rank is dated, so 'academics' added to dated",
+     "usNewsRank relabelled as the 2026-27 edition (confirmed on archived US News page)"
+    ],
+    "confirmed": [
+     "hsm (no per-college counts in 2026-27 profile)",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank (state)",
+     "academics.usNewsRank",
+     "math",
+     "volleyball (level 0: athletics team list and club list)",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "selective"
+    ]
+   }
+  },
+  {
+   "id": "tx-seven-lakes-high-school",
+   "name": "Seven Lakes High School",
+   "state": "TX",
+   "city": "Katy",
+   "metro": "Houston",
+   "website": "https://slhs.katyisd.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Katy ISD district high school; no selective admission indicated",
+   "enrollment": 3714,
+   "enrollmentHS": 3714,
+   "gradClassSize": 920,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published. No school profile or matriculation list was found on the school site (About Us page and its links checked).",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17.2,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public district school)",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1236,
+    "actAvg": 27.1,
+    "nationalMerit": {
+     "semifinalists": 45,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 36,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Public High School in Texas (Niche 2027, via Stacker); #111 of 20,446 Best Public High Schools in America (Niche 2024, archived 2024-05-08; newer national rank not retrievable)",
+    "usNewsRank": "#374 National, #52 in Texas (US News 2026-27)",
+    "text": "Level 4 set by Niche's national list: #111 of 20,446 Best Public High Schools in America in the 2024 edition (archived page, dated; the current national rank could not be opened), with the school #7 in Texas in Niche 2027. US News 2026-27: #374 national. Average SAT 1236 and ACT 27.1 are the TEA 2025-26 TAPR figures for class of 2025 graduates (level 2 on scores alone). 45 National Merit semifinalists in the class of 2027 per the statewide table (a Chron/Yahoo count says 36), about 5% of a 920-student senior class. The 2026-27 course selection guide lists 36 AP courses (counting 'AP Physics' once)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Multivariable Calculus KAP after AP Calculus BC; also AP Statistics, Elements of Data Science KAP, Discrete Math. Linear algebra not listed in the course selection guide (the full Katy ISD catalog sits behind a SchooLinks login).",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1A9PQSOABOhgJOuT3sE1qbzENF8oGe5to/view"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: Katy ISD athletics offers UIL sports only (UIL does not sanction boys' volleyball), the school's 2026-27 club list has no boys' volleyball club, and the school is not in MaxPreps' Texas boys' volleyball directory.",
+    "source": "https://resources.finalsite.net/images/v1790787267/katyisdorg/exsaepnqascvpldzflhc/SLHSClubList2026-2027UPDATED.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Fine arts department with band, choir, orchestra, dance, theater and visual art staff; AP Music Theory, AP Art History, AP Studio Art Drawing and AP 2-D Design offered.",
+    "source": "https://slhs.katyisd.org/activities/fine-arts"
+   },
+   "highlights": "Most National Merit semifinalists of any Houston-area school for the class of 2027 (45, per General Academic). TEA reports average class sizes of 17.3 (English) to 21.5 (social studies) for 2025-26.",
+   "sources": [
+    {
+     "label": "TEA 2025-26 Texas Academic Performance Report, campus 101914010",
+     "url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_service=marykay&_program=perfrept.perfmast.sas&_debug=0&ccyy=2026&lev=C&id=101914010&prgopt=reports/tapr/paper_tapr.sas"
+    },
+    {
+     "label": "SLHS 2026-2027 Course Selection information (PDF)",
+     "url": "https://drive.google.com/file/d/1A9PQSOABOhgJOuT3sE1qbzENF8oGe5to/view"
+    },
+    {
+     "label": "SLHS Clubs 2026-2027 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1790787267/katyisdorg/exsaepnqascvpldzflhc/SLHSClubList2026-2027UPDATED.pdf"
+    },
+    {
+     "label": "SLHS Fine Arts directory",
+     "url": "https://slhs.katyisd.org/activities/fine-arts"
+    },
+    {
+     "label": "Katy ISD Athletics (program governed by UIL)",
+     "url": "https://www.katyisd.org/athletics"
+    },
+    {
+     "label": "SLHS About Us",
+     "url": "https://slhs.katyisd.org/our-campus/about-us"
+    },
+    {
+     "label": "US News Best High Schools search result",
+     "url": "https://www.usnews.com/education/best-high-schools/texas/districts/katy-independent-school-district/seven-lakes-high-school-19349"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Texas (Stacker republication)",
+     "url": "https://stacker.com/texas/best-public-high-schools-texas"
+    },
+    {
+     "label": "2027 National Merit semifinalists, Texas table by school (General Academic)",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+     "label": "2027 National Merit semifinalists by school (Chron via Yahoo)",
+     "url": "https://www.yahoo.com/news/us/articles/texas-smartest-schools-see-produced-110001025.html"
+    },
+    {
+     "label": "MaxPreps Texas boys volleyball team directory",
+     "url": "https://www.maxpreps.com/tx/volleyball/boys/schools/"
+    },
+    {
+     "label": "UIL status of boys' volleyball (Kingwood Park Times, 2026-01-20)",
+     "url": "https://kptimes.com/21207/sports/opinion-uil-needs-to-embrace-change-by-adding-boys-volleyball-girls-flag-football/"
+    },
+    {
+     "label": "Niche 2024 rankings page for Seven Lakes HS (Wayback snapshot 2024-05-08)",
+     "url": "https://web.archive.org/web/20240508090311/https://www.niche.com/k12/seven-lakes-high-school-katy-tx/rankings/"
+    },
+    {
+     "label": "US News 2026-27 page (Wayback snapshot 2026-12-07)",
+     "url": "https://web.archive.org/web/20261207042058/https://www.usnews.com/education/best-high-schools/texas/districts/katy-independent-school-district/seven-lakes-high-school-19349"
+    }
+   ],
+   "dated": [
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 4: Niche national rank #111 (2024 edition, archived) falls in the national 51-250 band; the researcher had only checked the state rank. Rank is dated, so 'academics' added to dated",
+     "hsm.note: removed the unverified claim that a campus-profile link returns 404; reworded to what was checked",
+     "usNewsRank relabelled as the 2026-27 edition (confirmed on archived US News page)"
+    ],
+    "confirmed": [
+     "hsm (nothing published found)",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank (state)",
+     "academics.usNewsRank",
+     "math",
+     "volleyball (level 0: UIL-only district athletics, 2026-27 club list)",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-coppell-high-school",
+   "name": "Coppell High School",
+   "state": "TX",
+   "city": "Coppell",
+   "metro": "Dallas-Fort Worth",
+   "website": "https://www.coppellisd.com/o/chs",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Coppell ISD district high school; no selective admission indicated. Grade 9 is housed on the separate CHS9 campus.",
+   "enrollment": 4272,
+   "enrollmentHS": 4272,
+   "gradClassSize": 1038,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts published. The 2026-27 profile's 'partial list of the institutions accepting CHS graduates the past three years' names Harvard, Stanford and MIT without numbers.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16.6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public district school)",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1250,
+    "actAvg": 27.3,
+    "nationalMerit": {
+     "semifinalists": 48,
+     "year": 2027,
+     "source": "https://drive.google.com/file/d/1eg3etwCxHXDkH4qqbg9X8lV-mV3bwEnR/view"
+    },
+    "apCount": 32,
+    "nicheGrade": "A+",
+    "nicheRank": "#16 Best Public High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": "#538 National, #74 in Texas (US News 2026-27)",
+    "text": "Level set by the average SAT of 1250 (ACT 27.3) on the school's 2026-27 profile; TEA's TAPR gives 1247 / 27.4 for class of 2025 graduates. The school reports 48 National Merit semifinalists for 2026-27, the most in Texas (other counts: 47 and 49), about 5% of a 1,038-student senior class, so the NMSF share does not raise the level. 32 AP courses, 18 IB courses (IB Diploma Programme) and dual credit with Dallas College."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Calculus III (0.5 credit, 'Independent Study in Math II: Calculus III') after AP Calculus BC; IB Math Analysis HL II. No linear algebra or differential equations listed.",
+    "via": "Listed with the dual-credit 'Independent Study in Math' courses on the course quick-reference sheet (the school's dual-credit partner is Dallas College)",
+    "source": "https://docs.google.com/spreadsheets/d/1S00WYguZMR4nCjS0BKILap3PYb15w9j5IRanSWQJb6g/edit"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the 2026-27 school profile lists the school's sports with 'B&G' marking those offered to both boys and girls, and volleyball is listed without it; the school is not in MaxPreps' Texas boys' volleyball directory.",
+    "source": "https://drive.google.com/file/d/1eg3etwCxHXDkH4qqbg9X8lV-mV3bwEnR/view"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (385-425 members; marching band regularly top 12 at the state contest), choir (2025 state champion at the Next Level Choral Competition, 2025 TMEA Honor Invited Choir), theatre (275 students, 6+ shows a year), visual art (13 state VASE medals in 2025) and AP Music Theory. No orchestra listed.",
+    "source": "https://drive.google.com/file/d/1eg3etwCxHXDkH4qqbg9X8lV-mV3bwEnR/view"
+   },
+   "highlights": "Most National Merit semifinalists in Texas for the class of 2027; offers both AP (32 courses) and the IB Diploma Programme. TEA reports average class sizes of about 20-26 by subject for 2025-26.",
+   "sources": [
+    {
+     "label": "Coppell High School Profile 2026-2027 (PDF)",
+     "url": "https://drive.google.com/file/d/1eg3etwCxHXDkH4qqbg9X8lV-mV3bwEnR/view"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://www.coppellisd.com/o/chs/page/school-profile"
+    },
+    {
+     "label": "Course Quick Reference Sheet 2026-27",
+     "url": "https://docs.google.com/spreadsheets/d/1S00WYguZMR4nCjS0BKILap3PYb15w9j5IRanSWQJb6g/edit"
+    },
+    {
+     "label": "CHS Course Guide 2026-27",
+     "url": "https://www.coppellisd.com/o/chs/page/chs-course-guide-26-27"
+    },
+    {
+     "label": "TEA 2025-26 Texas Academic Performance Report, campus 057922001",
+     "url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_service=marykay&_program=perfrept.perfmast.sas&_debug=0&ccyy=2026&lev=C&id=057922001&prgopt=reports/tapr/paper_tapr.sas"
+    },
+    {
+     "label": "US News Best High Schools search result",
+     "url": "https://www.usnews.com/education/best-high-schools/texas/districts/coppell-independent-school-district/coppell-high-school-18860"
+    },
+    {
+     "label": "US News 2026-27 ranks (CultureMap Dallas, 2026-08-18)",
+     "url": "https://dallas.culturemap.com/news/city-life/us-news-best-schools-disd/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Texas (Stacker republication)",
+     "url": "https://stacker.com/texas/best-public-high-schools-texas"
+    },
+    {
+     "label": "2027 National Merit semifinalists, Texas table by school (General Academic)",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+     "label": "2027 National Merit semifinalists by school (Chron via Yahoo)",
+     "url": "https://www.yahoo.com/news/us/articles/texas-smartest-schools-see-produced-110001025.html"
+    },
+    {
+     "label": "MaxPreps Texas boys volleyball team directory",
+     "url": "https://www.maxpreps.com/tx/volleyball/boys/schools/"
+    },
+    {
+     "label": "US News 2026-27 page (Wayback snapshot 2026-11-24)",
+     "url": "https://web.archive.org/web/20261124143840/https://www.usnews.com/education/best-high-schools/texas/districts/coppell-independent-school-district/coppell-high-school-18860"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (profile names Harvard, Stanford, MIT in a partial acceptance list without counts)",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball (level 0: profile sports list)",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-plano-west-senior-high-school",
+   "name": "Plano West Senior High School",
+   "state": "TX",
+   "city": "Plano",
+   "metro": "Dallas-Fort Worth",
+   "website": "https://pwsh.pisd.edu",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "11-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Plano ISD senior high serving grades 11-12 (grades 9-10 attend separate Plano ISD high schools); no selective admission indicated",
+   "enrollment": 2484,
+   "enrollmentHS": 2484,
+   "gradClassSize": 1249,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published. The 2026-27 school profile lists only the top five colleges attended (UT Dallas, Texas A&M, UT Austin, North Texas, Oklahoma).",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17.6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public district school)",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1268,
+    "actAvg": 27,
+    "nationalMerit": {
+     "semifinalists": 41,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 30,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": "#12,846 National, #1,255 in Texas (US News 2026-27)",
+    "text": "Level set by the class of 2026 mean SAT of 1268 (ACT 27) on the school's 2026-27 profile; TEA's TAPR gives 1141 / 27.7 for class of 2025 graduates. 41 National Merit semifinalists in the class of 2027 by count of the statewide table (other reports say 37 and 39), about 3% of a 1,249-student senior class; the profile lists 37 semifinalists for 2026. 30 AP courses listed on the profile. Not in Niche's 2027 Texas top 24 as republished by Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Dual Credit Multivariable Calculus and Dual Credit Differential Equations (both listed as taught by a Plano West math teacher on the school's math department page); AP Calculus BC is the highest AP course. The 2026-27 school profile's dual-credit list names Multivariable Calculus only; no linear algebra found.",
+    "via": "dual enrollment (the 2026-27 school profile names East Texas A&M University for Multivariable Calculus)",
+    "source": "https://pwsh.pisd.edu/academics/math"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Club-status boys' team: MaxPreps lists Plano West boys' volleyball at 10-8 (9-6 district) in spring 2026, with seasons back to 2022-23 and no playoff result shown. The school profile's UIL sports list has volleyball for women only.",
+    "source": "https://www.maxpreps.com/tx/plano/plano-west-wolves/volleyball/boys/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, choir, orchestra, theater, technical theater, musical theater, dance and visual art courses; AP Music Theory, AP Art History and AP Studio Art.",
+    "source": "https://resources.finalsite.net/images/v1788370422/pisdedu/urshm9e5qntytspwrmts/schoolprofile2026-27.pdf"
+   },
+   "highlights": "Grades 11-12 only; over 4,000 AP exams a year per the school profile. TEA reports average class sizes of 17.7 (languages) to 25.8 (social studies) for 2025-26.",
+   "sources": [
+    {
+     "label": "Plano West school profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1788370422/pisdedu/urshm9e5qntytspwrmts/schoolprofile2026-27.pdf"
+    },
+    {
+     "label": "Plano West math department course list",
+     "url": "https://pwsh.pisd.edu/academics/math"
+    },
+    {
+     "label": "Plano West counseling page",
+     "url": "https://pwsh.pisd.edu/counseling"
+    },
+    {
+     "label": "TEA 2025-26 Texas Academic Performance Report, campus 043910010",
+     "url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_service=marykay&_program=perfrept.perfmast.sas&_debug=0&ccyy=2026&lev=C&id=043910010&prgopt=reports/tapr/paper_tapr.sas"
+    },
+    {
+     "label": "MaxPreps: Plano West boys volleyball",
+     "url": "https://www.maxpreps.com/tx/plano/plano-west-wolves/volleyball/boys/"
+    },
+    {
+     "label": "MaxPreps Texas boys volleyball team directory",
+     "url": "https://www.maxpreps.com/tx/volleyball/boys/schools/"
+    },
+    {
+     "label": "US News Best High Schools search result",
+     "url": "https://www.usnews.com/education/best-high-schools/texas/districts/plano-independent-school-district/plano-west-senior-high-school-19719"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Texas (Stacker republication)",
+     "url": "https://stacker.com/texas/best-public-high-schools-texas"
+    },
+    {
+     "label": "2027 National Merit semifinalists, Texas table by school (General Academic)",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+     "label": "2027 National Merit semifinalists by school (Chron via Yahoo)",
+     "url": "https://www.yahoo.com/news/us/articles/texas-smartest-schools-see-produced-110001025.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.level 3 -> 4: the school's math department page lists both Dual Credit Multivariable Calculus and Dual Credit Differential Equations (rubric: differential equations plus multivariable); the researcher's statement that BC was the highest course on that page was wrong. Source URL changed to the math page; note that the profile's dual-credit list omits Differential Equations",
+     "usNewsRank relabelled as the 2026-27 edition (confirmed on the live US News page)"
+    ],
+    "confirmed": [
+     "hsm (profile lists only top five colleges attended)",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "volleyball (level 1: MaxPreps boys' team, 10-8 in spring 2026)",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-carroll-senior-high-school",
+   "name": "Carroll Senior High School",
+   "state": "TX",
+   "city": "Southlake",
+   "metro": "Dallas-Fort Worth",
+   "website": "https://csh.southlakecarroll.edu",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "11-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Carroll ISD senior high serving grades 11-12 (grades 9-10 attend Carroll High School); no selective admission indicated",
+   "enrollment": 1377,
+   "enrollmentHS": 1377,
+   "gradClassSize": 671,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published. The 2026-27 profile gives only aggregate outcomes for the class of 2026 (671 graduates, 96% attending college, schools in 38 states).",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15.8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public district school)",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1259,
+    "actAvg": 27.3,
+    "nationalMerit": {
+     "semifinalists": 30,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 34,
+    "nicheGrade": "A+",
+    "nicheRank": "#13 Best Public High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": "Unranked (US News 2026-27 search result, as shown 2026-12-30)",
+    "text": "Level set by the average SAT of 1259 (ACT 27.3) in TEA's 2025-26 TAPR for class of 2025 graduates; the school's 2026-27 profile shows 605 EBRW + 612 Math (1217) across 632 testers and an ACT composite of 27.2. 30 National Merit semifinalists in the class of 2027 (about 4% of the senior class). Niche 2027 #13 public high school in Texas, outside the state top 10. 34 AP courses listed on the profile (Physics C counted once); 90% of 4,741 AP exams scored 3 or higher."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Calculus C - Multivariable (prerequisites AP Calculus AB and BC); no linear algebra or differential equations in the planning guide",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1D9Nx8b-XDNCTAASP1H6hpazVO9UFvJiRnVq0hegGGWY/edit"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: Carroll ISD's 2026-27 sport list for Southlake Carroll HS has volleyball under women's sports only. MaxPreps has a Southlake Carroll boys' volleyball page, but it is empty (0-0, no schedule) for every season.",
+    "source": "https://carrollsports.rankone.com/Website/Sports/SportList/bad830c7-4e4c-4051-8d9b-9863c281944c"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (UIL Sweepstakes), choir, theater, color guard and drill team; AP Drawing, AP 2-D and 3-D Art, AP Art History and AP Music Theory; 17 AP art students advanced to State VASE. No orchestra listed.",
+    "source": "https://csh.southlakecarroll.edu/student-life/visual-performing-arts"
+   },
+   "highlights": "Grades 11-12 campus of Carroll ISD; block schedule; Carroll Medical Academy and Business Academy programs. TEA reports average class sizes of 16.8 (English), 20.8 (math), 19.0 (science) and 21.6 (social studies) for 2025-26 (6.0 in foreign languages).",
+   "sources": [
+    {
+     "label": "Southlake Carroll Senior High School 2026-2027 Profile (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787683517/southlakecarrolledu/sv1zkah3enqfjyhawfko/SouthlakeCarrollSeniorHighSchool2025-2026Profile1501WSouthlakeBlvdSouthlakeTX76092817-949-5800.pdf"
+    },
+    {
+     "label": "CSHS profile page",
+     "url": "https://csh.southlakecarroll.edu/departments/counseling/college-and-career-prep/cshs-profile"
+    },
+    {
+     "label": "Carroll ISD 2026-2027 Academic Planning Guide",
+     "url": "https://docs.google.com/document/d/1D9Nx8b-XDNCTAASP1H6hpazVO9UFvJiRnVq0hegGGWY/edit"
+    },
+    {
+     "label": "TEA 2025-26 Texas Academic Performance Report, campus 220919001",
+     "url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_service=marykay&_program=perfrept.perfmast.sas&_debug=0&ccyy=2026&lev=C&id=220919001&prgopt=reports/tapr/paper_tapr.sas"
+    },
+    {
+     "label": "Carroll ISD Athletics sport list 2026/2027",
+     "url": "https://carrollsports.rankone.com/Website/Sports/SportList/bad830c7-4e4c-4051-8d9b-9863c281944c"
+    },
+    {
+     "label": "CSHS Visual & Performing Arts",
+     "url": "https://csh.southlakecarroll.edu/student-life/visual-performing-arts"
+    },
+    {
+     "label": "MaxPreps: Southlake Carroll boys volleyball (empty page)",
+     "url": "https://www.maxpreps.com/tx/southlake/southlake-carroll-dragons/volleyball/boys/"
+    },
+    {
+     "label": "US News Best High Schools search (Carroll Senior High School shown as Unranked)",
+     "url": "https://www.usnews.com/education/best-high-schools/search?name=carroll%20senior&state-urlname=texas"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Texas (Stacker republication)",
+     "url": "https://stacker.com/texas/best-public-high-schools-texas"
+    },
+    {
+     "label": "2027 National Merit semifinalists, Texas table by school (General Academic)",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+     "label": "2027 National Merit semifinalists by school (Chron via Yahoo)",
+     "url": "https://www.yahoo.com/news/us/articles/texas-smartest-schools-see-produced-110001025.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.source and sources: sport-list URL updated to the host it now redirects to (carrollsports.rankone.com)",
+     "highlights: class-size range corrected (the stated 16.8-21.6 range left out the 6.0 foreign-language average in the TAPR)"
+    ],
+    "confirmed": [
+     "hsm (profile gives only aggregate outcomes)",
+     "tuition",
+     "enrollment",
+     "gradClassSize (671 graduates, class of 2026 per profile)",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball (level 0: 2026-27 sport list has volleyball under women's sports only; MaxPreps boys' page empty)",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-basis-san-antonio-shavano",
+   "name": "BASIS San Antonio - Shavano Campus",
+   "state": "TX",
+   "city": "San Antonio",
+   "metro": "San Antonio",
+   "website": "https://enrollbasis.com/texas/san-antonio-shavano/",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Tuition-free open-enrollment public charter; applications taken through an open-enrollment period (no entrance exam mentioned on the school page)",
+   "enrollment": 1111,
+   "enrollmentHS": 403,
+   "gradClassSize": 76,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published; no campus matriculation list or school profile was found on the BASIS site. The network's class of 2024 post for this campus gives only 'a sampling of acceptances' (MIT is named; Harvard and Stanford are not) with no counts and no enrollment data.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1386,
+    "actAvg": 30.1,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": null,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": "#57 National, #8 in Texas, #13 charter high school (US News 2026-27)",
+    "text": "Level set by US News (#57 nationally, in the 51-250 band) and by 10 National Merit semifinalists in the class of 2027 against a 76-student senior class (about 13%). Average SAT 1386 and ACT 30.1 are the TEA 2025-26 TAPR figures for class of 2025 graduates (100% tested). All students take at least six AP exams per the BASIS network; the campus AP course count was not found. Not in Niche's 2027 Texas top 24 as republished by Stacker."
+   },
+   "math": {
+    "level": 3,
+    "courses": "BASIS network sequence: AP Calculus AB in grade 10, AP Calculus BC in grade 11, post-AP 'Capstone Math' in grade 12. The capstone's content is not described and no campus-specific catalog was found.",
+    "via": null,
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The BASIS network's standard grade 8 math course is 'Algebra II & Geometry' (network curriculum page; not campus-specific).",
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Fields a boys' varsity team in the fall: MaxPreps lists BASIS Shavano boys' volleyball for 2024-25, 2025-26 and 2026-27 (0-1 recorded in 2026, a 0-3 loss to San Antonio Patriots HomeSchool on 2026-08-24; a 2025 loss to Aggieland HomeSchool at the Somerset Academy Tournament). The boys' page is separate from the girls' team page, which has different games. No playoff result found. The school page lists volleyball among its team sports without stating gender.",
+    "source": "https://www.maxpreps.com/tx/castle-hills/basis-shavano/volleyball/boys/fall/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "A November 2019 campus visit report lists band, strings, choir, drama and art as fine arts electives, with band, strings, choir, drama and film among the clubs. The current school page names only Choir and Film Club among recent extracurriculars, which it says change year to year.",
+    "source": "https://sachartermoms.com/?p=7861"
+   },
+   "highlights": "Highest-ranked high school in the San Antonio area per US News 2026; accelerated AP-centred curriculum with post-AP capstones and a senior project. The school says a typical class is about 25-30 students.",
+   "sources": [
+    {
+     "label": "BASIS San Antonio Shavano school page",
+     "url": "https://enrollbasis.com/texas/san-antonio-shavano/"
+    },
+    {
+     "label": "BASIS grades 8-12 curriculum",
+     "url": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+    },
+    {
+     "label": "BASIS awards and rankings (US News 2026)",
+     "url": "https://enrollbasis.com/about-basis-charter-schools/awards-and-rankings/"
+    },
+    {
+     "label": "BASIS college readiness page",
+     "url": "https://enrollbasis.com/college-readiness/"
+    },
+    {
+     "label": "TEA 2025-26 Texas Academic Performance Report, campus 015834001",
+     "url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_service=marykay&_program=perfrept.perfmast.sas&_debug=0&ccyy=2026&lev=C&id=015834001&prgopt=reports/tapr/paper_tapr.sas"
+    },
+    {
+     "label": "US News Best High Schools search result",
+     "url": "https://www.usnews.com/education/best-high-schools/texas/districts/basis-texas/basis-san-antonio-shavano-campus-200769"
+    },
+    {
+     "label": "US News 2026-27 national ranks (CultureMap Dallas, 2026-08-18)",
+     "url": "https://dallas.culturemap.com/news/city-life/us-news-best-schools-disd/"
+    },
+    {
+     "label": "MaxPreps: BASIS Shavano boys volleyball",
+     "url": "https://www.maxpreps.com/tx/castle-hills/basis-shavano/volleyball/boys/fall/"
+    },
+    {
+     "label": "MaxPreps Texas boys volleyball team directory",
+     "url": "https://www.maxpreps.com/tx/volleyball/boys/schools/"
+    },
+    {
+     "label": "2027 National Merit semifinalists, Texas table by school (General Academic)",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Texas (Stacker republication)",
+     "url": "https://stacker.com/texas/best-public-high-schools-texas"
+    },
+    {
+     "label": "BASIS post: San Antonio Shavano class of 2024 (sampling of acceptances)",
+     "url": "https://enrollbasis.com/congratulations-to-san-antonio-shavano-class-of-2024/"
+    },
+    {
+     "label": "US News 2026-27 page (Wayback snapshot 2026-12-07)",
+     "url": "https://web.archive.org/web/20261207104002/https://www.usnews.com/education/best-high-schools/texas/districts/basis-texas/basis-san-antonio-shavano-campus-200769"
+    },
+    {
+     "label": "MaxPreps: BASIS Shavano boys volleyball schedule",
+     "url": "https://www.maxpreps.com/tx/castle-hills/basis-shavano/volleyball/boys/fall/schedule/"
+    },
+    {
+     "label": "Campus visit report, November 2019 (fine arts electives)",
+     "url": "https://sachartermoms.com/?p=7861"
+    }
+   ],
+   "dated": [
+    "arts"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.note: added the class of 2024 acceptance sampling (MIT named, no counts); counts stay null",
+     "volleyball.text: added the 2026 result and that the boys' page was checked against the girls' page; school page does not state gender",
+     "usNewsRank labelled as the 2026-27 edition (confirmed on archived US News page)",
+     "2026-12-31: added arts level 2 from a 2019 campus visit report (field marked dated)"
+    ],
+    "confirmed": [
+     "hsm (nothing with counts published)",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.usNewsRank",
+     "math (network curriculum page only; capstone content undescribed)",
+     "math8",
+     "volleyball (level 1)",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-tmi-episcopal",
+   "name": "TMI Episcopal",
+   "state": "TX",
+   "city": "San Antonio",
+   "metro": "San Antonio",
+   "website": "https://www.tmi-sa.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 630,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 33000,
+    "boarding": 65480,
+    "lower": 29455,
+    "year": "2026-27",
+    "note": "Upper School (9-12) day $33,000; Middle School (6-8) day $29,455. Boarding for grades 8-12: 7-day $65,480, 5-day $59,700 (tuition, room and board)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published; the college counseling page has no matriculation list and no school profile PDF was found.",
+    "source": null
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1300,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#10 Best Private High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by Niche 2027 (#10 private high school in Texas, top 10 in state), consistent with the average SAT of 1300 on the school-verified PrivateSchoolReview profile (testing year not stated). 3 National Merit semifinalists in the class of 2027. 24 AP courses per the school's At a Glance page. Enrollment (630) and average class size (15) are from the same PrivateSchoolReview profile; the school itself states a 9:1 student-faculty ratio."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Post-AP 'Advanced Math Topics' (semester or full year; rotating topics including linear algebra and multivariable calculus) is the one course beyond AP Calculus BC. Calculus C is a semester course covering the BC-only material for students who took AP Calculus AB (not beyond BC); also AP Statistics and a proof-based Advanced Topics of Geometry. Linear algebra and multivariable calculus are topics within one course, not separate courses.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1781015442/tmisaorg/hunm9ggmlgwxxyslbda2/2026-2027UpperSchoolCurriculumGuide.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "8th graders can take Advanced Topics in Geometry (prerequisite Algebra I); Algebra I and Algebra I Advanced are also offered in 8th grade.",
+    "source": "https://resources.finalsite.net/images/v1781014470/tmisaorg/fiqyvclgwqup6lfevatk/2026-2027MiddleSchoolCurriculumGuide.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's sports list has a single fall volleyball program (sports offered to both genders are labelled Boys/Girls), MaxPreps lists TMI volleyball for girls only, and the school is not in MaxPreps' Texas boys' volleyball directory.",
+    "source": "https://www.tmi-sa.org/athletics/teams-rosters"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphonic Band I-IV, theater and production technology, ceramics/sculpture, drawing and painting, photography, digital music composition, AP 2D Art & Design and AP Drawing. No choir or orchestra course found in the upper school guide.",
+    "source": "https://resources.finalsite.net/images/v1781015442/tmisaorg/hunm9ggmlgwxxyslbda2/2026-2027UpperSchoolCurriculumGuide.pdf"
+   },
+   "highlights": "Founded 1893; Episcopal day and boarding school (boarding grades 8-12) on an 86-acre campus with a Corps of Cadets program; TAPPS 6A athletics with 21 sports.",
+   "sources": [
+    {
+     "label": "Affordability and Tuition 2026-2027",
+     "url": "https://www.tmi-sa.org/admission/affordability-and-tuition"
+    },
+    {
+     "label": "TMI at a Glance",
+     "url": "https://www.tmi-sa.org/about-tmi/tmi-at-a-glance"
+    },
+    {
+     "label": "2026-2027 Upper School Curriculum Guide (PDF)",
+     "url": "https://resources.finalsite.net/images/v1781015442/tmisaorg/hunm9ggmlgwxxyslbda2/2026-2027UpperSchoolCurriculumGuide.pdf"
+    },
+    {
+     "label": "2026-2027 Middle School Curriculum Guide (PDF)",
+     "url": "https://resources.finalsite.net/images/v1781014470/tmisaorg/fiqyvclgwqup6lfevatk/2026-2027MiddleSchoolCurriculumGuide.pdf"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.tmi-sa.org/academics/college-counseling"
+    },
+    {
+     "label": "Panther Athletics Teams",
+     "url": "https://www.tmi-sa.org/athletics/teams-rosters"
+    },
+    {
+     "label": "Arts & Innovation",
+     "url": "https://www.tmi-sa.org/arts-innovation"
+    },
+    {
+     "label": "Boarding",
+     "url": "https://www.tmi-sa.org/admission/international-applicants"
+    },
+    {
+     "label": "PrivateSchoolReview profile, school verified, quick facts 26-27",
+     "url": "https://www.privateschoolreview.com/tmi-episcopal-profile"
+    },
+    {
+     "label": "MaxPreps: TMI Episcopal teams",
+     "url": "https://www.maxpreps.com/tx/san-antonio/tmi-episcopal-panthers/"
+    },
+    {
+     "label": "MaxPreps Texas boys volleyball team directory",
+     "url": "https://www.maxpreps.com/tx/volleyball/boys/schools/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Texas (Stacker republication)",
+     "url": "https://stacker.com/texas/best-private-high-schools-texas"
+    },
+    {
+     "label": "2027 National Merit semifinalists, Texas table by school (General Academic)",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+     "label": "TMI at a Glance (Wayback snapshot 2026-08-12)",
+     "url": "https://web.archive.org/web/20260812141106/https://www.tmi-sa.org/about-tmi/tmi-at-a-glance"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.courses: Calculus C was described as beyond AP Calculus AB/BC; the curriculum guide shows it covers BC material for AB students. Level 3 stands on Advanced Math Topics",
+     "sources: added the archived At a Glance page actually readable (the live page blocked the fetch); 24 AP courses and 9:1 confirmed there"
+    ],
+    "confirmed": [
+     "hsm (no matriculation list on the college counseling page)",
+     "tuition.day",
+     "tuition.boarding",
+     "tuition.lower",
+     "tuition.year",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "math.level",
+     "math8",
+     "volleyball (level 0: school sports list and MaxPreps)",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

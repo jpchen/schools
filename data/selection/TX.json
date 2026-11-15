@@ -1,0 +1,207 @@
+{
+  "state": "TX",
+  "target": 25,
+  "schools": [
+    {
+      "name": "St. John's School",
+      "city": "Houston",
+      "control": "private",
+      "why": "Niche 2027 #1 private high school in Texas (via Stacker). 41-43 2027 National Merit semifinalists (Yahoo/Chron report 43; General Academic table 41), about 23% of the senior class, the highest share found in the state."
+    },
+    {
+      "name": "St. Mark's School of Texas",
+      "city": "Dallas",
+      "control": "private",
+      "why": "Boys' school. Niche 2027 #7 private high school in Texas; 21 2027 National Merit semifinalists (school announcement and statewide list). Plays SPC boys' volleyball."
+    },
+    {
+      "name": "The Hockaday School",
+      "city": "Dallas",
+      "control": "private",
+      "why": "Girls' school. Niche 2027 #3 private high school in Texas; 27-28 2027 National Merit semifinalists, the second-highest private count in the state."
+    },
+    {
+      "name": "School for the Talented and Gifted",
+      "city": "Dallas",
+      "control": "public",
+      "why": "Dallas ISD magnet. US News 2026-27 #1 in Texas and #8 nationally; Niche 2027 #1 public high school in Texas; 11 2027 National Merit semifinalists."
+    },
+    {
+      "name": "Liberal Arts and Science Academy (LASA)",
+      "city": "Austin",
+      "control": "public",
+      "why": "Austin ISD magnet. Niche 2027 #5 public high school in Texas; US News 2026-27 #43 nationally; 42-46 2027 National Merit semifinalists, second-most in the state."
+    },
+    {
+      "name": "Greenhill School",
+      "city": "Addison",
+      "control": "private",
+      "why": "Niche 2027 #9 private high school in Texas; 16 2027 National Merit semifinalists. SPC member with a fall boys' volleyball team (4th at 2025 SPC championships)."
+    },
+    {
+      "name": "Texas Academy of Mathematics and Science (TAMS)",
+      "city": "Denton",
+      "control": "public",
+      "why": "37-38 2027 National Merit semifinalists, sixth-most in the state. State early-college academy; grade span and residential status to be confirmed in the research pass."
+    },
+    {
+      "name": "Carnegie Vanguard High School",
+      "city": "Houston",
+      "control": "public",
+      "why": "Houston ISD magnet. US News 2026-27 #2 in Texas and #25 nationally; Niche 2027 #4 public high school in Texas; 12 2027 National Merit semifinalists."
+    },
+    {
+      "name": "School of Science and Engineering",
+      "city": "Dallas",
+      "control": "public",
+      "why": "Dallas ISD magnet. Niche 2027 #2 public high school in Texas; US News 2026-27 #4 in Texas and #36 nationally; 3 2027 National Merit semifinalists."
+    },
+    {
+      "name": "Cistercian Preparatory School",
+      "city": "Irving",
+      "control": "private",
+      "why": "Boys' school. Niche 2027 #8 private high school in Texas; 5 2027 National Merit semifinalists."
+    },
+    {
+      "name": "St. Stephen's Episcopal School",
+      "city": "Austin",
+      "control": "private",
+      "why": "Niche 2027 #4 private high school in Texas; 10 2027 National Merit semifinalists. SPC member (boys' volleyball conference)."
+    },
+    {
+      "name": "The Kinkaid School",
+      "city": "Houston",
+      "control": "private",
+      "why": "Niche 2027 #17 private high school in Texas; 5 2027 National Merit semifinalists. SPC member (boys' volleyball conference)."
+    },
+    {
+      "name": "The Awty International School",
+      "city": "Houston",
+      "control": "private",
+      "why": "Niche 2027 #5 private high school in Texas; 9 2027 National Merit semifinalists (about 7% of the class)."
+    },
+    {
+      "name": "The Village School",
+      "city": "Houston",
+      "control": "private",
+      "why": "Niche 2027 #2 private high school in Texas; school reports #1 boarding K-12 school in Texas on Niche 2027; 5 2027 National Merit semifinalists."
+    },
+    {
+      "name": "The John Cooper School",
+      "city": "The Woodlands",
+      "control": "private",
+      "why": "Niche 2027 #6 private high school in Texas; 5 2027 National Merit semifinalists (school announcement)."
+    },
+    {
+      "name": "Michael E. DeBakey High School for Health Professions",
+      "city": "Houston",
+      "control": "public",
+      "why": "Houston ISD magnet. Niche 2027 #9 public high school in Texas; US News 2026-27 #9 in Texas and #91 nationally; 18 2027 National Merit semifinalists."
+    },
+    {
+      "name": "Westwood High School",
+      "city": "Austin",
+      "control": "public",
+      "why": "Round Rock ISD. Niche 2027 #8 public high school in Texas; 40-43 2027 National Merit semifinalists, among the top four counts in the state."
+    },
+    {
+      "name": "Strake Jesuit College Preparatory",
+      "city": "Houston",
+      "control": "private",
+      "why": "Boys' Jesuit school. Niche 2027 #11 private high school in Texas; 21 2027 National Merit semifinalists."
+    },
+    {
+      "name": "Westlake High School",
+      "city": "Austin",
+      "control": "public",
+      "why": "Eanes ISD. Niche 2027 #6 public high school in Texas; 19 2027 National Merit semifinalists."
+    },
+    {
+      "name": "Seven Lakes High School",
+      "city": "Katy",
+      "control": "public",
+      "why": "Katy ISD. Niche 2027 #7 public high school in Texas; US News 2026-27 #96 nationally for STEM; 36-45 2027 National Merit semifinalists (Yahoo/Chron 36; General Academic table 45)."
+    },
+    {
+      "name": "Coppell High School",
+      "city": "Coppell",
+      "control": "public",
+      "why": "Coppell ISD. 47-49 2027 National Merit semifinalists, the most in Texas; Niche 2027 #16 public high school in Texas; US News 2026-27 #74 in Texas."
+    },
+    {
+      "name": "Plano West Senior High School",
+      "city": "Plano",
+      "control": "public",
+      "why": "Plano ISD. 39-41 2027 National Merit semifinalists, fifth-most in the state."
+    },
+    {
+      "name": "Carroll Senior High School",
+      "city": "Southlake",
+      "control": "public",
+      "why": "Carroll ISD. Niche 2027 #13 public high school in Texas; 30 2027 National Merit semifinalists."
+    },
+    {
+      "name": "BASIS San Antonio - Shavano Campus",
+      "city": "San Antonio",
+      "control": "public",
+      "why": "Charter. US News 2026-27 #57 nationally; 10 2027 National Merit semifinalists."
+    },
+    {
+      "name": "TMI Episcopal",
+      "city": "San Antonio",
+      "control": "private",
+      "why": "Niche 2027 #10 private high school in Texas, the top-ranked San Antonio private on that list; 3 2027 National Merit semifinalists."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "UIL (public schools) does not sanction boys' volleyball; boys play in the Southwest Preparatory Conference (private, fall) and the club-status Texas Boys High School Volleyball league (spring)",
+    "since": null,
+    "season": "Fall (SPC private schools); spring (Texas Boys High School Volleyball club league, state championship in early May)",
+    "note": "Not a UIL-sanctioned sport as of January 2026: proposals to the UIL Legislative Council to add boys' volleyball have been denied three years running since 2023 (Kingwood Park Times, 2026-01-20); a search result for a myhighplains.com story (page not openable) says the October 2026 council again did not advance it. Public schools field club teams; a separate Texas Boys High School Volleyball state championship has run since 2019 with over 120 participating high schools (2026 edition played 2026-05-02 in Dallas, per Jesuit Dallas athletics). SPC private schools play boys' volleyball as a fall championship sport (Greenhill Evergreen recap of the Nov 2025 SPC championships). TAPPS status was not checked.",
+    "source": "https://kptimes.com/21207/sports/opinion-uil-needs-to-embrace-change-by-adding-boys-volleyball-girls-flag-football/"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 best private high schools in Texas (as republished by Stacker; niche.com returned 403)",
+      "url": "https://stacker.com/texas/best-private-high-schools-texas"
+    },
+    {
+      "label": "Niche 2027 best public high schools in Texas (as republished by Stacker)",
+      "url": "https://stacker.com/texas/best-public-high-schools-texas"
+    },
+    {
+      "label": "US News 2026-27 Best High Schools, Texas and national ranks (CultureMap Dallas, 2026-08-18)",
+      "url": "https://dallas.culturemap.com/news/city-life/us-news-best-schools-disd/"
+    },
+    {
+      "label": "US News 2026-27 Best High Schools, Houston-area ranks (CultureMap Houston, 2026-08-18)",
+      "url": "https://houston.culturemap.com/news/city-life/us-news-best-schools-hisd/"
+    },
+    {
+      "label": "2027 National Merit semifinalists, Texas schools with the most (Chron via Yahoo)",
+      "url": "https://www.yahoo.com/news/us/articles/texas-smartest-schools-see-produced-110001025.html"
+    },
+    {
+      "label": "2027 National Merit semifinalists, full Texas table by school (General Academic)",
+      "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+      "label": "Boys' volleyball: UIL status and Texas Boys High School Volleyball league (Kingwood Park Times, 2026-01-20)",
+      "url": "https://kptimes.com/21207/sports/opinion-uil-needs-to-embrace-change-by-adding-boys-volleyball-girls-flag-football/"
+    },
+    {
+      "label": "Boys' volleyball: 2026 Texas Boys High School Volleyball state championship (Jesuit Dallas athletics)",
+      "url": "https://jesuitrangers.org/news/2026/5/2/volleyball-jesuit-defeats-aggieland-for-third-place-in-thsvb-state-championship.aspx"
+    },
+    {
+      "label": "Boys' volleyball: SPC fall championships recap (Greenhill Evergreen, 2026-01-08)",
+      "url": "https://evergreen.greenhill.org/spc-fall-season-recap/"
+    },
+    {
+      "label": "Boys' volleyball in Texas background, SPC teams (VYPE, 2019-07-25)",
+      "url": "https://www.vype.com/a-growing-sport-boys-volleyball"
+    }
+  ],
+  "notes": "Selection built only from lists opened on 2026-12-30. No Harvard/Stanford/MIT matriculation data was opened at this stage, so ordering rests on Niche, US News and National Merit counts. Near misses with evidence: Clements HS (30-31 NMSF, Niche public #18), Saint Mary's Hall (Niche private #13), Keystone School (Niche private #19), Spring Branch Academic Institute (Niche public #3, 2 NMSF), Irma Lerma Rangel YWLS (US News #6 in Texas; national rank reported inconsistently as 45 and 15), Mansfield Frontier HS (US News #3 in Texas), Highland Park HS (15 NMSF), Episcopal School of Dallas, Jesuit Dallas, Alcuin School (Niche private #12)."
+}

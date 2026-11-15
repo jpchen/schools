@@ -1,0 +1,1413 @@
+{
+ "state": "TX",
+ "part": 2,
+ "schools": [
+  {
+   "id": "tx-cistercian-preparatory-school",
+   "name": "Cistercian Preparatory School",
+   "state": "TX",
+   "city": "Irving",
+   "metro": "Dallas-Fort Worth",
+   "website": "https://school.cistercian.org",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Cistercian monastic)",
+   "grades": "5-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 361,
+   "enrollmentHS": 182,
+   "gradClassSize": 45,
+   "tuition": {
+    "day": 27800,
+    "boarding": null,
+    "lower": 26400,
+    "year": "2026-27",
+    "note": "Form VIII (grade 12) tuition; a $1,000 registration fee is charged on top ($900 in Forms I-IV). Lower figure is Form I (grade 5), the entry grade."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 profile lists every college that admitted members of the classes of 2022-2026 (218 graduates, 204 colleges) and bolds the ones where students enrolled. Harvard and Stanford are bolded with no counts, so each is recorded as at least 1. MIT does not appear on the admit list at all, so 0.",
+    "source": "https://school.cistercian.org/wp-content/uploads/2026/10/2026-10-06-1802-school-profile-web.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1447,
+    "actAvg": 32,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Private High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on the school profile: class of 2027 mean SAT 1447 (36 tested) and mean ACT 32 (29 tested); the profile also reports National Merit semifinalists at 11% of the class. All-honors single-track curriculum with no AP courses (students sit AP exams on their own)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Single track ending in a yearlong college-level calculus course in Form VIII (listed as Integral Calculus for Dallas College credit); the school's AP FAQ lists seniors sitting the AP Calculus BC exam. Plus Upper School math electives",
+    "via": null,
+    "source": "https://school.cistercian.org/academics/math"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Forms III-IV (grades 7-8) introduce algebra; Euclidean geometry starts in Form V (grade 9). Single track, no acceleration.",
+    "source": "https://school.cistercian.org/academics/math"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The athletics page lists the full program: cross country and football (fall); basketball, soccer and swimming (winter); baseball, golf, tennis and track (spring). Cistercian is not in the SPC boys' volleyball standings.",
+    "source": "https://school.cistercian.org/athletics/"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Visual art and music in the early Middle School forms, then drama and art history; Upper School electives in theater history, film studies, technical theater, drawing, painting, screen printing and photography. No band, orchestra or choir is listed.",
+    "source": "https://school.cistercian.org/academics/fine-arts"
+   },
+   "highlights": "Boys' day school run by Cistercian monks; one class of about 45 moves together from grade 5 to graduation under a single Form Master, all in the same all-honors curriculum.",
+   "sources": [
+    {
+     "label": "2026-27 Academic Profile (enrollment, scores, National Merit, college list)",
+     "url": "https://school.cistercian.org/wp-content/uploads/2026/10/2026-10-06-1802-school-profile-web.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://school.cistercian.org/about/school-profile/"
+    },
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://school.cistercian.org/admissions/tuition-fees/"
+    },
+    {
+     "label": "Mathematics department",
+     "url": "https://school.cistercian.org/academics/math"
+    },
+    {
+     "label": "Athletics (sports by season)",
+     "url": "https://school.cistercian.org/athletics/"
+    },
+    {
+     "label": "Fine arts department",
+     "url": "https://school.cistercian.org/academics/fine-arts"
+    },
+    {
+     "label": "SPC 2026 boys volleyball standings",
+     "url": "https://www.spcsports.org/standings.aspx?path=mvball"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Texas, as republished by Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/texas/best-private-high-schools-texas"
+    },
+    {
+     "label": "General Academic: 2027 National Merit semifinalists by Texas school",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+     "label": "Common AP Questions (seniors take the Calculus BC exam; dual credit list)",
+     "url": "https://school.cistercian.org/?p=14460"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math: added the school's AP FAQ as supporting source that the Form VIII calculus course reaches BC level (no level change)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "arts",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-st-stephens-episcopal-school",
+   "name": "St. Stephen's Episcopal School",
+   "state": "TX",
+   "city": "Austin",
+   "metro": "Austin",
+   "website": "https://www.sstx.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 709,
+   "enrollmentHS": 501,
+   "gradClassSize": 126,
+   "tuition": {
+    "day": 41500,
+    "boarding": 81750,
+    "lower": 39850,
+    "year": "2026-27",
+    "note": "Day figure is Upper School tuition alone; with the facilities fee and food the school quotes $45,000. Boarding figure is the school's all-in total for a domestic Upper School boarder (tuition, $34,250 boarding supplement, fees, food); international boarders $85,200. Lower figure is grades 6-8 tuition. Boarding starts in grade 8."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 10,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's \"Classes of 2022-2026\" matriculation list, which gives a count per college. Class of 2026 alone: Harvard 1, Stanford 2, MIT 1.",
+    "source": "https://www.sstx.org/academics/college-counseling/college-matriculation"
+   },
+   "classSize": 18,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1368,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the 2026-27 school profile: mean SAT 1368 and mean ACT 30 for the classes of 2024-2026 (middle 50% 1260-1490 and 28-33); 27 National Merit semifinalists across those three classes. The school offers no AP courses; all Upper School courses are honors level."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Advanced Calculus BC, Multivariable Analysis, Linear Algebra, Advanced Statistics, Independent Study in Advanced Math",
+    "via": null,
+    "source": "https://www.sstx.org/academics/curriculum-catalog"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Middle School catalog tops out at Middle School Algebra I and Advanced Algebra I; geometry is listed as an Upper School course.",
+    "source": "https://www.sstx.org/academics/curriculum-catalog"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Boys' varsity, JV and middle school teams in the SPC (fall). SPC championship quarterfinalist in 2024, 2025 and 2026; won its opening-round match in 2025 and 2026 and finished 5-5 in conference in 2026.",
+    "source": "https://spcsports.org/tournaments/brackets/2026-Boys-Volleyball/135"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra, Sinfonietta and chamber music, jazz band and combo, Chorale and Madrigals, percussion and guitar ensembles, plus dance, theatre, film and visual arts; a year-round theatre academy.",
+    "source": "https://www.sstx.org/arts/music"
+   },
+   "highlights": "Day and boarding school (169 boarders among 501 Upper School students) with year-round soccer, swim, tennis and theatre academies; no AP courses.",
+   "sources": [
+    {
+     "label": "2026-27 School Profile (enrollment, class size, scores, National Merit, math sequence)",
+     "url": "https://resources.finalsite.net/images/v1790620366/sstxorg/eozmpy1hvmxhcizhdcww/2026-27_SSESSchoolProfile_web.pdf"
+    },
+    {
+     "label": "College matriculation, class of 2026 and classes of 2022-2026",
+     "url": "https://www.sstx.org/academics/college-counseling/college-matriculation"
+    },
+    {
+     "label": "Affordability and tuition 2026-27",
+     "url": "https://www.sstx.org/admission/tuition-affordability"
+    },
+    {
+     "label": "Curriculum catalog",
+     "url": "https://www.sstx.org/academics/curriculum-catalog"
+    },
+    {
+     "label": "Spartan teams (sports list)",
+     "url": "https://www.sstx.org/athletics/spartan-teams"
+    },
+    {
+     "label": "Music program",
+     "url": "https://www.sstx.org/arts/music"
+    },
+    {
+     "label": "SPC 2026 boys volleyball standings (which member schools field a team)",
+     "url": "https://www.spcsports.org/standings.aspx?path=mvball"
+    },
+    {
+     "label": "SPC 2026 boys volleyball championship bracket",
+     "url": "https://spcsports.org/tournaments/brackets/2026-Boys-Volleyball/135"
+    },
+    {
+     "label": "SPC 2025 boys volleyball championship bracket",
+     "url": "https://spcsports.org/tournaments/brackets/2025-Boys-Volleyball-Championship/108"
+    },
+    {
+     "label": "SPC 2024 boys volleyball championship bracket",
+     "url": "https://spcsports.org/tournaments/brackets/2024-SPC-Boys-Volleyball-Championship/88"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Texas, as republished by Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/texas/best-private-high-schools-texas"
+    },
+    {
+     "label": "General Academic: 2027 National Merit semifinalists by Texas school",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "gradClassSize: 125 had no source on any page opened; replaced with 126, the sum of the school's Class of 2026 matriculation list (a count of matriculants, not an official graduate count)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-kinkaid-school",
+   "name": "The Kinkaid School",
+   "state": "TX",
+   "city": "Houston",
+   "metro": "Houston",
+   "website": "https://www.kinkaid.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1532,
+   "enrollmentHS": null,
+   "gradClassSize": 151,
+   "tuition": {
+    "day": 38960,
+    "boarding": null,
+    "lower": 32110,
+    "year": "2026-27",
+    "note": "Upper School rate; Middle School $37,620; Lower School $32,110."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 profile lists colleges attended by the classes of 2023-2026 and bolds those the class of 2026 is attending, without counts. Stanford and MIT are bolded (recorded as at least 1 each); Harvard is listed for 2023-2026 but not bolded, so 0 for the class of 2026. Counts for earlier classes are not published.",
+    "source": "https://resources.finalsite.net/images/v1789143127/kinkaid/b32gkwatdt5xqbfb9x06/2026-27_Profile_Kinkaid.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1400,
+    "actAvg": 32,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 19,
+    "nicheGrade": "A+",
+    "nicheRank": "#17 Best Private High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 rests on Niche's user-reported averages (SAT 1400, ACT 32; snapshot of 2025-12-14), which sit at the bottom edge of the band. The school publishes only middle-50% ranges for the class of 2026: SAT 1220-1480, ACT 29-34. 9 National Merit finalists in the class of 2026 (151 seniors); 19 AP and 6 post-AP \"College Level\" courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC, Multivariable Calculus (CL), Linear Algebra (CL), Differential Equations (CL), AP Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1789143127/kinkaid/b32gkwatdt5xqbfb9x06/2026-27_Profile_Kinkaid.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Grade 8 options are Algebra, Honors Algebra and Honors Geometry (Middle School curriculum guide dated 8/6/23).",
+    "source": "https://drive.google.com/file/d/1drsEj4v9A1VUu_Toa-mEFU-INKyQaNB7/view"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Boys' varsity, JV and middle school teams in the SPC (fall). Lost its opening match at the SPC championship in 2024, 2025 and 2026; 1-9 in conference in 2026.",
+    "source": "https://www.kinkaid.org/athletics/teams"
+   },
+   "arts": {
+    "level": 3,
+    "text": "62,500 sq ft Katz Performing Arts Center; band, choir and orchestra, dance and theatre, visual arts and media; 56 Upper School arts courses. The profile cites Tommy Tune Award winners and Best in Show at the Houston Rodeo art competition.",
+    "source": "https://www.kinkaid.org/arts"
+   },
+   "highlights": "Houston's oldest independent school (1906); post-AP \"College Level\" courses in linear algebra, differential equations and multivariable calculus.",
+   "sources": [
+    {
+     "label": "College Admission Profile 2026-27 (enrollment, class of 2026 testing, advanced courses, matriculation)",
+     "url": "https://resources.finalsite.net/images/v1789143127/kinkaid/b32gkwatdt5xqbfb9x06/2026-27_Profile_Kinkaid.pdf"
+    },
+    {
+     "label": "Affording Kinkaid: 2026-27 tuition rates",
+     "url": "https://www.kinkaid.org/admission/affording-kinkaid"
+    },
+    {
+     "label": "Athletics teams list",
+     "url": "https://www.kinkaid.org/athletics/teams"
+    },
+    {
+     "label": "Arts overview",
+     "url": "https://www.kinkaid.org/arts"
+    },
+    {
+     "label": "Middle School curriculum guide (updated 8/6/23)",
+     "url": "https://drive.google.com/file/d/1drsEj4v9A1VUu_Toa-mEFU-INKyQaNB7/view"
+    },
+    {
+     "label": "Niche profile, archived 2025-12-14 (user-reported SAT/ACT averages)",
+     "url": "http://web.archive.org/web/20251214041239/https://www.niche.com/k12/the-kinkaid-school-houston-tx/"
+    },
+    {
+     "label": "SPC 2026 boys volleyball standings (which member schools field a team)",
+     "url": "https://www.spcsports.org/standings.aspx?path=mvball"
+    },
+    {
+     "label": "SPC 2026 boys volleyball championship bracket",
+     "url": "https://spcsports.org/tournaments/brackets/2026-Boys-Volleyball/135"
+    },
+    {
+     "label": "SPC 2025 boys volleyball championship bracket",
+     "url": "https://spcsports.org/tournaments/brackets/2025-Boys-Volleyball-Championship/108"
+    },
+    {
+     "label": "SPC 2024 boys volleyball championship bracket",
+     "url": "https://spcsports.org/tournaments/brackets/2024-SPC-Boys-Volleyball-Championship/88"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Texas, as republished by Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/texas/best-private-high-schools-texas"
+    },
+    {
+     "label": "General Academic: 2027 National Merit semifinalists by Texas school",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    }
+   ],
+   "dated": [
+    "math8"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-awty-international-school",
+   "name": "The Awty International School",
+   "state": "TX",
+   "city": "Houston",
+   "metro": "Houston",
+   "website": "https://www.awty.org",
+   "control": "private",
+   "kind": "International",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1836,
+   "enrollmentHS": null,
+   "gradClassSize": 116,
+   "tuition": {
+    "day": 38070,
+    "boarding": null,
+    "lower": 31240,
+    "year": "2026-27",
+    "note": "Grades 9-12 rate; grades 6-8 $35,050; K-5 $31,240; PK3-PK4 $30,180. New-student, registration and capital fees are extra."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2021-26",
+    "years": 6,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Lower bounds, not exact counts. The school's lists mark attended colleges in bold without numbers. 2021-2025 list: Harvard, Stanford and MIT are all bold (at least 1 each). 2026 list in the 2026-27 profile: Harvard is bold (at least 1 more); Stanford and MIT do not appear among the 2026 acceptances at all. Bold was read from a rendered image of each PDF page.",
+    "source": "https://resources.finalsite.net/images/v1789482008/awty/dnmv5rregobbtu2avo3c/AwtySchoolProfile2026-27.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on National Merit: 12 semifinalists in the class of 2026, which had 116 graduates (10.3%); 9 in the class of 2027 (133 seniors, about 7%). Every graduate sits the IB Diploma or the French Baccalaureate: 2025 IB average 32.0 points against 30.8 worldwide, French Bac pass rate 100% in 2024-2026. No AP courses; SAT and ACT averages are not published."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Mathematics: Analysis and Approaches HL (International section); Mathematics specialty with \"Math Advanced (Expert)\" in the French Baccalaureate section",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1789482008/awty/dnmv5rregobbtu2avo3c/AwtySchoolProfile2026-27.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The Middle School curriculum lists \"Algebra I/Geometry\" as the 8th grade math course (and \"Pre-Algebra/Algebra I\" before it); how students are split between the two is not stated.",
+    "source": "https://www.awty.org/academics/middle-school/curriculum"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Boys' varsity team in the SPC (fall). SPC championship third place in 2024 (lost the semifinal 2-3 to eventual champion St. Mark's), fourth in 2025, quarterfinalist in 2026.",
+    "source": "https://spcsports.org/tournaments/brackets/2024-SPC-Boys-Volleyball-Championship/88"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, choir, orchestra, theatre and dance plus visual arts, photography and film, housed in a Performing Arts and Athletic Center.",
+    "source": "https://www.awty.org/arts"
+   },
+   "highlights": "Bilingual international school with a French Ministry-accredited section; every student graduates with the IB Diploma or the French Baccalaureate alongside a US diploma.",
+   "sources": [
+    {
+     "label": "2026-27 School Profile (enrollment, class sizes, IB and French Bac results, National Merit)",
+     "url": "https://resources.finalsite.net/images/v1789482008/awty/dnmv5rregobbtu2avo3c/AwtySchoolProfile2026-27.pdf"
+    },
+    {
+     "label": "College acceptances and matriculations 2021-2025",
+     "url": "https://www.awty.org/uploaded/academics/college_counseling/Awty_College_Acceptances_Matriculations_2021-2025.pdf"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.awty.org/admissions/tuition"
+    },
+    {
+     "label": "Upper School curriculum",
+     "url": "https://www.awty.org/academics/upper-school/curriculum"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://www.awty.org/academics/middle-school/curriculum"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.awty.org/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.awty.org/arts"
+    },
+    {
+     "label": "SPC 2026 boys volleyball standings (which member schools field a team)",
+     "url": "https://www.spcsports.org/standings.aspx?path=mvball"
+    },
+    {
+     "label": "SPC 2026 boys volleyball championship bracket",
+     "url": "https://spcsports.org/tournaments/brackets/2026-Boys-Volleyball/135"
+    },
+    {
+     "label": "SPC 2025 boys volleyball championship bracket",
+     "url": "https://spcsports.org/tournaments/brackets/2025-Boys-Volleyball-Championship/108"
+    },
+    {
+     "label": "SPC 2024 boys volleyball championship bracket",
+     "url": "https://spcsports.org/tournaments/brackets/2024-SPC-Boys-Volleyball-Championship/88"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Texas, as republished by Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/texas/best-private-high-schools-texas"
+    },
+    {
+     "label": "General Academic: 2027 National Merit semifinalists by Texas school",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was all null (\"bold could not be read\"). Rendering the PDFs shows the bold marking: Harvard, Stanford, MIT attended in 2021-2025; Harvard attended in 2026, Stanford and MIT absent from 2026 acceptances. Recorded as floors Harvard 2, Stanford 1, MIT 1 over classes 2021-26"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-village-school",
+   "name": "The Village School",
+   "state": "TX",
+   "city": "Houston",
+   "metro": "Houston",
+   "website": "https://www.thevillageschool.com",
+   "control": "private",
+   "kind": "International",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 1982,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 35373,
+    "boarding": 93730,
+    "lower": 30108,
+    "year": "2026-27",
+    "note": "Grades 9-12 day rate; kindergarten through grade 4 $30,108. Boarding figure is the 7-day total ($86,230 tuition plus $7,500 student fee); 5-day boarding totals $76,484."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "From the school's \"Class 2026 College Destinations\" graphic, which lists the institutions the class will attend (81 stated) without counts. Stanford is on it (recorded as at least 1); Harvard and MIT are not. The 2024-25 profile names all three among colleges attended, without counts or years.",
+    "source": "https://www.nordangliaeducation.com/village-houston/academic-excellence/college-counselling"
+   },
+   "classSize": 18,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1370,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 13,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3: Niche user-reported averages of SAT 1370 and ACT 31 (snapshot of 2025-12-13) and a top-10 Texas rank on Niche. The school does not publish test averages. IB Diploma school (143 IB Diploma graduates listed for the class of 2026) that also runs AP courses; enrollment is Niche's figure."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB/BC, AP Statistics, IB Mathematics: Analysis and Approaches HL",
+    "via": null,
+    "source": "https://www.nordangliaeducation.com/village-houston/-/media/village-houston/academic-excellence/college-counseling/2024-25-village-school-profile.pdf"
+   },
+   "math8": {
+    "level": 4,
+    "text": "The school says 8th grade math options include geometry, pre-algebra, algebra 1 and algebra 2.",
+    "source": "https://www.nordangliaeducation.com/village-houston/academic-excellence/middle-school"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "MaxPreps lists a varsity boys' volleyball team for the school (13077 Westella Dr) with seasons back to 2022-23; spring 2026 record 0-2 (two losses to Summer Creek), no playoff results. The school's own athletics site could not be opened.",
+    "source": "https://www.maxpreps.com/tx/houston/village-vikings/volleyball/boys/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, choir, orchestra, drama, dance and visual arts; uses Juilliard Creative Classroom materials through Nord Anglia's collaboration with Juilliard; IB Dance, Music, Theatre and Visual Arts.",
+    "source": "https://www.nordangliaeducation.com/village-houston/academic-excellence/arts"
+   },
+   "highlights": "Nord Anglia school in Houston's Energy Corridor with 5-day and 7-day high school boarding and students from more than 80 countries.",
+   "sources": [
+    {
+     "label": "Day tuition 2026-27",
+     "url": "https://www.nordangliaeducation.com/village-houston/admissions/tuition-fees-financial-aid"
+    },
+    {
+     "label": "Boarding tuition 2026-27",
+     "url": "https://www.nordangliaeducation.com/village-houston/admissions/boarding-fees"
+    },
+    {
+     "label": "College counseling page (class of 2026 destinations graphic)",
+     "url": "https://www.nordangliaeducation.com/village-houston/academic-excellence/college-counselling"
+    },
+    {
+     "label": "2024-25 school profile (ratio, class size, course list)",
+     "url": "https://www.nordangliaeducation.com/village-houston/-/media/village-houston/academic-excellence/college-counseling/2024-25-village-school-profile.pdf"
+    },
+    {
+     "label": "High School curriculum",
+     "url": "https://www.nordangliaeducation.com/village-houston/academic-excellence/high-school"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://www.nordangliaeducation.com/village-houston/academic-excellence/middle-school"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://www.nordangliaeducation.com/village-houston/academic-excellence/arts"
+    },
+    {
+     "label": "Niche profile, archived 2025-12-13 (user-reported SAT/ACT averages)",
+     "url": "http://web.archive.org/web/20251213061946/https://www.niche.com/k12/the-village-school-houston-tx/"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Texas, as republished by Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/texas/best-private-high-schools-texas"
+    },
+    {
+     "label": "General Academic: 2027 National Merit semifinalists by Texas school",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+     "label": "MaxPreps: Village boys volleyball",
+     "url": "https://www.maxpreps.com/tx/houston/village-vikings/volleyball/boys/"
+    }
+   ],
+   "dated": [
+    "math",
+    "classSize",
+    "studentTeacherRatio"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was all null; the Class of 2026 destinations graphic is a list of institutions attended, so recorded Stanford at least 1, Harvard 0, MIT 0 for 2026 (floor)",
+     "volleyball: the cited athletics site could not be opened (bot wall); boys' varsity team confirmed on MaxPreps instead, text and source replaced, level 1 kept"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "arts",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-john-cooper-school",
+   "name": "The John Cooper School",
+   "state": "TX",
+   "city": "The Woodlands",
+   "metro": "Houston",
+   "website": "https://www.johncooper.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1401,
+   "enrollmentHS": 539,
+   "gradClassSize": 128,
+   "tuition": {
+    "day": 36240,
+    "boarding": null,
+    "lower": 32300,
+    "year": "2026-27",
+    "note": "Upper School rate; Middle School $34,775; Lower School $32,300. One-time $1,000 new student fee."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 2,
+    "mit": 2,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From \"Matriculation - Class of 2022-2026\" in the 2026-27 profile (625 graduates); colleges without a number have one matriculant.",
+    "source": "https://www.johncooper.org/ftpimages/798/download/download_1493864.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1373,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 22,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the 2026-27 school profile: mean SAT 1373 (125 tested, middle 50% 1295-1480) and mean ACT 30 (18 tested). 22 AP courses with 95% of scores at 3 or higher."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC, Linear Algebra and Differential Equations (on campus); Multivariable Calculus I-II and Number Theory through Global Online Academy",
+    "via": null,
+    "source": "https://www.johncooper.org/ftpimages/798/download/download_1493864.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Grade 8 math by placement: Introduction to Algebra, Algebra 1, Integrated Algebra or Advanced Geometry.",
+    "source": "https://www.johncooper.org/ftpimages/798/download/download_7172274.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The team pages list a single volleyball program (6th grade through varsity) while other sports are split into boys' and girls' teams, and John Cooper is not in the SPC boys' volleyball standings.",
+    "source": "https://www.johncooper.org/athletics/team-pages"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Glenn Performing Arts Center with a 500-seat main stage and 125-seat black box; band and wind ensemble, choir, dance, drama and technical theater; 28 arts courses. The profile reports 18 All-State musicians and 37 Scholastic Art and Writing honorees last year.",
+    "source": "https://www.johncooper.org/about/cooper-at-a-glance"
+   },
+   "highlights": "PK-12 day school in The Woodlands; adds Global Online Academy courses to an on-campus sequence that reaches linear algebra and differential equations.",
+   "sources": [
+    {
+     "label": "2026-2027 Profile (enrollment, scores, AP, course list, matriculation 2022-2026)",
+     "url": "https://www.johncooper.org/ftpimages/798/download/download_1493864.pdf"
+    },
+    {
+     "label": "Cooper at a Glance (division enrollment, tuition, facilities)",
+     "url": "https://www.johncooper.org/about/cooper-at-a-glance"
+    },
+    {
+     "label": "Tuition and fee schedule 2026-27",
+     "url": "https://www.johncooper.org/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "Upper School Curriculum Guide 2026-2027",
+     "url": "https://www.johncooper.org/ftpimages/798/download/download_7172303.pdf"
+    },
+    {
+     "label": "Middle School Curriculum Guide 2026-2027",
+     "url": "https://www.johncooper.org/ftpimages/798/download/download_7172274.pdf"
+    },
+    {
+     "label": "Athletics team pages",
+     "url": "https://www.johncooper.org/athletics/team-pages"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://www.johncooper.org/fine-arts/performing-arts"
+    },
+    {
+     "label": "SPC 2026 boys volleyball standings",
+     "url": "https://www.spcsports.org/standings.aspx?path=mvball"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Texas, as republished by Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/texas/best-private-high-schools-texas"
+    },
+    {
+     "label": "General Academic: 2027 National Merit semifinalists by Texas school",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "arts",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-debakey-high-school-for-health-professions",
+   "name": "Michael E. DeBakey High School for Health Professions",
+   "state": "TX",
+   "city": "Houston",
+   "metro": "Houston",
+   "website": "https://debakey.houstonisd.org",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Houston ISD magnet: applicants need a minimum matrix score of 80 and must live in HISD; seats are then filled by lottery.",
+   "enrollment": 928,
+   "enrollmentHS": 928,
+   "gradClassSize": 232,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 1,
+    "window": "2025",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the class of 2025 matriculation table in the 2025-26 school profile (173 graduates), which gives a count for each college. MIT 1; Harvard and Stanford are not on it.",
+    "source": "https://resources.finalsite.net/images/v1769541216/houstonisdorg/zhmdxco3r3nft85sjmzn/SchoolProfile2025-2026.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1247,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 18,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 22,
+    "nicheGrade": "A+",
+    "nicheRank": "#9 Best Public High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": "#91 National, #9 Texas (2026-27 edition)",
+    "text": "Level 4 on US News: #91 nationally in the 2026-27 edition (CultureMap Houston report; #75 the year before per the school profile). School-wide 2025 average SAT 1247; 8 National Merit finalists in the class of 2025 (4.6%) and 18 semifinalists in the class of 2027."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB or BC, AP Statistics",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1w5fqAffqhUWJ2-G7SCBkjv146x_vFe8g/view"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The school's athletics page lists its sports as running (boys and girls), soccer (boys and girls), volleyball (girls) and basketball (boys and girls).",
+    "source": "https://debakey.houstonisd.org/athletics-extracurriculars/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Theatre (a musical each year and UIL One Act Play, in a black box theatre), a full orchestra of about 80, and visual arts with Scholastic Gold and Silver Keys. No band or choir is listed.",
+    "source": "https://debakey.houstonisd.org/academics-programs/fine-arts"
+   },
+   "highlights": "Health-professions magnet founded in 1972 with Baylor College of Medicine; every student takes a health science course each year and does a preceptorship in the Texas Medical Center.",
+   "sources": [
+    {
+     "label": "School Profile 2025-2026 (enrollment, SAT, AP, National Merit, class of 2025 matriculation)",
+     "url": "https://resources.finalsite.net/images/v1769541216/houstonisdorg/zhmdxco3r3nft85sjmzn/SchoolProfile2025-2026.pdf"
+    },
+    {
+     "label": "Four-year course sequence",
+     "url": "https://drive.google.com/file/d/1w5fqAffqhUWJ2-G7SCBkjv146x_vFe8g/view"
+    },
+    {
+     "label": "Athletics (sports offered)",
+     "url": "https://debakey.houstonisd.org/athletics-extracurriculars/athletics"
+    },
+    {
+     "label": "Fine arts department",
+     "url": "https://debakey.houstonisd.org/academics-programs/fine-arts"
+    },
+    {
+     "label": "Admission process",
+     "url": "https://debakey.houstonisd.org/admissions/admission-process"
+    },
+    {
+     "label": "US News 2026-27 ranks for Houston-area schools (CultureMap Houston)",
+     "url": "https://houston.culturemap.com/news/city-life/us-news-best-schools-hisd/"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Texas, as republished by Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/texas/best-public-high-schools-texas"
+    },
+    {
+     "label": "General Academic: 2027 National Merit semifinalists by Texas school",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball text: added running to the sports list and removed the claim that students may play at their zoned high school, which is not on the page (level 0 unchanged)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "selective",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-westwood-high-school",
+   "name": "Westwood High School",
+   "state": "TX",
+   "city": "Austin",
+   "metro": "Austin",
+   "website": "https://westwood.roundrockisd.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Round Rock ISD high school that also houses the district's International Baccalaureate magnet program.",
+   "enrollment": 2819,
+   "enrollmentHS": 2819,
+   "gradClassSize": 679,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 8,
+    "mit": 5,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Summed from the counseling office's senior-survey spreadsheets of where graduates chose to attend: 2026 Harvard 1, Stanford 3, MIT 2; 2025 Stanford 4, MIT 3; 2024 Stanford 1. Self-reported by seniors, so a floor in practice: the 2024 sheet covers about 450 responses.",
+    "source": "https://docs.google.com/document/d/1rc7wqmq87naX6E-sDPr5VNAK226CPXmWEtZjfi-ez3o/edit"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1240,
+    "actAvg": 28.7,
+    "nationalMerit": {
+     "semifinalists": 43,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": 29,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Public High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the 2026-27 school profile: class of 2026 ACT composite 28.7 (129 tested); SAT section means 615 and 625 (1,000 tested), about 1240. 63 National Merit semifinalists in the class of 2026 (9.3% of 679 graduates) and 43 in the class of 2027. AP and IB Diploma (88 IB diplomas in 2026). The US News page could not be opened."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC, Multivariable Calculus, IB Math Analysis HL, AP Statistics, Discrete Mathematics for Computer Science; Calculus III also available as Austin Community College dual credit",
+    "via": null,
+    "source": "http://westwoodcourseplanner.netlify.app/"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "MaxPreps lists a Round Rock Westwood varsity boys' volleyball team: spring 2026 record 0-4 (0-2 district), with losses to Bowie, Round Rock, Stony Point and Vista Ridge; no playoff results. The school athletics site lists volleyball under women's sports only.",
+    "source": "https://www.maxpreps.com/tx/austin/round-rock-westwood-warriors/volleyball/boys/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, choir, orchestra and theatre programs plus IB Dance, Music, Theatre and Visual Arts, and AP Music Theory, Art History and Studio Art.",
+    "source": "https://docs.google.com/document/d/1vFTlSloxIXCRsDTdit3WAErIDy0IVrrgA2L8LWxXh98/edit"
+   },
+   "highlights": "Large comprehensive public high school with a district IB magnet; among the top National Merit producers in Texas (63 semifinalists in the class of 2026).",
+   "sources": [
+    {
+     "label": "2026-2027 School Profile (class of 2026 size, National Merit, AP/IB courses, ACT/SAT)",
+     "url": "https://docs.google.com/document/d/1vFTlSloxIXCRsDTdit3WAErIDy0IVrrgA2L8LWxXh98/edit"
+    },
+    {
+     "label": "Counseling: where Westwood graduates attend college",
+     "url": "https://docs.google.com/document/d/1rc7wqmq87naX6E-sDPr5VNAK226CPXmWEtZjfi-ez3o/edit"
+    },
+    {
+     "label": "Senior survey 2026 (attendance counts by college)",
+     "url": "https://docs.google.com/spreadsheets/d/1Ofmla2ia_wzupWXnZXCypWH2Rz-lTQY88SfE9IK4Z6A/edit"
+    },
+    {
+     "label": "Senior survey 2025",
+     "url": "https://docs.google.com/spreadsheets/d/1JJ9OibWQ5Ozo6PdK1x-MLTGKOWZmHBSaVW0Phpe6OWg/edit"
+    },
+    {
+     "label": "Senior survey 2024",
+     "url": "https://docs.google.com/spreadsheets/d/1dVYGCr48ZCwjzLYnOGOqvKC_a9smA1UQBigmEYrxTuQ/edit"
+    },
+    {
+     "label": "About our school, archived 2026-06-17 (enrollment from latest TAPR)",
+     "url": "https://web.archive.org/web/20260617194449/https://westwood.roundrockisd.org/o/westwood/page/about-us"
+    },
+    {
+     "label": "Programs (athletics and fine arts links)",
+     "url": "https://westwood.roundrockisd.org/o/westwood/page/programs"
+    },
+    {
+     "label": "Westwood Course Advisor (course list)",
+     "url": "http://westwoodcourseplanner.netlify.app/"
+    },
+    {
+     "label": "Round Rock ISD 2027-28 High School Course Catalog",
+     "url": "https://docs.google.com/document/d/1tQZwTdZcexAHQCge8W5huj5ibQrB6HGuki3mkawGqbc/edit"
+    },
+    {
+     "label": "Westwood athletics site (sports menu)",
+     "url": "https://westwoodwarriors.com/landing/index"
+    },
+    {
+     "label": "Wikipedia (IB magnet status)",
+     "url": "https://en.wikipedia.org/wiki/Westwood_High_School_(Austin,_Texas)"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Texas, as republished by Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/texas/best-public-high-schools-texas"
+    },
+    {
+     "label": "General Academic: 2027 National Merit semifinalists by Texas school",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    {
+     "label": "MaxPreps: Round Rock Westwood boys volleyball",
+     "url": "https://www.maxpreps.com/tx/austin/round-rock-westwood-warriors/volleyball/boys/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball: level 0 was wrong; MaxPreps shows a varsity boys' team that played spring 2026 (0-4), so level 1 with new text and source",
+     "arts: removed the Bands of America Grand Nationals claim (the cited article would not load and no other source confirmed it); source changed to the school profile",
+     "sources: about-us page read through a Wayback snapshot of 2026-06-17 (live page would not load); enrollment 2,819 confirmed there"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "volleyball",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "tx-strake-jesuit-college-preparatory",
+   "name": "Strake Jesuit College Preparatory",
+   "state": "TX",
+   "city": "Houston",
+   "metro": "Houston",
+   "website": "https://www.strakejesuit.org",
+   "control": "private",
+   "kind": "Jesuit",
+   "religion": "Catholic (Jesuit)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1433,
+   "enrollmentHS": 1433,
+   "gradClassSize": 365,
+   "tuition": {
+    "day": 29970,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2023-25",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's \"College Acceptances & Enrollments 2023-2025\" list has an Accepted column and an Enrolled column, without counts. Harvard and Stanford are in the Enrolled column (recorded as at least 1 each); MIT is in neither column, so 0.",
+    "source": "https://www.strakejesuit.org/ftpimages/1550/download/download_3642368.pdf"
+   },
+   "classSize": 21,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published as a rate; the profile says there are over 800 applications for 350 places in an incoming class.",
+    "source": "https://strakejesuit.myschoolapp.com/ftpimages/1550/download/download_2726383.pdf"
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1268,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 21,
+     "year": 2027,
+     "source": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#11 Best Private High School in Texas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 2 on the school's own profile for the class of 2026 (365 students): SAT section averages of 635 and 633, about 1268; ACT section averages 27-29. The top of the class is much stronger than the average: 21 National Merit semifinalists in the class of 2027 and 2,703 AP exams in 2024-25 with 88% at 3 or higher."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC, AC Multivariable Calculus, AP Statistics",
+    "via": null,
+    "source": "https://strakejesuit.myschoolapp.com/ftpimages/1550/download/download_2726383.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Varsity and JV volleyball teams (boys' school) with a fall 2026 schedule against Episcopal, Kinkaid and St. John's. MaxPreps shows a spring 2026 season (2-5) ending with a playoff match, a 1-3 loss to Harmony School of Advancement on 2026-04-25.",
+    "source": "https://www.maxpreps.com/tx/houston/strake-jesuit-fighting-crusaders/volleyball/boys/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, string orchestra, mixed chorus and theater (the Southwell Players, in the Lowman Theater), run jointly with St. Agnes Academy, plus visual arts and AP Music Theory.",
+    "source": "https://www.strakejesuit.org/student-life/arts"
+   },
+   "highlights": "Houston's Jesuit boys' school; a private school that competes in the public-school UIL, with about 80% of students playing a sport.",
+   "sources": [
+    {
+     "label": "School Profile 2025, class of 2026 (enrollment, scores, class size, AP, course list)",
+     "url": "https://strakejesuit.myschoolapp.com/ftpimages/1550/download/download_2726383.pdf"
+    },
+    {
+     "label": "College acceptances and enrollments 2023-2025",
+     "url": "https://www.strakejesuit.org/ftpimages/1550/download/download_3642368.pdf"
+    },
+    {
+     "label": "Tuition and affordability 2026-27",
+     "url": "https://www.strakejesuit.org/admissions/tuition-and-affordability"
+    },
+    {
+     "label": "College readiness page",
+     "url": "https://www.strakejesuit.org/academics/college-readiness"
+    },
+    {
+     "label": "Athletics (teams list)",
+     "url": "https://www.strakejesuit.org/athletics"
+    },
+    {
+     "label": "Varsity volleyball team page, 2026-27 schedule",
+     "url": "https://www.strakejesuit.org/team-detail?fromId=237574&Team=330491"
+    },
+    {
+     "label": "MaxPreps: Strake Jesuit boys volleyball",
+     "url": "https://www.maxpreps.com/tx/houston/strake-jesuit-fighting-crusaders/volleyball/boys/"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.strakejesuit.org/student-life/arts"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Texas, as republished by Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/texas/best-private-high-schools-texas"
+    },
+    {
+     "label": "General Academic: 2027 National Merit semifinalists by Texas school",
+     "url": "https://generalacademic.com/houstons-national-merit-semifinalists-for-2026-2027/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.nationalMerit.semifinalists: 22 corrected to 21 (the cited list has 21 Strake Jesuit names for the class of 2027); text updated to match",
+     "volleyball text: added the 2-5 spring 2026 record from MaxPreps (level unchanged)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "admitRate.note",
+     "arts",
+     "grades",
+     "gender",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}
