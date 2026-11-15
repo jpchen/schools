@@ -1,0 +1,1073 @@
+{
+ "state": "OH",
+ "part": 2,
+ "schools": [
+  {
+   "id": "oh-william-mason-high-school",
+   "name": "William Mason High School",
+   "state": "OH",
+   "city": "Mason",
+   "metro": "Cincinnati",
+   "website": "https://mhs.masonohioschools.com",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district public high school (Mason City Schools)",
+   "enrollment": 3414,
+   "enrollmentHS": 3414,
+   "gradClassSize": 898,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for district residents."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile gives no college-by-college list; no Harvard / Stanford / MIT counts are published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 25,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1271,
+    "actAvg": 23.6,
+    "nationalMerit": {
+     "semifinalists": 20,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1793814813/masonohioschoolscom/ju9sokd14giqpc1mfls1/2026MasonHSProfile8312026.pdf"
+    },
+    "apCount": 28,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Public High Schools in Ohio (Niche 2027, as reproduced by Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the Niche criterion: #6 public high school in Ohio in Niche's 2027 list (via Stacker; Niche itself blocks automated access). School profile (dated 31 Aug 2026): 2026 SAT cohort mean 1271 (625 reading/writing, 646 math), class of 2025 ACT composite 23.6 (the ACT is state-funded for all juniors), 20 National Merit semifinalists and 40 commended in the class of 2026 out of a class of roughly 900 (about 2%), 28 AP courses in 2026-27. US News rank not found in this session."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC and AP Statistics are the highest math courses in the Program of Studies; no multivariable calculus or linear algebra listed",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1zE_OTb55hxUmsZpwKjhUwPVazufzgxHkkP--hIZimpE/edit?tab=t.0"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "OHSAA Division I team. Won its opening regional-tournament match in 2025 (3-0 over Lebanon) and 2026 (3-2 over Walnut Hills), then lost in the next round both years (Elder 2025, Lakota East 2026); lost its opener to Elder in 2024. Every entered team plays in the OHSAA tournament, so level 2 here rests on tournament wins, not on a league title.",
+    "source": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=5270"
+   },
+   "arts": {
+    "level": 3,
+    "text": "District arts page: marching band 'consistently ranks among the top marching bands in the US' and has marched in the Rose Parade; Symphonic Band and Wind Symphony have performed at Carnegie Hall; the only Ohio band program with both the Sudler Flag and Sudler Shield; nationally ranked orchestra program. Program of Studies lists four orchestras, multiple bands and choirs, theater and technical theater, AP Music Theory, AP Art History and AP Studio Art.",
+    "source": "https://www.masonohioschools.com/opportunities/arts-activities"
+   },
+   "highlights": "Ohio's largest high school by this list (about 3,400 students) with 20 National Merit semifinalists in the class of 2026 and a nationally decorated band program.",
+   "sources": [
+    {
+     "label": "Mason High School Profile (dated 31 Aug 2026): enrollment by class, SAT/ACT, National Merit, AP list",
+     "url": "https://resources.finalsite.net/images/v1793814813/masonohioschoolscom/ju9sokd14giqpc1mfls1/2026MasonHSProfile8312026.pdf"
+    },
+    {
+     "label": "Mason HS Program of Studies 2025-26 (math sequence, arts courses)",
+     "url": "https://docs.google.com/document/d/1zE_OTb55hxUmsZpwKjhUwPVazufzgxHkkP--hIZimpE/edit?tab=t.0"
+    },
+    {
+     "label": "Mason HS 'About MHS' page (links to profile and Program of Studies)",
+     "url": "https://mhs.masonohioschools.com/aboutmhs"
+    },
+    {
+     "label": "Mason City Schools arts and activities page",
+     "url": "https://www.masonohioschools.com/opportunities/arts-activities"
+    },
+    {
+     "label": "Mason City Schools 'About' page",
+     "url": "https://www.masonohioschools.com/about-us"
+    },
+    {
+     "label": "Stacker: best public high schools in Ohio (Niche 2027): rank, grade, 25:1 ratio",
+     "url": "https://stacker.com/stories/ohio/best-public-high-schools-ohio"
+    },
+    {
+     "label": "OHSAA 2026 Division I Region 4 boys volleyball bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=5270"
+    },
+    {
+     "label": "OHSAA 2025 Division I Region 4 boys volleyball bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=4517"
+    },
+    {
+     "label": "OHSAA 2024 Division I Region 4 boys volleyball bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=3603"
+    },
+    {
+     "label": "OHSAA 2026 Division I boys volleyball regional assignments",
+     "url": "https://ohsaaweb.blob.core.windows.net/files/Sports/Volleyball%20-%20Boys/2026/26_DI_BVB_Regional_Assign.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (none published in the school profile)",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-indian-hill-high-school",
+   "name": "Indian Hill High School",
+   "state": "OH",
+   "city": "Cincinnati",
+   "metro": "Cincinnati",
+   "website": "https://www.indianhillschools.org/hs.aspx",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district public high school (Indian Hill Exempted Village School District)",
+   "enrollment": 667,
+   "enrollmentHS": 667,
+   "gradClassSize": 165,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for district residents."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Counted from the district's Class of 2026 Senior Profile, which lists each graduate's destination ('current as of May 15, 2026'): two graduates to Harvard, none to Stanford or MIT. One class only.",
+    "source": "https://www.indianhillschools.org/downloads/2026SeniorProfile_v5.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1201,
+    "actAvg": 28.2,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2027,
+     "source": "https://www.indianhillschools.org/downloads/5570882d_RTF.rtf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High Schools in Ohio (Niche 2027, as reproduced by Stacker)",
+    "usNewsRank": "#10 in Ohio, #351 National (US News, reported by Local 12 on 23 Aug 2026)",
+    "text": "Level 3 on the Niche criterion: #1 public high school in Ohio in Niche's 2027 list (via Stacker). School profile, fall 2026: class of 2026 ACT composite 28.2 (94 test takers) and SAT 606 ERW + 595 math = 1201 (148 test takers); 7 National Merit semifinalists and 9 commended in the class of 2027 (about 4% of a class near 165); 1,320 AP exams in 2025-26 with 89% scoring 3 or better. US News #351 national is outside the top 250."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Multivariable Calculus (year course: Calculus BC topics in semester 1, multivariable in semester 2), Discrete Mathematics, AP Calculus AB, AP Statistics; no linear algebra course listed",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1AtwCDrfv7VyEXpJYJuMll6tst-s_xT2jiPeSsJU-hC0/edit?tab=t.0"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "OHSAA Division II team. Listed in the 2025 and 2026 regional assignments but not in 2024. In 2025 it won its opening tournament match 3-0 over Wyoming, then lost to Bishop Fenwick; in 2026 it lost its opener 0-3 to Mt. Healthy. Every entered team plays in the OHSAA tournament, so level 2 rests on the single 2025 tournament win.",
+    "source": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=4521"
+   },
+   "arts": {
+    "level": 3,
+    "text": "The district runs an 'IH Arts Conservatory' at the high school: freshman, concert and auditioned Premieres choirs, orchestra plus auditioned chamber orchestra, concert band, marching band, jazz ensemble, pit orchestra, piano lab, AP Music Theory and a post-AP Advanced Music Theory and Composition course, dance, theatre and costume design. The fall 2026 profile cites repeated NAMM Best Communities for Music Education recognition, OMEA All-State selections and a Carnegie Hall performance.",
+    "source": "https://www.indianhillschools.org/IHArtsConservatoryatIHHS.aspx"
+   },
+   "highlights": "Small, wealthy suburban district high school (about 165 per class) ranked #1 among Ohio publics by Niche, with a published student-by-student college list.",
+   "sources": [
+    {
+     "label": "Indian Hill High School Profile, fall 2026 (enrollment, class size, ratio, SAT/ACT, National Merit, AP, course list)",
+     "url": "https://www.indianhillschools.org/downloads/5570882d_RTF.rtf"
+    },
+    {
+     "label": "Indian Hill HS 'About' page (links to the profile and senior profile)",
+     "url": "https://www.indianhillschools.org/About1.aspx"
+    },
+    {
+     "label": "Class of 2026 Senior Profile (per-student college destinations, National Merit finalists)",
+     "url": "https://www.indianhillschools.org/downloads/2026SeniorProfile_v5.pdf"
+    },
+    {
+     "label": "IHHS Course Catalog 2026-27",
+     "url": "https://docs.google.com/document/d/1AtwCDrfv7VyEXpJYJuMll6tst-s_xT2jiPeSsJU-hC0/edit?tab=t.0"
+    },
+    {
+     "label": "IH Arts Conservatory at IHHS",
+     "url": "https://www.indianhillschools.org/IHArtsConservatoryatIHHS.aspx"
+    },
+    {
+     "label": "Stacker: best public high schools in Ohio (Niche 2027)",
+     "url": "https://stacker.com/stories/ohio/best-public-high-schools-ohio"
+    },
+    {
+     "label": "Local 12, 23 Aug 2026: US News ranks for Cincinnati-area schools",
+     "url": "https://local12.com/news/local/four-greater-cincinnati-high-schools-crack-ohios-top-10-new-national-rankings-indian-hill-walnut-hills-mariemont-wyoming-madeira"
+    },
+    {
+     "label": "OHSAA 2025 Division II Region 8 boys volleyball bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=4521"
+    },
+    {
+     "label": "OHSAA 2026 Division II Region 8 boys volleyball bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=5315"
+    },
+    {
+     "label": "OHSAA 2026 Division II regional assignments",
+     "url": "https://ohsaaweb.blob.core.windows.net/files/Sports/Volleyball%20-%20Boys/2026/26_DII_BVB_Regional_Assign.pdf"
+    },
+    {
+     "label": "OHSAA 2025 Division II regional assignments",
+     "url": "https://ohsaaweb.blob.core.windows.net/files/Sports/Volleyball%20-%20Boys/2025/2025DIIRegionals.pdf"
+    },
+    {
+     "label": "OHSAA 2024 Division II regional assignments",
+     "url": "http://ohsaaweb.blob.core.windows.net/files/Sports/Volleyball%20-%20Boys/2024/2024D2RegionalAssignments.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-laurel-school",
+   "name": "Laurel School",
+   "state": "OH",
+   "city": "Shaker Heights",
+   "metro": "Cleveland",
+   "website": "https://www.laurelschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Girls",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 610,
+   "enrollmentHS": 188,
+   "gradClassSize": 54,
+   "tuition": {
+    "day": 45015,
+    "boarding": null,
+    "lower": 27250,
+    "year": "2026-27",
+    "note": "Grade 12 $45,015; rises by grade from $27,250 (K) and $38,245 (grade 6). Includes lunch, technology and textbooks. The early childhood program is coed."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": null,
+    "mit": null,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the 2026-27 Profile for Colleges, which lists only the most popular destinations of the classes of 2022-2026 with enrollment counts: Harvard 3. Stanford and MIT are not on that partial list. The school's complete class of 2026 matriculation list contains none of the three.",
+    "source": "https://www.laurelschool.org/ftpimages/961/download/download_10358259.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://www.laurelschool.org/ftpimages/961/download/download_10358259.pdf"
+    },
+    "apCount": 28,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High Schools in Ohio (Niche 2027, as reproduced by Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the Niche criterion: #2 private high school in Ohio in Niche's 2027 list (via Stacker). The school publishes ranges, not averages: class of 2027 SAT middle 50% 1080-1300 and ACT composite middle 50% 24-32 (as of Sept 2026). 3 National Merit semifinalists in a class of 54 (5.6%). 28 AP courses listed, ten of them delivered online through One Schoolhouse."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Honors Multivariable Calculus; Honors Differential Equations and Linear Algebra (both listed as post-AP courses), AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://www.laurelschool.org/ftpimages/961/download/download_10358259.pdf"
+   },
+   "math8": {
+    "level": 4,
+    "text": "The Grade 8 curriculum page lists Algebra I, Geometry and Algebra II among the eighth-grade math courses.",
+    "source": "https://laurelschool.myschoolapp.com/page/curriculum-detail-grade-8?&LevelNum=1533&GradeId=5169"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Girls' school; no boys' teams.",
+    "source": "https://www.laurelschool.org/athletics/athletics-at-laurel"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Dance, drama, general, instrumental and vocal music are offered at every level, with visual arts from printmaking to computer art; upper school has Honors Choir, Honors Chamber Ensemble, AP 2D and 3D Art and Design, and an upper school fall play. 1.5 years of visual and performing arts required to graduate.",
+    "source": "https://www.laurelschool.org/academics--arts/performing-and-visual-arts"
+   },
+   "highlights": "Girls' K-12 day school (coed early childhood) on two campuses, home of the Laurel Center for Research on Girls; post-AP math runs through differential equations and linear algebra.",
+   "sources": [
+    {
+     "label": "Laurel School 2026-27 Profile for Colleges",
+     "url": "https://www.laurelschool.org/ftpimages/961/download/download_10358259.pdf"
+    },
+    {
+     "label": "For College Admissions Reps (profile download page)",
+     "url": "https://www.laurelschool.org/academics--arts/college-guidance/for-college-admissions-reps"
+    },
+    {
+     "label": "College Acceptances and Decisions: class of 2026 matriculation list",
+     "url": "https://www.laurelschool.org/academics--arts/college-guidance/college-acceptances-and-decisions"
+    },
+    {
+     "label": "Tuition and Fees 2026-27 (PDF)",
+     "url": "https://www.laurelschool.org/ftpimages/961/download/download_6787491.pdf"
+    },
+    {
+     "label": "Tuition and Affordability page",
+     "url": "https://www.laurelschool.org/admissions/tuition-and-affordability"
+    },
+    {
+     "label": "Laurel at a Glance (enrollment 610, 6:1 ratio)",
+     "url": "https://www.laurelschool.org/about/laurel-at-a-glance"
+    },
+    {
+     "label": "Grade 8 curriculum",
+     "url": "https://laurelschool.myschoolapp.com/page/curriculum-detail-grade-8?&LevelNum=1533&GradeId=5169"
+    },
+    {
+     "label": "Performing and Visual Arts",
+     "url": "https://www.laurelschool.org/academics--arts/performing-and-visual-arts"
+    },
+    {
+     "label": "Athletics at Laurel",
+     "url": "https://www.laurelschool.org/athletics/athletics-at-laurel"
+    },
+    {
+     "label": "Stacker: best private high schools in Ohio (Niche 2027)",
+     "url": "https://stacker.com/ohio/best-private-high-schools-ohio"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.text: the profile marks ten AP courses (not eleven) as delivered through One Schoolhouse"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-cincinnati-country-day-school",
+   "name": "Cincinnati Country Day School",
+   "state": "OH",
+   "city": "Cincinnati",
+   "metro": "Cincinnati",
+   "website": "https://www.countryday.net",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 848,
+   "enrollmentHS": 220,
+   "gradClassSize": 56,
+   "tuition": {
+    "day": 35480,
+    "boarding": null,
+    "lower": 27830,
+    "year": "2026-27",
+    "note": "2026-27 schedule read from a Wayback Machine snapshot of the school's affordability page dated 1 Oct 2026: grade 12 $35,480, kindergarten $27,830, grade 5 $29,920. The live page now shows only 2027-28 (grade 12 $37,220, kindergarten $29,690). Upper school tuition includes lunch; books, testing and trip fees and a computer are extra."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": null,
+    "window": "2019-23",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The newest list found is the 2023-24 Profile for Colleges, 'College Matriculation, Classes of 2019-2023', which names colleges without counts: Harvard is on it (so at least one), Stanford and MIT are not. The list does not say it is complete, so those two are left null. The 2026-27 profile has no college list.",
+    "source": "https://resources.finalsite.net/images/v1696445828/cincinnati/p3yf4qkmlxai5axj1ksh/CCDS_Profile_for_Colleges.pdf"
+   },
+   "classSize": 16,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1321,
+    "actAvg": 28,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://www.countryday.net/about-us/news/post/~board/news/post/five-seniors-named-national-merit-semifinalists-two-earn-commended-honors"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Private High Schools in Ohio (Niche 2027, as reproduced by Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on average SAT: 1321 for the class of 2027 (middle 50% 1240-1440), average ACT 28 (middle 50% 24-33), from the 2026-27 Profile for Colleges. Also #8 private high school in Ohio on Niche 2027 (via Stacker). 5 National Merit semifinalists in a class of 56 (9%), announced 23 Sep 2026."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Post-AP Linear Algebra, Post-AP Differential Equations, Post-AP Multivariable Calculus, AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1796313046/cincinnati/cincinnati/kwhssodeopitmhzqpegu/2026-2027Profile.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math sequence not found on the school's site. The upper school profile lists Geometry and Honors Geometry as the grade 9 courses.",
+    "source": "https://resources.finalsite.net/images/v1796313046/cincinnati/cincinnati/kwhssodeopitmhzqpegu/2026-2027Profile.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics site lists every team; volleyball appears only as Girls Volleyball (and a youth league). The school is in none of the OHSAA boys volleyball regional assignments for 2024, 2025 or 2026.",
+    "source": "https://www.countrydayathletics.net/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band and Honors Band, Choir and Honors Choir, Drama, Technical Theater, Video Production, studio art through Honors Studio Art, AP Studio Art (2D) and AP Photography, private music instruction; 530-seat theater, art studio and loft, photography darkroom.",
+    "source": "https://resources.finalsite.net/images/v1796313046/cincinnati/cincinnati/kwhssodeopitmhzqpegu/2026-2027Profile.pdf"
+   },
+   "highlights": "Coed early childhood-12 day school on a 60-acre campus in Indian Hill; three post-AP math courses and what it calls the nation's first 1:1 laptop program.",
+   "sources": [
+    {
+     "label": "CCDS 2026-27 Profile for Colleges (enrollment, class of 2027 SAT/ACT, class size, curriculum)",
+     "url": "https://resources.finalsite.net/images/v1796313046/cincinnati/cincinnati/kwhssodeopitmhzqpegu/2026-2027Profile.pdf"
+    },
+    {
+     "label": "CCDS At a Glance (enrollment by division, ratios, class sizes, facilities)",
+     "url": "https://www.countryday.net/about-us/at-a-glance"
+    },
+    {
+     "label": "CCDS 2023-24 Profile for Colleges (matriculation list, classes of 2019-2023)",
+     "url": "https://resources.finalsite.net/images/v1696445828/cincinnati/p3yf4qkmlxai5axj1ksh/CCDS_Profile_for_Colleges.pdf"
+    },
+    {
+     "label": "Five Seniors Named National Merit Semifinalists (23 Sep 2026)",
+     "url": "https://www.countryday.net/about-us/news/post/~board/news/post/five-seniors-named-national-merit-semifinalists-two-earn-commended-honors"
+    },
+    {
+     "label": "Affordability: live page, tuition for 2027-28",
+     "url": "https://www.countryday.net/admission/affordability"
+    },
+    {
+     "label": "College Counseling page",
+     "url": "https://www.countryday.net/academics/college-counseling"
+    },
+    {
+     "label": "Country Day Athletics (team list)",
+     "url": "https://www.countrydayathletics.net/"
+    },
+    {
+     "label": "Arts at Country Day",
+     "url": "https://www.countryday.net/arts"
+    },
+    {
+     "label": "OHSAA 2026 Division II regional assignments",
+     "url": "https://ohsaaweb.blob.core.windows.net/files/Sports/Volleyball%20-%20Boys/2026/26_DII_BVB_Regional_Assign.pdf"
+    },
+    {
+     "label": "OHSAA 2025 Division II regional assignments",
+     "url": "https://ohsaaweb.blob.core.windows.net/files/Sports/Volleyball%20-%20Boys/2025/2025DIIRegionals.pdf"
+    },
+    {
+     "label": "OHSAA 2024 Division II regional assignments",
+     "url": "http://ohsaaweb.blob.core.windows.net/files/Sports/Volleyball%20-%20Boys/2024/2024D2RegionalAssignments.pdf"
+    },
+    {
+     "label": "Stacker: best private high schools in Ohio (Niche 2027)",
+     "url": "https://stacker.com/ohio/best-private-high-schools-ohio"
+    },
+    {
+     "label": "Affordability page, Wayback snapshot of 1 Oct 2026: tuition for 2026-27",
+     "url": "https://web.archive.org/web/20261001095407/https://www.countryday.net/admission/affordability"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition.day: 37220 (2027-28) replaced by 35480, the 2026-27 grade 12 figure from an archived copy of the school's page",
+     "tuition.lower: 29690 (2027-28) replaced by 27830 (2026-27 kindergarten)",
+     "tuition.year: 2027-28 changed to 2026-27; archive source added"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "math",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-dublin-jerome-high-school",
+   "name": "Dublin Jerome High School",
+   "state": "OH",
+   "city": "Dublin",
+   "metro": "Columbus",
+   "website": "https://jerome.dublinschools.net",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district public high school (Dublin City Schools)",
+   "enrollment": 2075,
+   "enrollmentHS": 2075,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for district residents."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or college list was found on the school or district site; no Harvard / Stanford / MIT counts are published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 22,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1370,
+    "actAvg": 30,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High Schools in Ohio (Niche 2027, as reproduced by Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the Niche criterion: #2 public high school in Ohio in Niche's 2027 list (via Stacker). The school publishes no profile with test averages; the SAT 1370 / ACT 30 recorded here are Niche's user-reported averages from an archived page of 22 Sep 2023, so they are old and self-selected. Dublin City Schools reports 29 National Merit semifinalists district-wide in fall 2026 without a per-school split. Enrollment and ratio are Niche figures. US News rank not found."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC and AP Statistics; Columbus State dual-credit Calculus I and II (no higher); IB Mathematics Analysis and Approaches HL is offered through the district's IB program. No multivariable calculus or linear algebra in the district guide.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1797339781/dublinschoolsnet/jd9wv6wqugxzoxkexmtw/27-28HSProgramsandPathways.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "OHSAA Division I team. Region 3 runner-up in 2026 (seeded 2; beat Central Crossing, Kilbourne and Centerville, lost the regional final 0-3 to Thomas Worthington). Regional semifinalist in 2025 (lost to Hilliard Davidson) and 2024 (lost to Thomas Worthington). No regional title, so level 2.",
+    "source": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=5251"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Dublin's high school course guide lists band with marching band and color guard, orchestra, choir, Theatre I-III with a performing ensemble, theatre technology and design, and AP Art History and AP Drawing. Nothing specific to Jerome's ensembles was found.",
+    "source": "https://resources.finalsite.net/images/v1797339781/dublinschoolsnet/jd9wv6wqugxzoxkexmtw/27-28HSProgramsandPathways.pdf"
+   },
+   "highlights": null,
+   "sources": [
+    {
+     "label": "Dublin City Schools 2027-28 High School Academic Programs and Pathways (course guide)",
+     "url": "https://resources.finalsite.net/images/v1797339781/dublinschoolsnet/jd9wv6wqugxzoxkexmtw/27-28HSProgramsandPathways.pdf"
+    },
+    {
+     "label": "Dublin City Schools high school scheduling page",
+     "url": "https://www.dublinschools.net/departments/teaching-learning/high-school-families/high-school-scheduling"
+    },
+    {
+     "label": "Dublin City Schools district profile (29 National Merit semifinalists, fall 2026, district-wide)",
+     "url": "https://www.dublinschools.net/about/district-profile"
+    },
+    {
+     "label": "Dublin Jerome High School site",
+     "url": "https://jerome.dublinschools.net"
+    },
+    {
+     "label": "Stacker: best public high schools in Ohio (Niche 2027): rank, grade, 2,075 students, 22:1",
+     "url": "https://stacker.com/stories/ohio/best-public-high-schools-ohio"
+    },
+    {
+     "label": "Niche page for Dublin Jerome, Wayback snapshot of 22 Sep 2023 (user-reported SAT/ACT)",
+     "url": "https://web.archive.org/web/20230922055033/https://www.niche.com/k12/dublin-jerome-high-school-dublin-oh/"
+    },
+    {
+     "label": "OHSAA 2026 Division I Region 3 boys volleyball bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=5251"
+    },
+    {
+     "label": "OHSAA 2025 Division I Region 3 boys volleyball bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=4516"
+    },
+    {
+     "label": "OHSAA 2024 Division I Region 3 boys volleyball bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=3602"
+    }
+   ],
+   "dated": [
+    "academics"
+   ],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (none published; no school profile found)",
+     "academics.satAvg (Niche user-reported, 2023 archive)",
+     "academics.actAvg (Niche user-reported, 2023 archive)",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-st-xavier-high-school",
+   "name": "St. Xavier High School",
+   "state": "OH",
+   "city": "Cincinnati",
+   "metro": "Cincinnati",
+   "website": "https://www.stxavier.org",
+   "control": "private",
+   "kind": "Jesuit",
+   "religion": "Catholic (Jesuit)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1443,
+   "enrollmentHS": 1443,
+   "gradClassSize": 304,
+   "tuition": {
+    "day": 19500,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "The school states the actual cost per student is $25,432, with the gap covered by donors."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 profile lists every college that accepted a member of the class of 2026 and prints matriculations in bold, without counts. Stanford and MIT are bold (at least one enrolled at each); Harvard is listed as an acceptance but not bold, so no one enrolled. One class only.",
+    "source": "https://resources.finalsite.net/images/v1789414632/stxavieroh/xcua0gjmgdwkw7qwxes8/2026-2027SchoolProfile.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published; admission is by entrance exam and prior record",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1256,
+    "actAvg": 26,
+    "nationalMerit": null,
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#16 Best Private High Schools in Ohio (Niche 2027, as reproduced by Stacker)",
+    "usNewsRank": null,
+    "text": "Level 2 on the school's own means for the class of 2026 (304 students): SAT 1256, ACT 26 (2026-27 school profile). The profile reports 3 National Merit finalists and 18 commended for that class and gives no semifinalist count. 24 AP courses; 1,694 AP exams in 2026 with 94% of test takers scoring 3 or higher. #16 on Niche's Ohio private list, outside the top 10."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Linear Algebra (semester 1) and Multivariable Calculus (semester 2) for seniors, after AP Calculus BC; AP Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1787937200/stxavieroh/rg1z5tfvc2dlvxmf2p9v/26-27CourseCatalog-Version4_1.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "OHSAA Division I state champion in 2024 (swept Cleveland St. Ignatius in the final). Region 4 champion and state semifinalist in 2025 (lost to St. Ignatius in five sets). Region 4 runner-up in 2026, losing the regional final 1-3 to eventual state champion Moeller.",
+    "source": "https://ohsaa.org/Sports-Tournaments/Volleyball-Boys/Boys-Volleyball-2024/2024-OHSAA-Boys-Volleyball-State-Tournament-Coverage"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, marching band, jazz band, percussion ensemble, strings, guitar, four levels of choir plus the auditioned Ensemble X, Theatre Xavier in the Walter C. Deye S.J. Performance Center, AP Music Theory, AP Drawing and AP 2-D Design, film and digital photography, sculpture, a MakerSpace. Band and choir have performed at Carnegie Hall.",
+    "source": "https://www.stxavier.org/finearts"
+   },
+   "highlights": "Jesuit boys' school of about 1,440 with one of Ohio's strongest boys' volleyball programs (2024 Division I state champion).",
+   "sources": [
+    {
+     "label": "St. Xavier 2026-27 School Profile (class of 2026 size, SAT/ACT, National Merit, AP, course list, acceptances with matriculations in bold)",
+     "url": "https://resources.finalsite.net/images/v1789414632/stxavieroh/xcua0gjmgdwkw7qwxes8/2026-2027SchoolProfile.pdf"
+    },
+    {
+     "label": "School Profile page (enrollment 1,443 as of 14 Aug 2026)",
+     "url": "https://www.stxavier.org/about/school-profile"
+    },
+    {
+     "label": "2026-27 Course Catalog",
+     "url": "https://resources.finalsite.net/images/v1787937200/stxavieroh/rg1z5tfvc2dlvxmf2p9v/26-27CourseCatalog-Version4_1.pdf"
+    },
+    {
+     "label": "Affordability: tuition for 2026-27",
+     "url": "https://www.stxavier.org/admissions/affordability"
+    },
+    {
+     "label": "Fine Arts",
+     "url": "https://www.stxavier.org/finearts"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.stxavier.org/finearts/music"
+    },
+    {
+     "label": "OHSAA 2024 boys volleyball state tournament coverage",
+     "url": "https://ohsaa.org/Sports-Tournaments/Volleyball-Boys/Boys-Volleyball-2024/2024-OHSAA-Boys-Volleyball-State-Tournament-Coverage"
+    },
+    {
+     "label": "OHSAA 2025 boys volleyball state tournament coverage",
+     "url": "https://ohsaa.org/Sports-Tournaments/Volleyball-Boys/2025-Boys-Volleyball/2025-Boys-Volleyball-State-Tournament-Coverage"
+    },
+    {
+     "label": "OHSAA 2026 Division I Region 4 bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=5270"
+    },
+    {
+     "label": "OHSAA 2025 Division I Region 4 bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=4517"
+    },
+    {
+     "label": "OHSAA 2024 Division I Region 4 bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=3603"
+    },
+    {
+     "label": "Stacker: best private high schools in Ohio (Niche 2027): rank, grade, 15:1",
+     "url": "https://stacker.com/ohio/best-private-high-schools-ohio"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-sycamore-high-school",
+   "name": "Sycamore High School",
+   "state": "OH",
+   "city": "Cincinnati",
+   "metro": "Cincinnati",
+   "website": "https://shs.sycamoreschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district public high school (Sycamore Community Schools)",
+   "enrollment": 1749,
+   "enrollmentHS": 1749,
+   "gradClassSize": 455,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition for district residents."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": null,
+    "window": "2025",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2025-26 school profile prints a 'Class of 2025 Matriculation' list of college names without counts. Stanford is on it (at least one). Harvard and MIT are not on it, but the list does not claim to be complete and cannot be: it shows 92 distinct names, three of them two-year colleges, while the same profile says graduates attend 99 four-year colleges. Harvard and MIT are therefore left null, not 0. One class only.",
+    "source": "https://resources.finalsite.net/images/v1761583750/sycamoreschoolsorg/tfnwem68wf1blzqtsu6s/SHSProfile.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": null,
+    "actAvg": 26,
+    "nationalMerit": {
+     "semifinalists": 16,
+     "year": 2025,
+     "source": "https://shsleaf.org/?p=43245"
+    },
+    "apCount": 28,
+    "nicheGrade": "A+",
+    "nicheRank": "#12 Best Public High Schools in Ohio (Niche 2027, as reproduced by Stacker)",
+    "usNewsRank": null,
+    "text": "Level 2 on the only school-published test average: ACT composite 26 for class of 2025 graduates enrolling at four-year colleges (2025-26 profile, the newest posted). That profile counts 15 National Merit finalists and 20 commended among 455 graduates in the class of 2025 (about 3%); the student newspaper reported 16 semifinalists among seniors on 25 Sep 2024 (that class). 28 AP courses. #12 on Niche's Ohio public list, outside the top 10. No SAT average and no US News rank found."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Multivariable Calculus (College Credit Plus) after AP Calculus BC; Calculus I (CCP), AP Statistics",
+    "via": "College Credit Plus dual-credit course listed in the school's own catalog",
+    "source": "https://app.schoolinks.com/course-catalog/sycamore-community-city/course-offerings/04056ca3-5f40-411d-9d73-672ba76c1439/Math"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "OHSAA Division I team. Won its opening regional-tournament match in 2026 (3-1 over Princeton) before losing to eventual state champion Moeller; lost its opener in 2025 (Milford) and 2024 (Loveland, in five sets). Every entered team plays in the OHSAA tournament, so level 2 rests on the single 2026 tournament win.",
+    "source": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=5270"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District performing arts page: concert bands, marching band, jazz ensembles and drumline; orchestra; a choir program of more than 800 students in 16 ensembles across grades 5-12; main-stage theatre with tech crew. The high school profile lists AP Music Theory and three AP Studio Art portfolios (2D, Drawing, 3D).",
+    "source": "https://shs.sycamoreschools.org/student-life/performing-arts"
+   },
+   "highlights": null,
+   "sources": [
+    {
+     "label": "Sycamore High School Profile 2025-26 (enrollment, class of 2025 statistics, AP list, matriculation list)",
+     "url": "https://resources.finalsite.net/images/v1761583750/sycamoreschoolsorg/tfnwem68wf1blzqtsu6s/SHSProfile.pdf"
+    },
+    {
+     "label": "School Profile page",
+     "url": "https://shs.sycamoreschools.org/about-us/school-profile"
+    },
+    {
+     "label": "Sycamore course catalog (SchooLinks): Math",
+     "url": "https://app.schoolinks.com/course-catalog/sycamore-community-city/course-offerings/04056ca3-5f40-411d-9d73-672ba76c1439/Math"
+    },
+    {
+     "label": "Sycamore course catalog: weighted courses list",
+     "url": "https://app.schoolinks.com/course-catalog/sycamore-community-city/overview/weighted-courses"
+    },
+    {
+     "label": "Performing Arts",
+     "url": "https://shs.sycamoreschools.org/student-life/performing-arts"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://shs.sycamoreschools.org/student-life/athletics01"
+    },
+    {
+     "label": "Stacker: best public high schools in Ohio (Niche 2027): rank, grade, 15:1",
+     "url": "https://stacker.com/stories/ohio/best-public-high-schools-ohio"
+    },
+    {
+     "label": "The Leaf (student newspaper), 25 Sep 2024: 16 seniors named National Merit semifinalists",
+     "url": "https://shsleaf.org/?p=43245"
+    },
+    {
+     "label": "OHSAA 2026 Division I Region 4 bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=5270"
+    },
+    {
+     "label": "OHSAA 2025 Division I Region 4 bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=4517"
+    },
+    {
+     "label": "OHSAA 2024 Division I Region 4 bracket",
+     "url": "https://officials.myohsaa.org/Admin/Bracket/PublicBracket?TournamentId=3603"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.harvard: 0 set to null; the matriculation list is not complete (92 distinct names against 99 four-year colleges stated in the same profile), so absence does not prove zero",
+     "hsm.mit: 0 set to null for the same reason",
+     "arts.text: removed 'music production and technical theater' courses, which could not be confirmed"
+    ],
+    "confirmed": [
+     "hsm.stanford",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts.level",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

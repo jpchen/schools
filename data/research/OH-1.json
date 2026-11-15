@@ -1,0 +1,1171 @@
+{
+ "state": "OH",
+ "part": 1,
+ "schools": [
+  {
+   "id": "oh-university-school",
+   "name": "University School",
+   "state": "OH",
+   "city": "Hunting Valley",
+   "metro": "Cleveland",
+   "website": "https://www.us.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "JK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 887,
+   "enrollmentHS": 417,
+   "gradClassSize": 96,
+   "tuition": {
+    "day": 43940,
+    "boarding": null,
+    "lower": 17310,
+    "year": "2026-27",
+    "note": "School publishes ranges: Junior K-4 $17,310-$35,570; grades 5-8 $36,930-$40,550; grades 9-12 $42,100-$43,940. The top of the 9-12 range is recorded as the day figure and the bottom of the Junior K-4 range as lower. Books for grades 9-12 (about $500) are extra."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 2,
+    "mit": 3,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's three annual matriculation lists: 2024 Stanford 1; 2025 Harvard 1, MIT 2; 2026 Stanford 1, MIT 1. The 2026 list is a news post whose counts add to 95 of 96 seniors.",
+    "source": "https://www.us.edu/news-detail?pk=1624990"
+   },
+   "classSize": 13,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1360,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2027,
+     "source": "https://www.us.edu/ftpimages/319/download/download_11813603.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Ohio (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on National Merit: 10 semifinalists in the class of 2026, which had 96 members (10.4%), and 13 of 109 in the class of 2025 (11.9%); the class of 2027 has 7 semifinalists and 17 commended (2026-27 school profile). Class of 2026 SAT mean 1360 (102 testers) and ACT mean 29 (28 testers) would be level 3 on their own. The school says it offers \"more than 16 AP and post-AP courses\"; an exact AP count is not published. Class size is given as \"averaging 12-14\" on the Upper School page."
+   },
+   "math": {
+    "level": 5,
+    "courses": "Post-AP Multivariate Calculus, Post-AP Linear Algebra, Post-AP Logic and Proof (formal logic, sets, induction, elementary number theory, cardinality), Post-AP Advanced Topics (ordinary and partial differential equations, Laplace transforms, Fourier series)",
+    "via": null,
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/319/misc/misc_240677.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Three eighth-grade courses: Integrated Math 1, Accelerated Integrated Math 1, and Accelerated Integrated Math 2 (second year of the integrated algebra/geometry sequence, including similarity and trigonometry) for boys who have completed Accelerated Math 1.",
+    "source": "https://www.us.edu/academics/middle-school-5-8/mathematics"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics site lists 13 sports (baseball, basketball, cross country, football, golf, hockey, lacrosse, soccer, squash, swimming & diving, tennis, track & field, wrestling); volleyball is not among them.",
+    "source": "https://athletics.us.edu"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra and Chamber Orchestra, Glee Club and a cappella, jazz ensembles and combo, drama and technical theater, drawing, painting, photography, sculpture, woodworking and digital fabrication; four semesters of arts required to graduate.",
+    "source": "https://www.us.edu/academics/upper-school-9-12/arts"
+   },
+   "highlights": "All-boys day school on two campuses (Junior K-8 in Shaker Heights, 9-12 on 220 acres in Hunting Valley) with a post-AP math sequence that reaches a proof course and differential equations.",
+   "sources": [
+    {
+     "label": "2026-27 School Profile (PDF)",
+     "url": "https://www.us.edu/ftpimages/319/download/download_11813603.pdf"
+    },
+    {
+     "label": "2026-2027 Course Catalog (PDF)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/319/misc/misc_240677.pdf"
+    },
+    {
+     "label": "Class of 2026 College Choices",
+     "url": "https://www.us.edu/news-detail?pk=1624990"
+    },
+    {
+     "label": "Class of 2025 College Matriculation List (PDF)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/319/misc/misc_235284.pdf"
+    },
+    {
+     "label": "Class of 2024 College Matriculation List (PDF)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/319/misc/misc_228309.pdf"
+    },
+    {
+     "label": "Affordability (2026-27 tuition)",
+     "url": "https://www.us.edu/admission/affordability"
+    },
+    {
+     "label": "About US",
+     "url": "https://www.us.edu/explore/about-us"
+    },
+    {
+     "label": "Upper School (class size)",
+     "url": "https://www.us.edu/academics/upper-school-9-12"
+    },
+    {
+     "label": "Middle School mathematics",
+     "url": "https://www.us.edu/academics/middle-school-5-8/mathematics"
+    },
+    {
+     "label": "Upper School arts",
+     "url": "https://www.us.edu/academics/upper-school-9-12/arts"
+    },
+    {
+     "label": "Athletics (sports list)",
+     "url": "https://athletics.us.edu"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Ohio via Stacker",
+     "url": "https://stacker.com/stories/ohio/best-private-high-schools-ohio"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-columbus-academy",
+   "name": "Columbus Academy",
+   "state": "OH",
+   "city": "Gahanna",
+   "metro": "Columbus",
+   "website": "https://www.columbusacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1186,
+   "enrollmentHS": 385,
+   "gradClassSize": 88,
+   "tuition": {
+    "day": 39200,
+    "boarding": null,
+    "lower": 32200,
+    "year": "2026-27",
+    "note": "Grade 12 $39,200 (grade 9 $36,200); kindergarten $32,200. Lunch is included; textbooks ($75-$500 in Upper School), trips and transportation are extra."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 2,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Class of 2026 (88 graduates) from the school's own graduation notice, which lists every destination with counts; MIT is not on it. The 2026-27 profile's 2024-2026 matriculation list (no counts) also has no MIT and marks Harvard and Stanford for 2026; the 2025-26 profile marks Harvard for the class of 2025, count not given.",
+    "source": "https://www.columbusacademy.org/sites/default/files/uploads/CJN-Ad.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1354,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2026,
+     "source": "https://www.columbusacademy.org/sites/default/files/2026-08/2026-09/CAProfile2026.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in Ohio (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on National Merit, narrowly: 9 semifinalists among 88 graduates in the class of 2026 (10.2%); the class of 2025 had 11 of 112 (9.8%) (2026-27 and 2025-26 school profiles). Class of 2026 means: SAT 1354 (85 testers), ACT 31 (37 testers), which alone would be level 3. The school labels courses Honors/Advanced rather than AP (\"AP exam preparation offered in most Honors courses\"); 582 AP exams were taken in 2026, 93% scored 3+. Class of 2027 semifinalist count not yet published in the profile. Average class size and student-teacher ratio were not found on the pages opened."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Honors Multivariable Calculus, Honors Linear Algebra, Honors Calculus-Based Probability and Statistics, Honors Calculus 1 & 2 (AP Calculus BC)",
+    "via": null,
+    "source": "https://www.columbusacademy.org/sites/default/files/uploads/US/CurriculumUS.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "The Middle School Curriculum Guide is published only as an Issuu flipbook that could not be read in this session.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics page lists every sport by season; volleyball appears only as a fall (girls) sport and the spring list is baseball, boys and girls lacrosse, boys tennis, and boys and girls track & field. No boys volleyball.",
+    "source": "https://www.columbusacademy.org/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Pep Band and Jazz Ensemble, Treble and Tenor/Bass choirs, theater, studio art, ceramics (three levels) and photography; one arts credit required.",
+    "source": "https://www.columbusacademy.org/sites/default/files/uploads/US/CurriculumUS.pdf"
+   },
+   "highlights": "Coed country day school (age 3 to grade 12) on a 231-acre campus; member of Global Online Academy and the Malone Schools Online Network.",
+   "sources": [
+    {
+     "label": "2026-27 School Profile (PDF)",
+     "url": "https://www.columbusacademy.org/sites/default/files/2026-08/2026-09/CAProfile2026.pdf"
+    },
+    {
+     "label": "2025-26 School Profile (PDF)",
+     "url": "https://www.columbusacademy.org/sites/default/files/uploads/College%20Counseling/AcademyProfile2025-26.pdf"
+    },
+    {
+     "label": "Class of 2026 college list (school graduation notice, 28 May 2026)",
+     "url": "https://www.columbusacademy.org/sites/default/files/uploads/CJN-Ad.pdf"
+    },
+    {
+     "label": "Tuition and Fees 2026-27 (PDF)",
+     "url": "https://www.columbusacademy.org/sites/default/files/uploads/Admissions/TuitionAndFees2026-27.pdf"
+    },
+    {
+     "label": "Upper School Course Description Guide 2026-27 (PDF)",
+     "url": "https://www.columbusacademy.org/sites/default/files/uploads/US/CurriculumUS.pdf"
+    },
+    {
+     "label": "Athletics (sports by season)",
+     "url": "https://www.columbusacademy.org/athletics"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.columbusacademy.org/academics/college-counseling"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Ohio via Stacker",
+     "url": "https://stacker.com/stories/ohio/best-private-high-schools-ohio"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-hawken-school",
+   "name": "Hawken School",
+   "state": "OH",
+   "city": "Gates Mills",
+   "metro": "Cleveland",
+   "website": "https://www.hawken.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1617,
+   "enrollmentHS": 502,
+   "gradClassSize": 132,
+   "tuition": {
+    "day": 45185,
+    "boarding": null,
+    "lower": 27740,
+    "year": "2026-27",
+    "note": "Tuition and fees: high school $41,990 (grade 9) to $45,185 (grade 12); kindergarten $27,740. Includes lunch and class trips. A boarding program exists only at the separate Mastery School of Hawken in University Circle; no boarding price was found."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Floor values, not counts: the Class of 2026 Profile's 'Matriculation List 2022-2026' names Harvard, Stanford and MIT, so at least one graduate enrolled at each over the five classes; the list gives no counts. None of the three carries the asterisk that marks the class of 2026.",
+    "source": "https://www.hawken.edu/ftpimages/291/download/download_2591541.pdf"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1273,
+    "actAvg": 28,
+    "nationalMerit": {
+     "semifinalists": 12,
+     "year": 2027,
+     "source": "https://www.hawken.edu/News-Detail?pk=1639610"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#17 Best Private High School in Ohio (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 2 by the rubric on the school's own class of 2026 means: SAT 1273 (112 reporting), ACT 28 (37 reporting). The 12 class-of-2027 National Merit semifinalists are counted across the Gates Mills campus (10) and the Mastery School of Hawken (2); against a Gates Mills senior class of about 132 that is below the 10% line, and Niche places the school #17 among Ohio privates. Students are capped at three AP courses per semester. Enrollment of 1,617 covers all campuses; 502 is the Gates Mills Upper School (the Mastery School has 93 more)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Honors Multivariable Calculus and Honors Linear Algebra (offered in alternate years), AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://www.hawken.edu/ftpimages/291/download/download_2591541.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle School math listing includes Algebra (grade 8 or 7) and Geometry (grade 8).",
+    "source": "https://www.hawken.edu/page/list-detail?pk=43610&fromId=161918"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics site (hawkenhawks.com) lists boys teams in baseball, basketball, cross country, football, golf, lacrosse, soccer, swimming & diving, tennis, track & field and wrestling; volleyball is listed for girls only.",
+    "source": "https://hawkenhawks.com/landing/index"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Choir, Concert Band, Jazz Band, String Ensemble, Chamber Strings, Hawken Harmony, theater courses and the Hawken Players' Society productions, dance, AP Studio Art.",
+    "source": "https://www.hawken.edu/arts"
+   },
+   "highlights": "Multi-campus coed day school known for three-week Intensives, semester-long Macro courses and a STEMM research program; the only Cleveland independent school in Global Online Academy.",
+   "sources": [
+    {
+     "label": "Class of 2026 Profile (PDF)",
+     "url": "https://www.hawken.edu/ftpimages/291/download/download_2591541.pdf"
+    },
+    {
+     "label": "Mastery School of Hawken Class Profile (PDF)",
+     "url": "https://www.hawken.edu/ftpimages/291/download/download_7797552.pdf"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.hawken.edu/admission/tuition-and-making-hawken-affordable"
+    },
+    {
+     "label": "About Hawken (fast facts)",
+     "url": "https://www.hawken.edu/about-hawken"
+    },
+    {
+     "label": "22 Seniors Recognized in National Merit Competition (28 Sep 2026)",
+     "url": "https://www.hawken.edu/News-Detail?pk=1639610"
+    },
+    {
+     "label": "Middle School mathematics",
+     "url": "https://www.hawken.edu/page/list-detail?pk=43610&fromId=161918"
+    },
+    {
+     "label": "Athletics site (sports list)",
+     "url": "https://hawkenhawks.com/landing/index"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.hawken.edu/arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Ohio via Stacker",
+     "url": "https://stacker.com/stories/ohio/best-private-high-schools-ohio"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was all null; the school's 2022-2026 matriculation list names Harvard, Stanford and MIT without counts, so recorded as floor values (1 each, floor=true, 5-year window, matriculation)"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-hathaway-brown-school",
+   "name": "Hathaway Brown School",
+   "state": "OH",
+   "city": "Shaker Heights",
+   "metro": "Cleveland",
+   "website": "https://www.hb.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Girls",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 840,
+   "enrollmentHS": 362,
+   "gradClassSize": 93,
+   "tuition": {
+    "day": 43500,
+    "boarding": null,
+    "lower": 27100,
+    "year": null,
+    "note": "From the school's Understanding Tuition and Fees page as displayed on 2026-12-30: Upper School $40,300 (grade 9) to $43,500 (grade 12); Primary $27,100 (K) to $34,500 (grade 4); Middle $35,100 to $39,300. The page does not label the school year (its aid deadlines are for 2027-28 applicants), so the year is left null. Includes lunch and technology fees; Upper School books and laptop are extra."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 1,
+    "mit": 4,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the 2022-2026 matriculation list with counts on the college counseling page. Class of 2026 alone (93 seniors): Stanford 1, Harvard 0, MIT 0.",
+    "source": "https://www.hb.edu/academics/college-counseling"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": 75,
+    "note": "Third-party figure from Private School Review (2026-27 quick facts, marked school verified); not published by the school.",
+    "source": "https://www.privateschoolreview.com/hathaway-brown-school-profile"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 30,
+    "nationalMerit": null,
+    "apCount": 18,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Ohio (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3: #4 private high school in Ohio on Niche 2027, and an average ACT of 30 as listed by Private School Review (year not stated). No school profile, SAT average or current National Merit count was found on the school site; the only National Merit item located was from 2023. Enrollment (840 total, 362 in grades 9-12) is from Private School Review's 2026-27 figures; the senior class of 93 is from the school's class of 2026 destinations post. 18 AP courses appear in the 2026-27 course catalog."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Multivariable Calculus Honors and Linear Algebra Honors (offered in alternating years; Linear Algebra in 2026-27), AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1n2Cmn2FEpRgcZoT6ArrxIfDT6lM9Xc22OvPONK_9B98/edit?usp=sharing"
+   },
+   "math8": {
+    "level": null,
+    "text": "No middle school math sequence was found on the pages opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Girls' school; its sports list (basketball, swim & dive, cross country, golf, field hockey, lacrosse, track and field, volleyball, soccer, tennis) is girls' teams only.",
+    "source": "https://www.hb.edu/athletics/sports-and-schedules"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choirs and orchestras with an annual Masterworks concert, private lessons and composition, dance (ballet and modern), theatre, ceramics and sculpture, AP Studio Art and AP Music Theory; a Fellowship in Creative Arts.",
+    "source": "https://www.hb.edu/arts"
+   },
+   "highlights": "All-girls day school (early childhood to grade 12) on one 16-acre campus, known for its Fellowships in Applied Studies and science research program.",
+   "sources": [
+    {
+     "label": "College Counseling (2022-2026 matriculation list)",
+     "url": "https://www.hb.edu/academics/college-counseling"
+    },
+    {
+     "label": "Class of 2026 College Destinations",
+     "url": "https://www.hb.edu/about/hb-news/post/~board/news-media/post/class-of-2026-college-destinations"
+    },
+    {
+     "label": "2026-27 Upper School course catalog",
+     "url": "https://docs.google.com/document/d/1n2Cmn2FEpRgcZoT6ArrxIfDT6lM9Xc22OvPONK_9B98/edit?usp=sharing"
+    },
+    {
+     "label": "Understanding Tuition and Fees",
+     "url": "https://www.hb.edu/admission/understanding-tuition-and-fees"
+    },
+    {
+     "label": "Sports and Schedules",
+     "url": "https://www.hb.edu/athletics/sports-and-schedules"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.hb.edu/arts"
+    },
+    {
+     "label": "Upper School",
+     "url": "https://www.hb.edu/academics/upper-school"
+    },
+    {
+     "label": "Private School Review profile (enrollment, ACT, acceptance rate)",
+     "url": "https://www.privateschoolreview.com/hathaway-brown-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Ohio via Stacker",
+     "url": "https://stacker.com/stories/ohio/best-private-high-schools-ohio"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition: was null; the school's tuition page does list amounts (grade 12 $43,500, K $27,100), added; year left null because the page does not label it"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "math",
+     "admitRate",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-western-reserve-academy",
+   "name": "Western Reserve Academy",
+   "state": "OH",
+   "city": "Hudson",
+   "metro": "Cleveland-Akron",
+   "website": "https://www.wra.net",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12, PG",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 442,
+   "enrollmentHS": 442,
+   "gradClassSize": 119,
+   "tuition": {
+    "day": 51750,
+    "boarding": 80000,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Day $51,750; boarding $80,000, under the heading '2026-2027 Tuition' on the tuition page. Includes meals and athletic fees; health insurance, uniform and computer are extra."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Class of 2026 (125 students) College Acceptance Profile dated 20 June 2026. The sheet lists all 259 colleges of acceptance and sets the schools of intended matriculation in bold, with multiple matriculants in parentheses. The bold entries number 85 and their counts add to exactly 125, the whole class. Stanford and MIT are each bold with no parenthesis (one matriculant each); Harvard does not appear on the sheet at all.",
+    "source": "https://wracommunications.blob.core.windows.net/documents/College%20Counseling%20Office/2025-26%20Links/2026%20Matriculation.pdf"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1330,
+    "actAvg": 29,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Ohio (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3: class of 2026 testing medians of SAT 1330 (90 testers) and ACT 29 (34 testers) from the 2026-27 school profile (medians, not means), and #1 private high school in Ohio on Niche 2027. The class of 2026 had 7 National Merit finalists and 8 commended scholars among 125 students; a semifinalist count is not published. WRA dropped AP courses in 2017 for its own College Level (CL) courses; about 21% of students still sit AP exams."
+   },
+   "math": {
+    "level": 4,
+    "courses": "CL Multivariable Calculus, CL Linear Algebra, CL Number Theory, CL Calculus BC, CL Statistics",
+    "via": null,
+    "source": "https://wracommunications.blob.core.windows.net/documents/College%20Counseling%20Office/2026-27%20Links/WRA_SchoolProfile26-27.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Fields varsity and JV boys volleyball. MaxPreps shows 9-3 in 2026 and 8-9 in 2025 with no playoff matches listed in either season.",
+    "source": "https://reserveathletics.com/sports/boys-vball"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Academy Choir, String Orchestra, Symphonic Winds, jazz ensemble, digital music production, dance (ballet, modern, jazz, hip hop), theater and visual arts in the Knight Fine Arts Center; private lessons with Cleveland Orchestra and Akron Symphony players; two arts credits required. A 16,000-square-foot arts and innovation expansion is under construction.",
+    "source": "https://www.wra.net/arts/music"
+   },
+   "highlights": "Ohio boarding and day school founded in 1826; about two-thirds of its 442 students board and most faculty live on campus (72% per the 2026-27 profile).",
+   "sources": [
+    {
+     "label": "2026-27 School Profile (PDF)",
+     "url": "https://wracommunications.blob.core.windows.net/documents/College%20Counseling%20Office/2026-27%20Links/WRA_SchoolProfile26-27.pdf"
+    },
+    {
+     "label": "Class of 2026 College Acceptance Profile, matriculation schools in bold (PDF)",
+     "url": "https://wracommunications.blob.core.windows.net/documents/College%20Counseling%20Office/2025-26%20Links/2026%20Matriculation.pdf"
+    },
+    {
+     "label": "Class of 2026 Infographic and Profiles (PDF)",
+     "url": "https://wracommunications.blob.core.windows.net/documents/College%20Counseling%20Office/2025-26%20Links/Class%20of%202026%20Infographic%20and%20Profiles.pdf"
+    },
+    {
+     "label": "Tuition & Affording WRA",
+     "url": "https://www.wra.net/admission/tuition-affording-wra"
+    },
+    {
+     "label": "College Counseling at WRA",
+     "url": "https://www.wra.net/academics/college-counseling/college-counseling-at-wra"
+    },
+    {
+     "label": "Boys Volleyball (athletics site)",
+     "url": "https://reserveathletics.com/sports/boys-vball"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2026 schedule",
+     "url": "https://www.maxpreps.com/oh/hudson/western-reserve-academy-pioneers/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025 schedule",
+     "url": "https://www.maxpreps.com/oh/hudson/western-reserve-academy-pioneers/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.wra.net/arts/music"
+    },
+    {
+     "label": "The Arts",
+     "url": "https://www.wra.net/arts/the-arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Ohio via Stacker",
+     "url": "https://stacker.com/stories/ohio/best-private-high-schools-ohio"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition.year: null -> 2026-27 (the page is headed '2026-2027 Tuition')",
+     "hsm: kind admit -> matriculation and floor true -> false; the PDF bolds the schools of intended matriculation and the bold counts add to the full class of 125, so Stanford 1, MIT 1, Harvard 0 are enrolled counts",
+     "highlights: faculty living on campus changed from 85% to 72% (the 2026-27 profile says 72%; 85% is its advanced-degree figure, though the curriculum page also says 85% live on campus)"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-walnut-hills-high-school",
+   "name": "Walnut Hills High School",
+   "state": "OH",
+   "city": "Cincinnati",
+   "metro": "Cincinnati",
+   "website": "https://www.walnuthillseagles.com",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Cincinnati Public Schools selective-enrollment school; admission is based on qualifying standardized test scores.",
+   "enrollment": 2620,
+   "enrollmentHS": 1710,
+   "gradClassSize": 420,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school (Cincinnati Public Schools)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile has no college matriculation list; no Harvard/Stanford/MIT counts are published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2026,
+     "source": "https://www.walnuthillseagles.com/counseling/walnut-profile/"
+    },
+    "apCount": 37,
+    "nicheGrade": "A+",
+    "nicheRank": "#9 Best Public High School in Ohio (Niche 2027, via Stacker)",
+    "usNewsRank": "#76 National, #1 Ohio (2026 rankings, per the school)",
+    "text": "Level 4 on US News: the school reports being ranked #1 in Ohio and #76 in the US. Its current profile lists 10 National Merit semifinalists, 9 finalists and 32 commended in the class of 2026, and 37 AP courses; seven students in that class scored a 36 on the ACT. The profile gives no SAT or ACT averages. Enrollment is the sum of the six class sizes on the profile (class of 2027: 420); the About page says approximately 2,600."
+   },
+   "math": {
+    "level": 3,
+    "courses": "College Multivariable Calculus (after AP Calculus BC; weighted as AP, college credit through College Credit Plus), AP Calculus BC, AP Statistics",
+    "via": "Taught at the school; college credit through Ohio College Credit Plus (Cincinnati State MAT 253)",
+    "source": "https://drive.google.com/file/d/1FqK_QB4ITMtRyTmsJNP-Ncz5qJZAOeGz/view?usp=sharing"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Grades 7-8 math runs Accelerated Math 7, Math 8, Algebra I and Geometry; students go from Math 7 AA to either Math 8 or Algebra 1, and Geometry is listed among the junior-high offerings.",
+    "source": "https://drive.google.com/file/d/1FqK_QB4ITMtRyTmsJNP-Ncz5qJZAOeGz/view?usp=sharing"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Varsity boys volleyball. MaxPreps: 19-4 in 2024 (8-0 in conference; won a playoff match over Fairfield, then lost to Elder), 16-7 in 2025 (playoff win over Princeton, then lost to Moeller), 7-10 in 2026 (lost a playoff match to Mason 3-2).",
+    "source": "https://www.maxpreps.com/oh/cincinnati/walnut-hills-eagles/volleyball/boys/24-25/schedule/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Band, choir and orchestra at several levels, jazz band, vocal ensembles, theatre, stagecraft and dance, AP Studio Art and AP Music Theory; five major productions a year. Facilities include a music wing opened in 2012 (recital hall, music technology lab, 11 practice rooms) and a renovated 1,150-seat auditorium with a black box theater.",
+    "source": "https://www.walnuthillseagles.com/departments/fine-arts/"
+   },
+   "highlights": "Cincinnati's classical exam school for grades 7-12: three years of Latin for students entering in 7th or 8th grade and 37 AP courses.",
+   "sources": [
+    {
+     "label": "Walnut Hills Profile (Google Doc via school site)",
+     "url": "https://www.walnuthillseagles.com/counseling/walnut-profile/"
+    },
+    {
+     "label": "26/27 Course Guide (PDF)",
+     "url": "https://drive.google.com/file/d/1FqK_QB4ITMtRyTmsJNP-Ncz5qJZAOeGz/view?usp=sharing"
+    },
+    {
+     "label": "About Us",
+     "url": "https://www.walnuthillseagles.com/about-us/"
+    },
+    {
+     "label": "Walnut Hills High School is Ranked #1 in Ohio (school news)",
+     "url": "https://www.walnuthillseagles.com/home/news/walnut-hills-high-school-is-ranked-1-in-ohio/"
+    },
+    {
+     "label": "Fine Arts department",
+     "url": "https://www.walnuthillseagles.com/departments/fine-arts/"
+    },
+    {
+     "label": "Athletics site (boys volleyball listed)",
+     "url": "https://www.walnuthillsathletics.com/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2026 schedule",
+     "url": "https://www.maxpreps.com/oh/cincinnati/walnut-hills-eagles/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025 schedule",
+     "url": "https://www.maxpreps.com/oh/cincinnati/walnut-hills-eagles/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2024 schedule",
+     "url": "https://www.maxpreps.com/oh/cincinnati/walnut-hills-eagles/volleyball/boys/23-24/schedule/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Ohio via Stacker",
+     "url": "https://stacker.com/stories/ohio/best-public-high-schools-ohio"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (none published)",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.usNewsRank (as reported by the school; usnews.com did not load)",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "selective",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-seven-hills-school",
+   "name": "The Seven Hills School",
+   "state": "OH",
+   "city": "Cincinnati",
+   "metro": "Cincinnati",
+   "website": "https://www.7hills.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1003,
+   "enrollmentHS": 311,
+   "gradClassSize": 87,
+   "tuition": {
+    "day": 36340,
+    "boarding": null,
+    "lower": 27960,
+    "year": "2026-27",
+    "note": "Grades 10-12 $36,340 (grade 9 $34,650) plus $400 for books; kindergarten $27,960. Lunch is not included."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Four-year matriculation list with counts in the 2026-27 student profile; MIT is not on it.",
+    "source": "https://issuu.com/scottcagle/docs/the_seven_hills_school_fall_2027_student_profile"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1354,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 13,
+     "year": 2027,
+     "source": "https://www.7hills.org/13-seven-hills-students-named-national-merit-semifinalists/"
+    },
+    "apCount": 18,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Ohio (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on National Merit: 13 semifinalists in the class of 2027, a senior class of 87 (14.9%; the school says \"nearly 15%\"), plus 11 commended. The 2026-27 student profile gives class of 2027 averages of SAT 1354 and ACT 30 (the At a Glance page shows 2026 averages of ACT 29, SAT EBR 665 / Math 645), which alone would be level 3. 18 AP courses are listed, plus Advanced Topics courses weighted like AP. The profile gives a 6.9:1 student/faculty ratio."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AT: Multivariable Calculus, AT: Differential Equations with Linear Algebra, AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://issuu.com/scottcagle/docs/the_seven_hills_school_fall_2027_student_profile"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle School math page lists a Geometry 8 course (fundamentals of Euclidean plane geometry) alongside the algebra course.",
+    "source": "https://www.7hills.org/academics/middle-school/middle-school-curriculum/middle-school-math/"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The 9-12 athletics page lists every team: boys soccer, golf, basketball, bowling, lacrosse, baseball and tennis; volleyball appears only under girls teams.",
+    "source": "https://www.7hills.org/athletics/9-12-athletics/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphonic, Contemporary and Chamber (vocal) ensembles with honors sections, music composition and arranging, four theater courses plus stagecraft and theatrical design, and visual arts through AP Art & Design. Facilities: the 500-seat Schiff Center and the Donovan Arts Center with a 150-seat black box.",
+    "source": "https://www.7hills.org/about/seven-hills-at-a-glance/"
+   },
+   "highlights": "Coed day school (age 2 to grade 12) in Cincinnati that is consolidating onto its Madisonville campus by 2027-28.",
+   "sources": [
+    {
+     "label": "2026-27 Student Profile (Issuu)",
+     "url": "https://issuu.com/scottcagle/docs/the_seven_hills_school_fall_2027_student_profile"
+    },
+    {
+     "label": "Seven Hills At A Glance",
+     "url": "https://www.7hills.org/about/seven-hills-at-a-glance/"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.7hills.org/admissions/tuition-tuition-assistance/tuition/"
+    },
+    {
+     "label": "13 Seven Hills Students Named National Merit Semifinalists",
+     "url": "https://www.7hills.org/13-seven-hills-students-named-national-merit-semifinalists/"
+    },
+    {
+     "label": "Four-Year College Counseling",
+     "url": "https://www.7hills.org/academics/four-year-college-counseling/"
+    },
+    {
+     "label": "Middle School math",
+     "url": "https://www.7hills.org/academics/middle-school/middle-school-curriculum/middle-school-math/"
+    },
+    {
+     "label": "9-12 Athletics (team list)",
+     "url": "https://www.7hills.org/athletics/9-12-athletics/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Ohio via Stacker",
+     "url": "https://stacker.com/stories/ohio/best-private-high-schools-ohio"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "oh-solon-high-school",
+   "name": "Solon High School",
+   "state": "OH",
+   "city": "Solon",
+   "metro": "Cleveland",
+   "website": "https://shs.solonschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district school (Solon City School District).",
+   "enrollment": 1543,
+   "enrollmentHS": 1543,
+   "gradClassSize": 396,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school (Solon City School District)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 college profile has no matriculation list; no Harvard/Stanford/MIT counts are published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1332,
+    "actAvg": 25.7,
+    "nationalMerit": {
+     "semifinalists": 19,
+     "year": 2027,
+     "source": "https://drive.google.com/file/d/1s5Rxo_4cvVyweYe_DevUQdEsusDGlbxE/view?usp=drive_link"
+    },
+    "apCount": 29,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Ohio (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3: class of 2026 SAT section means of 652 ERW and 680 Math (1332 combined; the profile does not print a total) and #3 public high school in Ohio on Niche 2027. The 2026-27 profile lists 19 National Merit semifinalists in the class of 2027 (396 seniors, 4.8%) and 23 finalists in the class of 2026 (348). The 25.7 ACT composite is for the whole class of 2026; the top 10% averaged 33.2. 29 AP courses; 881 students took 2,167 AP exams in 2026. The US News page timed out, so no US News rank is recorded."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Multivariable Calculus and Differential Equations (dual enrollment courses offered at the high school), AP Calculus BC, AP Statistics",
+    "via": "dual enrollment through Cleveland State University, taught at Solon High School",
+    "source": "https://drive.google.com/file/d/1s5Rxo_4cvVyweYe_DevUQdEsusDGlbxE/view?usp=drive_link"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The athletic department site lists all sports by season; volleyball is a fall (girls) sport only and the spring list is baseball, boys lacrosse, boys tennis, boys track, girls lacrosse, girls track and softball.",
+    "source": "https://sites.google.com/solonschools.net/athletics/home"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Curricular Concert Band and Orchestra, marching band, jazz band, vocal ensembles (Madrigals, Troubadours, Comettes, barbershop quartets), Music in Motion, and a Drama Club staging a fall play, winter one-acts and a spring musical; AP Music Theory, AP Drawing and AP 2-D Design.",
+    "source": "https://shs.solonschools.org/our-school/performing-arts"
+   },
+   "highlights": "Large suburban Cleveland district high school with 19 National Merit semifinalists in the class of 2027 and post-calculus math through Cleveland State dual enrollment.",
+   "sources": [
+    {
+     "label": "SHS College Profile 2026-2027 (PDF)",
+     "url": "https://drive.google.com/file/d/1s5Rxo_4cvVyweYe_DevUQdEsusDGlbxE/view?usp=drive_link"
+    },
+    {
+     "label": "School Counseling site",
+     "url": "https://sites.google.com/solonschools.net/shsschoolcounseling/home"
+    },
+    {
+     "label": "Athletic department site (sports by season)",
+     "url": "https://sites.google.com/solonschools.net/athletics/home"
+    },
+    {
+     "label": "Performing Arts",
+     "url": "https://shs.solonschools.org/our-school/performing-arts"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Ohio via Stacker",
+     "url": "https://stacker.com/stories/ohio/best-public-high-schools-ohio"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (none published)",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

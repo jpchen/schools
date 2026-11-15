@@ -1,0 +1,130 @@
+{
+  "state": "OH",
+  "target": 15,
+  "schools": [
+    {
+      "name": "University School",
+      "city": "Hunting Valley",
+      "control": "private",
+      "why": "Boys' independent day school. Niche 2027 #3 private high school in Ohio (via Stacker). Class of 2026: 10 National Merit semifinalists, all later finalists, plus 13 commended, together 24% of the class (school news, 16 Sep 2025). Class of 2026 enrollments include Stanford 1, MIT 1 and 7 Ivy League (Yale 3, Columbia 2, Brown 1, Cornell 1), Harvard not listed (College Transitions reading of the school's 2 May 2026 college-choices post)."
+    },
+    {
+      "name": "Columbus Academy",
+      "city": "Gahanna",
+      "control": "private",
+      "why": "Coed independent day school. Niche 2027 #5 private high school in Ohio (via Stacker). Class of 2026 (88 graduates): Harvard 3, Stanford 2, MIT not listed, 6 Ivy League in all (College Transitions reading of the school's 28 May 2026 college list). 11 National Merit semifinalists in the class of 2025 (school news, 21 Jun 2025)."
+    },
+    {
+      "name": "Hawken School",
+      "city": "Gates Mills",
+      "control": "private",
+      "why": "Coed independent day school. 12 National Merit semifinalists in the class of 2027, counted across the Gates Mills campus and the Mastery School of Hawken (school news, 9 Sep 2026), the largest class-of-2027 private-school count found for Ohio in this session. Niche 2027 #17 private high school in Ohio, grade A+ (via Stacker). Harvard / Stanford / MIT counts not found: the school's class-of-2026 post names no colleges."
+    },
+    {
+      "name": "Hathaway Brown School",
+      "city": "Shaker Heights",
+      "control": "private",
+      "why": "Girls' independent day school. Niche 2027 #4 private high school in Ohio (via Stacker). Class of 2026 (93 seniors): Stanford 1 and 9 Ivy League enrollments (Columbia 2, Penn 2, Princeton 2, Cornell 1, Dartmouth 1, Yale 1); Harvard and MIT not listed (College Transitions reading of the school's 4 May 2026 destinations post)."
+    },
+    {
+      "name": "Western Reserve Academy",
+      "city": "Hudson",
+      "control": "private",
+      "why": "Coed day and boarding school. Niche 2027 #1 private high school in Ohio (via Stacker). Class of 2026 (125 students): Stanford 1, MIT 1, Harvard not listed, 4 Ivy League (Columbia, Cornell, Princeton, Yale one each) (College Transitions reading of the school's 20 Jun 2026 college acceptance profile)."
+    },
+    {
+      "name": "Walnut Hills High School",
+      "city": "Cincinnati",
+      "control": "public",
+      "why": "Cincinnati Public Schools exam school, grades 7-12, admission by entrance exam. US News 2026-27 #1 in Ohio for the third straight year and #76 national (Spectrum News, 2 Sep 2026; Local 12, 23 Aug 2026). School site reports 17 National Merit semifinalists, 16 finalists and 28 commended in 2024-25 and 35 AP courses. Niche 2027 #9 public high school in Ohio (via Stacker). School-reported means are modest for this list: SAT 1281, ACT 25.2."
+    },
+    {
+      "name": "The Seven Hills School",
+      "city": "Cincinnati",
+      "control": "private",
+      "why": "Coed independent day school. Niche 2027 #6 private high school in Ohio (via Stacker). 8 National Merit semifinalists in the class of 2026, which the school says was the most of any Cincinnati-area private school (school news, 6 Oct 2025). College Transitions (4 Nov 2025) reports SAT 1400 / ACT 32. Harvard / Stanford / MIT counts not verified in this session."
+    },
+    {
+      "name": "Solon High School",
+      "city": "Solon",
+      "control": "public",
+      "why": "District public. Niche 2027 #3 public high school in Ohio (via Stacker). Its National Merit record is the strongest found for an Ohio public school, but the figure is dated: 34 semifinalists in the class of 2022, the most of any school in Ohio that year (Patch, 15 Sep 2021; SHS Courier, 26 Oct 2021). No class-of-2026 or 2027 count and no 2026-27 US News rank were found."
+    },
+    {
+      "name": "William Mason High School",
+      "city": "Mason",
+      "control": "public",
+      "why": "Large district public. 20 National Merit semifinalists in the class of 2026, the largest recent single-school count found for Ohio in this session (Journal-News, 11 Sep 2025). Niche 2027 #6 public high school in Ohio (via Stacker)."
+    },
+    {
+      "name": "Indian Hill High School",
+      "city": "Cincinnati",
+      "control": "public",
+      "why": "Small district public (Indian Hill Exempted Village). Niche 2027 #1 public high school in Ohio (via Stacker). US News 2026-27 #10 in Ohio / #351 national (Local 12, 23 Aug 2026). No National Merit count found."
+    },
+    {
+      "name": "Laurel School",
+      "city": "Shaker Heights",
+      "control": "private",
+      "why": "Girls' independent day school. Niche 2027 #2 private high school in Ohio (via Stacker). Class of 2026 matriculation list (51 enrollments at 38 colleges) shows 2 Ivy League (Cornell 1, Yale 1); Harvard, Stanford and MIT do not appear (College Transitions reading of the school's college decisions page)."
+    },
+    {
+      "name": "Cincinnati Country Day School",
+      "city": "Cincinnati",
+      "control": "private",
+      "why": "Coed independent day school. Niche 2027 #8 private high school in Ohio (via Stacker). Selected on the Niche placing alone: the school's National Merit news pages returned 403 in this session, so no count is verified (search results indicated one semifinalist in the class of 2026)."
+    },
+    {
+      "name": "Dublin Jerome High School",
+      "city": "Dublin",
+      "control": "public",
+      "why": "District public. Niche 2027 #2 public high school in Ohio (via Stacker). Listed among the strong Columbus-area publics by College Transitions (6 May 2025), without figures. No National Merit count or 2026-27 US News rank found."
+    },
+    {
+      "name": "St. Xavier High School",
+      "city": "Cincinnati",
+      "control": "private",
+      "why": "Jesuit boys' day school, about 1,415 students. College Transitions (4 Nov 2025) reports SAT 1340 / ACT 30 and 25 AP courses. Niche 2027 #16 private high school in Ohio, grade A+ (via Stacker). A school news post is titled fifteen National Merit semifinalists, but the page returned 403 so the class year is unverified."
+    },
+    {
+      "name": "Sycamore High School",
+      "city": "Cincinnati",
+      "control": "public",
+      "why": "District public. 16 National Merit semifinalists among its seniors announced in September 2024 (student newspaper The Leaf, 25 Sep 2024; dated). Niche 2027 #12 public high school in Ohio (via Stacker)."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Ohio High School Athletic Association (OHSAA)",
+    "since": "2022-23 school year (first OHSAA state tournament spring 2023)",
+    "season": "Spring (2027: season begins 12 March, state tournament 28-29 May)",
+    "note": "The OHSAA board voted on 13 January 2022 to add boys' volleyball as an 'emerging sport' starting in 2022-23: the OHSAA administers the tournament, with further requirements to become fully sanctioned. Before that the state tournament was run by the Ohio High School Boys Volleyball Association. The OHSAA has run a state tournament in two divisions every spring since 2023. 2026 (Wittenberg University, 29-30 May): Division I champion Cincinnati Archbishop Moeller over Hudson, semifinalists Olentangy Berlin and Thomas Worthington; Division II champion Bishop Fenwick over Akron St. Vincent-St. Mary, semifinalists Columbus St. Charles and Independence. 2023: Division I Moeller over Olentangy Liberty; Division II Columbus St. Francis DeSales over St. Vincent-St. Mary. Whether the sport has since moved from 'emerging' to fully sanctioned status was not confirmed in this session.",
+    "source": "https://sports.yahoo.com/ohsaa-upgrades-lacrosse-adds-boys-193300673.html"
+  },
+  "listSources": [
+    { "label": "Stacker: best private high schools in Ohio (Niche 2027 rankings, top 25)", "url": "https://stacker.com/ohio/best-private-high-schools-ohio" },
+    { "label": "Stacker: best public high schools in Ohio (Niche 2027 rankings, top 25)", "url": "https://stacker.com/stories/ohio/best-public-high-schools-ohio" },
+    { "label": "Spectrum News, 2 Sep 2026: Walnut Hills #1 in Ohio, #76 national (US News)", "url": "https://spectrumnews1.com/oh/columbus/news/2026/09/02/walnut-hills-high-school--u-s--news---world-report" },
+    { "label": "Local 12, 23 Aug 2026: US News Ohio ranks for Walnut Hills, Madeira, Mariemont, Indian Hill, Wyoming", "url": "https://local12.com/news/local/four-greater-cincinnati-high-schools-crack-ohios-top-10-new-national-rankings-indian-hill-walnut-hills-mariemont-wyoming-madeira" },
+    { "label": "University School: National Merit, class of 2026", "url": "https://www.us.edu/news-detail?pk=1585302" },
+    { "label": "Hawken School: 12 National Merit semifinalists, class of 2027", "url": "https://www.hawken.edu/news-detail?pk=1635700" },
+    { "label": "Seven Hills: 8 National Merit semifinalists, class of 2026", "url": "https://www.7hills.org/buzzworthy/issue/eight-students-named-national-merit-semifinalists/" },
+    { "label": "Columbus Academy: 11 National Merit semifinalists, class of 2025", "url": "https://www.columbusacademy.org/node/6389" },
+    { "label": "Journal-News, 11 Sep 2025: Mason 20 National Merit semifinalists, class of 2026", "url": "https://www.journal-news.com/news/39-seniors-from-butler-warren-counties-named-national-merit-semifinalists/HWCB7SKUZFCHRKCT5T7KZNKFZM/" },
+    { "label": "Patch, 15 Sep 2021: Solon 34 National Merit semifinalists, class of 2022", "url": "https://patch.com/ohio/solon/34-solon-high-students-named-national-merit-semifinalists" },
+    { "label": "SHS Courier, 26 Oct 2021: Solon most semifinalists in Ohio", "url": "https://theshscourier.com/5882/feature/solon-high-school-named-school-with-the-most-national-merit-semifinalists-in-the-state" },
+    { "label": "The Leaf, 25 Sep 2024: Sycamore 16 National Merit semifinalists", "url": "https://shsleaf.org/?p=43245" },
+    { "label": "Walnut Hills: prospective students page (National Merit 2024-25, SAT/ACT means, AP, admission)", "url": "https://walnuthillseagles.com/about-us/prospective-students-and-families/" },
+    { "label": "College Transitions: University School class of 2026 matriculation", "url": "https://www.collegetransitions.com/blog/university-school-ohio-college-matriculation-2026/" },
+    { "label": "College Transitions: Columbus Academy class of 2026 matriculation", "url": "https://www.collegetransitions.com/blog/columbus-academy-college-matriculation-2026/" },
+    { "label": "College Transitions: Western Reserve Academy class of 2026 matriculation", "url": "https://www.collegetransitions.com/blog/western-reserve-academy-college-matriculation-2026/" },
+    { "label": "College Transitions: Hathaway Brown class of 2026 matriculation", "url": "https://www.collegetransitions.com/blog/hathaway-brown-school-college-matriculation-2026/" },
+    { "label": "College Transitions: Laurel School class of 2026 matriculation", "url": "https://www.collegetransitions.com/blog/laurel-school-college-matriculation-2026/" },
+    { "label": "College Transitions, 4 Nov 2025: top high schools in Cincinnati", "url": "https://www.collegetransitions.com/blog/top-high-schools-cincinnati-oh/" },
+    { "label": "College Transitions, 6 May 2025: Columbus top high schools", "url": "https://www.collegetransitions.com/blog/columbus-ohio-top-high-schools/" },
+    { "label": "OHSAA: 2026 boys volleyball state tournament coverage", "url": "https://www.ohsaa.org/Sports-Tournaments/Volleyball-Boys/2026-Boys-Volleyball/2026-Boys-Volleyball-State-Tournament-Coverage" },
+    { "label": "OHSAA: 2023 boys volleyball state tournament coverage (inaugural OHSAA tournament)", "url": "https://www.ohsaa.org/Sports-Tournaments/Volleyball-Boys/Boys-Volleyball-2023/2023-OHSAA-Boys-Volleyball-State-Tournament-Coverage" },
+    { "label": "OHSAA: boys volleyball sport page (2027 season dates)", "url": "https://www.ohsaa.org/Sports-Tournaments/Volleyball-Boys" },
+    { "label": "Yahoo Sports, 13 Jan 2022: OHSAA adds boys volleyball as emerging sport", "url": "https://sports.yahoo.com/ohsaa-upgrades-lacrosse-adds-boys-193300673.html" }
+  ]
+}
