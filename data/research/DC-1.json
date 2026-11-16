@@ -1,0 +1,971 @@
+{
+  "state": "DC",
+  "part": 1,
+  "schools": [
+    {
+      "id": "dc-sidwell-friends-school",
+      "name": "Sidwell Friends School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://www.sidwell.edu",
+      "control": "private",
+      "kind": "Quaker",
+      "religion": "Quaker (Friends)",
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1144,
+      "enrollmentHS": 508,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 62330,
+        "boarding": null,
+        "lower": 55250,
+        "year": "2026-27",
+        "note": "From the school's own At a Glance and Affording SFS pages (2026/27): PK-2 $55,250; grades 3-4 $58,050; grades 5-8 $61,830; grades 9-12 $62,330. Lunch included; Upper School technology fee $420 and textbooks $500-700 extra."
+      },
+      "hsm": {
+        "harvard": 4,
+        "stanford": 4,
+        "mit": 1,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Sidwell publishes bands, not counts. Its 2026/27 School Profile lists matriculation for the classes of 2023-2026 with bold meaning four or more enrolled: Harvard and Stanford are bold (4 or more each), MIT is listed but not bold (1-3). Values are the band floors. The school's web matriculation page (classes of 2022-2025) shows the same bands. For scale: PolarisList (state filter DC, 'Last 4 Years', read 2026-12-30) counts matriculants by COLLEGE graduating class 2023-2026, i.e. roughly high-school classes of 2019-2022; PolarisList says its data is about 87% complete and it does not track Stanford. It shows Harvard 14 and MIT 0 for Sidwell.",
+        "source": "https://resources.finalsite.net/images/v1789148884/sidwell/k29l3ijs3qi3podp0lly/2026CollegeProfile0805b.pdf"
+      },
+      "classSize": 14,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published; Oriel Admissions, citing the school's admissions FAQ, gives 30-35 new students in grade 9.",
+        "source": "https://orieladmissions.com/how-to-get-into-sidwell-friends/"
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": 1460,
+        "actAvg": 33,
+        "nationalMerit": {
+          "semifinalists": 16,
+          "year": 2022,
+          "source": "https://patch.com/district-columbia/washingtondc/2022-national-merit-semifinalists-named-washington-dc"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#35 of 4,990 Best Private High Schools in America (Niche 2024 edition, archived May 2024); #1 of 18 Best Private High Schools in District of Columbia (Niche 2026 edition, archived Feb 2026)",
+        "usNewsRank": null,
+        "text": "Level 5 rests on Niche's national private high school list, #35 of 4,990, but that is the 2024 edition (newest archived copy of the rankings page, May 2024); the live Niche page could not be opened, so the current national rank is unconfirmed. Still #1 in DC on Niche's 2026 edition. Niche user-reported averages are SAT 1460 (196 responses) and ACT 33 (136 responses), which alone would be level 4; the school itself publishes no test averages. 16 National Merit semifinalists in the 2022 program (dated). In 2018 the school announced it would drop AP courses (Wikipedia); a current AP count was not found."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Math I-IV, Calculus I, Calculus II, Linear Algebra (named in the 2026/27 School Profile as college-level coursework)",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1789148884/sidwell/k29l3ijs3qi3podp0lly/2026CollegeProfile0805b.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "8th grade offers introductory, regular or advanced Algebra I; the 7th-grade course is an enrichment year (number theory, logic, combinatorics) rather than Algebra I.",
+        "source": "https://www.sidwell.edu/academics/middle-school/math"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's Meet Our Teams page lists every boys' team (baseball, basketball, cross country, football, golf, indoor track, lacrosse, soccer, swimming & diving, tennis, track & field, wrestling); volleyball appears under girls' teams only.",
+        "source": "https://www.sidwell.edu/athletics/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Upper School jazz ensemble, chamber orchestra, chorus and chamber chorus, acting and technical theater; one-act plays, full-length plays and a musical each year; two arts credits required for graduation (2026/27 School Profile).",
+        "source": "https://www.sidwell.edu/arts/performing-arts"
+      },
+      "highlights": "Quaker PK-12 day school; the Lower School is in Bethesda, MD and the Middle and Upper Schools are on Wisconsin Avenue in Washington. The school does not compute GPAs, rank students or give academic awards.",
+      "sources": [
+        {
+          "label": "Sidwell 2026/27 School Profile (PDF): Upper School enrollment, math courses, matriculation bands 2023-26",
+          "url": "https://resources.finalsite.net/images/v1789148884/sidwell/k29l3ijs3qi3podp0lly/2026CollegeProfile0805b.pdf"
+        },
+        {
+          "label": "Sidwell At a Glance: enrollment 1,144, tuition 2026/27",
+          "url": "https://www.sidwell.edu/about/at-a-glance"
+        },
+        {
+          "label": "Sidwell Affording SFS: tuition and fees 2026/27",
+          "url": "https://www.sidwell.edu/admissions/affording-sfs"
+        },
+        {
+          "label": "Sidwell College Matriculation page (classes of 2022-2025, bands)",
+          "url": "https://www.sidwell.edu/academics/college-counseling/college-matriculation"
+        },
+        {
+          "label": "Sidwell Meet Our Teams (full team list)",
+          "url": "https://www.sidwell.edu/athletics/teams"
+        },
+        {
+          "label": "Sidwell Middle School math",
+          "url": "https://www.sidwell.edu/academics/middle-school/math"
+        },
+        {
+          "label": "Sidwell Performing Arts",
+          "url": "https://www.sidwell.edu/arts/performing-arts"
+        },
+        {
+          "label": "Niche profile, archived 2026-02-02: DC rank, user-reported SAT/ACT, student-teacher ratio",
+          "url": "https://web.archive.org/web/20260202143938/https://www.niche.com/k12/sidwell-friends-school-washington-dc/"
+        },
+        {
+          "label": "Niche rankings page, archived 2024-05-07: national ranks (2024 edition)",
+          "url": "https://web.archive.org/web/20240507170057/https://www.niche.com/k12/sidwell-friends-school-washington-dc/rankings/"
+        },
+        {
+          "label": "PolarisList: DC high schools, Harvard/Princeton/MIT matriculants",
+          "url": "https://polarislist.com/best-high-schools-in-america"
+        },
+        {
+          "label": "Private School Review profile: average class size 14",
+          "url": "https://www.privateschoolreview.com/sidwell-friends-school-profile"
+        },
+        {
+          "label": "Oriel Admissions: new students per entry grade",
+          "url": "https://orieladmissions.com/how-to-get-into-sidwell-friends/"
+        },
+        {
+          "label": "Patch: 2022 National Merit semifinalists in DC by school",
+          "url": "https://patch.com/district-columbia/washingtondc/2022-national-merit-semifinalists-named-washington-dc"
+        },
+        {
+          "label": "Stacker: best private high schools in the DC metro (Niche data, May 2025)",
+          "url": "https://stacker.com/stories/washington-dc/best-private-high-schools-washington-dc-metro-area"
+        },
+        {
+          "label": "Wikipedia: Sidwell Friends School (AP policy, campuses)",
+          "url": "https://en.wikipedia.org/wiki/Sidwell_Friends_School"
+        }
+      ],
+      "dated": [
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm: window moved from 2022-25 to 2023-26 and source changed from College Transitions to the school's own 2026/27 profile PDF (same bands: Harvard 4+, Stanford 4+, MIT 1-3); the old note's 'Washingtonian classes of 2015-17' claim removed (those are college graduation years)",
+          "academics.level 4 -> 5 on Niche national #35 (2024 edition, dated); added Niche user-reported SAT 1460 / ACT 33; nicheRank rewritten from pages actually opened",
+          "volleyball null -> 0: school's own team list shows no boys' volleyball",
+          "math null -> level 3 from the course names in the school profile (full catalog is not public, so the ceiling may be higher)",
+          "math8 null -> 2 (Algebra I in 8th grade, school page)",
+          "enrollmentHS 500 -> 508 (school profile)",
+          "gradClassSize 125 nulled: only Private School Review's round per-grade figures support it and that site's data proved stale for other schools",
+          "studentTeacherRatio null -> 8 (Niche, archived Feb 2026)",
+          "arts text re-sourced to the school's page; unverified Kogod Center / band claims dropped",
+          "highlights: removed new-building claim that rested only on Wikipedia"
+        ],
+        "confirmed": [
+          "tuition",
+          "enrollment",
+          "hsm",
+          "academics.nationalMerit",
+          "classSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "arts",
+          "volleyball"
+        ]
+      }
+    },
+    {
+      "id": "dc-georgetown-day-school",
+      "name": "Georgetown Day School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://www.gds.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1119,
+      "enrollmentHS": 531,
+      "gradClassSize": 119,
+      "tuition": {
+        "day": 58606,
+        "boarding": null,
+        "lower": 48601,
+        "year": "2026-27",
+        "note": "School tuition page, 2026-27: PK-K $48,601; grades 1-4 $52,651; grades 5-8 $55,760; grades 9-11 $58,256; grade 12 $58,606. Includes books and supplies, field trips, and lunch for PK-8."
+      },
+      "hsm": {
+        "harvard": 12,
+        "stanford": null,
+        "mit": 2,
+        "window": "2019-22",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "GDS publishes a list without counts: Harvard, Stanford and MIT all appear on its 2026-27 profile's college attendance list for the classes of 2023-2026. The counts here are from PolarisList and are older. PolarisList (state filter DC, 'Last 4 Years', read 2026-12-30) counts matriculants by COLLEGE graduating class 2023-2026, i.e. roughly high-school classes of 2019-2022; PolarisList says its data is about 87% complete and it does not track Stanford. Stanford is therefore null.",
+        "source": "https://polarislist.com/best-high-schools-in-america"
+      },
+      "classSize": null,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2022,
+          "source": "https://patch.com/district-columbia/washingtondc/2022-national-merit-semifinalists-named-washington-dc"
+        },
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 private high school in the Washington DC metro area, second among DC schools (Niche data via Stacker, May 2025). Older: #27 of 4,290 Best Private High Schools in America in Niche's 2022 edition (archived Feb 2022)",
+        "usNewsRank": null,
+        "text": "Level rests on current Niche standing: second among District schools on Niche's DC-metro private list (via Stacker, May 2025), i.e. top 10 in DC. The only national Niche rank that could be opened is the 2022 edition (#27), too old to set the level and since then GDS has slipped behind two Virginia schools on the metro list. The school publishes no SAT/ACT averages, does not rank or compute GPA, and offers no AP courses (its top level is 'Upper Level'). 2 National Merit semifinalists in the 2022 program (dated)."
+      },
+      "math": {
+        "level": 4,
+        "courses": "UL Calculus Honors, UL Multivariable Calculus, UL Linear Algebra, UL Differential Equations, UL Mathematics Seminar (college-level topics), UL Honors Statistics I-II",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1792526972/gdsorg/jck8xlmivtjpjv3w2zlo/GDS_Course_of_Study.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Algebra I and Geometry are both offered in eighth grade (2026-27 Course of Study).",
+        "source": "https://resources.finalsite.net/images/v1792526972/gdsorg/jck8xlmivtjpjv3w2zlo/GDS_Course_of_Study.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's Teams & Schedules page lists every high school team by season; volleyball is women's varsity and JV only, and the spring men's teams are baseball, lacrosse and tennis.",
+        "source": "https://www.gds.org/athletics/teams-and-schedules"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Chamber Choir, GDS Singers, jazz ensembles and UL Jazz, contemporary modern dance, acting and theater production; fall play, spring musical and winter one-acts; studio courses in ceramics, drawing and painting, photography, film and graphic design. One year each of performing and studio arts required.",
+        "source": "https://resources.finalsite.net/images/v1789659688/gdsorg/klwhfzrvq99qr4cnyytl/GDSHS2026-27Profile.pdf"
+      },
+      "highlights": "Founded in 1945 as the first integrated school in Washington, DC. Offers no AP courses; seniors write a 10-15 page critical essay and complete a month-long Senior Quest.",
+      "sources": [
+        {
+          "label": "GDS High School Profile 2026-27 (PDF): enrollment, senior class, courses, college list 2023-26",
+          "url": "https://resources.finalsite.net/images/v1789659688/gdsorg/klwhfzrvq99qr4cnyytl/GDSHS2026-27Profile.pdf"
+        },
+        {
+          "label": "GDS Course of Study 2026-27 (PDF): math courses, 8th-grade math",
+          "url": "https://resources.finalsite.net/images/v1792526972/gdsorg/jck8xlmivtjpjv3w2zlo/GDS_Course_of_Study.pdf"
+        },
+        {
+          "label": "GDS Tuition & Affordability (2026-27)",
+          "url": "https://www.gds.org/admissions/tuition-affordability"
+        },
+        {
+          "label": "GDS College Counseling (matriculation list 2022-2026, no counts)",
+          "url": "https://www.gds.org/academics/college-counseling"
+        },
+        {
+          "label": "GDS Teams & Schedules (full team list)",
+          "url": "https://www.gds.org/athletics/teams-and-schedules"
+        },
+        {
+          "label": "PolarisList: DC high schools, Harvard/Princeton/MIT matriculants",
+          "url": "https://polarislist.com/best-high-schools-in-america"
+        },
+        {
+          "label": "Stacker: best private high schools in the DC metro (Niche data, May 2025)",
+          "url": "https://stacker.com/stories/washington-dc/best-private-high-schools-washington-dc-metro-area"
+        },
+        {
+          "label": "Niche rankings page, archived 2022-02-25 (2022 edition national ranks)",
+          "url": "https://web.archive.org/web/20220225183558/https://www.niche.com/k12/georgetown-day-school-washington-dc/rankings/"
+        },
+        {
+          "label": "Patch: 2022 National Merit semifinalists in DC by school",
+          "url": "https://patch.com/district-columbia/washingtondc/2022-national-merit-semifinalists-named-washington-dc"
+        }
+      ],
+      "dated": [
+        "hsm",
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "tuition corrected: was $56,217 for 2025-26 from a third-party site; now $58,606 (grade 12) and $48,601 (PK-K) for 2026-27 from the school's page",
+          "hsm replaced: the Washingtonian figures (Harvard 7, MIT 2) were labelled HS classes of 2015-17 but are PolarisList counts by college graduation year 2015-17; replaced with PolarisList's current four-year counts (Harvard 12, MIT 2, college classes 2023-26) and the window relabelled",
+          "enrollment 1,050 -> 1,119, enrollmentHS 500 -> 531, gradClassSize 125 -> 119 (school profile)",
+          "studentTeacherRatio 8 nulled: third-party sources disagree (8:1 vs 6:1) and no school figure was found",
+          "math null -> level 4 (multivariable, linear algebra and differential equations in the Course of Study)",
+          "math8 null -> 3 (Geometry offered in 8th grade)",
+          "volleyball null -> 0: school's own team list shows no boys' volleyball",
+          "apCount null -> 0 (profile: no AP courses offered)",
+          "arts re-sourced to the school profile; highlights' unverified 'unified campus since 2021' removed"
+        ],
+        "confirmed": [
+          "academics.nationalMerit",
+          "academics.level",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "arts",
+          "volleyball",
+          "math",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "dc-st-albans-school",
+      "name": "St. Albans School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://www.stalbansschool.org",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "4-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Boys",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 597,
+      "enrollmentHS": 323,
+      "gradClassSize": 78,
+      "tuition": {
+        "day": 59938,
+        "boarding": 84497,
+        "lower": 59938,
+        "year": "2026-27",
+        "note": "School tuition page: day (grades 4-12) $59,938, boarding (grades 9-12) $84,497. The page itself does not label the year, but it reports 2026-27 aid, and Oriel Admissions cites the same page for these figures as the 2026-27 rates; the 2025-26 day rate was $58,476 (dcschools.com)."
+      },
+      "hsm": {
+        "harvard": 9,
+        "stanford": null,
+        "mit": null,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "The school's Meet St. Albans page lists 'Top Colleges Over Last 5 Years' with counts, including Harvard (9); the list stops at 6 students, and Stanford and MIT are not on it. Both appear on the college counseling page's matriculation list for the classes of 2022-2026 (so at least one each, fewer than the listed schools), but no counts are published, so they are null. The five-year window is taken to be the classes of 2022-2026 used on the counseling page. For comparison: PolarisList (state filter DC, 'Last 4 Years', read 2026-12-30) counts matriculants by COLLEGE graduating class 2023-2026, i.e. roughly high-school classes of 2019-2022; PolarisList says its data is about 87% complete and it does not track Stanford. It shows Harvard 7 and MIT 0 for St. Albans.",
+        "source": "https://www.stalbansschool.org/about/meet-st-albans"
+      },
+      "classSize": 13,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2026,
+          "source": "https://www.stalbansschool.org/news-detail?pk=1646912"
+        },
+        "apCount": 13,
+        "nicheGrade": "A+",
+        "nicheRank": "#12 private high school in the Washington DC metro area, sixth among DC schools (Niche data via Stacker, May 2025); Niche page itself not openable (403)",
+        "usNewsRank": null,
+        "text": "Level rests on Niche standing: sixth among District schools on Niche's DC-metro private list (via Stacker, May 2025), i.e. top 10 in DC. The 2026-27 school profile publishes no SAT/ACT figures; 2 National Merit semifinalists in the class of 2026 out of 78 seniors. 13 AP courses plus post-AP work."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Honors AP Calculus BC, Honors Linear Algebra & Vector Calculus, Advanced Math Seminar (post-AP), Multivariable Calculus I and II (coordinate course taught at National Cathedral School), Number Theory, Probability, Math of Digital Data, Data Science, Independent Study",
+        "via": null,
+        "source": "https://www.stalbansschool.org/ftpimages/744/download/download_9964971.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Form II (grade 8) course is Algebra I per the Course of Study; no accelerated 8th-grade option is described.",
+        "source": "https://www.stalbansschool.org/ftpimages/744/download/download_9964971.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics page lists every team by season (cross country, football, soccer; basketball, ice hockey, swim & dive, climbing, wrestling; baseball, crew, golf, lacrosse, tennis, track) and volleyball is not among them. MaxPreps has a St. Albans boys' volleyball page, but it is an empty shell with no schedule, record or stats.",
+        "source": "https://www.stalbansschool.org/athletics/home-of-the-bulldogs"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Chorale and Orchestra (coordinate with National Cathedral School), jazz band, a cappella groups, Dance Gala; six theater productions a year in Trapier Theater; 20+ art classes; music festivals in Washington National Cathedral; one fine-arts credit required.",
+        "source": "https://www.stalbansschool.org/arts/arts-at-sta"
+      },
+      "highlights": "Episcopal boys' day and boarding school (25 boarders) on the Washington National Cathedral close, with a coordinate program with National Cathedral School; all elective courses are coed.",
+      "sources": [
+        {
+          "label": "St. Albans School Profile 2026-2027 (PDF)",
+          "url": "https://www.stalbansschool.org/ftpimages/744/download/download_11226190.pdf"
+        },
+        {
+          "label": "Financial Aid & Tuition",
+          "url": "https://www.stalbansschool.org/admissions/financial-aid-and-tuition"
+        },
+        {
+          "label": "College Counseling (matriculation list, classes of 2022-26, no counts)",
+          "url": "https://www.stalbansschool.org/academics/college-counseling"
+        },
+        {
+          "label": "Meet St. Albans (enrollment, ratio)",
+          "url": "https://www.stalbansschool.org/about/meet-st-albans"
+        },
+        {
+          "label": "Course of Study, Upper and Lower School (PDF)",
+          "url": "https://www.stalbansschool.org/ftpimages/744/download/download_9964971.pdf"
+        },
+        {
+          "label": "Math Sequence Flow Chart (PDF)",
+          "url": "https://www.stalbansschool.org/ftpimages/744/download/download_3042855.pdf"
+        },
+        {
+          "label": "Athletics: Home of the Bulldogs (teams by season)",
+          "url": "https://www.stalbansschool.org/athletics/home-of-the-bulldogs"
+        },
+        {
+          "label": "Arts at STA",
+          "url": "https://www.stalbansschool.org/arts/arts-at-sta"
+        },
+        {
+          "label": "News: class of 2026 National Merit semifinalists",
+          "url": "https://www.stalbansschool.org/news-detail?pk=1646912"
+        },
+        {
+          "label": "MaxPreps: St. Albans boys' volleyball page (no schedule or record)",
+          "url": "https://www.maxpreps.com/m/team/default.aspx?allseasonid=20384960-50cd-4636-a5a4-cdfbf89db879&schoolid=ceaf8d62-b7a2-4516-aee2-c8223507f5d2"
+        },
+        {
+          "label": "Stacker: best private high schools in the DC metro (Niche data, May 2025)",
+          "url": "https://stacker.com/stories/washington-dc/best-private-high-schools-washington-dc-metro-area"
+        },
+        {
+          "label": "dcschools.com: DC private school tuition 2025-26",
+          "url": "https://dcschools.com/statistics/dc-private-school-tuition-2026"
+        },
+        {
+          "label": "PolarisList: DC high schools, Harvard/Princeton/MIT matriculants",
+          "url": "https://polarislist.com/best-high-schools-in-america"
+        },
+        {
+          "label": "Oriel Admissions: 2026-27 tuition, citing the school's page",
+          "url": "https://orieladmissions.com/how-to-get-into-st-albans-school/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm replaced: the Washingtonian figures (Harvard 10, MIT 1) were labelled HS classes of 2015-17 but are PolarisList counts by college graduation year; replaced with the school's own published count, Harvard 9 over the last five years; MIT set to null because the school publishes no MIT count",
+          "tuition.year null -> 2026-27 (confirmed by Oriel Admissions citing the school page, and by the page's 2026-27 aid figures)",
+          "dated: hsm removed, the figure is now current"
+        ],
+        "confirmed": [
+          "tuition",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.level",
+          "math",
+          "math8",
+          "volleyball",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "dc-national-cathedral-school",
+      "name": "National Cathedral School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://ncs.org",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "4-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Girls",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 598,
+      "enrollmentHS": 312,
+      "gradClassSize": 77,
+      "tuition": {
+        "day": 59760,
+        "boarding": null,
+        "lower": 59760,
+        "year": "2026-27",
+        "note": "The school's tuition page gives a single rate: 'Tuition for the 2026-2027 academic year is $59,760'. One-time new student fee $1,850."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": 2,
+        "mit": 2,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "NCS's 2026-2027 Academic Profile groups matriculation for the classes of 2022-2026 into bands (9+, 5+, 2+, 1+). Harvard, Stanford and MIT are all in the 2+ band (2 to 4 each); values are the band floor. Separately the college guidance page lists acceptances for 2023-2025: Harvard 4, Stanford 2, MIT 1.",
+        "source": "https://www.ncs.org/ams/College_Guidance_Academic_Profile__20262027-825.pdf"
+      },
+      "classSize": 12,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1390,
+        "actAvg": 31,
+        "nationalMerit": {
+          "semifinalists": 4,
+          "year": 2022,
+          "source": "https://patch.com/district-columbia/washingtondc/2022-national-merit-semifinalists-named-washington-dc"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#9 of 18 Best Private High Schools in District of Columbia (Niche 2026 edition, archived Nov 2025)",
+        "usNewsRank": null,
+        "text": "Class of 2026 mean SAT 1390 (70% of class; middle 50% 1315-1460) and mean ACT 31 (48% of class; middle 50% 30-33) per the school's 2026-2027 Academic Profile, both in the level 3 band; also top 10 in DC on Niche. NCS no longer teaches AP coursework; its advanced courses are 'Advanced Studies' (AS), and class of 2027 transcripts may mix AP and AS. 4 National Merit semifinalists in the 2022 program (dated)."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AS Calculus BC, AS Multivariable Calculus I and II (taught at NCS), AS Statistics; Honors Linear Algebra & Vector Calculus (coordinate course taught at St. Albans)",
+        "via": "Multivariable calculus on campus; linear algebra through the coordinate program at St. Albans School (shared campus)",
+        "source": "https://www.ncs.org/ams/College_Guidance_Academic_Profile__20262027-825.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Not found: the middle school curriculum page does not expose course detail.",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Girls' school; no boys' teams.",
+        "source": null
+      },
+      "arts": {
+        "level": 2,
+        "text": "Chorale and Orchestra run jointly with St. Albans, plus acting, directing and design courses and visual arts; two semesters of visual or performing arts required (2026-2027 Academic Profile).",
+        "source": "https://www.ncs.org/ams/College_Guidance_Academic_Profile__20262027-825.pdf"
+      },
+      "highlights": "Episcopal girls' day school founded in 1900 on the Washington National Cathedral close, with a coordinate program with St. Albans School.",
+      "sources": [
+        {
+          "label": "NCS 2026-2027 Academic Profile (PDF): enrollment, class of 2026 test means, matriculation bands, course list",
+          "url": "https://www.ncs.org/ams/College_Guidance_Academic_Profile__20262027-825.pdf"
+        },
+        {
+          "label": "NCS Tuition and Financial Aid (2026-2027)",
+          "url": "https://ncs.org/tuition-and-financial-aid"
+        },
+        {
+          "label": "NCS College Guidance (acceptance counts 2023-2025, mid-50% scores)",
+          "url": "https://ncs.org/college-guidance"
+        },
+        {
+          "label": "St. Albans Course of Study (coordinate math courses)",
+          "url": "https://www.stalbansschool.org/ftpimages/744/download/download_9964971.pdf"
+        },
+        {
+          "label": "Niche profile, archived 2025-11-01",
+          "url": "https://web.archive.org/web/20251101020342/https://www.niche.com/k12/national-cathedral-school-washington-dc/"
+        },
+        {
+          "label": "Patch: 2022 National Merit semifinalists in DC by school",
+          "url": "https://patch.com/district-columbia/washingtondc/2022-national-merit-semifinalists-named-washington-dc"
+        },
+        {
+          "label": "Stacker: best private high schools in the DC metro (Niche data, May 2025)",
+          "url": "https://stacker.com/stories/washington-dc/best-private-high-schools-washington-dc-metro-area"
+        },
+        {
+          "label": "PolarisList: DC high schools, Harvard/Princeton/MIT matriculants",
+          "url": "https://polarislist.com/best-high-schools-in-america"
+        }
+      ],
+      "dated": [
+        "academics.nationalMerit"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics: SAT 1450 / ACT 31 (undated third-party figures) replaced by the school's class of 2026 means, SAT 1390 / ACT 31; level 4 -> 3 as a result",
+          "hsm replaced: Washingtonian figures (Harvard 4, MIT 3, mislabelled as HS classes of 2015-17) replaced by the school's own matriculation bands for the classes of 2022-26 (Harvard, Stanford, MIT each 2+)",
+          "tuition corrected: $56,920 (2025-26) -> $59,760 for 2026-27 from the school's page; lower set to the same single rate",
+          "enrollment 599 -> 598, enrollmentHS 317 -> 312, gradClassSize 78 -> 77 (school profile)",
+          "math and arts sources switched to the NCS profile; nicheRank rewritten from the archived Niche page"
+        ],
+        "confirmed": [
+          "classSize",
+          "studentTeacherRatio",
+          "math",
+          "academics.nationalMerit",
+          "volleyball",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "dc-maret-school",
+      "name": "Maret School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://www.maret.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "K-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 650,
+      "enrollmentHS": 329,
+      "gradClassSize": 81,
+      "tuition": {
+        "day": 55955,
+        "boarding": null,
+        "lower": 48665,
+        "year": "2026-27",
+        "note": "School tuition page, academic year 2026-27: Lower School K-4 $48,665; Middle School 5-8 $52,715; Upper School 9-12 $55,955, all including hot lunch. New student fee $1,500."
+      },
+      "hsm": {
+        "harvard": 7,
+        "stanford": 1,
+        "mit": 0,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Maret's 2026-27 College Profile lists every four-year college the classes of 2022-2026 enrolled at, with totals in parentheses: Harvard (7); Stanford is listed with no number, i.e. one student; MIT is not on the list, so 0. The school's web page for the earlier window, classes of 2021-2025, shows Harvard (9), Stanford (2) and MIT (1).",
+        "source": "https://resources.finalsite.net/images/v1788269719/maret/cvhkhz1fyj0cei6s4emr/Maret_College_Profile_2026-27.pdf"
+      },
+      "classSize": 16,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": 12.5,
+        "note": "School profile: 'Admitting one student for every eight applicants' (about 12.5%).",
+        "source": "https://resources.finalsite.net/images/v1788269719/maret/cvhkhz1fyj0cei6s4emr/Maret_College_Profile_2026-27.pdf"
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1327,
+        "actAvg": 30.3,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2022,
+          "source": "https://patch.com/district-columbia/washingtondc/2022-national-merit-semifinalists-named-washington-dc"
+        },
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 of 18 Best Private High Schools in District of Columbia (Niche 2026 edition, archived Nov 2025)",
+        "usNewsRank": null,
+        "text": "Class of 2026 means from the school's 2026-27 College Profile: SAT 668 EBRW + 659 Math = 1327 and ACT 30.3, both in the level 3 band (class of 2027: 676 + 683 and ACT 31). Also #3 in DC on Niche. Maret does not designate AP courses. 5 National Merit semifinalists in the 2022 program (dated)."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Accelerated Calculus, Advanced Statistics, Multivariable Calculus (on campus); Linear Algebra and Differential Equations (semester courses via MSON)",
+        "via": "Linear Algebra and Differential Equations through the Malone Schools Online Network; Multivariable Calculus is taught at Maret",
+        "source": "https://resources.finalsite.net/images/v1774037023/maret/quxfdgocmbtr4qcitpl9/2026-27_Math_Sequence_26-03-20.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "The 2026-27 sequence chart puts Algebra 1, Advanced Algebra 1 or Advanced Math Topics 8 in eighth grade, with Geometry starting in the Upper School.",
+        "source": "https://resources.finalsite.net/images/v1774037023/maret/quxfdgocmbtr4qcitpl9/2026-27_Math_Sequence_26-03-20.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's Teams & Schedules page lists all 25 high school teams; volleyball is ISL (girls') varsity and JV in the fall only, and the boys' MAC teams are soccer, basketball, baseball, lacrosse and tennis plus football.",
+        "source": "https://www.maret.org/athletics/teams-schedules"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Upper School concert band/strings, concert choir, several jazz combos, a rock combo and a cappella groups; theatre and technical theatre courses; visual arts including photography, filmmaking, sculpture and mixed media.",
+        "source": "https://www.maret.org/arts/music"
+      },
+      "highlights": "K-12 coed day school on a single campus in Woodley Park.",
+      "sources": [
+        {
+          "label": "Maret College Profile 2026-27 (PDF): enrollment, test means, matriculation counts 2022-26, courses",
+          "url": "https://resources.finalsite.net/images/v1788269719/maret/cvhkhz1fyj0cei6s4emr/Maret_College_Profile_2026-27.pdf"
+        },
+        {
+          "label": "Maret Tuition and Financial Aid (2026-27)",
+          "url": "https://www.maret.org/admission/tuition-financial-aid"
+        },
+        {
+          "label": "Maret College Counseling (matriculation counts, classes of 2021-2025)",
+          "url": "https://www.maret.org/academics/college-counseling"
+        },
+        {
+          "label": "Maret Math Sequence Chart 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1774037023/maret/quxfdgocmbtr4qcitpl9/2026-27_Math_Sequence_26-03-20.pdf"
+        },
+        {
+          "label": "Maret Curriculum (course list)",
+          "url": "https://www.maret.org/academics/curriculum"
+        },
+        {
+          "label": "Maret Teams & Schedules (full team list)",
+          "url": "https://www.maret.org/athletics/teams-schedules"
+        },
+        {
+          "label": "Maret About Us: class size 16, student-teacher ratio 6:1",
+          "url": "https://www.maret.org/about-us"
+        },
+        {
+          "label": "Maret Music",
+          "url": "https://www.maret.org/arts/music"
+        },
+        {
+          "label": "Niche profile, archived 2025-11-01",
+          "url": "https://web.archive.org/web/20251101020135/https://www.niche.com/k12/maret-school-washington-dc/"
+        },
+        {
+          "label": "Patch: 2022 National Merit semifinalists in DC by school",
+          "url": "https://patch.com/district-columbia/washingtondc/2022-national-merit-semifinalists-named-washington-dc"
+        },
+        {
+          "label": "PolarisList: DC high schools, Harvard/Princeton/MIT matriculants",
+          "url": "https://polarislist.com/best-high-schools-in-america"
+        }
+      ],
+      "dated": [
+        "academics.nationalMerit"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm replaced: Washingtonian figures (Harvard 7, MIT 0, mislabelled as HS classes of 2015-17) replaced by the school's own counts for the classes of 2022-26: Harvard 7, Stanford 1, MIT 0",
+          "academics: SAT 1342 / ACT 30 (undated third-party figures) replaced by the school's class of 2026 means, SAT 1327 / ACT 30.3; level unchanged at 3",
+          "tuition.lower null -> $48,665 and source changed to the school's 2026-27 page (day figure confirmed)",
+          "math null -> level 4 (multivariable on campus; linear algebra and differential equations via MSON)",
+          "math8 null -> 2 (Algebra 1 in 8th grade)",
+          "volleyball null -> 0: school's own team list shows no boys' volleyball",
+          "enrollmentHS 334 -> 329, gradClassSize 82 -> 81 (school profile); admitRate added (1 in 8); apCount null -> 0"
+        ],
+        "confirmed": [
+          "tuition",
+          "enrollment",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.nationalMerit",
+          "academics.level",
+          "arts",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "dc-school-without-walls-high-school",
+      "name": "School Without Walls High School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://www.swwhs.org",
+      "control": "public",
+      "kind": "Exam/selective public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "DCPS selective application via My School DC: 3.0 GPA minimum, English and math teacher recommendations, then interview and on-site essay for qualifying applicants",
+      "enrollment": 600,
+      "enrollmentHS": 600,
+      "gradClassSize": 152,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "DC public school; free to DC residents."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": null,
+        "mit": null,
+        "window": "2019-22",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "The school publishes no counts. PolarisList (state filter DC, 'Last 4 Years', read 2026-12-30) counts matriculants by COLLEGE graduating class 2023-2026, i.e. roughly high-school classes of 2019-2022; PolarisList says its data is about 87% complete and it does not track Stanford. It shows Harvard 1 and no MIT matriculant for School Without Walls; MIT is left null rather than 0 because the dataset is not complete.",
+        "source": "https://polarislist.com/best-high-schools-in-america"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 15.79,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published for the current cycle; Wikipedia reports over 1,300 applications for 140 first-year places in 2018-19.",
+        "source": "https://en.wikipedia.org/wiki/School_Without_Walls_(Washington,_D.C.)"
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": 1303,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 25,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": "#5 National, #1 in DC (2026-2027)",
+        "text": "Ranked #5 nationally and #1 in DC in US News' 2026-2027 Best High Schools (reported by Fox 5 DC; usnews.com itself timed out). 25 AP courses per the school's site, with AP World History and AP English Language required; 2024 average SAT 1303 (Wikipedia). Niche pages could not be opened."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, Calculus 3: Multi-Variate Calculus",
+        "via": null,
+        "source": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629177&type=d&termREC_ID=&pREC_ID=1208823"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics pages list teams by season: fall has boys' soccer, girls' soccer, cross country and girls' volleyball; winter has basketball, swimming and indoor track; spring has baseball, softball, girls' lacrosse, girls' flag football, tennis, track, golf and ultimate frisbee. There is no boys' volleyball.",
+        "source": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629179&type=d&termREC_ID=&pREC_ID=1234856"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Choir, Orchestra and Stage Band that compete in adjudicated music festivals; performances at the Kennedy Center and Washington National Cathedral; separate visual art department.",
+        "source": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629181&type=d"
+      },
+      "highlights": "Selective DCPS high school on the George Washington University campus; up to 15 students a year enter the GW Early College Program and earn a GW Associate of Arts alongside their diploma.",
+      "sources": [
+        {
+          "label": "Fox 5 DC: US News 2026-2027 rankings (#5 national, #1 DC; 12th-grade enrollment 152)",
+          "url": "https://www.fox5dc.com/news/2026-2027-best-us-high-school-rankings-2-dc-area-schools-make-top-10"
+        },
+        {
+          "label": "SWW Academic Departments (25 AP courses, GW Early College Program)",
+          "url": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629177&type=d"
+        },
+        {
+          "label": "SWW Mathematics department (course list)",
+          "url": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629177&type=d&termREC_ID=&pREC_ID=1208823"
+        },
+        {
+          "label": "SWW Admissions",
+          "url": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629014&type=d"
+        },
+        {
+          "label": "SWW Performing Arts",
+          "url": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629181&type=d"
+        },
+        {
+          "label": "SWW Athletics Overview (no team list)",
+          "url": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629179&type=d"
+        },
+        {
+          "label": "What is the GWECP? (PDF)",
+          "url": "https://www.swwhs.org/ourpages/auto/2026/3/27/63732974/What-is-the-GWECP.pdf"
+        },
+        {
+          "label": "Wikipedia: School Without Walls (2020-21 enrollment and ratio, 2024 SAT average, applications)",
+          "url": "https://en.wikipedia.org/wiki/School_Without_Walls_(Washington,_D.C.)"
+        },
+        {
+          "label": "SWW Fall Sports (team list)",
+          "url": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629179&type=d&termREC_ID=&pREC_ID=1234721"
+        },
+        {
+          "label": "SWW Winter Sports (team list)",
+          "url": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629179&type=d&termREC_ID=&pREC_ID=1203563"
+        },
+        {
+          "label": "SWW Spring Sports (team list)",
+          "url": "https://www.swwhs.org/apps/pages/index.jsp?uREC_ID=629179&type=d&termREC_ID=&pREC_ID=1234856"
+        },
+        {
+          "label": "PolarisList: DC high schools, Harvard/Princeton/MIT matriculants",
+          "url": "https://polarislist.com/best-high-schools-in-america"
+        }
+      ],
+      "dated": [
+        "enrollment",
+        "studentTeacherRatio",
+        "academics.satAvg",
+        "hsm"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball null -> 0: the school does publish its teams by season (the earlier note said it did not) and boys' volleyball is not among them",
+          "hsm: added PolarisList's Harvard count (1, college classes 2023-26, dated); Stanford and MIT stay null"
+        ],
+        "confirmed": [
+          "academics.usNewsRank",
+          "academics.level",
+          "academics.satAvg",
+          "academics.apCount",
+          "gradClassSize",
+          "enrollment",
+          "studentTeacherRatio",
+          "math",
+          "arts",
+          "tuition",
+          "selective",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    }
+  ]
+}

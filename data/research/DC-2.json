@@ -1,0 +1,883 @@
+{
+  "state": "DC",
+  "part": 2,
+  "schools": [
+    {
+      "id": "dc-washington-international-school",
+      "name": "Washington International School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://www.wis.edu",
+      "control": "private",
+      "kind": "International",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 900,
+      "enrollmentHS": null,
+      "gradClassSize": 70,
+      "tuition": {
+        "day": 56820,
+        "boarding": null,
+        "lower": 47430,
+        "year": "2026-27",
+        "note": "Grades 9-12 $56,820; grades 6-8 $55,780; grades 1-5 $49,930; kindergarten $47,430; pre-K $43,685; preschool $34,315. 1% discount for full payment."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": 4,
+        "mit": null,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School profile 'University Destinations 2023-2026 / WIS Matriculation by Country': Harvard (2), Stanford (4). MIT does not appear on the list; the list does not state that it is complete, so MIT is left null rather than 0.",
+        "source": "https://www.wis.edu/ams/WIS_Profile_Fall25_update_with_scale-2549.pdf"
+      },
+      "classSize": 11,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1340,
+        "actAvg": 33,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#10 private high school in the Washington DC metro area (Niche data via Stacker, May 2025)",
+        "usNewsRank": null,
+        "text": "Level 4 on mean ACT composite 33 (school profile 2026-27; mean SAT 1340 would be level 3). All-IB upper school with no AP courses: class of 2026 average IB Diploma score 33.5 vs 30.8 worldwide, 93% earned the diploma. Class of 2026: 1 National Merit Finalist and 8 Commended (semifinalist count not published; not all students eligible by citizenship). Niche state rank could not be opened (403)."
+      },
+      "math": {
+        "level": 2,
+        "courses": "IB Mathematics: Analysis and Approaches HL/SL; IB Mathematics: Applications and Interpretation HL/SL; advanced math track in grades 9-10",
+        "via": null,
+        "source": "https://www.wis.edu/ams/WIS_Profile_Fall25_update_with_scale-2549.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Grades 6-8 take integrated math (arithmetic, algebra, geometry, trigonometry, probability and statistics); the curriculum guide shows regular/advanced tracks only from grade 9, so 8th-grade acceleration could not be confirmed.",
+        "source": "https://www.wis.edu/ams/Middle_and_Upper_Schools_Curricula_Web_2024_compressed-180.pdf"
+      },
+      "volleyball": {
+        "level": 2,
+        "text": "Boys' varsity volleyball in spring (PVAC member). Reached the 2026 ISBVL championship match, losing to Paul VI (VA) on May 18, 2026; 7-1 in 2025 per MaxPreps. ISBVL is an independent-school league; DC has no sanctioned boys' volleyball state championship.",
+        "source": "https://www.paulvi.net/news-detail?pk=1424897"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Upper School Symphonic Orchestra, Jazz Ensemble, Vocal Music and Digital Music Production; at least four theater productions a year; IB Music, Theatre and Visual Arts (HL/SL); two years of arts required in grades 9-12.",
+        "source": "https://www.wis.edu/middle-upper-arts"
+      },
+      "highlights": "All students in grades 11-12 follow the IB Diploma Programme; 73% of the class of 2026's diplomas were bilingual diplomas, and 18 of 70 graduates went to universities abroad.",
+      "sources": [
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.wis.edu/admissions/tuition"
+        },
+        {
+          "label": "School Profile 2026-2027 (PDF): class of 2026 stats, test means, matriculation 2023-26",
+          "url": "https://www.wis.edu/ams/WIS_Profile_Fall25_update_with_scale-2549.pdf"
+        },
+        {
+          "label": "University counseling page (matriculation list)",
+          "url": "https://www.wis.edu/university-counseling"
+        },
+        {
+          "label": "About WIS (enrollment 900)",
+          "url": "https://www.wis.edu/about-wis"
+        },
+        {
+          "label": "Athletics (sports list by season)",
+          "url": "https://www.wis.edu/athletics"
+        },
+        {
+          "label": "Middle & Upper School arts",
+          "url": "https://www.wis.edu/middle-upper-arts"
+        },
+        {
+          "label": "Middle and Upper Schools Curriculum guide (PDF)",
+          "url": "https://www.wis.edu/ams/Middle_and_Upper_Schools_Curricula_Web_2024_compressed-180.pdf"
+        },
+        {
+          "label": "Paul VI: 2026 ISBVL championship vs WIS",
+          "url": "https://www.paulvi.net/news-detail?pk=1424897"
+        },
+        {
+          "label": "MaxPreps: WIS boys volleyball 2024-25 schedule",
+          "url": "https://www.maxpreps.com/dc/washington/washington-international-red-devils/volleyball/boys/spring/24-25/schedule/"
+        },
+        {
+          "label": "MaxPreps: WIS boys volleyball",
+          "url": "https://www.maxpreps.com/dc/washington/washington-international-red-devils/volleyball/boys/"
+        },
+        {
+          "label": "Stacker: best private high schools in the DC metro (Niche data, May 2025)",
+          "url": "https://stacker.com/stories/washington-dc/best-private-high-schools-washington-dc-metro-area"
+        },
+        {
+          "label": "College Transitions: WIS matriculation 2023-2026 (cross-check)",
+          "url": "https://www.collegetransitions.com/blog/washington-international-school-college-matriculation-2023-2026/"
+        }
+      ],
+      "dated": [
+        "nicheRank"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "academics",
+          "tuition",
+          "volleyball",
+          "math",
+          "classSize",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "nicheRank",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "dc-basis-washington-dc",
+      "name": "BASIS Washington, D.C.",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://enrollbasis.com/washington-dc/",
+      "control": "public",
+      "kind": "Charter",
+      "religion": null,
+      "grades": "5-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Open-enrollment public charter; admission by the My School DC lottery, no entrance exam",
+      "enrollment": 699,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": 0,
+        "year": "2026-27",
+        "note": "Tuition-free public charter school."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No campus-level college list found; BASIS publishes only network-wide statements.",
+        "source": null
+      },
+      "classSize": 30,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Lottery; seat and waitlist counts not shown on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 25,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": "#192 National, #2 in DC, #45 charter (U.S. News Best High Schools 2026, per BASIS awards page)",
+        "text": "Level 4 on U.S. News national rank #192 (2026 rankings as shown on the BASIS awards-and-rankings page; usnews.com itself could not be opened, and a 2026-27 edition published in May 2026 again lists BASIS DC first among DC open-enrollment high schools per the DC Charter School Alliance, national rank not seen). No campus-level SAT/ACT found on a page that could be opened: BASIS publishes only network-wide averages, which are not recorded here. 25 distinct AP courses in the 2026-27 campus course catalog. Niche page returned 403."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics, Post AP Math; grade-12 Capstone Math options in the 2026-27 catalog: Multivariable Calculus, Discrete Mathematics, Business Statistics, Financial Mathematics",
+        "via": null,
+        "source": "https://enrollbasis.com/wp-content/uploads/2026/08/school_catalog_basis_washington_dc-2026-27.pdf"
+      },
+      "math8": {
+        "level": 4,
+        "text": "2026-27 catalog, grade 8 math (take one): Algebra and Geometry II, College Level Precalculus or Honors Precalculus; grade 7 offers Algebra & Geometry I or II.",
+        "source": "https://enrollbasis.com/wp-content/uploads/2026/08/school_catalog_basis_washington_dc-2026-27.pdf"
+      },
+      "volleyball": {
+        "level": null,
+        "text": "Could not determine. No complete sports list for the campus was found: the DC tour kit's activity list is hedged ('may include', about 2023) and the My School DC profile names only some sports; neither mentions volleyball. BASIS DC is not among the seven DC boys' volleyball teams on MaxPreps, but that alone does not confirm there is no team.",
+        "source": "https://www.maxpreps.com/dc/volleyball/boys/schools/"
+      },
+      "arts": {
+        "level": 1,
+        "text": "2026-27 course catalog: Music in grades 5-7, then only music theory (College Level / AP Music Theory); Intro to Drama; Art Studio, Mixed Media Arts, Film & Art, AP 2-D Art & Design, AP Drawing, AP Art History. No band, orchestra or choir course is listed.",
+        "source": "https://enrollbasis.com/wp-content/uploads/2026/08/school_catalog_basis_washington_dc-2026-27.pdf"
+      },
+      "highlights": "First BASIS charter school outside Arizona (opened 2012); 2021 National Blue Ribbon school; students take at least six AP exams and finish with post-AP capstone courses and a senior project.",
+      "sources": [
+        {
+          "label": "BASIS Washington, D.C. campus page (grades, class size about 30, U.S. News 2026 badges)",
+          "url": "https://enrollbasis.com/washington-dc/"
+        },
+        {
+          "label": "BASIS awards and rankings (U.S. News 2026: #192 national)",
+          "url": "https://enrollbasis.com/outcomes/awards-and-rankings/"
+        },
+        {
+          "label": "BASIS curriculum (math sequence by grade)",
+          "url": "https://enrollbasis.com/curriculum/"
+        },
+        {
+          "label": "BASIS DC tour kit PDF (capstones, arts, activities; about 2023)",
+          "url": "https://enrollbasis.com/wp-content/uploads/2020/06/dc-tour-kit.pdf"
+        },
+        {
+          "label": "My School DC profile: BASIS DC PCS (2025-26 enrollment 699, sports named)",
+          "url": "https://www.myschooldc.org/schools/profile/138"
+        },
+        {
+          "label": "DC PCSB school page",
+          "url": "http://dcpcsb.org/schools/basis-dc-pcs/"
+        },
+        {
+          "label": "MaxPreps: DC boys volleyball teams",
+          "url": "https://www.maxpreps.com/dc/volleyball/boys/schools/"
+        },
+        {
+          "label": "BASIS Washington DC School Course Catalog 2026-27 (PDF)",
+          "url": "https://enrollbasis.com/wp-content/uploads/2026/08/school_catalog_basis_washington_dc-2026-27.pdf"
+        },
+        {
+          "label": "DC Charter School Alliance: U.S. News 2026-27 DC open-enrollment top 10",
+          "url": "https://dccharters.org/blog/public-charters-make-up-90-of-dcs-top-public-open-enrollment-high-schools-according-to-us-news-amp-world-report"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball level 0 -> null: no complete school sports list exists to confirm absence (rubric requires one for level 0)",
+          "arts level 2 -> 1: campus catalog lists no band, orchestra or choir; source changed to 2026-27 course catalog",
+          "math courses rewritten from the 2026-27 campus course catalog (Capstone: Multivariable Calculus and Discrete Mathematics confirmed); source URL changed; level 3 unchanged",
+          "math8 level 3 -> 4: catalog offers Precalculus to 8th graders by placement; source changed to catalog",
+          "academics.apCount null -> 25 (counted from the 2026-27 catalog)",
+          "dated list cleared (volleyball nulled, arts now from current catalog)"
+        ],
+        "confirmed": [
+          "academics.usNewsRank",
+          "academics.level",
+          "tuition",
+          "classSize",
+          "enrollment",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "selective",
+          "hsm (confirmed nothing published)"
+        ]
+      }
+    },
+    {
+      "id": "dc-st-anselms-abbey-school",
+      "name": "St. Anselm's Abbey School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://www.saintanselms.org",
+      "control": "private",
+      "kind": "Catholic",
+      "religion": "Catholic (Benedictine)",
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Boys",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 229,
+      "enrollmentHS": 138,
+      "gradClassSize": 30,
+      "tuition": {
+        "day": 41500,
+        "boarding": null,
+        "lower": 39500,
+        "year": "2026-27",
+        "note": "Upper School (Forms III-VI) $41,500; Middle School (Forms A-II) $39,500. $300 senior fee."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": 1,
+        "mit": null,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "admit",
+        "floor": false,
+        "note": "'College Acceptances for the Classes of 2022-2026' (acceptances, not enrollments): Harvard University 2; Stanford University listed with no number (a number is shown only when multiple graduates were accepted, so 1). MIT is not on the list; the list does not claim to be complete, so null.",
+        "source": "https://www.saintanselms.org/academics/college-counseling/class-profile-and-college-acceptances"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1397,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 28,
+        "nicheGrade": "A+",
+        "nicheRank": "#16 private high school in the Washington DC metro area, 7th among DC schools on that list (Niche data via Stacker, May 2025)",
+        "usNewsRank": null,
+        "text": "Level 3 on average SAT 1397 for the class of 2026 (school at-a-glance page). The class of 2027 profile shows interim section means of 659 verbal and 639 math as of July 2026. 28 AP courses; all academic courses are honors level; 30 seniors took 143 AP exams with 89% scoring 3 or higher."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multi-variable Calculus (Form VI)",
+        "via": null,
+        "source": "https://www.saintanselms.org/ftpimages/1555/download/download_3613667.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Form II (grade 8) takes Algebra I; Form I takes Pre-Algebra; Algebra II follows in Form III (grade 9).",
+        "source": "https://www.saintanselms.org/academics/middle-school"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No volleyball: the school's team list (cross country, soccer, basketball, swimming, wrestling, baseball, crew, fencing, golf, tennis, track and field) has no volleyball.",
+        "source": "https://www.saintanselms.org/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Middle School electives in chorus, orchestra and music appreciation; Upper School Men's Chorus and string orchestra; Priory Players theater with an annual all-school musical, an Upper School fall play and a Middle School spring play; Devine Performing Arts Center (theater, 2003); AP Studio Art, AP Art History and AP Music Theory.",
+        "source": "https://www.saintanselms.org/student-life/the-arts"
+      },
+      "highlights": "Benedictine boys' school of 229 run by the monks of St. Anselm's Abbey; every student takes Latin plus a modern language and AP Biology, with a 6:1 student-teacher ratio.",
+      "sources": [
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.saintanselms.org/admissions/tuition-and-financial-aid"
+        },
+        {
+          "label": "St. Anselm's at a Glance (enrollment, ratio, SAT, AP count)",
+          "url": "https://www.saintanselms.org/about/st-anselms-at-a-glance"
+        },
+        {
+          "label": "Class of 2027 Profile (PDF): enrollment, curriculum, AP list, acceptances 2022-26",
+          "url": "https://www.saintanselms.org/ftpimages/1555/download/download_3613667.pdf"
+        },
+        {
+          "label": "Class profile and college acceptances 2022-2026",
+          "url": "https://www.saintanselms.org/academics/college-counseling/class-profile-and-college-acceptances"
+        },
+        {
+          "label": "Upper School curriculum",
+          "url": "https://www.saintanselms.org/academics/upper-school"
+        },
+        {
+          "label": "Middle School curriculum",
+          "url": "https://www.saintanselms.org/academics/middle-school"
+        },
+        {
+          "label": "Athletics (team list)",
+          "url": "https://www.saintanselms.org/athletics"
+        },
+        {
+          "label": "Championship teams",
+          "url": "https://www.saintanselms.org/athletics/championship-teams"
+        },
+        {
+          "label": "The Arts",
+          "url": "https://www.saintanselms.org/student-life/the-arts"
+        },
+        {
+          "label": "Stacker: best private high schools in the DC metro (Niche data, May 2025)",
+          "url": "https://stacker.com/stories/washington-dc/best-private-high-schools-washington-dc-metro-area"
+        }
+      ],
+      "dated": [
+        "nicheRank"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball text: team list corrected to the teams actually on the athletics page (ultimate frisbee is not listed); level 0 unchanged",
+          "arts text: removed 'jazz band' and 'since 1946', which are not on the arts page; level 2 unchanged"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics",
+          "tuition",
+          "volleyball",
+          "math",
+          "math8",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "nicheRank",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "dc-washington-latin-public-charter-school",
+      "name": "Washington Latin Public Charter School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://latinpcs.org",
+      "control": "public",
+      "kind": "Charter",
+      "religion": null,
+      "grades": "5-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Open-enrollment public charter; admission by the My School DC lottery",
+      "enrollment": 1227,
+      "enrollmentHS": 457,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": 0,
+        "year": "2026-27",
+        "note": "Tuition-free public charter school."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": 1,
+        "mit": null,
+        "window": "2024",
+        "years": 1,
+        "kind": "admit",
+        "floor": true,
+        "note": "The 2023-24 annual report names Stanford (and Princeton, Duke, Brown and others) among college admissions for that year's seniors, without counts; recorded as at least 1 admit. Harvard and MIT are not named. No matriculation list found.",
+        "source": "https://latinpcs.org/wp-content/uploads/2025/07/Washington-Latin-Annual-Report-2023-24-final.pdf"
+      },
+      "classSize": 17,
+      "studentTeacherRatio": 13,
+      "admitRate": {
+        "pct": null,
+        "note": "Lottery; seat and waitlist counts not shown on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Public High School in DC (Niche, as reported by the school in October 2025)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche #2 public high school in DC, grade A+ (reported on the school's own site, Oct 2025; Niche itself returned 403). U.S. News rank could not be opened (site timed out). No SAT/ACT average published; the 2nd Street course guide lists at least 18 AP courses. 2023-24 graduation rate 97.9% at the 2nd Street Upper School."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Linear Algebra & Applications (post-AP Calculus; proof-based, taught from a graph theory text)",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1RBl7Fu3yPcXaBdcxPKQTG80Z-H3Y9DbnylpdyMWqheM/edit?usp=sharing"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Grades 7-10 are placed by readiness: students either continue foundational math or begin high-school Algebra I, Algebra II and Geometry; the specific 8th-grade ceiling is not stated.",
+        "source": "https://docs.google.com/document/d/1RBl7Fu3yPcXaBdcxPKQTG80Z-H3Y9DbnylpdyMWqheM/edit?usp=sharing"
+      },
+      "volleyball": {
+        "level": 1,
+        "text": "MaxPreps lists a varsity boys' team for spring 2026 (0-2: a 0-3 loss on Mar 20, 2026 and a forfeit for insufficient players). The school's own sports table lists volleyball as a girls' fall sport only, so the boys' team appears to be new or informal.",
+        "source": "https://www.maxpreps.com/m/team/default.aspx?allseasonid=20384960-50cd-4636-a5a4-cdfbf89db879&schoolid=900886d9-f3f1-43db-b850-ad0ed5247ad0"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Choir, Latin Voices and auditioned Honors Choir, Jazz Band, Strings Ensemble; Studio Art I-III and AP 2-D Art and Design, digital photography; theater courses and an annual spring musical; a semester each of art and music required.",
+        "source": "https://docs.google.com/document/d/1RBl7Fu3yPcXaBdcxPKQTG80Z-H3Y9DbnylpdyMWqheM/edit?usp=sharing"
+      },
+      "highlights": "DC's only public classical charter school: Latin is required through level III, across two campuses (2nd Street, grades 5-12; Anna Julia Cooper, growing to 5-12 by 2028).",
+      "sources": [
+        {
+          "label": "Washington Latin home page (grades, 13:1 ratio)",
+          "url": "https://latinpcs.org/"
+        },
+        {
+          "label": "Our Model (enrollment 1,227 in 2025-26, average class size 17)",
+          "url": "https://latinpcs.org/our-model/"
+        },
+        {
+          "label": "About",
+          "url": "https://latinpcs.org/about/"
+        },
+        {
+          "label": "Transparency (course catalogues, annual report)",
+          "url": "https://latinpcs.org/about/transparency/"
+        },
+        {
+          "label": "2nd Street Upper School Program of Study 2026-27",
+          "url": "https://docs.google.com/document/d/1RBl7Fu3yPcXaBdcxPKQTG80Z-H3Y9DbnylpdyMWqheM/edit?usp=sharing"
+        },
+        {
+          "label": "Annual Report 2023-24 (PDF)",
+          "url": "https://latinpcs.org/wp-content/uploads/2025/07/Washington-Latin-Annual-Report-2023-24-final.pdf"
+        },
+        {
+          "label": "School news: Niche #2 Public High School in DC (Oct 2025)",
+          "url": "https://latinpcs.org/2025/10/1-school-district-in-dc/"
+        },
+        {
+          "label": "Athletics policies (sports table by season and gender)",
+          "url": "https://latinpcs.org/resources/2025/08/athletics-policies/"
+        },
+        {
+          "label": "My School DC: 2nd Street Upper School (2025-26 enrollment 361)",
+          "url": "https://www.myschooldc.org/schools/profile/228"
+        },
+        {
+          "label": "My School DC: Cooper Campus Upper School (2025-26 enrollment 96)",
+          "url": "https://www.myschooldc.org/schools/profile/526"
+        },
+        {
+          "label": "MaxPreps: Washington Latin boys volleyball 2025-26",
+          "url": "https://www.maxpreps.com/m/team/default.aspx?allseasonid=20384960-50cd-4636-a5a4-cdfbf89db879&schoolid=900886d9-f3f1-43db-b850-ad0ed5247ad0"
+        },
+        {
+          "label": "MaxPreps: DC boys volleyball teams",
+          "url": "https://www.maxpreps.com/dc/volleyball/boys/schools/"
+        }
+      ],
+      "dated": [
+        "hsm"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "academics.nicheRank",
+          "academics.level",
+          "tuition",
+          "volleyball",
+          "math",
+          "math8",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "enrollmentHS",
+          "grades",
+          "arts",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "dc-the-field-school",
+      "name": "The Field School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://www.fieldschool.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 394,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 59965,
+        "boarding": null,
+        "lower": 58265,
+        "year": "2026-27",
+        "note": "Upper School $59,965; Middle School $58,265; books, supplies and athletics included. New-student fee $1,500; 12th-grade fee $700."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": null,
+        "mit": null,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Five-year matriculation list (2022-2026) names Harvard without a count (counts are shown only for some colleges), recorded as at least 1. Stanford and MIT do not appear; the list does not claim to be complete, so null.",
+        "source": "https://docs.google.com/document/d/1mAf5WfdqLYTSTuO4QcIh3FiTEARfBReI7LFw8ps2RUI/edit?usp=sharing"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#21 private high school in the Washington DC metro area, 8th among DC schools on that list (Niche data via Stacker, May 2025)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche: grade A+ and 8th among DC-located schools in Niche's DC-metro private high school ranking (via Stacker, May 2025; Niche itself returned 403). The school publishes no SAT/ACT averages, National Merit counts or school profile on the pages opened, and its curriculum guide lists no AP courses."
+      },
+      "math": {
+        "level": 1,
+        "courses": "Analytical pathway: Algebra I or Geometry, Analytical Algebra II, Analytical Precalculus, Single Variable Calculus or Math Seminar: Advanced Topics; Data and Modeling pathway ends in Statistics and Quantitative Reasoning",
+        "via": null,
+        "source": "https://cdnm.heyzine.com/files/uploaded/0074f365c4e5be7905f4b4b8c201673977877427-1.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Sample trajectory: Algebra A in 7th and Algebra B in 8th, with Algebra I or Geometry in 9th by placement.",
+        "source": "https://cdnm.heyzine.com/files/uploaded/0074f365c4e5be7905f4b4b8c201673977877427-1.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' team. The PVAC league site's 2026-27 team list for Field shows volleyball for girls only at varsity and JV, alongside boys' soccer, basketball and swimming; the school is also not among the DC boys' volleyball teams on MaxPreps.",
+        "source": "https://www.pvacsports.org/?team=Field%20School"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Theatre, technical theatre, dance, music, 2D/3D/digital art, ceramics and photography taught as core courses by working artists; every student takes an arts course each year, with annual performances and exhibitions. No named ensembles or facilities found.",
+        "source": "https://www.fieldschool.org/our-school/our-curriculum/visual-performing-arts"
+      },
+      "highlights": "Progressive grades 6-12 school with two math pathways, a three-week senior capstone in May and intersession programs; competes in the PVAC.",
+      "sources": [
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.fieldschool.org/admission/tuition-and-financial-aid"
+        },
+        {
+          "label": "Admission page (enrollment 394, 9:1 ratio)",
+          "url": "https://www.fieldschool.org/admission/welcome-to-field-admission"
+        },
+        {
+          "label": "FAQ (ratio, sports)",
+          "url": "https://www.fieldschool.org/our-school/faq"
+        },
+        {
+          "label": "College counseling (class of 2026 matriculation)",
+          "url": "https://www.fieldschool.org/our-school/college-counseling"
+        },
+        {
+          "label": "Five-Year College Matriculation 2022-2026",
+          "url": "https://docs.google.com/document/d/1mAf5WfdqLYTSTuO4QcIh3FiTEARfBReI7LFw8ps2RUI/edit?usp=sharing"
+        },
+        {
+          "label": "Field at a Glance curriculum guide (PDF)",
+          "url": "https://cdnm.heyzine.com/files/uploaded/0074f365c4e5be7905f4b4b8c201673977877427-1.pdf"
+        },
+        {
+          "label": "Falcon Athletics",
+          "url": "https://www.fieldschool.org/our-school/falcon-athletics"
+        },
+        {
+          "label": "Visual & Performing Arts",
+          "url": "https://www.fieldschool.org/our-school/our-curriculum/visual-performing-arts"
+        },
+        {
+          "label": "Stacker: best private high schools in the DC metro (Niche data, May 2025)",
+          "url": "https://stacker.com/stories/washington-dc/best-private-high-schools-washington-dc-metro-area"
+        },
+        {
+          "label": "MaxPreps: DC boys volleyball teams",
+          "url": "https://www.maxpreps.com/dc/volleyball/boys/schools/"
+        },
+        {
+          "label": "PVAC: Field School teams, 2026-27",
+          "url": "https://www.pvacsports.org/?team=Field%20School"
+        }
+      ],
+      "dated": [
+        "nicheRank"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "highlights: removed '80% of students play interscholastic sports', not found on any page opened",
+          "2026-12-31: volleyball null -> 0 from the PVAC league's 2026-27 team list for the school"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "math8",
+          "enrollment",
+          "studentTeacherRatio",
+          "grades",
+          "arts",
+          "volleyball (confirmed undeterminable: school lists volleyball without gender; only girls teams found)",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "dc-gonzaga-college-high-school",
+      "name": "Gonzaga College High School",
+      "state": "DC",
+      "city": "Washington",
+      "metro": "Washington, DC",
+      "website": "https://www.gonzaga.org",
+      "control": "private",
+      "kind": "Jesuit",
+      "religion": "Catholic (Jesuit)",
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Boys",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 963,
+      "enrollmentHS": 963,
+      "gradClassSize": 238,
+      "tuition": {
+        "day": 35460,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Lunch program $1,450 and books about $1,200 are additional."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2023-25",
+        "years": 3,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "'College Matriculations for the Classes of 2023, 2024 and 2025' lists Harvard, Stanford and MIT, each without the asterisk that marks five or more enrolled, so each is between 1 and 4; exact counts are not published and are recorded as at least 1.",
+        "source": "https://www.gonzaga.org/student-life/college-counseling/college-matriculations"
+      },
+      "classSize": 19,
+      "studentTeacherRatio": 12,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1289,
+        "actAvg": 29,
+        "nationalMerit": null,
+        "apCount": 31,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": null,
+        "text": "Level 3 on mean ACT composite 29 for the class of 2026 (school profile 2026-27); SAT section means 647 reading and 642 math sum to 1289 (the at-a-glance page says 1295). 31 AP courses; 1,594 AP exams in 2026. Niche page returned 403, so no Niche rank is recorded."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Linear Algebra/Multivariable Calculus (full year)",
+        "via": null,
+        "source": "https://www.gonzaga.org/page/curriculum-detail?fromId=258825&LevelNum=1476&DepartmentId=26301"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "No volleyball: the school's team list (crew, cross country, football, soccer, water polo, basketball, ice hockey, indoor track, squash, swimming and diving, wrestling, baseball, fencing, golf, lacrosse, rugby, tennis, track and field) has no volleyball.",
+        "source": "https://www.gonzaga.org/athletics/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Symphonic band, chamber orchestra, choral groups and jazz ensemble (five musical groups); two large theater productions a year in Sheehy Theater; sculpture, photography and independent art studies; television and broadcast production.",
+        "source": "https://www.gonzaga.org/arts"
+      },
+      "highlights": "Jesuit boys' school founded in 1821 near the U.S. Capitol, with 963 students and 41 athletic teams.",
+      "sources": [
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.gonzaga.org/admissions/tuition-and-financial-aid"
+        },
+        {
+          "label": "At a Glance (class size, ratio)",
+          "url": "https://www.gonzaga.org/about/at-a-glance"
+        },
+        {
+          "label": "School Profile 2026-2027 (PDF)",
+          "url": "https://www.gonzaga.org/ftpimages/1021/download/download_10031678.pdf"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://www.gonzaga.org/student-life/college-counseling"
+        },
+        {
+          "label": "College matriculations, classes of 2023-2025",
+          "url": "https://www.gonzaga.org/student-life/college-counseling/college-matriculations"
+        },
+        {
+          "label": "Mathematics department course descriptions",
+          "url": "https://www.gonzaga.org/page/curriculum-detail?fromId=258825&LevelNum=1476&DepartmentId=26301"
+        },
+        {
+          "label": "Athletics teams",
+          "url": "https://www.gonzaga.org/athletics/teams"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.gonzaga.org/arts"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "academics",
+          "tuition",
+          "volleyball",
+          "math",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    }
+  ]
+}

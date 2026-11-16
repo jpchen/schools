@@ -1,0 +1,149 @@
+{
+  "state": "DC",
+  "target": 12,
+  "schools": [
+    {
+      "name": "Sidwell Friends School",
+      "city": "Washington",
+      "control": "private",
+      "why": "Niche 2026 #1 private high school in DC (rank read from Niche search-result listing; Niche page itself returned 403). 16 of DC's 36 National Merit semifinalists in the 2022 program (Patch), by far the most of any DC school. Washingtonian (classes 2015-17): Harvard 10, Princeton 6, MIT 2, most in DC. College Transitions summary of Sidwell's own matriculation page (classes 2022-25): Harvard and Stanford each 4+ enrollees, MIT 1-3."
+    },
+    {
+      "name": "Georgetown Day School",
+      "city": "Washington",
+      "control": "private",
+      "why": "Niche 2026 #2 private high school in DC (from Niche search-result listing). Washingtonian (classes 2015-17): Harvard 7, Princeton 1, MIT 2. College Transitions (Feb 2025) shows Harvard, Stanford and MIT all on its matriculation list. 2 National Merit semifinalists in the 2022 program (dated)."
+    },
+    {
+      "name": "St. Albans School",
+      "city": "Washington",
+      "control": "private",
+      "why": "Boys' school; Niche 2026 #5 private high school in DC (from Niche search-result listing). Washingtonian (classes 2015-17): Harvard 10, Princeton 3, MIT 1 from a class of 77, the highest rate in DC. 2 National Merit semifinalists in the class of 2026 (school news page). Listed by MaxPreps as fielding a boys' volleyball team."
+    },
+    {
+      "name": "National Cathedral School",
+      "city": "Washington",
+      "control": "private",
+      "why": "Girls' school; Niche 2026 #9 private high school in DC (from Niche search-result listing). Washingtonian (classes 2015-17): Harvard 4, Princeton 5, MIT 3 from a class of 71. 4 National Merit semifinalists in the 2022 program (dated). College Transitions (Feb 2025) reports mid-50% SAT around 1450 and average class size 12."
+    },
+    {
+      "name": "Maret School",
+      "city": "Washington",
+      "control": "private",
+      "why": "Niche 2026 #3 private high school in DC (from Niche search-result listing). 5 National Merit semifinalists in the 2022 program, second most in DC (dated). Washingtonian (classes 2015-17): Harvard 7, Princeton 3, MIT 0 from a class of 80."
+    },
+    {
+      "name": "School Without Walls High School",
+      "city": "Washington",
+      "control": "public",
+      "why": "DCPS selective-admission high school. US News 2026-2027: #1 in DC and #5 nationally (Fox 5 DC). Niche 2026 #1 public high school in DC, grade A+ (from Niche search-result listing)."
+    },
+    {
+      "name": "Washington International School",
+      "city": "Washington",
+      "control": "private",
+      "why": "Niche 2026 #4 private high school in DC (from Niche search-result listing). 3 National Merit semifinalists in the 2022 program (dated). Fields a boys' varsity volleyball team (MaxPreps, spring; PVAC member), 2026 ISBVL finalist per Paul VI's report."
+    },
+    {
+      "name": "BASIS Washington, D.C.",
+      "city": "Washington",
+      "control": "public",
+      "why": "Public charter (grades 5-12). Niche 2026 #3 public high school in DC, grade A+ (from Niche search-result listing). Named by the DC Public Charter School Board among US News top-10 DC high schools (search-result summary; page itself no longer resolves)."
+    },
+    {
+      "name": "St. Anselm's Abbey School",
+      "city": "Washington",
+      "control": "private",
+      "why": "Benedictine boys' school (grades 6-12). Niche 2026 #7 private high school in DC (from Niche search-result listing); #16 in the whole DC metro on Niche per Stacker (May 2025). 1 National Merit semifinalist in the 2022 program (dated)."
+    },
+    {
+      "name": "Washington Latin Public Charter School",
+      "city": "Washington",
+      "control": "public",
+      "why": "Public charter. Niche 2026 #2 public high school in DC, grade A+ (from Niche search-result listing). Listed by MaxPreps as fielding a boys' volleyball team."
+    },
+    {
+      "name": "The Field School",
+      "city": "Washington",
+      "control": "private",
+      "why": "Niche 2026 #6 private high school in DC (from Niche search-result listing); #21 in the DC metro on Niche per Stacker (May 2025). No National Merit or Harvard/Stanford/MIT evidence found in this pass."
+    },
+    {
+      "name": "Gonzaga College High School",
+      "city": "Washington",
+      "control": "private",
+      "why": "Jesuit boys' school. Niche 2026 #10 private high school in DC (from Niche search-result listing), the highest-ranked of DC's large Catholic high schools. No National Merit or Harvard/Stanford/MIT evidence found in this pass."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "District of Columbia State Athletic Association (DCSAA)",
+    "since": null,
+    "season": "Spring (school/league level only)",
+    "note": "DCSAA's sport list shows a single fall 'Volleyball' championship (2026 final: Georgetown Day over Georgetown Visitation, a girls' school) and no boys' volleyball; no DCSAA boys' volleyball state championship was found. Boys' volleyball is played at league level in spring: the Potomac Valley Athletic Conference lists Boys' Volleyball among its sports (DC Sports Review Study, Dec 2022) and Washington International reached the 2026 ISBVL final vs Paul VI (VA). MaxPreps lists seven DC boys' teams: DC International, Jackson-Reed, Model Secondary School for the Deaf, St. Albans, Thurgood Marshall Academy, Washington International, Washington Latin PCS. No DCIAA (public school league) boys' volleyball championship could be confirmed.",
+    "source": "https://www.dcsaasports.com/"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2026 Best Private High Schools in District of Columbia (page 403 to fetch; ranks read from search-result listings of this and Niche neighborhood pages)",
+      "url": "https://www.niche.com/k12/search/best-private-high-schools/s/district-of-columbia/"
+    },
+    {
+      "label": "Niche 2026 Best Public High Schools in District of Columbia (page 403 to fetch; ranks read from search-result listings)",
+      "url": "https://www.niche.com/k12/search/best-public-high-schools/s/district-of-columbia/"
+    },
+    {
+      "label": "Fox 5 DC: US News 2026-2027 rankings, School Without Walls #1 DC / #5 national",
+      "url": "https://www.fox5dc.com/news/2026-2027-best-us-high-school-rankings-2-dc-area-schools-make-top-10"
+    },
+    {
+      "label": "Patch: 2022 National Merit semifinalists from Washington DC (36 students, counts by school; dated)",
+      "url": "https://patch.com/district-columbia/washingtondc/2022-national-merit-semifinalists-named-washington-dc"
+    },
+    {
+      "label": "St. Albans news: class of 2026 National Merit semifinalists",
+      "url": "https://www.stalbansschool.org/news-detail?pk=1646912"
+    },
+    {
+      "label": "Washingtonian (Oct 2019): Harvard/Princeton/MIT counts by local school, classes 2015-17 (dated)",
+      "url": "https://washingtonian.com/2019/10/14/local-washington-dc-high-schools-send-most-kids-top-colleges/"
+    },
+    {
+      "label": "College Transitions: Best Private Schools in DC (Feb 2025)",
+      "url": "https://www.collegetransitions.com/blog/best-private-schools-dc/"
+    },
+    {
+      "label": "College Transitions: Sidwell Friends matriculation 2022-2025",
+      "url": "https://www.collegetransitions.com/blog/sidwell-friends-school-college-matriculation-2022-2025/"
+    },
+    {
+      "label": "Stacker: Best private high schools in the Washington DC metro area (Niche data, May 2025)",
+      "url": "https://stacker.com/stories/washington-dc/best-private-high-schools-washington-dc-metro-area"
+    },
+    {
+      "label": "Patch: US News 2016 DC rankings (dated; historical context only)",
+      "url": "https://patch.com/district-columbia/washingtondc/washington-dcs-top-high-schools-us-news-rankings"
+    },
+    {
+      "label": "DCSAA official site: sports list by season",
+      "url": "https://www.dcsaasports.com/"
+    },
+    {
+      "label": "DCSAA volleyball page (fall championship)",
+      "url": "https://www.dcsaasports.com/volleyball/"
+    },
+    {
+      "label": "MaxPreps: DC boys volleyball teams",
+      "url": "https://www.maxpreps.com/dc/volleyball/boys/schools/"
+    },
+    {
+      "label": "DC Deputy Mayor for Education: High School Sports Review Study (Dec 2022), league sport lists",
+      "url": "https://dme.dc.gov/sites/default/files/dc/sites/dme/publication/attachments/DC%20Sports%20Review%20Dec%202022%20FINAL.pdf"
+    },
+    {
+      "label": "Paul VI: boys volleyball wins 2026 ISBVL championship vs Washington International",
+      "url": "https://www.paulvi.net/news-detail?pk=1424897"
+    }
+  ],
+  "note": "Near misses, not selected: Georgetown Visitation Preparatory School (Niche #12 private; 2026 DCSAA volleyball runner-up), St. John's College High School (Niche #11), British International School of Washington (Niche #8 per its own release), Jackson-Reed High School (Niche #5 public; 2 NMSF in 2022 program), Benjamin Banneker Academic High School (Niche #6 public). A current DC-wide National Merit list by school was not found; the newest complete one located is the 2022 program."
+}
