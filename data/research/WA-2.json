@@ -1,0 +1,1151 @@
+{
+ "state": "WA",
+ "part": 2,
+ "schools": [
+  {
+   "id": "wa-the-bush-school",
+   "name": "The Bush School",
+   "state": "WA",
+   "city": "Seattle",
+   "metro": "Seattle",
+   "website": "https://www.bush.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 773,
+   "enrollmentHS": 320,
+   "gradClassSize": 76,
+   "tuition": {
+    "day": 50800,
+    "boarding": null,
+    "lower": 41835,
+    "year": "2026-27",
+    "note": "Upper School (9-12) $50,800; Middle School (6-8) $48,545; Lower School (K-5) $41,835. Need-based aid only."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 7,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Counts from the school's 'Five Year Matriculation List' PDF, linked on the college counseling page as 'College Destinations Class of 2022-2026', which gives a number for every college. The 2026-27 college profile prints the same counts under the heading 'Matriculations 2021-2026'.",
+    "source": "https://bush.myschoolapp.com/ftpimages/409/download/download_10945360.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2021,
+     "source": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Private High School in Washington (2027)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #7 private high school in Washington in the 2027 list (via Stacker), grade A+. The school publishes no SAT/ACT averages and does not follow an AP or IB curriculum (its most demanding courses are designated 'Advanced'); class of 2027 mean GPA 3.68. One National Merit semifinalist in the 2021 competition, the newest statewide list found."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: Calculus (Calculus I equivalent), Advanced Calculus (Calculus II equivalent), Multivariable Calculus (prerequisite Advanced Calculus), Advanced Statistics, Data Science I & II. Linear Algebra is available only through Global Online Academy.",
+    "via": "Multivariable Calculus taught on campus; Linear Algebra via Global Online Academy (online consortium; Bush is a member and GOA courses carry Bush credit)",
+    "source": "https://bush.myschoolapp.com/ftpimages/409/download/download_11415695.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Math 8 is a year-long Algebra 1 course; the Middle School curriculum guide also lists 'Geometry Eighth Grade' (and 'Geometry Seventh Grade').",
+    "source": "https://bush.myschoolapp.com/ftpimages/409/download/download_11837152.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics page lists every Upper School team by season; the only volleyball team is the fall 'US Volleyball' (the WIAA girls' season). No boys' volleyball team is listed in any season.",
+    "source": "https://www.bush.edu/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Arts department covers visual arts, music and theater in all three divisions; Upper School music ensembles perform twice a year at The Venue, with a new jazz band; the school reports 7 art studios.",
+    "source": "https://www.bush.edu/the-arts/the-arts-at-bush"
+   },
+   "highlights": "K-12 progressive day school with a second campus in the Methow Valley and three-week interdisciplinary Cascades courses each June; no AP or IB curriculum.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.bush.edu/admissions/tuition-and-financial-aid"
+    },
+    {
+     "label": "2026-2027 Bush College Profile (PDF)",
+     "url": "https://bush.myschoolapp.com/ftpimages/409/download/download_11880345.pdf"
+    },
+    {
+     "label": "College Destinations Class of 2022-2026 (PDF)",
+     "url": "https://bush.myschoolapp.com/ftpimages/409/download/download_10945360.pdf"
+    },
+    {
+     "label": "College Counseling page",
+     "url": "https://www.bush.edu/academics/college-counseling-and-student-success"
+    },
+    {
+     "label": "Upper School 2026-2027 Curriculum Guide (PDF)",
+     "url": "https://bush.myschoolapp.com/ftpimages/409/download/download_11415695.pdf"
+    },
+    {
+     "label": "Middle School Curriculum Guide (PDF)",
+     "url": "https://bush.myschoolapp.com/ftpimages/409/download/download_11837152.pdf"
+    },
+    {
+     "label": "Upper School page (320 students)",
+     "url": "https://www.bush.edu/academics/upper-school"
+    },
+    {
+     "label": "Home page (At a Glance: 7:1 ratio)",
+     "url": "https://www.bush.edu/"
+    },
+    {
+     "label": "Athletics (team list)",
+     "url": "https://www.bush.edu/athletics"
+    },
+    {
+     "label": "Arts at Bush",
+     "url": "https://www.bush.edu/the-arts/the-arts-at-bush"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.bush.edu/the-arts/music"
+    },
+    {
+     "label": "College Transitions count of the Bush 2022-2026 list (Dec 14 2026)",
+     "url": "https://www.collegetransitions.com/blog/bush-school-college-matriculation-2022-2026/"
+    },
+    {
+     "label": "GOA course list including Linear Algebra (as shown on UPrep GOA page)",
+     "url": "https://www.universityprep.org/academics/upper-school/global-online-academy"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in WA via Stacker",
+     "url": "https://stacker.com/stories/washington/best-private-high-schools-washington"
+    },
+    {
+     "label": "National Merit semifinalists by school, 2021 competition (The Columbian, Sept 10 2020) - dated",
+     "url": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    {
+     "label": "Global Online Academy: Linear Algebra course page (offered Semester 2 2026-27)",
+     "url": "https://globalonlineacademy.org/student-program/student-courses/linear-algebra"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm note: the PDF itself is titled 'Five Year Matriculation List' (the '2022-2026' label is the link text on the college counseling page); counts unchanged",
+     "Added Global Online Academy's own Linear Algebra course page as a source for the GOA part of the math level"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "nicheRank",
+     "nicheGrade",
+     "nationalMerit",
+     "apCount",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "wa-bellevue-high-school",
+   "name": "Bellevue High School",
+   "state": "WA",
+   "city": "Bellevue",
+   "metro": "Seattle",
+   "website": "https://bellevuehigh.bsd405.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Comprehensive neighborhood high school of the Bellevue School District",
+   "enrollment": 1683,
+   "enrollmentHS": 1683,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list with college counts was found on the school site (home, counseling and college-and-career-center pages checked Dec 30 2026).",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 22,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (district public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1360,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2021,
+     "source": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    "apCount": 32,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Washington (2027)",
+    "usNewsRank": "#10 in Washington (2025 edition, via KPQ); #603 National (2024, via College Transitions)",
+    "text": "Level 3: Niche 2027 #3 public high school in Washington (via Stacker) and an average SAT of about 1360, a school-reported approximate figure relayed by College Transitions (Jan 2026) with no class year given. US News: #10 in Washington in the 2025 edition (KPQ) and #9 in 2024 (Fox 13); national #603 per College Transitions; the 2026 edition rank was not found (usnews.com blocked). AP count is the 32 AP-titled course listings tagged Bellevue High School in the district course catalog (counted Dec 30 2026; combined listings such as AP Microeconomics/AP Macroeconomics counted once). 7 National Merit semifinalists in the 2021 competition, the newest statewide list found. Enrollment 1,683 and 22:1 ratio are Niche figures via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB / Calculus I & II; Advanced Calculus (MAH802: series, vector-valued functions, functions of several variables, partial derivatives; prerequisite AP Calculus AB or BC); Linear Algebra / Differential Equations (MAH908; prerequisite Advanced Calculus); AP Statistics",
+    "via": "Taught at Bellevue High School; optional College in the High School credit from Bellevue College (MATH& 153/254 and MATH 238/208)",
+    "source": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-908"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's athletics page lists all fall, winter and spring sports (including non-WIAA lacrosse and water polo); the only volleyball is the fall team (the WIAA girls' season) and no boys' volleyball appears. MaxPreps has no Bellevue boys' volleyball page (404). Boys' volleyball is not WIAA-sanctioned in Washington.",
+    "source": "https://bellevuehigh.bsd405.org/student-life/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, choir and orchestra are listed among school activities; the district catalog tags AP Music Theory, AP Art History, AP Drawing Portfolio and AP Photography/2-D Design to Bellevue High; the school describes its performing arts programs as a complement to academics.",
+    "source": "https://bellevuehigh.bsd405.org/student-life/clubs-and-activities"
+   },
+   "highlights": "Comprehensive Bellevue School District high school near downtown Bellevue offering post-AP Advanced Calculus and Linear Algebra / Differential Equations on campus.",
+   "sources": [
+    {
+     "label": "School home page",
+     "url": "https://bellevuehigh.bsd405.org/"
+    },
+    {
+     "label": "About Bellevue High",
+     "url": "https://bellevuehigh.bsd405.org/fs/pages/4324"
+    },
+    {
+     "label": "Athletics (sports by season)",
+     "url": "https://bellevuehigh.bsd405.org/student-life/athletics"
+    },
+    {
+     "label": "Clubs and activities",
+     "url": "https://bellevuehigh.bsd405.org/student-life/clubs-and-activities"
+    },
+    {
+     "label": "Bellevue School District course catalog (all courses, by school)",
+     "url": "https://www.bsd405.org/course-catalog/courses"
+    },
+    {
+     "label": "Course detail: Advanced Calculus MAH802",
+     "url": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-802"
+    },
+    {
+     "label": "Course detail: Linear Algebra / Differential Equations MAH908",
+     "url": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-908"
+    },
+    {
+     "label": "College Transitions: Top High Schools in Bellevue, WA (Jan 6 2026): SAT, US News national rank",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-bellevue-wa/"
+    },
+    {
+     "label": "US News 2025 Washington top 10 (KPQ, Nov 3 2025)",
+     "url": "https://kpq.com/ixp/1137/p/top-high-schools-washington/"
+    },
+    {
+     "label": "US News 2024 Washington top 10 (Fox 13, Apr 29 2024)",
+     "url": "https://www.fox13seattle.com/news/top-high-schools-us-news"
+    },
+    {
+     "label": "MaxPreps boys volleyball URL for Bellevue (404, no team page)",
+     "url": "https://www.maxpreps.com/wa/bellevue/bellevue-wolverines/volleyball/boys/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in WA via Stacker",
+     "url": "https://stacker.com/stories/washington/best-public-high-schools-washington"
+    },
+    {
+     "label": "National Merit semifinalists by school, 2021 competition (The Columbian, Sept 10 2020) - dated",
+     "url": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    }
+   ],
+   "dated": [
+    "nationalMerit",
+    "usNewsRank",
+    "satAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "apCount 30 -> 32: recount of AP-titled listings tagged Bellevue High School in the district course catalog",
+     "hsm note made specific about which pages were checked; values stay null"
+    ],
+    "confirmed": [
+     "tuition",
+     "nicheRank",
+     "nicheGrade",
+     "satAvg (as relayed by College Transitions)",
+     "nationalMerit",
+     "usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "enrollment",
+     "studentTeacherRatio",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "wa-seattle-academy",
+   "name": "Seattle Academy",
+   "state": "WA",
+   "city": "Seattle",
+   "metro": "Seattle",
+   "website": "https://www.seattleacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1365,
+   "enrollmentHS": null,
+   "gradClassSize": 229,
+   "tuition": {
+    "day": 52940,
+    "boarding": null,
+    "lower": 52940,
+    "year": "2026-27",
+    "note": "One rate for grades 6-12."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's Five-Year Matriculation List ('the over 200 colleges Seattle Academy graduates chose over the last five years') names colleges without counts. Stanford is on it, so 1 is a floor (at least one); Harvard and MIT do not appear on the list, recorded as 0.",
+    "source": "https://www.seattleacademy.org/fs/pages/1897"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2021,
+     "source": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#10 Best Private High School in Washington (2027)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #10 private high school in Washington in the 2027 list (via Stacker), grade A+. The 2026-27 profile publishes no SAT/ACT data and states the school 'has never had an AP curriculum' (Honors courses instead); class of 2027 average unweighted GPA 3.77. 4 National Merit semifinalists in the 2021 competition, the newest statewide list found."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Honors Introduction to Calculus, Honors Accelerated Calculus 1, Honors Accelerated Calculus 2, Honors Statistics, Honors Advanced Topics in Math (one trimester; the profile lists the topics as Number Theory, Differential Equations and Mathematical Physics; prerequisite Honors Accelerated Calculus 2)",
+    "via": null,
+    "source": "https://www.seattleacademy.org/upper-school-curriculum-guide"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle School offers Geometry (prerequisite Pre-Algebra 6 and a placement test) alongside Algebra 1 and Accelerated Algebra 1; the profile notes 'where geometry is not listed on the transcript, students enrolled in geometry in Middle School'.",
+    "source": "https://www.seattleacademy.org/middle-school-curriculum-guide"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Sports page lists all Upper School teams by season: Girls Volleyball in fall only; spring boys' teams are baseball, lacrosse, soccer, tennis, track and ultimate. No boys' volleyball.",
+    "source": "https://www.seattleacademy.org/athletics/sports"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Arts are a graduation requirement across performing and visual areas (7 credits). Music: general Band and audition Jazz Band, four choirs (Jazz, Chamber, Treble, Tenor/Bass), String Ensemble, Music Production, World Music Ensemble; plus dance, theater with an annual fall musical, and visual and media arts.",
+    "source": "https://www.seattleacademy.org/arts/music"
+   },
+   "highlights": "Seattle's largest independent school (grades 6-12 on Capitol Hill), with no AP curriculum, arts graduation requirements and a 12th-grade senior project internship.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.seattleacademy.org/admissions/tuition-and-financial-aid"
+    },
+    {
+     "label": "School Profile 2026-2027 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787936839/seattleacademyorg/cwzyv0mnptmawwbyhppt/SeattleAcademyCollegeProfile2026-27asofAugust26FullPDF.pdf"
+    },
+    {
+     "label": "College profile page",
+     "url": "https://www.seattleacademy.org/college-profile"
+    },
+    {
+     "label": "Five-Year Matriculation List",
+     "url": "https://www.seattleacademy.org/fs/pages/1897"
+    },
+    {
+     "label": "Upper School Curriculum Guide",
+     "url": "https://www.seattleacademy.org/upper-school-curriculum-guide"
+    },
+    {
+     "label": "Middle School Curriculum Guide",
+     "url": "https://www.seattleacademy.org/middle-school-curriculum-guide"
+    },
+    {
+     "label": "Math department page",
+     "url": "https://www.seattleacademy.org/academics/our-curriculum/math"
+    },
+    {
+     "label": "Sports (teams by season)",
+     "url": "https://www.seattleacademy.org/athletics/sports"
+    },
+    {
+     "label": "Arts overview",
+     "url": "https://www.seattleacademy.org/arts/overview"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.seattleacademy.org/arts/music"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in WA via Stacker",
+     "url": "https://stacker.com/stories/washington/best-private-high-schools-washington"
+    },
+    {
+     "label": "National Merit semifinalists by school, 2021 competition (The Columbian, Sept 10 2020) - dated",
+     "url": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "nicheRank",
+     "nicheGrade",
+     "nationalMerit",
+     "apCount",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "wa-university-prep",
+   "name": "University Prep",
+   "state": "WA",
+   "city": "Seattle",
+   "metro": "Seattle",
+   "website": "https://www.universityprep.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 781,
+   "enrollmentHS": 457,
+   "gradClassSize": 107,
+   "tuition": {
+    "day": 51120,
+    "boarding": null,
+    "lower": 49610,
+    "year": "2026-27",
+    "note": "Upper School $51,120; Middle School $49,610."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's '2022-2026 College Matriculation List': Harvard University (2); Stanford University appears without a number (entries without a number are single matriculants); MIT does not appear on the list, recorded as 0.",
+    "source": "https://www.universityprep.org/academics/college-counseling/college-placement"
+   },
+   "classSize": 17,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1330,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2021,
+     "source": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#9 Best Private High School in Washington (2027)",
+    "usNewsRank": null,
+    "text": "Level 3 on the school's 2026-27 college profile: mean SAT 1330 (middle 50% 1210-1430, printed as class of 2026, 94 test takers) and mean ACT 30 (class of 2027, 77 test takers); also Niche 2027 #9 private high school in Washington, A+. No AP classes are offered ('all classes are taught at the honors level'). The profile says about 20% of a class are National Merit Finalists, Commended Scholars or National Recognition Scholars; 2 semifinalists in the 2021 competition, the newest statewide list found."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: Applied Calculus, Calculus I, Calculus II, Introduction to Statistics, Advanced Statistics, Mathematical Finance, Advanced Topics in Mathematics. Through Global Online Academy: Multivariable Calculus (named in the 12th-grade sequence on the profile) and Linear Algebra, also Number Theory and Game Theory.",
+    "via": "Multivariable Calculus and Linear Algebra via Global Online Academy (online consortium); the on-campus calculus sequence ends at Calculus II",
+    "source": "https://www.universityprep.org/academics/upper-school/global-online-academy"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Middle School math courses are Math 6, Math 6A, Math 7, Pre-Algebra and Middle School Algebra I; no geometry course is listed for the Middle School.",
+    "source": "https://www.universityprep.org/academics/middle-school/mathematics"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics page lists all Upper School teams by season: Girls Volleyball (Varsity, JV, JVC) in fall only; spring teams are baseball, boys soccer, girls tennis, track and girls ultimate. No boys' volleyball.",
+    "source": "https://www.universityprep.org/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Performance-based music from 6th grade (orchestra, band, jazz ensembles, vocal music), theater, dance and visual arts; four semesters of fine arts required. Chamber Orchestra placed first in Division III at the Washington State Orchestra Festival (winter 2026); Varsity Jazz Band performed at the Lionel Hampton Jazz Festival (spring 2024).",
+    "source": "https://www.universityprep.org/arts/music"
+   },
+   "highlights": "Grades 6-12 day school with no AP classes, a winter intensive term and the LaunchPad senior experience; Global Online Academy member.",
+   "sources": [
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://www.universityprep.org/admissions/tuition-and-fees"
+    },
+    {
+     "label": "UPrep College Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1790628546/universityprep/isedyf470ut3hof099ij/UPrep_CollegeProfile_26-27_PGS_new.pdf"
+    },
+    {
+     "label": "College placement and 2022-2026 matriculation list",
+     "url": "https://www.universityprep.org/academics/college-counseling/college-placement"
+    },
+    {
+     "label": "For college reps (profile link)",
+     "url": "https://www.universityprep.org/academics/college-counseling/for-college-reps"
+    },
+    {
+     "label": "Upper School mathematics",
+     "url": "https://www.universityprep.org/academics/upper-school/mathematics"
+    },
+    {
+     "label": "Middle School mathematics",
+     "url": "https://www.universityprep.org/academics/middle-school/mathematics"
+    },
+    {
+     "label": "Global Online Academy course list",
+     "url": "https://www.universityprep.org/academics/upper-school/global-online-academy"
+    },
+    {
+     "label": "Athletics (teams by season)",
+     "url": "https://www.universityprep.org/athletics"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.universityprep.org/arts/music"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in WA via Stacker",
+     "url": "https://stacker.com/stories/washington/best-private-high-schools-washington"
+    },
+    {
+     "label": "National Merit semifinalists by school, 2021 competition (The Columbian, Sept 10 2020) - dated",
+     "url": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    {
+     "label": "Global Online Academy: Linear Algebra course page (offered Semester 2 2026-27)",
+     "url": "https://globalonlineacademy.org/student-program/student-courses/linear-algebra"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "Added Global Online Academy's own Linear Algebra course page as a source for the GOA part of the math level"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "satAvg",
+     "actAvg",
+     "nicheRank",
+     "nicheGrade",
+     "nationalMerit",
+     "apCount",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "wa-annie-wright-schools",
+   "name": "Annie Wright Schools",
+   "state": "WA",
+   "city": "Tacoma",
+   "metro": "Seattle-Tacoma",
+   "website": "https://www.aw.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PS-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Split",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 900,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 37520,
+    "boarding": 81085,
+    "lower": 31265,
+    "year": "2026-27",
+    "note": "Grades 9-12 day $37,520; 7-day boarding $37,520 tuition + $43,565 boarding fee = $81,085; 5-day boarding $57,225. Grades 6-8 $35,725; K-5 $31,265; preschool $23,675-$27,965. One-time $1,450 technology package in grades 9-12."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "From the spreadsheet embedded under '2021-2026 College Acceptances' on the college counseling page. Its header reads 'Graduates from 2022-2026 were accepted into the 4-year colleges listed below. They chose to attend those institutions listed in bold', with a separate 'Attending' column. Stanford University and Massachusetts Institute of Technology are in the attending column without counts, so each is a floor of 1. Harvard does not appear among the 436 colleges graduates were accepted to, recorded as 0. Covers both Upper Schools (girls and boys) combined.",
+    "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQn6iYiHvGOBis8WgedUXkKRLsUbagcFSySdRonClQCE1Cp_PVWAdD_Qq-X4ZM5fiS9X9TnBFOVFmzR/pubhtml?gid=609896445&single=true"
+   },
+   "classSize": 17,
+   "studentTeacherRatio": 6.5,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2021,
+     "source": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in Washington (2027)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #5 private high school in Washington in the 2027 list (via Stacker), grade A+. IB World School offering the Diploma Programme since 2009 rather than AP: all students in grades 11-12 take IB courses and choose whether to pursue the full Diploma, with a school-reported 88% diploma pass rate. No SAT/ACT averages or school profile found. 3 National Merit semifinalists in the 2021 competition, the newest statewide list found."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Math: Analysis & Approaches HL (two-year course) and SL; IB Math: Applications & Interpretation SL only; Advanced Math Topics (Honors) covering AP Statistics content and discrete mathematics (voting, apportionment, fair division, graph theory); Integrated Math 1-3 (standard and Honors). No course beyond IB Math AA HL is listed.",
+    "via": null,
+    "source": "https://www.aw.org/page/curriculum-detail?fromId=295260&LevelNum=2264&DepartmentId=31889"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Grades 7-8 placement by the Mathematics Department; Grade 8 students who completed Integrated Math 1 take Integrated Math 2 (the second year of the high school sequence: quadratics plus triangles, polygons, similarity, right-triangle trigonometry, circles, area and volume).",
+    "source": "https://www.aw.org/middle-school/learning-in-action/grade-8"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Upper School athletics page lists teams separately: Upper School for Boys has cross country, tennis and football (fall), basketball (winter), soccer, golf and track & field (spring). Volleyball is listed only for the Upper School for Girls.",
+    "source": "https://www.aw.org/upper-school/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "IB music and visual arts courses; Upper School Orchestra (described by the school as award-winning); 2-3 mainstage theatre productions a year in a 350-seat performing arts facility; after-school Varsity Arts seasons in visual arts portfolio, music production and cinematic storytelling.",
+    "source": "https://www.aw.org/upper-school/arts"
+   },
+   "highlights": "Founded 1884; co-ed preschool through grade 8, then separate Upper Schools for girls and for boys with 5- and 7-day boarding; IB Diploma Programme in grades 11-12.",
+   "sources": [
+    {
+     "label": "Tuition rates 2026-27",
+     "url": "https://www.aw.org/admissions/tuition-and-financial-aid"
+    },
+    {
+     "label": "Home page (900 students, class size 17, 6.5:1)",
+     "url": "https://www.aw.org/"
+    },
+    {
+     "label": "AWS at a Glance",
+     "url": "https://www.aw.org/about-us/aws-at-a-glance"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.aw.org/upper-school/college-counseling"
+    },
+    {
+     "label": "Class of '26 interactive college map",
+     "url": "https://www.google.com/maps/d/embed?mid=1ArfvWYx3ggwMpPYTOzo2BzUkKf2tXLA"
+    },
+    {
+     "label": "Upper School academics (IB)",
+     "url": "https://www.aw.org/upper-school/learning-in-action"
+    },
+    {
+     "label": "IB World School directory entry",
+     "url": "https://www.ibo.org/school/003923/"
+    },
+    {
+     "label": "Upper School athletics (teams by school and season)",
+     "url": "https://www.aw.org/upper-school/athletics"
+    },
+    {
+     "label": "Upper School arts",
+     "url": "https://www.aw.org/upper-school/arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in WA via Stacker",
+     "url": "https://stacker.com/stories/washington/best-private-high-schools-washington"
+    },
+    {
+     "label": "National Merit semifinalists by school, 2021 competition (The Columbian, Sept 10 2020) - dated",
+     "url": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    {
+     "label": "College acceptances and attending list, graduates 2022-2026 (Google Sheet embedded on the college counseling page)",
+     "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQn6iYiHvGOBis8WgedUXkKRLsUbagcFSySdRonClQCE1Cp_PVWAdD_Qq-X4ZM5fiS9X9TnBFOVFmzR/pubhtml?gid=609896445&single=true"
+    },
+    {
+     "label": "Upper Schools curriculum: Math department course list",
+     "url": "https://www.aw.org/page/curriculum-detail?fromId=295260&LevelNum=2264&DepartmentId=31889"
+    },
+    {
+     "label": "Middle School Grade 8 curriculum (math placement)",
+     "url": "https://www.aw.org/middle-school/learning-in-action/grade-8"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm was all null: added from the school's embedded 2022-2026 acceptances/attending spreadsheet the researcher could not read (Harvard 0, Stanford 1+, MIT 1+, matriculation, floor)",
+     "academics.text: removed 'about 50% complete the full Diploma', which is not on the cited page (the page's 50% figure is a University of Chicago study statistic)",
+     "math.level null -> 2 with the school's own Upper School math course list (IB Math AA HL is the ceiling)",
+     "math8 null -> level 3 from the Grade 8 curriculum page (Integrated Math 2 in 8th grade)"
+    ],
+    "confirmed": [
+     "tuition",
+     "nicheRank",
+     "nicheGrade",
+     "nationalMerit",
+     "academics.level",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "wa-the-northwest-school",
+   "name": "The Northwest School",
+   "state": "WA",
+   "city": "Seattle",
+   "metro": "Seattle",
+   "website": "https://www.northwestschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 360,
+   "enrollmentHS": 254,
+   "gradClassSize": 78,
+   "tuition": {
+    "day": 51030,
+    "boarding": 78410,
+    "lower": 49645,
+    "year": "2026-27",
+    "note": "Upper School tuition $51,030; Middle School $49,645. Boarding is an added fee: 7-day $27,380 (total $78,410, computed), 5-day $24,650; lunch program $1,840 extra."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2021-25",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "The school's 'College Matriculation, classes of 2021-2025' list gives a count for every college attended; Harvard, Stanford and MIT do not appear on it. Class of 2026 not yet included (the newest profile is 2025-26).",
+    "source": "https://www.northwestschool.org/assets/uploads/2025-2026-School-Profile-for-Colleges-to-go-on-website.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2021,
+     "source": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Washington (2027)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #6 private high school in Washington in the 2027 list (via Stacker), grade A+. The 2025-26 profile says the school 'no longer has reliable or comprehensive testing information to share', so no SAT/ACT average; no courses are titled AP or honors. 2 National Merit semifinalists in the 2021 competition, the newest statewide list found. Enrollment figures are from the 2025-26 profile."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Calculus; Advanced Calculus (second-year calculus); Advanced Topics in Mathematics: Differential Equations, Linear Algebra, Multivariable Calculus (year-long; prerequisite Advanced Calculus); Statistics",
+    "via": null,
+    "source": "https://www.northwestschool.org/academics/upper-school"
+   },
+   "math8": {
+    "level": 4,
+    "text": "8th grade math is Algebra 1, Geometry or Algebra 2 by placement (7th grade: Math 7 or Algebra 1).",
+    "source": "https://www.northwestschool.org/academics/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics page lists the Upper School sports offered: Girls Volleyball only; boys' teams are basketball, cross country, soccer, track & field and ultimate. No boys' volleyball.",
+    "source": "https://www.northwestschool.org/athletics"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Arts are a four-year graduation requirement with over 50 courses in dance, music, theatre and visual arts taught by professional artists (audition ensembles include Jazz Band, String Orchestra, Advanced Choir, House Band). The school cites Niche's #1 Best High School for the Arts in Washington for 2026 and 2027.",
+    "source": "https://www.northwestschool.org/"
+   },
+   "highlights": "Grades 6-12 day and boarding school on Capitol Hill/First Hill with an integrated Humanities program, a four-year arts requirement and about 15% international students.",
+   "sources": [
+    {
+     "label": "Affording Northwest: 2026-27 tuition, fees and boarding",
+     "url": "https://www.northwestschool.org/admissions/affording-northwest"
+    },
+    {
+     "label": "2025-2026 Profile for Colleges (PDF)",
+     "url": "https://www.northwestschool.org/assets/uploads/2025-2026-School-Profile-for-Colleges-to-go-on-website.pdf"
+    },
+    {
+     "label": "College counseling and matriculation list 2021-2025",
+     "url": "https://www.northwestschool.org/academics/college-counseling"
+    },
+    {
+     "label": "Upper School program (course descriptions)",
+     "url": "https://www.northwestschool.org/academics/upper-school"
+    },
+    {
+     "label": "Middle School program",
+     "url": "https://www.northwestschool.org/academics/middle-school"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.northwestschool.org/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.northwestschool.org/arts"
+    },
+    {
+     "label": "Home page (7:1 ratio, Niche arts ranking claim)",
+     "url": "https://www.northwestschool.org/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in WA via Stacker",
+     "url": "https://stacker.com/stories/washington/best-private-high-schools-washington"
+    },
+    {
+     "label": "National Merit semifinalists by school, 2021 competition (The Columbian, Sept 10 2020) - dated",
+     "url": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "nicheRank",
+     "nicheGrade",
+     "nationalMerit",
+     "apCount",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "wa-mercer-island-high-school",
+   "name": "Mercer Island High School",
+   "state": "WA",
+   "city": "Mercer Island",
+   "metro": "Seattle",
+   "website": "https://mihs.mercerislandschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "The only comprehensive high school of the Mercer Island School District (zoned)",
+   "enrollment": 1435,
+   "enrollmentHS": 1435,
+   "gradClassSize": 380,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2025",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's 'Class of 2025 Post Secondary Plans' list (linked from the 2025-26 profile) names Harvard University, Stanford University and Massachusetts Institute of Technology without counts, so each is at least 1 for that one class. No list for the class of 2026 was found.",
+    "source": "https://drive.google.com/file/d/1dgvwhMlYkk9YBc2V4aJBJrSWsMeyImkw/view"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (district public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2021,
+     "source": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    "apCount": 22,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Public High School in Washington (2027)",
+    "usNewsRank": "#8 in Washington (2025 edition, via KPQ)",
+    "text": "Level 3 on Niche: #8 public high school in Washington in the 2027 list (via Stacker), grade A+. US News: #8 in Washington in the 2025 edition (KPQ) and #7 in 2024 (Fox 13); the 2026 edition and a national rank were not found (usnews.com blocked). The 2025-26 profile lists 22 AP courses, about 1,435 students, 380 seniors and a 97.2% on-time graduation rate, and no SAT/ACT averages. 9 National Merit semifinalists in the 2021 competition, the newest statewide list found. 19:1 ratio is the Niche figure via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Honors Precalculus. The district's Math Pathways FAQ states 'what MIHS can provide is limited to AP Calculus BC'; more advanced study is left to Running Start or outside providers.",
+    "via": null,
+    "source": "https://web.archive.org/web/20260612170408/https://mihs.mercerislandschools.org/fs/resource-manager/view/bd8ed13f-cd2b-4720-8bea-649edca65cdc"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics page (archived June 12 2026) lists every sport by season, including club/activity sports such as ultimate and non-WIAA lacrosse and water polo: Volleyball appears only in fall (the WIAA girls' season) and no boys' volleyball is listed. MaxPreps has no Mercer Island boys' volleyball page (404).",
+    "source": "https://web.archive.org/web/20260612170450/https://mihs.mercerislandschools.org/student-life/athletics"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Per the 2025-26 profile: a 225-member marching band with Grammy Signature School status that has performed at the Macy's Thanksgiving Day Parade, the Tournament of Roses and London New Year's Day Parade; the orchestra performed at Carnegie Hall in spring 2025; choir, award-winning drama and AP Studio Art (2D, 3D, Drawing).",
+    "source": "https://resources.finalsite.net/images/v1758052939/mercerislandschoolsorg/h72tgsjxhtziavq5kgky/OfficialSchoolProfile2025-26.pdf"
+   },
+   "highlights": "Single-high-school island district; nationally travelled marching band and a student radio station (KMIH 88.9) named best high school station in the country in 2025.",
+   "sources": [
+    {
+     "label": "MIHS Profile 2025-2026 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1758052939/mercerislandschoolsorg/h72tgsjxhtziavq5kgky/OfficialSchoolProfile2025-26.pdf"
+    },
+    {
+     "label": "Class of 2025 Post Secondary Plans (PDF)",
+     "url": "https://drive.google.com/file/d/1dgvwhMlYkk9YBc2V4aJBJrSWsMeyImkw/view"
+    },
+    {
+     "label": "Athletics, sports by season (Wayback snapshot June 12 2026; live site returns 403)",
+     "url": "https://web.archive.org/web/20260612170450/https://mihs.mercerislandschools.org/student-life/athletics"
+    },
+    {
+     "label": "Course catalog: Math (Wayback snapshot June 12 2026)",
+     "url": "https://web.archive.org/web/20260612170408/https://mihs.mercerislandschools.org/academicsprograms/mihscoursecatalog-current/math"
+    },
+    {
+     "label": "MISD Math Pathways Explanations & FAQs (Wayback snapshot June 12 2026)",
+     "url": "https://web.archive.org/web/20260612170408/https://mihs.mercerislandschools.org/fs/resource-manager/view/bd8ed13f-cd2b-4720-8bea-649edca65cdc"
+    },
+    {
+     "label": "Music programs (Wayback snapshot 2026)",
+     "url": "https://web.archive.org/web/2026/https://mihs.mercerislandschools.org/academicsprograms/performing-arts/music-programs"
+    },
+    {
+     "label": "US News 2025 Washington top 10 (KPQ, Nov 3 2025)",
+     "url": "https://kpq.com/ixp/1137/p/top-high-schools-washington/"
+    },
+    {
+     "label": "US News 2024 Washington top 10 (Fox 13, Apr 29 2024)",
+     "url": "https://www.fox13seattle.com/news/top-high-schools-us-news"
+    },
+    {
+     "label": "MaxPreps boys volleyball URL for Mercer Island (404, no team page)",
+     "url": "https://www.maxpreps.com/wa/mercer-island/mercer-island-islanders/volleyball/boys/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in WA via Stacker",
+     "url": "https://stacker.com/stories/washington/best-public-high-schools-washington"
+    },
+    {
+     "label": "National Merit semifinalists by school, 2021 competition (The Columbian, Sept 10 2020) - dated",
+     "url": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.courses: removed 'Intro to Calculus', which could not be re-confirmed (the school's math offerings sheet now requires a login); level 2 unchanged",
+     "arts.text: removed the year '(2023)' attached to the Macy's parade; the profile gives no year for it (2023 is the year of the district's NAMM award)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "nicheRank",
+     "nicheGrade",
+     "nationalMerit",
+     "apCount",
+     "usNewsRank",
+     "academics.level",
+     "math.level",
+     "volleyball",
+     "arts.level",
+     "grades",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

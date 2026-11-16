@@ -1,0 +1,174 @@
+{
+  "state": "WA",
+  "target": 15,
+  "schools": [
+    {
+      "name": "Lakeside School",
+      "city": "Seattle",
+      "control": "private",
+      "why": "Niche 2027 #4 private high school in WA (was #1 in the 2023 list, 20th nationally for college prep); College Transitions (Feb 2025) reports median SAT 1540 / ACT 35; Lakeside's 2026-27 profile (via College Transitions) lists 30 Stanford, 20 MIT, 9 Harvard matriculants for classes of 2022-2026; most National Merit semifinalists of any WA private school in every list opened (37 class of 2019, 24 class of 2021, 27 class of 2022)."
+    },
+    {
+      "name": "Tesla STEM High School",
+      "city": "Redmond",
+      "control": "public",
+      "why": "US News #9 nationally in the 2026 edition (KUOW, Aug 18 2026; #18 the prior year, #3 two years earlier) and #1 in WA in every US News list opened; Niche 2027 #2 public high school in WA (#1 in 2026); 18 National Merit semifinalists in the class of 2021. Lake Washington School District."
+    },
+    {
+      "name": "Interlake High School",
+      "city": "Bellevue",
+      "control": "public",
+      "why": "Most National Merit semifinalists in the state in the newest statewide list found (47 in the class of 2021, vs 24 at Lakeside; 28 in class of 2019); Niche 2027 #5 public in WA; US News 2024 #3 in WA. Bellevue School District."
+    },
+    {
+      "name": "The Overlake School",
+      "city": "Redmond",
+      "control": "private",
+      "why": "Niche 2027 #2 private high school in WA (#1 in 2025 per Fox 13); school's Class of 2026 profile: SAT middle 50% 1370-1500, 44 of 80 seniors recognized by National Merit, average class size 14; 8 National Merit semifinalists in class of 2021. Grades 5-12 day."
+    },
+    {
+      "name": "International School",
+      "city": "Bellevue",
+      "control": "public",
+      "why": "Niche 2027 #4 public in WA; US News 2024 #2 in WA and #65 nationally (#59 nationally in 2022). Bellevue School District."
+    },
+    {
+      "name": "Eastside Preparatory School",
+      "city": "Kirkland",
+      "control": "private",
+      "why": "Niche 2027 #3 private high school in WA (#2 in 2025); College Transitions reports SAT range 1360-1530; school's 2025-26 profile (via College Transitions) lists 9 Stanford, 1 Harvard, 1 MIT enrollments for 2021-2025. Grades 5-12 day."
+    },
+    {
+      "name": "Newport High School",
+      "city": "Bellevue",
+      "control": "public",
+      "why": "Niche 2027 #1 public high school in WA (#2 in 2026); US News 2024 #4 in WA; 13 National Merit semifinalists in the class of 2021. Bellevue School District."
+    },
+    {
+      "name": "International Community School",
+      "city": "Kirkland",
+      "control": "public",
+      "why": "Niche 2026 #3 public in WA and 2027 #10 (#2 in the 2023 list); 7 National Merit semifinalists in the class of 2021. Lake Washington School District."
+    },
+    {
+      "name": "The Bush School",
+      "city": "Seattle",
+      "control": "private",
+      "why": "Niche 2027 #7 private high school in WA, A+; College Transitions (Feb 2025) lists Harvard, Stanford, Princeton, Yale among recent matriculations."
+    },
+    {
+      "name": "Bellevue High School",
+      "city": "Bellevue",
+      "control": "public",
+      "why": "Niche 2027 #3 public high school in WA; US News 2024 #9 in WA (national #291 in 2022); 7 National Merit semifinalists in the class of 2021. Bellevue School District."
+    },
+    {
+      "name": "Seattle Academy",
+      "city": "Seattle",
+      "control": "private",
+      "why": "Niche 2027 #10 private high school in WA, A+ (#5 in the 2023 list); College Transitions (Feb 2025) lists Harvard, Princeton, Stanford, Yale among recent matriculations; 4 National Merit semifinalists in class of 2021."
+    },
+    {
+      "name": "University Prep",
+      "city": "Seattle",
+      "control": "private",
+      "why": "Niche 2027 #9 private high school in WA, A+ (#4 in the 2023 list); College Transitions reports SAT 1340 and, from the school's 2022-2026 matriculation list, 2 Harvard and 1 Stanford enrollments (MIT not listed)."
+    },
+    {
+      "name": "Annie Wright Schools",
+      "city": "Tacoma",
+      "control": "private",
+      "why": "Niche 2027 #5 private high school in WA, A+; day and boarding (College Transitions lists boarding tuition), with Stanford, Yale, MIT, Dartmouth among recent matriculations; 3 National Merit semifinalists in class of 2021. One of two day+boarding schools on this list."
+    },
+    {
+      "name": "The Northwest School",
+      "city": "Seattle",
+      "control": "private",
+      "why": "Niche 2027 #6 private high school in WA, A+; day and boarding, grades 6-12; College Transitions reports SAT 1300 / ACT 30 with Princeton and Stanford among recent matriculations."
+    },
+    {
+      "name": "Mercer Island High School",
+      "city": "Mercer Island",
+      "control": "public",
+      "why": "Niche 2027 #8 public in WA (#6 in 2026); US News 2024 #7 in WA (national #368 in 2022); 9 National Merit semifinalists in the class of 2021 (11 in class of 2019). Mercer Island School District."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Not sanctioned by the Washington Interscholastic Activities Association (WIAA); club play under the Washington High School Boys Volleyball Association (WHSBVA)",
+    "since": null,
+    "season": null,
+    "note": "Auburn Reporter (June 12 2024): Auburn Riverside beat Roosevelt in the WHSBVA state tournament; the article calls boys' volleyball a club sport and 'not a WIAA-sanctioned sport'. SI (April 2025) reports girls flag football as the WIAA's first new sanctioned sport since 1999, with no boys' volleyball amendment mentioned. No source opened shows a WIAA sanction through 2026; wiaa.com returned 403 and the WHSBVA site did not resolve, so the 2025 and 2026 status, the season and the association's founding year are unverified. Boys' volleyball at each school must be confirmed from the school's own sports list; any team is a school-run or school-affiliated club, not a WIAA varsity sport.",
+    "source": "https://www.auburn-reporter.com/?p=62790"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Washington, top 25 (via Stacker, Sept 29 2026; niche.com returned 403)",
+      "url": "https://stacker.com/stories/washington/best-private-high-schools-washington"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Washington, top 25 (via Stacker, Oct 16 2026)",
+      "url": "https://stacker.com/stories/washington/best-public-high-schools-washington"
+    },
+    {
+      "label": "Niche 2026 top 30 public high schools in Washington (KIRO 7)",
+      "url": "https://www.kiro7.com/news/photos-30-best/RXV5N2IEEZG5FJOAGLQSEGEAQU"
+    },
+    {
+      "label": "Niche 2023 top 25 public and private high schools in Washington (Patch, Sept 27 2022) - dated",
+      "url": "https://patch.com/washington/across-wa/washingtons-best-high-schools-new-rankings-released"
+    },
+    {
+      "label": "US News 2026 edition: Tesla STEM #9 nationally (KUOW, Aug 18 2026)",
+      "url": "https://www.kuow.org/education/2026-08-18/this-seattle-area-magnet-school-is-one-of-the-best-in-the-nation-again"
+    },
+    {
+      "label": "US News 2024 top 10 Washington high schools (Fox 13, Apr 29 2024) - dated; usnews.com timed out",
+      "url": "https://www.fox13seattle.com/news/top-high-schools-us-news"
+    },
+    {
+      "label": "US News 2022 national ranks for 7 Washington schools (Fox 13, Apr 27 2022) - dated",
+      "url": "https://www.fox13seattle.com/news/7-washington-public-high-schools-rank-among-best-in-the-u-s-report-finds"
+    },
+    {
+      "label": "National Merit semifinalists statewide by school, class of 2021 (The Columbian, Sept 10 2020) - dated; newest statewide list found",
+      "url": "https://www.columbian.com/news/2020/sep/10/washington-students-named-national-merit-scholarship-semifinalists/"
+    },
+    {
+      "label": "National Merit semifinalists statewide by school, class of 2019 (Patch, Sept 14 2018) - dated",
+      "url": "https://patch.com/washington/edmonds/see-edmonds-national-merit-scholarship-semifinalists"
+    },
+    {
+      "label": "National Merit semifinalists, Seattle schools, class of 2022 (Patch, Sept 15 2021) - dated",
+      "url": "https://patch.com/washington/seattle/seattles-national-merit-scholarship-semifinalists-announced"
+    },
+    {
+      "label": "College Transitions: Best Seattle Private Schools (Feb 25 2025), SAT and matriculation examples",
+      "url": "https://www.collegetransitions.com/blog/best-seattle-private-schools/"
+    },
+    {
+      "label": "Lakeside matriculation, classes of 2022-2026 (College Transitions, from Lakeside's 2026-27 profile)",
+      "url": "https://www.collegetransitions.com/blog/lakeside-school-seattle-college-matriculation-2022-2026/"
+    },
+    {
+      "label": "Eastside Prep matriculation 2021-2025 (College Transitions, from the school's 2025-26 profile)",
+      "url": "https://www.collegetransitions.com/blog/eastside-prep-college-matriculation-2021-2025/"
+    },
+    {
+      "label": "University Prep matriculation, classes of 2022-2026 (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/university-prep-seattle-college-matriculation-2022-2026/"
+    },
+    {
+      "label": "The Overlake School, Profile for the Class of 2026 (PDF)",
+      "url": "https://www.overlake.org/sites/default/files/documents/admission/2026_RptColleges_FNL.pdf"
+    },
+    {
+      "label": "Niche 2025 Washington rankings (Fox 13)",
+      "url": "https://www.fox13seattle.com/news/ranked-best-schools-districts-wa"
+    },
+    {
+      "label": "WIAA 2025 amendments: girls flag football first new sanctioned sport since 1999 (SI)",
+      "url": "https://www.si.com/high-school/washington/what-wiaa-amendments-passed-for-2025-second-time-around-girls-flag-football-finds-end-zone-as-sanctioned-sport-01jscj4xnrms"
+    }
+  ]
+}

@@ -1,0 +1,1205 @@
+{
+  "state": "WA",
+  "part": 1,
+  "schools": [
+    {
+      "id": "wa-lakeside-school",
+      "name": "Lakeside School",
+      "state": "WA",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "website": "https://www.lakesideschool.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "5-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 899,
+      "enrollmentHS": 599,
+      "gradClassSize": 146,
+      "tuition": {
+        "day": 52000,
+        "boarding": null,
+        "lower": 52000,
+        "year": "2026-27",
+        "note": "One tuition for grades 5-12; includes lunch. Books, laptop and the optional bus pass ($3,750) are extra."
+      },
+      "hsm": {
+        "harvard": 9,
+        "stanford": 30,
+        "mit": 20,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "From the 'College Matriculation 2022-2026' list in Lakeside's College Profile 2026-2027 (five graduating classes; 146 seniors in the class of 2026). The previous profile (2021-2025) listed Harvard 9, Stanford 35, MIT 17.",
+        "source": "https://resources.finalsite.net/images/lakeside/ssdkmrrpgljmlqejws9z/CC-School-Profile.pdf"
+      },
+      "classSize": 17,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": 16,
+        "note": "'Highly selective (16% admit rate)' per the College Profile 2026-2027; the 2025-26 profile said 14%.",
+        "source": "https://resources.finalsite.net/images/lakeside/ssdkmrrpgljmlqejws9z/CC-School-Profile.pdf"
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 21,
+          "year": 2026,
+          "source": "https://resources.finalsite.net/images/lakeside/ssdkmrrpgljmlqejws9z/CC-School-Profile.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Private High School in Washington (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 5 on the school-published SAT medians for the class of 2026: 750 reading and 770 math (1520 combined), with a 25th-75th percentile span of 730-770 reading and 730-790 math; 87% of the class submitted scores. Lakeside publishes quartiles, not a mean, so satAvg is left null and the median is used as the central figure. 21 of 146 seniors in the class of 2026 were National Merit semifinalists (14%), which alone would be level 4. No AP or IB courses are offered. Niche national rank could not be opened (niche.com blocked)."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Honors Calculus BC, Honors Multivariable Calculus (with linear algebra topics), Linear Algebra (proof-writing, prerequisite Honors Multivariable), Honors Probability & Statistics",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/lakeside/ssdkmrrpgljmlqejws9z/CC-School-Profile.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Grade 8 course is Algebra 8 (first-year algebra and trigonometry), with an advanced Algebra 8A section by placement; no geometry in grade 8 (2024-25 Middle School curriculum guide, the edition linked from the school site).",
+        "source": "https://web.archive.org/web/20251028000245/https://www.lakesideschool.org/fs/resource-manager/view/02418af1-4694-49af-90e9-c780731a7b40"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball team: the school's full list of 26 varsity teams has one volleyball team, in the fall season (its 2026 schedule ends at the WIAA state tournament on Nov 20, 2026, the girls' season), and no spring boys' volleyball. Boys' volleyball is not a WIAA sport in Washington.",
+        "source": "https://www.lakesideschool.org/athletics/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Full program: concert band, jazz band, string orchestra, concert choir, four levels of drama plus theater production and design, and drawing/painting, photography and ceramics through advanced senior showcase courses. Two years of arts required; 80%+ of students take part each year.",
+        "source": "https://www.lakesideschool.org/arts"
+      },
+      "highlights": "Grades 5-12 day school that sent 30 graduates to Stanford, 20 to MIT and 9 to Harvard from the classes of 2022-2026.",
+      "sources": [
+        {
+          "label": "College Profile 2026-2027 (matriculation 2022-2026, class of 2026 size, National Merit, SAT quartiles, admit rate, math paths)",
+          "url": "https://resources.finalsite.net/images/lakeside/ssdkmrrpgljmlqejws9z/CC-School-Profile.pdf"
+        },
+        {
+          "label": "Fast Facts 2026-2027 (enrollment, class size, tuition)",
+          "url": "https://www.lakesideschool.org/about-us/fast-facts"
+        },
+        {
+          "label": "Tuition and financial aid 2026-27",
+          "url": "https://www.lakesideschool.org/admissions/tuition-and-financial-aid"
+        },
+        {
+          "label": "Athletics teams list",
+          "url": "https://www.lakesideschool.org/athletics/teams"
+        },
+        {
+          "label": "Volleyball team page (fall 2026 schedule)",
+          "url": "https://www.lakesideschool.org/fs/pages/445"
+        },
+        {
+          "label": "Math department page",
+          "url": "https://www.lakesideschool.org/academics/math"
+        },
+        {
+          "label": "Arts overview and course list",
+          "url": "https://www.lakesideschool.org/arts"
+        },
+        {
+          "label": "Upper School curriculum guide 2024-25 (Wayback snapshot Oct 27 2025): M601 Linear Algebra, honors multivariable calculus, GOA courses",
+          "url": "https://web.archive.org/web/20251027233805/https://www.lakesideschool.org/fs/resource-manager/view/67cd6594-76d0-41d7-afe7-be6f7fcfbb5c"
+        },
+        {
+          "label": "Middle School curriculum guide 2024-25 (Wayback snapshot Oct 28 2025): grade 8 math",
+          "url": "https://web.archive.org/web/20251028000245/https://www.lakesideschool.org/fs/resource-manager/view/02418af1-4694-49af-90e9-c780731a7b40"
+        },
+        {
+          "label": "College Profile 2025-2026 (Wayback snapshot Nov 6 2025): matriculation 2021-2025",
+          "url": "https://web.archive.org/web/20251106035052/https://www.lakesideschool.org/fs/resource-manager/view/12eb75c0-b42b-4752-aa89-c3c4409e5232"
+        },
+        {
+          "label": "College Transitions summary of the 2022-2026 matriculation list",
+          "url": "https://www.collegetransitions.com/blog/lakeside-school-seattle-college-matriculation-2022-2026/"
+        },
+        {
+          "label": "Niche 2027 Washington private high schools via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/washington/best-private-high-schools-washington"
+        },
+        {
+          "label": "Boys' volleyball is a club sport, not WIAA-sanctioned (Auburn Reporter, June 12 2024)",
+          "url": "https://www.auburn-reporter.com/?p=62790"
+        }
+      ],
+      "dated": [
+        "math8"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "admitRate",
+          "academics.nationalMerit",
+          "academics.level",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "wa-tesla-stem-high-school",
+      "name": "Tesla STEM High School",
+      "state": "WA",
+      "city": "Redmond",
+      "metro": "Seattle",
+      "website": "https://tesla.lwsd.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Lake Washington School District choice school; open to all district students, admitted by random lottery",
+      "enrollment": 605,
+      "enrollmentHS": 605,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard, Stanford or MIT counts published by the school or district; no school profile with a matriculation list was found on the school site.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 21,
+      "admitRate": {
+        "pct": null,
+        "note": "Random lottery; rate not published",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 15,
+          "year": 2027,
+          "source": "https://tesla.lwsd.org/students-families/families/school-news/news-details/~board/press-releases/post/61-lwsd-students-named-national-merit-semifinalists"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Public High School in Washington (Niche 2027, via Stacker)",
+        "usNewsRank": "#9 National, #1 Washington (2026-27)",
+        "text": "Level 5 on US News: #9 nationally and #1 in Washington in the 2026-2027 Best High Schools list (US News college readiness index 99.5). 15 members of the class of 2027 were named National Merit semifinalists in the district release. KUOW reports over 1,200 AP exams in 2025 with a 93% pass rate. No SAT/ACT average or count of AP courses offered was found."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, Multivariable Calculus (prerequisite AP Calculus BC), AP Statistics",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1770139121/lwsdorg/xpcsqb0vpqyjjcwpanfg/CourseCatalog26-27.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school fields no athletic teams of its own: 'STEM students participate in sports through their home high schools' (Eastlake, Juanita, Lake Washington, Redmond).",
+        "source": "https://tesla.lwsd.org/activities/athletics"
+      },
+      "arts": {
+        "level": 1,
+        "text": "Limited: orchestra and choir meet as before/after-school period 0/7 classes twice a week (the music page also lists band); Graphic Art/Production is the fine arts course in the 2026-27 catalog.",
+        "source": "https://tesla.lwsd.org/activities/music"
+      },
+      "highlights": "Lottery-admission STEM choice school ranked #9 in the nation by US News for 2026-27.",
+      "sources": [
+        {
+          "label": "US News 2026-2027 Best Washington High Schools (national and state rank, enrollment)",
+          "url": "https://www.usnews.com/education/best-high-schools/washington/rankings"
+        },
+        {
+          "label": "KUOW, Aug 18 2026 (US News #9, lottery admission, about 600 students, AP results)",
+          "url": "https://www.kuow.org/education/2026-08-18/this-seattle-area-magnet-school-is-one-of-the-best-in-the-nation-again"
+        },
+        {
+          "label": "Supplemental Course Catalog 2026-2027 (math sequence, music, fine arts)",
+          "url": "https://resources.finalsite.net/images/v1770139121/lwsdorg/xpcsqb0vpqyjjcwpanfg/CourseCatalog26-27.pdf"
+        },
+        {
+          "label": "Academics page",
+          "url": "https://tesla.lwsd.org/academics"
+        },
+        {
+          "label": "Athletics page (sports through home high schools)",
+          "url": "https://tesla.lwsd.org/activities/athletics"
+        },
+        {
+          "label": "Music page",
+          "url": "https://tesla.lwsd.org/activities/music"
+        },
+        {
+          "label": "About us / lottery",
+          "url": "https://tesla.lwsd.org/about-us"
+        },
+        {
+          "label": "LWSD: 61 students named National Merit semifinalists (Sep 9 2026)",
+          "url": "https://tesla.lwsd.org/students-families/families/school-news/news-details/~board/press-releases/post/61-lwsd-students-named-national-merit-semifinalists"
+        },
+        {
+          "label": "Niche 2027 Washington public high schools via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/washington/best-public-high-schools-washington"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (none published)",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "enrollment",
+          "studentTeacherRatio",
+          "academics.usNewsRank",
+          "academics.nationalMerit",
+          "academics.level",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "math",
+          "volleyball",
+          "arts",
+          "selective"
+        ]
+      }
+    },
+    {
+      "id": "wa-interlake-high-school",
+      "name": "Interlake High School",
+      "state": "WA",
+      "city": "Bellevue",
+      "metro": "Seattle",
+      "website": "https://interlakehigh.bsd405.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Bellevue School District high school that also hosts the district's Advanced Learning (highly capable) program: 98th percentile cognitive and 95th percentile reading/math scores required; 36% of students are in it",
+      "enrollment": 1611,
+      "enrollmentHS": 1611,
+      "gradClassSize": 454,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": 5,
+        "window": "2026",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "The 2026-27 school profile's 'College Matriculation 2025-2026' section names MIT (5 students) among out-of-state colleges, with UC Berkeley 10, Carnegie Mellon 7 and Cornell 4. Harvard and Stanford are not mentioned and the list is not complete, so they are null.",
+        "source": "https://resources.finalsite.net/images/v1791233830/bsd405org/omg9ae0q8re9gexo7owg/IHSSchoolProfile2026-2027.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 19,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned school; Advanced Learning placement by district testing",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 45,
+          "year": 2026,
+          "source": "https://resources.finalsite.net/images/v1791233830/bsd405org/omg9ae0q8re9gexo7owg/IHSSchoolProfile2026-2027.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#5 Best Public High School in Washington (Niche 2027, via Stacker)",
+        "usNewsRank": "#303 National, #8 Washington (2026-27)",
+        "text": "Level 3 on the Niche state rank (#5 public high school in Washington, 2027); US News places it #303 nationally. IB World School: 185 IB diplomas in May 2026 with an average of 35 points, and 1,759 AP exams with 75% scored 4 or 5. National Merit 2026: 45 semifinalists, 42 finalists, 79 commended; at least 38 semifinalists are named for the class of 2027. The class of 2026 size was not found, so the semifinalist share (45 against a class of 2027 of 454 is 9.9%) could not be confirmed at the 10% line for level 4. No SAT/ACT average published. Enrollment 1,611 is the US News/Niche figure; the profile says approximately 1,700."
+      },
+      "math": {
+        "level": 3,
+        "courses": "IB Mathematics Analysis & Approaches HL 1-2, IB Applications & Interpretation HL 1-2, AP Calculus AB, Further Math 1-3 (post-IB-HL: series, differential equations, sets, relations and groups, discrete mathematics)",
+        "via": null,
+        "source": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-910"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "Not on the school's 2026-27 sports list: volleyball appears only as the fall WIAA (girls') sport, and the spring list has no boys' volleyball. The club list could not be read, so a student-run club is not ruled out.",
+        "source": "https://interlakehigh.bsd405.org/student-life/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Music, theatre and visual arts classes within a 7-period day per the school profile; two fine arts credits required. The district course catalog tags concert band, symphonic band, concert and chamber orchestra, concert choir, jazz ensembles, and theatre (introduction, technical theatre, musical production) courses to Interlake.",
+        "source": "https://www.bsd405.org/course-catalog/courses"
+      },
+      "highlights": "Hosts Bellevue's highly capable program, whose students finish the IB Diploma in grades 10-11; 45 National Merit semifinalists in the class of 2026.",
+      "sources": [
+        {
+          "label": "IHS School Profile 2026-2027 (class size, IB/AP results, National Merit, matriculation, Advanced Learning)",
+          "url": "https://resources.finalsite.net/images/v1791233830/bsd405org/omg9ae0q8re9gexo7owg/IHSSchoolProfile2026-2027.pdf"
+        },
+        {
+          "label": "Counseling page (links the profile)",
+          "url": "https://interlakehigh.bsd405.org/counseling"
+        },
+        {
+          "label": "Athletics: sports offered 2026-27",
+          "url": "https://interlakehigh.bsd405.org/student-life/athletics"
+        },
+        {
+          "label": "Advanced Learning Program",
+          "url": "https://interlakehigh.bsd405.org/academics/advanced-learning-program"
+        },
+        {
+          "label": "BSD course catalog, all courses (school tags)",
+          "url": "https://www.bsd405.org/course-catalog/courses"
+        },
+        {
+          "label": "BSD course catalog: Further Math 1 (Interlake)",
+          "url": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-910"
+        },
+        {
+          "label": "BSD course catalog: IB Mathematics Analysis & Approaches HL",
+          "url": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-705"
+        },
+        {
+          "label": "BSD 2027 National Merit semifinalists (Sep 2026)",
+          "url": "https://interlakehigh.bsd405.org/our-school/news/news-details/~board/bsd-news/post/2027-national-merit-scholarship-program-semifinalists"
+        },
+        {
+          "label": "BSD 2026 National Merit winners, finalists and semifinalists",
+          "url": "https://bellevuehigh.bsd405.org/our-school/news/news-details/~board/bsd-news/post/2026-national-merit-scholarship-program"
+        },
+        {
+          "label": "US News 2026-2027 Best Washington High Schools",
+          "url": "https://www.usnews.com/education/best-high-schools/washington/rankings"
+        },
+        {
+          "label": "Niche 2027 Washington public high schools via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/washington/best-public-high-schools-washington"
+        },
+        {
+          "label": "College Transitions: top high schools in Bellevue (Jan 6 2026), class of 2025 size 410",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-bellevue-wa/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "arts.text: removed 'campus performing arts center' (not on any page opened); replaced with the band/orchestra/choir/theatre courses the district catalog tags to Interlake, and pointed arts.source at the catalog"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "academics.nationalMerit",
+          "academics.usNewsRank",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "selective"
+        ]
+      }
+    },
+    {
+      "id": "wa-overlake-school",
+      "name": "The Overlake School",
+      "state": "WA",
+      "city": "Redmond",
+      "metro": "Seattle",
+      "website": "https://www.overlake.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "5-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 575,
+      "enrollmentHS": null,
+      "gradClassSize": 89,
+      "tuition": {
+        "day": 51156,
+        "boarding": null,
+        "lower": 51156,
+        "year": "2026-27",
+        "note": "Single tuition figure published for 2026-27; books, laptop, lunch, Project Week and transportation are additional costs that financial aid can cover."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The Profile for the Class of 2027 lists Harvard, Stanford and MIT in 'A Sample of Colleges Attended by Graduates' without counts.",
+        "source": null
+      },
+      "classSize": 14,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 15,
+          "year": 2027,
+          "source": "https://www.overlake.org/sites/default/files/documents/college/College%20Report%202026-27%20(2).pdf"
+        },
+        "apCount": 20,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Private High School in Washington (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 4 on National Merit: 15 semifinalists among 89 seniors in the class of 2027 (17%); the class of 2026 had 17 of 80 (21%). SAT middle 50% for the class of 2027 is 1330-1500 (85 tested) and ACT 31-34 (13 tested); no mean is published. 20 AP courses offered; 90% of AP exams scored 4 or 5. Niche national rank could not be opened."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus AB, AP Calculus BC (the top of the sequence), AP Statistics; Linear Algebra (college-level introduction, fall semester elective) and Discrete Mathematics (spring semester elective) both have Precalculus as their only prerequisite and sit beside AP Calculus AB in the catalog's flow chart, so neither is a post-AP-Calculus-BC course. No multivariable calculus.",
+        "via": null,
+        "source": "https://www.overlake.org/sites/default/files/documents/curriculum/USCourseCatalog2026-27.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Geometry 8 for students who complete Algebra 1 in 7th grade; other 8th graders finish a two-year Algebra 1 sequence.",
+        "source": "https://www.overlake.org/sites/default/files/documents/curriculum/MS%20Course%20Catalog%202026-27_Web.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the 2026-27 Upper School offerings list Girls Volleyball in the fall only; spring boys' sports are baseball, lacrosse and soccer.",
+        "source": "https://www.overlake.org/students/athletics/season"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, choir and orchestra ensembles for grades 5-12, theater with an all-school musical and an International Thespian Society troupe, visual arts and digital media; 16,000 sq ft Fulton Performing Arts Center with a 350-seat theater and black box. Two years of fine arts required.",
+        "source": "https://www.overlake.org/community/arts"
+      },
+      "highlights": "Grades 5-12 day school on a 75-acre campus with an average class size of 14; 42 of 89 seniors in the class of 2027 earned National Merit recognition.",
+      "sources": [
+        {
+          "label": "Report to Colleges 2026-2027: Profile for the Class of 2027",
+          "url": "https://www.overlake.org/sites/default/files/documents/college/College%20Report%202026-27%20(2).pdf"
+        },
+        {
+          "label": "Profile for the Class of 2026",
+          "url": "https://www.overlake.org/sites/default/files/documents/admission/2026_RptColleges_FNL.pdf"
+        },
+        {
+          "label": "Affording Overlake (2026-27 tuition)",
+          "url": "https://www.overlake.org/admissions/affording-overlake"
+        },
+        {
+          "label": "Upper School Course Catalog 2026-27",
+          "url": "https://www.overlake.org/sites/default/files/documents/curriculum/USCourseCatalog2026-27.pdf"
+        },
+        {
+          "label": "Middle School Course Catalog 2026-27",
+          "url": "https://www.overlake.org/sites/default/files/documents/curriculum/MS%20Course%20Catalog%202026-27_Web.pdf"
+        },
+        {
+          "label": "Math & Comp Sci department",
+          "url": "https://www.overlake.org/academics/math-comp-sci"
+        },
+        {
+          "label": "Athletics: the 2026-27 season offerings",
+          "url": "https://www.overlake.org/students/athletics/season"
+        },
+        {
+          "label": "Athletics: teams and schedules",
+          "url": "https://www.overlake.org/students/athletics/programs"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.overlake.org/community/arts"
+        },
+        {
+          "label": "National Merit news, Sep 17 2026",
+          "url": "https://www.overlake.org/about/news/3111"
+        },
+        {
+          "label": "Niche 2027 Washington private high schools via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/washington/best-private-high-schools-washington"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "math.level 3 -> 2: the 2026-27 Upper School catalog lists Linear Algebra and Discrete Mathematics with prerequisite 'Precalculus or Precalculus Honors', parallel to AP Calculus AB, so by the rubric AP Calculus BC is the ceiling; math.courses reworded to say so"
+        ],
+        "confirmed": [
+          "hsm (listed without counts)",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "math8",
+          "volleyball",
+          "arts",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "wa-international-school",
+      "name": "International School",
+      "state": "WA",
+      "city": "Bellevue",
+      "metro": "Seattle",
+      "website": "https://international.bsd405.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Bellevue School District choice school; lottery of in-district 5th-grade applicants, about 92 admitted from a pool of about 600, with sibling priority",
+      "enrollment": 602,
+      "enrollmentHS": 325,
+      "gradClassSize": 77,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 school profile gives post-secondary percentages only (27% University of Washington, 30% highly selective institutions for the class of 2026); no per-college counts.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 20,
+      "admitRate": {
+        "pct": null,
+        "note": "Lottery: about 92 admitted from a pool of about 600 fifth-grade applicants per the 2026-27 school profile",
+        "source": "https://resources.finalsite.net/images/v1792633734/bsd405org/oq84ph87xsdr74qn5atf/InternationalSchoolProfile_2026-27.pdf"
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": 1352,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2027,
+          "source": "https://resources.finalsite.net/images/v1792633734/bsd405org/oq84ph87xsdr74qn5atf/InternationalSchoolProfile_2026-27.pdf"
+        },
+        "apCount": 14,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Public High School in Washington (Niche 2027, via Stacker)",
+        "usNewsRank": "#41 National, #2 Washington (2026-27)",
+        "text": "Level 5 on US News: #41 nationally and #2 in Washington for 2026-2027. Class of 2026 SAT mean 1352 (677 reading/writing + 675 math) from the school profile, which on its own would be level 3. 14 AP courses, 100% of students take at least one, 96% of AP exams scored 3+ in 2026. Class of 2027: 2 National Merit semifinalists and 19 commended among 77 seniors."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Statistics, Advanced Calculus (beyond AP Calculus BC: series and multivariable calculus, with Bellevue College credit for MATH& 153 and 254)",
+        "via": null,
+        "source": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-802"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "No school teams: 'High schoolers are not offered sports at International. Students participate in sports at their neighborhood comprehensive high schools.'",
+        "source": "https://resources.finalsite.net/images/v1792633734/bsd405org/oq84ph87xsdr74qn5atf/InternationalSchoolProfile_2026-27.pdf"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Fine arts is one of seven core subjects every student takes for all seven years; AP 2-D Art, 3-D Art and Drawing are offered, and the district catalog tags band, orchestra, choir and jazz ensemble courses to the school. No theater program was confirmed.",
+        "source": "https://resources.finalsite.net/images/v1792633734/bsd405org/oq84ph87xsdr74qn5atf/InternationalSchoolProfile_2026-27.pdf"
+      },
+      "highlights": "Lottery-admission 6-12 school where every student takes seven core subjects for seven years; US News #41 in the nation for 2026-27.",
+      "sources": [
+        {
+          "label": "International School Profile 2026-27 (enrollment, class size, SAT, AP, National Merit, lottery, sports)",
+          "url": "https://resources.finalsite.net/images/v1792633734/bsd405org/oq84ph87xsdr74qn5atf/InternationalSchoolProfile_2026-27.pdf"
+        },
+        {
+          "label": "College and Career Center (links the profile)",
+          "url": "https://international.bsd405.org/counseling/college-and-career-center"
+        },
+        {
+          "label": "BSD course catalog: Advanced Calculus (Bellevue, Newport, International)",
+          "url": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-802"
+        },
+        {
+          "label": "BSD course catalog, all courses (school tags)",
+          "url": "https://www.bsd405.org/course-catalog/courses"
+        },
+        {
+          "label": "BSD 2027 National Merit semifinalists (Sep 2026)",
+          "url": "https://interlakehigh.bsd405.org/our-school/news/news-details/~board/bsd-news/post/2027-national-merit-scholarship-program-semifinalists"
+        },
+        {
+          "label": "US News 2026-2027 Best Washington High Schools",
+          "url": "https://www.usnews.com/education/best-high-schools/washington/rankings"
+        },
+        {
+          "label": "Niche 2027 Washington public high schools via Stacker (rank, grade, ratio)",
+          "url": "https://stacker.com/stories/washington/best-public-high-schools-washington"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (none published)",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "admitRate.note",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.usNewsRank",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "selective"
+        ]
+      }
+    },
+    {
+      "id": "wa-eastside-preparatory-school",
+      "name": "Eastside Preparatory School",
+      "state": "WA",
+      "city": "Kirkland",
+      "metro": "Seattle",
+      "website": "https://www.eastsideprep.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "5-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 538,
+      "enrollmentHS": 340,
+      "gradClassSize": 85,
+      "tuition": {
+        "day": 50300,
+        "boarding": null,
+        "lower": 50300,
+        "year": "2026-27",
+        "note": "Single tuition figure for 2026-27; laptop, trips, lunch and optional bus service are listed as other costs."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 10,
+        "mit": 1,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "From the 2026-2027 School Profile: 'From 2022-2026, an EPS graduate has matriculated at the following institutions', with counts shown where more than one. Harvard and MIT are listed without a number (one each); Stanford (10). The 2025-26 profile (2021-2025) showed Stanford 9, Harvard 1, MIT 1.",
+        "source": "https://www.eastsideprep.org/PDF/2026-27/EPS-School-Profile.pdf"
+      },
+      "classSize": 16,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 12,
+          "year": 2027,
+          "source": "https://www.eastsideprep.org/PDF/2026-27/EPS-School-Profile.pdf"
+        },
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Private High School in Washington (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 4 on National Merit: 12 semifinalists (plus 31 commended) in the class of 2027 against 85 graduating seniors (14%). SAT middle 50% 1370-1550 and ACT 32-35 for the classes of 2024-2026; no mean is published. The school offers no AP or IB courses by design ('Advanced' courses instead). Niche national rank could not be opened."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Calculus, Advanced Calculus (series, polar, 3-D vectors, matrices, complex functions), Advanced Topics in Mathematics (one year-long survey centered on differential equations and linear algebra, with set theory, graph theory, number theory, multivariable calculus, combinatorics and topology)",
+        "via": null,
+        "source": "https://courses.eastsideprep.org/"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Placement by exam/interview; Geometry is open to grades 8-10 and Algebra 1 to grades 7-9.",
+        "source": "https://courses.eastsideprep.org/"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the Upper School athletics page lists volleyball as a fall team for girls (grades 9-12) only; boys' sports are basketball, golf, soccer, tennis and ultimate, with co-ed cross country, rowing and track.",
+        "source": "https://www.eastsideprep.org/athletics/upper-school/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Music (audition-based Chamber Choir and Chamber Music Ensemble, rock orchestra, music production and theory), theatre (acting, directing, stagecraft, an all-school musical) and visual art (drawing/painting, printmaking, digital film and photography); 5 arts credits required.",
+        "source": "https://www.eastsideprep.org/PDF/2026-27/EPS-School-Profile.pdf"
+      },
+      "highlights": "Grades 5-12 day school with no AP or IB courses, a trimester schedule and classes capped at 18.",
+      "sources": [
+        {
+          "label": "2026-2027 School Profile (enrollment, class size, ratio, matriculation 2022-2026, National Merit, test ranges)",
+          "url": "https://www.eastsideprep.org/PDF/2026-27/EPS-School-Profile.pdf"
+        },
+        {
+          "label": "2025-2026 School Profile (matriculation 2021-2025)",
+          "url": "https://www.eastsideprep.org/PDF/2025-26/EPS-College_Profile.pdf"
+        },
+        {
+          "label": "College counseling page (links the profile)",
+          "url": "https://www.eastsideprep.org/academics/college-counseling/"
+        },
+        {
+          "label": "Tuition and other costs 2026-27",
+          "url": "https://www.eastsideprep.org/prospective-families/tuition-financial-aid/tuition-other-costs/"
+        },
+        {
+          "label": "Course catalog (math sequence and grade bands)",
+          "url": "https://courses.eastsideprep.org/"
+        },
+        {
+          "label": "Upper School athletics (teams by gender and season)",
+          "url": "https://www.eastsideprep.org/athletics/upper-school/"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.eastsideprep.org/arts/"
+        },
+        {
+          "label": "College Transitions summary of the 2021-2025 matriculation list",
+          "url": "https://www.collegetransitions.com/blog/eastside-prep-college-matriculation-2021-2025/"
+        },
+        {
+          "label": "Niche 2027 Washington private high schools via Stacker (rank, grade, ratio)",
+          "url": "https://stacker.com/stories/washington/best-private-high-schools-washington"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "wa-newport-high-school",
+      "name": "Newport High School",
+      "state": "WA",
+      "city": "Bellevue",
+      "metro": "Seattle",
+      "website": "https://newporthigh.bsd405.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Bellevue School District comprehensive high school",
+      "enrollment": 1850,
+      "enrollmentHS": 1850,
+      "gradClassSize": 530,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The Newport High School Profile 2026-2027 gives college-enrollment percentages only; no per-college counts.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 21,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1341,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 16,
+          "year": 2027,
+          "source": "https://interlakehigh.bsd405.org/our-school/news/news-details/~board/bsd-news/post/2027-national-merit-scholarship-program-semifinalists"
+        },
+        "apCount": 27,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Public High School in Washington (Niche 2027, via Stacker)",
+        "usNewsRank": "#278 National, #6 Washington (2026-27)",
+        "text": "Level 3 on the school-reported SAT average of 1341 for 2026 (1304 in 2025, 1274 in 2024) and on Niche's #1 public high school in Washington for 2027; US News places it #278 nationally. 27 AP courses, 93% of students take at least one; the class of 2026 took 3,135 AP exams with 94% scored 3+. 16 semifinalists are named for the class of 2027 in the district release (names without media permission are omitted); the class of 2026 had 13 finalists and 68 recognized students. Class size 530 is the class of 2027 (class of 2026: 475). Enrollment 1,850 is the US News/Niche figure; the profile says over 1,900."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus AB, Advanced Calculus (beyond AP Calculus BC: series and multivariable calculus), Linear Algebra / Differential Equations (prerequisite Advanced Calculus), AP Statistics",
+        "via": "Taught at Newport; optional College in the High School credit from Bellevue College (MATH& 153, 254, MATH 238, 208)",
+        "source": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-908"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "Not on the school's 2026-27 sports list: volleyball appears only as the fall WIAA (girls') sport and the spring list has no boys' volleyball. The club list shows a recreational 'Volleyball Club' (Fridays, advisor to be determined, gender not stated), which is not a boys' team.",
+        "source": "https://newporthigh.bsd405.org/student-life/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Full marching band plus jazz and concert bands, symphonic and string orchestras, jazz and concert choirs; the school profile says the groups receive awards each year and travel to festivals. AP Art History and three AP Studio Art courses.",
+        "source": "https://resources.finalsite.net/images/v1792709148/bsd405org/zm1elltkv3fkarya0lq8/graduation-class-profile.pdf"
+      },
+      "highlights": "Niche's #1 public high school in Washington for 2027, with linear algebra and differential equations taught on campus.",
+      "sources": [
+        {
+          "label": "Newport High School Profile 2026-2027 (class size, SAT averages, AP, National Merit, programs)",
+          "url": "https://resources.finalsite.net/images/v1792709148/bsd405org/zm1elltkv3fkarya0lq8/graduation-class-profile.pdf"
+        },
+        {
+          "label": "Graduating class / school profile page",
+          "url": "https://newporthigh.bsd405.org/counseling/grad-class-school-profile"
+        },
+        {
+          "label": "Athletics: sports offered 2026-27",
+          "url": "https://newporthigh.bsd405.org/student-life/athletics"
+        },
+        {
+          "label": "Clubs and activities",
+          "url": "https://newporthigh.bsd405.org/student-life/clubs-and-activities"
+        },
+        {
+          "label": "BSD course catalog: Advanced Calculus",
+          "url": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-802"
+        },
+        {
+          "label": "BSD course catalog: Linear Algebra / Differential Equations (Newport, Bellevue)",
+          "url": "https://www.bsd405.org/course-catalog/courses/course-details/~board/course-catalog/post/mah-908"
+        },
+        {
+          "label": "BSD 2027 National Merit semifinalists (Sep 2026)",
+          "url": "https://interlakehigh.bsd405.org/our-school/news/news-details/~board/bsd-news/post/2027-national-merit-scholarship-program-semifinalists"
+        },
+        {
+          "label": "BSD 2026 National Merit winners, finalists and semifinalists",
+          "url": "https://bellevuehigh.bsd405.org/our-school/news/news-details/~board/bsd-news/post/2026-national-merit-scholarship-program"
+        },
+        {
+          "label": "US News 2026-2027 Best Washington High Schools",
+          "url": "https://www.usnews.com/education/best-high-schools/washington/rankings"
+        },
+        {
+          "label": "Niche 2027 Washington public high schools via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/washington/best-public-high-schools-washington"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (none published)",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.usNewsRank",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "wa-international-community-school",
+      "name": "International Community School",
+      "state": "WA",
+      "city": "Kirkland",
+      "metro": "Seattle",
+      "website": "https://ics.lwsd.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Lake Washington School District choice school; admission by lottery, most students entering in 6th grade",
+      "enrollment": 440,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The ICS Profile (rev. Oct 16 2025) lists Stanford among colleges recent graduates matriculated to, without counts; Harvard and MIT are not on that sample list.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Lottery; rate not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1298,
+        "actAvg": 28.6,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2027,
+          "source": "https://tesla.lwsd.org/students-families/families/school-news/news-details/~board/press-releases/post/61-lwsd-students-named-national-merit-semifinalists"
+        },
+        "apCount": 12,
+        "nicheGrade": "A+",
+        "nicheRank": "#10 Best Public High School in Washington (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on the Niche state rank (#10 public high school in Washington, 2027). School profile: SAT mean 1298 (27 test takers, spring 2025 cohort) and ACT composite 28.6 (2023 data), which would be level 2-3; 6.5% of 2025 graduates were National Merit semifinalists, and 2 are named for the class of 2027. Authorized as an IB World School in March 2026 and now offers the Diploma Programme in grades 11-12 alongside 12 AP courses. No US News rank was found on the 2026-27 Washington list page. Enrollment 440 is from the Oct 2025 profile; the undated Quick Facts page says 488 and Niche 421."
+      },
+      "math": {
+        "level": 1,
+        "courses": "Algebra 1, Geometry Honors, Algebra 2 Honors, Pre-Calculus/Math Analysis Honors, AP Statistics, AP Calculus AB (senior math rotates between Calculus AB and Statistics)",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1761234420/lwsdorg/czpvabfu0wvfrhr2yi6r/ICSProfile20251016.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Fixed pathway: 'the ICS math pathway follows the sequence' 6th Grade Math, 7th Grade Math, Algebra 1 in 8th, Geometry in 9th.",
+        "source": "https://ics.lwsd.org/academics"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No school teams: 'ICS does not offer sports programs'; students may play at their home schools.",
+        "source": "https://ics.lwsd.org/activities-clubs"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Five music ensembles (middle school concert band and orchestra, high school symphony ensemble, choir, audition jazz band), drama club, and art courses through Advanced Drawing & Painting and Art 3 Honors; two arts credits required. The school describes an emphasis on visual and performing arts.",
+        "source": "https://ics.lwsd.org/academics/music"
+      },
+      "highlights": "Small 6-12 lottery school with a seven-year program; became an IB World School in March 2026.",
+      "sources": [
+        {
+          "label": "ICS Profile, rev. Oct 16 2025 (enrollment, courses, SAT/ACT, National Merit share, matriculation sample)",
+          "url": "https://resources.finalsite.net/images/v1761234420/lwsdorg/czpvabfu0wvfrhr2yi6r/ICSProfile20251016.pdf"
+        },
+        {
+          "label": "Quick Facts",
+          "url": "https://ics.lwsd.org/about-us/quick-facts"
+        },
+        {
+          "label": "Academics (math pathway, AP list)",
+          "url": "https://ics.lwsd.org/academics"
+        },
+        {
+          "label": "IB Diploma Programme",
+          "url": "https://ics.lwsd.org/academics/ib-diploma-programme"
+        },
+        {
+          "label": "Music",
+          "url": "https://ics.lwsd.org/academics/music"
+        },
+        {
+          "label": "Activities and clubs (no sports programs)",
+          "url": "https://ics.lwsd.org/activities-clubs"
+        },
+        {
+          "label": "LWSD: 61 students named National Merit semifinalists (Sep 9 2026)",
+          "url": "https://tesla.lwsd.org/students-families/families/school-news/news-details/~board/press-releases/post/61-lwsd-students-named-national-merit-semifinalists"
+        },
+        {
+          "label": "US News 2026-2027 Best Washington High Schools (school not found on the page)",
+          "url": "https://www.usnews.com/education/best-high-schools/washington/rankings"
+        },
+        {
+          "label": "Niche 2027 Washington public high schools via Stacker (rank, grade, ratio)",
+          "url": "https://stacker.com/stories/washington/best-public-high-schools-washington"
+        }
+      ],
+      "dated": [
+        "actAvg"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (Stanford listed without count)",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "enrollment",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "selective"
+        ]
+      }
+    }
+  ]
+}
