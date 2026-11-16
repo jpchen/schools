@@ -1,0 +1,1492 @@
+{
+ "state": "FL",
+ "part": 2,
+ "schools": [
+  {
+   "id": "fl-saint-andrews-school",
+   "name": "Saint Andrew's School",
+   "state": "FL",
+   "city": "Boca Raton",
+   "metro": "Miami-Fort Lauderdale-West Palm Beach",
+   "website": "https://www.saintandrews.net",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 1348,
+   "enrollmentHS": 637,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 46750,
+    "boarding": 79500,
+    "lower": 38500,
+    "year": "2026-27",
+    "note": "2026-27 rates from the school's tuition page as archived June 14, 2026 (Upper School day $46,750; boarding $79,500; Grades K-5 $38,500; Grades 6-8 $43,000). Boarding is grades 9-12 only. The live page now shows 2027-28: day $49,200, boarding $81,885, K-5 $41,195, Pre-K $37,450. $1,000 new-student matriculation fee per Boarding School Review."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 0,
+    "mit": 7,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From page 4 of the school's 2026-27 profile (a Flipsnack flipbook, read from its page images): 'The Classes of 2022 through 2026 enrolled in the following colleges and universities', a list with a count for every college down to 1. Harvard University (3) and Massachusetts Institute of Technology (7) are on it; Stanford is not on the list, so it is recorded as 0.",
+    "source": "https://www.flipsnack.com/saintandrews/saint-andrew-s-school-college-guidance-profile/full-view.html"
+   },
+   "classSize": 17,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": 60,
+    "note": "Boarding School Review listing (third party, year not stated); not published by the school",
+    "source": "https://www.boardingschoolreview.com/saint-andrew-s-school-profile"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 29,
+    "nationalMerit": null,
+    "apCount": 32,
+    "nicheGrade": "A+",
+    "nicheRank": "#15 Best Private High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by the ACT average of 29 that both Boarding School Review and College Transitions list for the school (third-party listings, year not stated); their SAT averages disagree (1220 vs 1300), so no SAT average is recorded. The school's own 2026-27 profile publishes only middle-50% ranges for the classes of 2022-2026, including non-native English speakers: SAT total 1140-1410 and ACT composite 24-32, which on their own would point to level 2. The same profile reports 23 National Merit semifinalists across the classes of 2022-2026, lists 32 AP courses (933 AP exams in 2026, 85% scored 3+), and the school is an IB World School offering all three IB programmes."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB/BC, AP Precalculus, AP Statistics, IB Analysis & Approaches SL/HL, Post-AP Multivariable Calculus, Dual Enrollment Differential Equations; Linear Algebra and Multivariable Calculus II through Global Online Academy",
+    "via": "Multivariable Calculus on campus; Differential Equations by dual enrollment (partner not named in the profile); Linear Algebra via Global Online Academy (online consortium)",
+    "source": "https://www.saintandrews.net/academics/upper-school"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: middle school course descriptions were not opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Not on the school's full team list. The only volleyball teams listed are fall-season Varsity, JV and Middle School Volleyball (the girls' season in Florida; FHSAA boys' volleyball is a spring sport), and the spring list has baseball, lacrosse, tennis, track and water polo only.",
+    "source": "https://www.saintandrews.net/athletics/teams"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Wight Hall performing arts center (35,000 sq ft) with the 655-seat Roberts Theater and a black box theater; 40,000 sq ft of rehearsal and performance space. Band, orchestra, chorus, guitar, dance and theatre from Pre-K to 12, plus IB Visual Arts, IB Film and a media arts program.",
+    "source": "https://www.saintandrews.net/the-arts/performing-arts"
+   },
+   "highlights": "Episcopal Pre-K-12 day school with grades 9-12 boarding (113 residential students from over 25 countries) on an 81-acre campus; offers all three IB programmes alongside AP.",
+   "sources": [
+    {
+     "label": "2026-27 school profile (Flipsnack flipbook, all four pages read as images: enrollment, class size, ratio, testing ranges, National Merit, AP/IB course lists, 2022-2026 matriculation counts)",
+     "url": "https://www.flipsnack.com/saintandrews/saint-andrew-s-school-college-guidance-profile/full-view.html"
+    },
+    {
+     "label": "Tuition page, archived June 14, 2026 (2026-27 rates)",
+     "url": "https://web.archive.org/web/20260614201242/https://www.saintandrews.net/admission/tuition-affordability"
+    },
+    {
+     "label": "Tuition page, live (2027-28 rates)",
+     "url": "https://www.saintandrews.net/admission/tuition-affordability"
+    },
+    {
+     "label": "Upper School page (course list incl. math)",
+     "url": "https://www.saintandrews.net/academics/upper-school"
+    },
+    {
+     "label": "College Guidance page",
+     "url": "https://www.saintandrews.net/academics/college-guidance"
+    },
+    {
+     "label": "Athletics teams list",
+     "url": "https://www.saintandrews.net/athletics/teams"
+    },
+    {
+     "label": "Performing arts page",
+     "url": "https://www.saintandrews.net/the-arts/performing-arts"
+    },
+    {
+     "label": "At a Glance page",
+     "url": "https://www.saintandrews.net/about/at-a-glance"
+    },
+    {
+     "label": "Boarding School Review profile (ACT, AP count, acceptance rate, 2026-27 tuition)",
+     "url": "https://www.boardingschoolreview.com/saint-andrew-s-school-profile"
+    },
+    {
+     "label": "College Transitions boarding school listing (SAT 1300, ACT 29)",
+     "url": "https://www.collegetransitions.com/blog/boarding-schools/st-andrews-school-fl/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29, 2026); niche.com itself is bot-walled",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was null (researcher could not read past page 1 of the flipbook profile). Pages 2-4 were read from the flipbook's page images; the 2022-2026 matriculation list gives Harvard 3, MIT 7, and Stanford is absent from the counted list (0)",
+     "academics.apCount: 28 (Boarding School Review, which also says 24 elsewhere on the same page) replaced by 32 counted from the AP course list in the school's own 2026-27 profile",
+     "academics.text: added the school's own middle-50% ranges (SAT 1140-1410, ACT 24-32, classes of 2022-26) and 23 National Merit semifinalists over 2022-26; the level still rests on the third-party ACT average of 29",
+     "math.courses/via: added Dual Enrollment Differential Equations, which the profile lists; level unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "classSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "academics.actAvg",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-mast-fiu-biscayne-bay-campus",
+   "name": "MAST@FIU Biscayne Bay Campus (Marine Academy of Science and Technology)",
+   "state": "FL",
+   "city": "North Miami",
+   "metro": "Miami",
+   "website": "https://mastfiu.org",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "District magnet: applicants must meet academic and behavioral eligibility requirements, then seats are assigned by random lottery; enrollment capped at 550",
+   "enrollment": 521,
+   "enrollmentHS": 521,
+   "gradClassSize": 114,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public magnet school (Miami-Dade County Public Schools). AP and FIU dual-enrollment courses are provided at no cost."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published. The school profile gives only the share of graduates going to 4-year colleges (95%).",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 24,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published (eligibility screen, then lottery)",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 18,
+    "nicheGrade": "A+",
+    "nicheRank": "#15 Best Public High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": "#31 National, #2 in Florida (2026-27, per Miami-Dade County Public Schools release)",
+    "text": "Level set by the U.S. News 2026-27 national rank of #31 as reported in the district's release (usnews.com itself could not be opened). The school profile (2025-26) lists 18 AP courses, some not offered every year, and FIU dual enrollment. No SAT/ACT averages are published; the profile's 'National Merit Recognition' table shows 5 for 2025 without saying which recognition level, so no semifinalist count is recorded."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics are the highest math courses named. Students may also take FIU dual-enrollment courses (up to full-time in senior year), but no math courses beyond Calculus BC are named.",
+    "via": null,
+    "source": "https://mastfiu.org/pdf/School%20Profile%202025.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": null,
+    "text": "Could not determine: the school website has no athletics section or sports list (its departments are English, Math, Science, Social Studies and Technology; activities listed are clubs only).",
+    "source": null
+   },
+   "arts": {
+    "level": 1,
+    "text": "No arts department or arts courses are listed on the school site; arts appear only as clubs (Art, Music Club). One Fine or Practical Arts credit is required for graduation.",
+    "source": "https://mastfiu.org/clubs/"
+   },
+   "highlights": "The only public high school in Florida located on a public university campus (FIU Biscayne Bay), with a marine and environmental science focus and extensive FIU dual enrollment.",
+   "sources": [
+    {
+     "label": "School profile PDF (2025-26 enrollment, AP list, admissions, awards)",
+     "url": "https://mastfiu.org/pdf/School%20Profile%202025.pdf"
+    },
+    {
+     "label": "About Us / school background",
+     "url": "https://mastfiu.org/apps/pages/index.jsp?uREC_ID=515991&type=d"
+    },
+    {
+     "label": "Academic departments",
+     "url": "https://mastfiu.org/apps/departments/?show=TDE"
+    },
+    {
+     "label": "Clubs and activities",
+     "url": "https://mastfiu.org/clubs/"
+    },
+    {
+     "label": "Dual enrollment page",
+     "url": "https://mastfiu.org/apps/pages/index.jsp?uREC_ID=647335&type=d"
+    },
+    {
+     "label": "M-DCPS release: U.S. News 2026-27 ranks (Aug 2026)",
+     "url": "https://news.dadeschools.net/cmnc/new/37847"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Florida, as republished by Stacker (Oct 16, 2026); niche.com itself is bot-walled",
+     "url": "https://www.stacker.com/florida/best-public-high-schools-florida"
+    },
+    {
+     "label": "U.S. News 2025-26 Florida top 25 (Patch, Aug 2025)",
+     "url": "https://patch.com/florida/southtampa/top-25-high-schools-florida-2025-26-u-s-news-world-report"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (confirmed nothing is published)",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "volleyball (confirmed not determinable: no athletics page, no MaxPreps boys volleyball team found under this school)",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "selective"
+    ]
+   }
+  },
+  {
+   "id": "fl-neocity-academy",
+   "name": "NeoCity Academy",
+   "state": "FL",
+   "city": "Kissimmee",
+   "metro": "Orlando",
+   "website": "https://neoc.osceolaschools.net",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Countywide choice STEM magnet: holistic application with a collaborative group activity and a one-way interview",
+   "enrollment": 695,
+   "enrollmentHS": 695,
+   "gradClassSize": 110,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public magnet school (School District of Osceola County)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "No counts published. The 2026-27 school profile lists college acceptances for the classes of 2023-2026 and says 'Schools listed in bold type indicate where students from Class of 2026 matriculated.' Massachusetts Institute of Technology is set in bold in the PDF (checked against the document's fonts), so it is recorded as at least 1 matriculation from the class of 2026. Harvard and Stanford do not appear on the acceptance list, which does not claim to be complete, so they are left null.",
+    "source": "https://files.smartsites.parentsquare.com/5860/27_school_profile.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1286,
+    "actAvg": 26,
+    "nationalMerit": null,
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": "#34 National, #2 in Florida (as stated on the school's 2026-27 profile; edition year not given. Patch lists it #2 in Florida for 2025-26, and M-DCPS reports MAST@FIU as #2 for 2026-27, so this is probably the 2025-26 edition)",
+    "text": "Level set by the U.S. News national rank of #34 printed on the school's own 2026-27 profile (usnews.com could not be opened). Class of 2026 averages from the same profile: SAT 1286, ACT 26, which on their own would be level 2. 20 AP and 2 AICE courses; every student works toward the AP Capstone Diploma."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB & BC, AP Statistics. Qualified juniors and seniors may add virtual University of Florida dual-enrollment courses, but no specific math courses are named.",
+    "via": null,
+    "source": "https://files.smartsites.parentsquare.com/5860/27_school_profile.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school has no athletic teams: its athletics page says NeoCity does not offer traditional athletic programs and students play for Gateway High School or their zoned school.",
+    "source": "https://neoc.osceolaschools.net/103746_2"
+   },
+   "arts": {
+    "level": 1,
+    "text": "No arts program on campus: the school profile says that for athletics and arts students attend their home schools or the nearest comprehensive high school.",
+    "source": "https://files.smartsites.parentsquare.com/5860/27_school_profile.pdf"
+   },
+   "highlights": "Small inquiry-based STEM magnet with three programs of study (Engineering, BioDesign, Artificial Intelligence) in Florida's first net-zero-energy public school building.",
+   "sources": [
+    {
+     "label": "2026-27 school profile PDF",
+     "url": "https://files.smartsites.parentsquare.com/5860/27_school_profile.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://neoc.osceolaschools.net/71443_3"
+    },
+    {
+     "label": "Fast Facts page",
+     "url": "https://neoc.osceolaschools.net/71444_3"
+    },
+    {
+     "label": "Athletics page",
+     "url": "https://neoc.osceolaschools.net/103746_2"
+    },
+    {
+     "label": "Dual enrollment page",
+     "url": "https://neoc.osceolaschools.net/103767_2"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Florida, as republished by Stacker (Oct 16, 2026); niche.com itself is bot-walled",
+     "url": "https://www.stacker.com/florida/best-public-high-schools-florida"
+    },
+    {
+     "label": "U.S. News 2025-26 Florida top 25 (Patch, Aug 2025)",
+     "url": "https://patch.com/florida/southtampa/top-25-high-schools-florida-2025-26-u-s-news-world-report"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was null because the bold type could not be read from the text; the PDF's font data shows MIT in bold (a class of 2026 matriculation), so MIT is now recorded as at least 1 (floor)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "selective"
+    ]
+   }
+  },
+  {
+   "id": "fl-suncoast-community-high-school",
+   "name": "Suncoast Community High School",
+   "state": "FL",
+   "city": "Riviera Beach",
+   "metro": "Miami-Fort Lauderdale-West Palm Beach",
+   "website": "https://suh.palmbeachschools.org",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "All-choice school: admission through the Palm Beach County Choice application for students entering grades 9-10, with course and GPA prerequisites by program (e.g. Algebra 1, Geometry and Algebra 2 Honors completed for the Math, Science & Engineering program)",
+   "enrollment": 1522,
+   "enrollmentHS": 1522,
+   "gradClassSize": 368,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public magnet school (School District of Palm Beach County)."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2023",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Dated: the newest school profile found is the 2023-24 one (archived May 27, 2024). Its list 'Colleges & Universities the Class of 2023 Will Be Attending' names Harvard, Stanford and MIT without counts, so each is recorded as at least 1 matriculation from the class of 2023. Nothing newer was found on the school site.",
+    "source": "https://web.archive.org/web/20240527085421/https://www.palmbeachschools.org/cms/lib/FL50010848/Centricity/Domain/1936/FY24_Profile_10-2-23Updated.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 20,
+     "year": 2023,
+     "source": "https://web.archive.org/web/20240527085421/https://www.palmbeachschools.org/cms/lib/FL50010848/Centricity/Domain/1936/FY24_Profile_10-2-23Updated.pdf"
+    },
+    "apCount": 28,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Public High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": "#98 National, #12 in Florida (2024 edition, per Palm Beach Post, April 24, 2024); #12 in Florida in 2025-26 (via Patch, national rank not given). The 2026-27 rank was not found.",
+    "text": "Level set by a U.S. News national rank inside the top 250: #98 nationally in the 2024 edition (Palm Beach Post, April 2024), and #12 in Florida in the 2025-26 edition (Patch); the school's 2023-24 profile showed #70 nationally. usnews.com itself could not be opened and the 2026-27 rank was not found. The newest school profile found is the 2023-24 one: 20 National Merit semifinalists in a class of 2023 of 368 graduates (5%), and 28 AP courses plus IB, AICE and Palm Beach State College dual enrollment. No SAT/ACT averages are published. IB World School (MYP and Diploma) with four choice programs."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Precalculus, AP Calculus AB; dual-enrollment Calculus II, Calculus III, Differential Equations, Linear Algebra and Discrete Math (Calculus II through Linear Algebra are required courses in the Math, Science & Engineering program)",
+    "via": "dual enrollment with Palm Beach State College, offered at Suncoast",
+    "source": "https://suh.palmbeachschools.org/school-information/choice-programs/math-science-engineering-program"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "2025: FHSAA Class 2A regional champion (beat St. Thomas Aquinas in the regional final) and state semifinalist, losing to eventual champion Lake Howell. 2026: 14-9, first in District 2A-9 in the regular season, and lost to Archbishop McCarthy in the Class 2A playoffs on May 5 (MaxPreps). 2024: lost in the regional semifinals to King's Academy.",
+    "source": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "The school's 2023-24 profile describes 'extensive Fine Arts offerings (i.e. music, visual arts, theatre, etc.)' and lists IB Theatre, IB Music and IB Visual Arts plus AP Music Theory and AP Studio Art. No current arts page was found on the school site.",
+    "source": "https://web.archive.org/web/20240527085421/https://www.palmbeachschools.org/cms/lib/FL50010848/Centricity/Domain/1936/FY24_Profile_10-2-23Updated.pdf"
+   },
+   "highlights": "All-choice magnet with four programs (IB, Math/Science/Engineering, Computer Science, Innovative Interactive Technology); MSE students take college math through Differential Equations and Linear Algebra on campus.",
+   "sources": [
+    {
+     "label": "About Us",
+     "url": "https://suh.palmbeachschools.org/school-information/about-us"
+    },
+    {
+     "label": "Math, Science & Engineering program page",
+     "url": "https://suh.palmbeachschools.org/school-information/choice-programs/math-science-engineering-program"
+    },
+    {
+     "label": "Program eligibility (admissions)",
+     "url": "https://suh.palmbeachschools.org/school-information/admissions/program-eligibility"
+    },
+    {
+     "label": "Athletics page (sports and coaches; lists Boys Volleyball)",
+     "url": "https://suh.palmbeachschools.org/athletics-activities/athletics"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records 2025-26 (all-time tournament results through 2025)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+     "label": "MaxPreps: Suncoast boys volleyball 2025-26 schedule and record",
+     "url": "https://www.maxpreps.com/fl/riviera-beach/suncoast-chargers/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "Wikipedia: Suncoast Community High School (U.S. News citation, older enrollment)",
+     "url": "https://en.wikipedia.org/wiki/Suncoast_Community_High_School"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Florida, as republished by Stacker (Oct 16, 2026); niche.com itself is bot-walled",
+     "url": "https://www.stacker.com/florida/best-public-high-schools-florida"
+    },
+    {
+     "label": "U.S. News 2025-26 Florida top 25 (Patch, Aug 2025)",
+     "url": "https://patch.com/florida/southtampa/top-25-high-schools-florida-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Suncoast 2023-24 school profile (PDF, archived May 27, 2024: class of 2023 college list, National Merit, AP/IB/dual-enrollment course lists)",
+     "url": "https://web.archive.org/web/20240527085421/https://www.palmbeachschools.org/cms/lib/FL50010848/Centricity/Domain/1936/FY24_Profile_10-2-23Updated.pdf"
+    },
+    {
+     "label": "Palm Beach Post via Yahoo, April 24, 2024: U.S. News 2024 ranks (Suncoast #98 national, #12 Florida)",
+     "url": "https://www.yahoo.com/news/two-palm-beach-county-schools-040214548.html"
+    }
+   ],
+   "dated": [
+    "academics",
+    "arts",
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was null; the archived 2023-24 school profile lists Harvard, Stanford and MIT among colleges the class of 2023 'will be attending', so each is recorded as at least 1 matriculation (floor), flagged as dated",
+     "academics.nationalMerit: was null; 20 semifinalists in the class of 2023, from the same profile",
+     "gradClassSize: was null; 368 graduates in the class of 2023, from the same profile",
+     "academics.apCount: was null; 28 AP courses counted from the 2023-24 profile",
+     "academics.usNewsRank: the #98 national rank was attributed to a Wikipedia citation 'accessed June 2025'; it is the 2024 edition (released April 2024), now cited to the Palm Beach Post",
+     "math.via: partner college was 'not named'; the profile names Palm Beach State College. Discrete Math added to the course list",
+     "volleyball.text: 'lost in the Class 2A state tournament' reworded to the Class 2A playoffs (a May 5 playoff match on MaxPreps, not the state final four)",
+     "arts: was null; set to level 2 from the 2023-24 profile's fine arts description and IB/AP arts courses, flagged as dated"
+    ],
+    "confirmed": [
+     "tuition",
+     "enrollment",
+     "studentTeacherRatio",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.level",
+     "math",
+     "volleyball",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "selective"
+    ]
+   }
+  },
+  {
+   "id": "fl-alexander-w-dreyfoos-school-of-the-arts",
+   "name": "Alexander W. Dreyfoos School of the Arts",
+   "state": "FL",
+   "city": "West Palm Beach",
+   "metro": "Miami-Fort Lauderdale-West Palm Beach",
+   "website": "https://awdsoa.com",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Arts magnet for Palm Beach County students; admission by audition in one of six art areas",
+   "enrollment": 1359,
+   "enrollmentHS": 1359,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public arts magnet (School District of Palm Beach County)."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2025-26",
+    "years": 2,
+    "kind": "admit",
+    "floor": true,
+    "note": "No counts published. The 2026-27 school profile's 'College Acceptances, Classes of 2025 and 2026' list names Harvard, Stanford and MIT, so each is recorded as at least 1 acceptance over the two classes. These are acceptances, not matriculations.",
+    "source": "https://drive.google.com/file/d/1L_YbuRhcbYHC4iCWekAXnZEtUjCDm0Wz/view"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published (audition-based)",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1232,
+    "actAvg": 25.7,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": null,
+     "source": "https://drive.google.com/file/d/1L_YbuRhcbYHC4iCWekAXnZEtUjCDm0Wz/view"
+    },
+    "apCount": 28,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": "#125 National, #15 in Florida (2026-27, per the school profile)",
+    "text": "Level set by the U.S. News 2026-27 national rank of #125 printed on the school's 2026-27 profile. The same profile gives mean SAT 1232 and mean ACT 25.7 (level 2 on their own), 7 National Merit semifinalists (class year not stated) and 28 AP, 6 AICE and 7 on-campus dual-enrollment courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, MAC 2313 Calculus III, MAP 2302 Differential Equations",
+    "via": "Calculus III and Differential Equations are on-campus dual-enrollment courses (partner college not named in the profile)",
+    "source": "https://drive.google.com/file/d/1L_YbuRhcbYHC4iCWekAXnZEtUjCDm0Wz/view"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Fields a varsity boys' team. 2025: 14-5, second in District 2A-9, with a playoff match on May 6 after the district tournament (MaxPreps schedule). 2026: 15-8, second in District 2A-9, lost the district tournament to Suncoast and did not advance.",
+    "source": "https://www.maxpreps.com/fl/west-palm-beach/dreyfoos-school-of-the-arts-jaguars/volleyball/boys/25-26/schedule/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Audition-only public arts high school: every student majors in one of six areas (communications, dance, digital arts & photography, music, theatre, visual arts) and takes at least two art courses a year, with juries and portfolio reviews each semester and an artists-in-residence program funded by the School of the Arts Foundation.",
+    "source": "https://drive.google.com/file/d/1L_YbuRhcbYHC4iCWekAXnZEtUjCDm0Wz/view"
+   },
+   "highlights": "Audition-admission arts magnet where 29% of the class of 2026 planned to major in their art area; U.S. News #125 nationally.",
+   "sources": [
+    {
+     "label": "2026-27 school profile PDF (Google Drive, linked from awdsoa.com)",
+     "url": "https://drive.google.com/file/d/1L_YbuRhcbYHC4iCWekAXnZEtUjCDm0Wz/view"
+    },
+    {
+     "label": "School website home",
+     "url": "https://awdsoa.com/"
+    },
+    {
+     "label": "Athletics page (contact only, no sports list)",
+     "url": "https://awdsoa.com/athletics/"
+    },
+    {
+     "label": "MaxPreps school page (sports list incl. boys volleyball)",
+     "url": "https://www.maxpreps.com/fl/west-palm-beach/dreyfoos-school-of-the-arts-jaguars/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025-26 schedule",
+     "url": "https://www.maxpreps.com/fl/west-palm-beach/dreyfoos-school-of-the-arts-jaguars/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2024-25 schedule",
+     "url": "https://www.maxpreps.com/fl/west-palm-beach/dreyfoos-school-of-the-arts-jaguars/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records 2025-26 (all-time tournament results through 2025)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Florida, as republished by Stacker (Oct 16, 2026); niche.com itself is bot-walled",
+     "url": "https://www.stacker.com/florida/best-public-high-schools-florida"
+    },
+    {
+     "label": "U.S. News 2025-26 Florida top 25 (Patch, Aug 2025)",
+     "url": "https://patch.com/florida/southtampa/top-25-high-schools-florida-2025-26-u-s-news-world-report"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was null; Harvard, Stanford and MIT are all named on the profile's acceptance list for the classes of 2025 and 2026, so each is recorded as at least 1 admit (floor), in line with how other records treat named lists without counts"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "selective"
+    ]
+   }
+  },
+  {
+   "id": "fl-trinity-preparatory-school",
+   "name": "Trinity Preparatory School",
+   "state": "FL",
+   "city": "Winter Park",
+   "metro": "Orlando",
+   "website": "https://www.trinityprep.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 890,
+   "enrollmentHS": 486,
+   "gradClassSize": 116,
+   "tuition": {
+    "day": 31200,
+    "boarding": null,
+    "lower": 31200,
+    "year": "2026-27",
+    "note": "One rate for grades 6-12: $31,200 plus fees for 2026-27 (tuition page as archived June 5, 2026). The live page now lists $33,000 for 2027-28. New student fee $2,200; books $400-$600; student dues $145."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": null,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "No counts published. The 2026-27 school profile's 'Matriculations 2022-2026' list names Harvard (in bold, which the profile says marks a class of 2026 matriculation) and Stanford (not bold, so from 2022-2025); each is recorded as at least 1 matriculation over the five classes. MIT does not appear on the list, which does not state that it is complete, so MIT is left null.",
+    "source": "https://resources.finalsite.net/images/v1786370925/trinityprep/trinityprep/dfkolplgptuofoedltnn/school-profile_collegecounseling.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1345,
+    "actAvg": 29,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#22 Best Private High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by the Class of 2026 averages in the 2026-27 school profile: SAT 1345 (ERW 673 + Math 672) and ACT 29. The profile counts 36 AP and post-AP courses together (no separate AP count), 83% of AP exams scored 3+, and membership in the Malone Schools Online Network. National Merit counts are not in the profile."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, BC; AP Statistics; post-AP Honors Seminar Multivariable Calculus, Honors Seminar Linear Algebra, Honors Seminar Data Science",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1786370925/trinityprep/trinityprep/dfkolplgptuofoedltnn/school-profile_collegecounseling.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "The academics page describes an accelerated middle school math program but does not name the 8th-grade courses.",
+    "source": "https://www.trinityprep.org/academics"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Boys volleyball is one of the school's spring sports. 2026: 9-8 (2-4 district), went 1-1 in the postseason (beat IMHS, lost to CCA on April 22) and did not reach the regionals. 2025: 11-3 (MaxPreps). Does not appear in FHSAA regional or state results for 2024 or 2025.",
+    "source": "https://www.maxpreps.com/fl/winter-park/trinity-prep-saints/volleyball/boys/25-26/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, orchestra and choir (wind ensemble, chamber orchestra, jazz band, drumline), theater, visual arts with AP Studio Art and AP Music Theory, and a post-AP music theory and composition seminar.",
+    "source": "https://www.trinityprep.org/arts/music"
+   },
+   "highlights": "Grades 6-12 Episcopal day school; 2024 and 2025 national speech and debate champions per its school profile, and the only Florida member of the Malone Schools Online Network.",
+   "sources": [
+    {
+     "label": "2026-27 School Profile for Colleges (PDF)",
+     "url": "https://resources.finalsite.net/images/v1786370925/trinityprep/trinityprep/dfkolplgptuofoedltnn/school-profile_collegecounseling.pdf"
+    },
+    {
+     "label": "Class of 2026 matriculation map (PDF, logos only, no counts)",
+     "url": "https://resources.finalsite.net/images/v1781198034/trinityprep/jw5zfxxcst78rjikwlmk/Classof26_MatriculationDesktop.pdf"
+    },
+    {
+     "label": "College counseling page",
+     "url": "https://www.trinityprep.org/academics/college-counseling"
+    },
+    {
+     "label": "Tuition page, archived June 5, 2026 (2026-27)",
+     "url": "https://web.archive.org/web/20260605232030/https://www.trinityprep.org/admissions/tuition"
+    },
+    {
+     "label": "Tuition page, live (2027-28)",
+     "url": "https://www.trinityprep.org/admissions/tuition"
+    },
+    {
+     "label": "Athletics program page (sports by season)",
+     "url": "https://www.trinityprep.org/athletics/athletics-program"
+    },
+    {
+     "label": "Arts page",
+     "url": "https://www.trinityprep.org/arts"
+    },
+    {
+     "label": "Music page",
+     "url": "https://www.trinityprep.org/arts/music"
+    },
+    {
+     "label": "Academics page",
+     "url": "https://www.trinityprep.org/academics"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025-26",
+     "url": "https://www.maxpreps.com/fl/winter-park/trinity-prep-saints/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records 2025-26 (all-time tournament results through 2025)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29, 2026); niche.com itself is bot-walled",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2024-25",
+     "url": "https://www.maxpreps.com/fl/winter-park/trinity-prep-saints/volleyball/boys/24-25/schedule/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was null; Harvard and Stanford are named on the profile's 2022-2026 matriculation list (Harvard in bold = class of 2026), so each is recorded as at least 1 matriculation (floor); MIT stays null",
+     "volleyball.text: removed the district label '1A District 5', which the MaxPreps page does not show; added the 2025 record (11-3). Level unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-carrollton-school-of-the-sacred-heart",
+   "name": "Carrollton School of the Sacred Heart",
+   "state": "FL",
+   "city": "Miami",
+   "metro": "Miami",
+   "website": "https://www.carrollton.org",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Society of the Sacred Heart)",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Girls",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 876,
+   "enrollmentHS": 342,
+   "gradClassSize": 85,
+   "tuition": {
+    "day": 51840,
+    "boarding": null,
+    "lower": 36790,
+    "year": "2026-27",
+    "note": "2026-27: Montessori (age 3 entry) $36,790; Grades 1-5 $41,080; Grade 6 $47,350; Grades 7-12 $51,840. $3,000 matriculation fee for new students; $400 graduation fee in grade 12."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "No counts published. The Class of 2027 profile's 'College and University Matriculations 2022-2026' list names MIT and Stanford, so each is recorded as at least 1 matriculation over the five classes (the separate Class of 2025 matriculation list also names MIT). Harvard does not appear on the list, which does not state that it is complete, so Harvard is left null.",
+    "source": "https://resources.finalsite.net/images/v1789667633/carrolltonorg/listhyb64rqjrzuzm1ix/CSSH-2027-PROFILE.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1789667633/carrolltonorg/listhyb64rqjrzuzm1ix/CSSH-2027-PROFILE.pdf"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#12 Best Private High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "The school publishes middle-50% ranges, not averages: Class of 2026 ACT composite 29-33 and SAT 640-700 EBRW / 590-720 Math. Level 3 is set from the ACT range, whose midpoint (31) falls in the 28.5-31.4 band. 4 National Merit semifinalists in a senior class of 85 (Class of 2027). 20 AP, 19 IB and 18 Advanced Topics courses; full IB Diploma available; 90% of 561 AP exams scored 3+."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, IB Mathematics: Applications and Interpretation SL, Advanced Topics Multivariable Calculus",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1789667633/carrolltonorg/listhyb64rqjrzuzm1ix/CSSH-2027-PROFILE.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: no middle school math sequence was opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "All-girls school; no boys' teams.",
+    "source": "https://resources.finalsite.net/images/v1789667633/carrolltonorg/listhyb64rqjrzuzm1ix/CSSH-2027-PROFILE.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Co-curricular choir, dance team, string ensemble, wind ensemble and winter musical (25% of students take part); IB Dance, IB Theater Arts and IB Visual Arts; AP Music Theory and AP Art and Design. The choir performed at the Vatican in June 2026.",
+    "source": "https://resources.finalsite.net/images/v1789667633/carrolltonorg/listhyb64rqjrzuzm1ix/CSSH-2027-PROFILE.pdf"
+   },
+   "highlights": "Sacred Heart day school for girls from Montessori (age 3) through grade 12 in Coconut Grove; offers AP, IB and its own Advanced Topics courses, and a nationally competitive policy debate team.",
+   "sources": [
+    {
+     "label": "Class of 2027 school profile (PDF)",
+     "url": "https://resources.finalsite.net/images/v1789667633/carrolltonorg/listhyb64rqjrzuzm1ix/CSSH-2027-PROFILE.pdf"
+    },
+    {
+     "label": "Class of 2025 matriculation list (PDF)",
+     "url": "https://resources.finalsite.net/images/v1757097793/carrolltonorg/jalym8kewkcnodlkblzx/GraduationYearMatriculationList.pdf"
+    },
+    {
+     "label": "2021-2025 college acceptances (PDF)",
+     "url": "https://resources.finalsite.net/images/v1757097730/carrolltonorg/njt7nyfkmudql5hnjvmq/5yearAcceptanceList1.pdf"
+    },
+    {
+     "label": "College counseling page",
+     "url": "https://www.carrollton.org/academics/collegecounseling"
+    },
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://www.carrollton.org/admissions/tuition-and-fees"
+    },
+    {
+     "label": "Why an all-girls school (school page)",
+     "url": "https://www.carrollton.org/admissions/sacred-heart-at-a-glance"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29, 2026); niche.com itself is bot-walled",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was null; MIT and Stanford are named on the profile's 2022-2026 matriculation list, so each is recorded as at least 1 matriculation (floor); Harvard stays null"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.level (from the published ACT middle-50% range)",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-belen-jesuit-preparatory-school",
+   "name": "Belen Jesuit Preparatory School",
+   "state": "FL",
+   "city": "Miami",
+   "metro": "Miami",
+   "website": "https://www.belenjesuit.org",
+   "control": "private",
+   "kind": "Jesuit",
+   "religion": "Catholic (Jesuit)",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1385,
+   "enrollmentHS": 833,
+   "gradClassSize": 207,
+   "tuition": {
+    "day": 26400,
+    "boarding": null,
+    "lower": 26400,
+    "year": "2026-27",
+    "note": "One rate for grades 6-12: $26,400 for 2026-27 including lunch (tuition page as archived June 17, 2026). The live page now lists $27,880 for 2027-28. 2026-27 fees: digital textbook fee $400; new student technology fee $900; graduation fee $850."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": null,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "No counts published. The Class of 2026 college acceptances list marks matriculations in bold ('bold is matriculation'); Harvard and Stanford are both in bold in the PDF (checked against the document's fonts), so each is recorded as at least 1 matriculation from the class of 2026. MIT does not appear on the list, which does not state that it is complete, so MIT is left null.",
+    "source": "https://belenjesuit.static.amais.com/Class_of_2026_College_Acceptances-1990.pdf?version=639282879546530000"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#21 Best Private High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "The school publishes middle-50% ranges, not averages. Level 3 is set from the Class of 2026 SAT range of 1220-1420 (146 tested; midpoint 1320). The ACT range for the same class is 22-31 (185 tested; midpoint 26.5), which would be level 2, so this sits at the low end of level 3. 20 National Merit semifinalists across 2025-2027 combined (classes of about 190-210); 25 AP, 37 honors and 11 dual-enrollment courses; 94% AP pass rate on 1,136 exams in 2025-26."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Honors Calculus; dual-enrollment math is limited to Pre-Calculus and Mathematics for the Liberal Arts (St. Thomas University)",
+    "via": null,
+    "source": "https://belenjesuit.static.amais.com/202627_School_Profile-1934.pdf?version=639250935752100000"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Algebra I can be taken in 8th grade: the curriculum overview has 9th graders in Geometry, or 'Algebra I if not taken in 8th', and high school courses taken in 8th grade are shown on the transcript. Geometry in 8th grade is not mentioned.",
+    "source": "https://belenjesuit.static.amais.com/202627_School_Profile-1934.pdf?version=639250935752100000"
+   },
+   "volleyball": {
+    "level": 3,
+    "text": "2026 FHSAA Class 2A state runner-up: beat Gulf Breeze 3-1 in the state semifinal and lost the final to Lake Howell 0-3 (25-7 season, MaxPreps). 2025: lost in the 2A regional semifinals to Reagan. 2024: regional finalist, losing to Southwest Miami. Class 2A is the middle of FHSAA's three classes.",
+    "source": "https://www.maxpreps.com/fl/miami/belen-jesuit-wolverines/volleyball/boys/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Ignatian Center for the Arts with the 665-seat Roca Theater, the Saladrigas Art Gallery and a rehearsal hall; a band program of over 200 musicians (concert band, jazz band, pep band); two high school and one middle school theater productions a year; AP Art History and AP 2D Art and Design.",
+    "source": "https://www.belenjesuit.org/arts"
+   },
+   "highlights": "All-boys Jesuit school founded in Havana in 1854 and re-established in Miami in 1961; bilingual English-Spanish formation with required Latin American History and Philosophy; 17 sports and 55 teams.",
+   "sources": [
+    {
+     "label": "2026-27 school profile (PDF)",
+     "url": "https://belenjesuit.static.amais.com/202627_School_Profile-1934.pdf?version=639250935752100000"
+    },
+    {
+     "label": "Class of 2026 college acceptances (PDF)",
+     "url": "https://belenjesuit.static.amais.com/Class_of_2026_College_Acceptances-1990.pdf?version=639282879546530000"
+    },
+    {
+     "label": "College counseling page",
+     "url": "https://www.belenjesuit.org/college-counseling"
+    },
+    {
+     "label": "Tuition & fees, archived June 17, 2026 (2026-27)",
+     "url": "https://web.archive.org/web/20260617231836/https://www.belenjesuit.org/tuition-fees"
+    },
+    {
+     "label": "Tuition & fees, live (2027-28)",
+     "url": "https://www.belenjesuit.org/tuition-fees"
+    },
+    {
+     "label": "At a Glance",
+     "url": "https://www.belenjesuit.org/at-a-glance"
+    },
+    {
+     "label": "Curriculum page",
+     "url": "https://www.belenjesuit.org/curriculum"
+    },
+    {
+     "label": "Teams page",
+     "url": "https://www.belenjesuit.org/teams"
+    },
+    {
+     "label": "The Arts page",
+     "url": "https://www.belenjesuit.org/arts"
+    },
+    {
+     "label": "MaxPreps boys volleyball (2026 results)",
+     "url": "https://www.maxpreps.com/fl/miami/belen-jesuit-wolverines/volleyball/boys/"
+    },
+    {
+     "label": "FHSAA 2026 boys volleyball state championships preview (semifinal pairings)",
+     "url": "https://fhsaa.com/news/2026/5/13/2026-boys-volleyball-state-championships-know-before-you-go.aspx"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records 2025-26 (all-time tournament results through 2025)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29, 2026); niche.com itself is bot-walled",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was null; Harvard and Stanford are both in bold (matriculation) on the Class of 2026 list, so each is recorded as at least 1 matriculation (floor); MIT stays null",
+     "tuition.note: fee amounts corrected to the archived 2026-27 page (textbook $400, technology $900, graduation $850; the record had $450, $950, $900). Tuition figure unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.level (from the published SAT middle-50% range)",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-west-shore-junior-senior-high-school",
+   "name": "West Shore Junior/Senior High School",
+   "state": "FL",
+   "city": "Melbourne",
+   "metro": "Palm Bay-Melbourne-Titusville",
+   "website": "https://westshore.brevardschools.org/o/wsjrsr",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Brevard County school of choice: application and lottery, open to any student at or above grade level; about 175 seats in 7th grade",
+   "enrollment": 950,
+   "enrollmentHS": null,
+   "gradClassSize": 126,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school of choice (Brevard Public Schools)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts published. The school profile names Harvard and Stanford among 'a few of the 4-year institutions some of our graduates have attended' (no numbers, no years); MIT is not on that short list.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published (lottery)",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1321,
+    "actAvg": 28,
+    "nationalMerit": null,
+    "apCount": 33,
+    "nicheGrade": "A+",
+    "nicheRank": "#18 Best Public High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": "#53 National, #5 in Florida (2025-26, per the school profile and Patch). The 2026-27 rank was not confirmed on an opened page.",
+    "text": "Level set by the U.S. News national rank of #53 printed on the school's profile (2025-26 edition; #5 in Florida matches Patch's list). Class of 2025 averages from the same profile: SAT 1321 with 100% tested and ACT 28.0 with 98% tested. Seven members of the class of 2025 were National Merit Finalists; a semifinalist count is not given. 33 AP courses counted from the profile's list, including AP Seminar and Research."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB/BC, AP Statistics. Dual enrollment with Eastern Florida State College is available, but no math courses beyond Calculus BC are named.",
+    "via": null,
+    "source": "https://aptg.co/ZvGlSY"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: the profile does not describe the 7th-8th grade math sequence.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school profile's list of interscholastic sports has 'Volleyball - Girls' only; the spring sports are track & field, tennis, boys lacrosse and girls flag football.",
+    "source": "https://aptg.co/ZvGlSY"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, chorus, orchestra, theatre and musical theater, visual and digital art, TV production; AP Music Theory and AP Studio Art (2D, 3D, Drawing). The school lists an Excellence in Visual Arts award. Two performing/practical arts credits are required for its diploma.",
+    "source": "https://aptg.co/ZvGlSY"
+   },
+   "highlights": "Grades 7-12 lottery school of choice with a required senior project and a 28-credit Diploma of Distinction; four-time National Blue Ribbon School (2004, 2012, 2018, 2024).",
+   "sources": [
+    {
+     "label": "West Shore school profile 2025-26 (PDF, short link from the school site)",
+     "url": "https://aptg.co/ZvGlSY"
+    },
+    {
+     "label": "West Shore school bio (PDF: grades, enrollment 950)",
+     "url": "https://aptg.co/MTbxn_"
+    },
+    {
+     "label": "School website",
+     "url": "https://westshore.brevardschools.org/o/wsjrsr"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Florida, as republished by Stacker (Oct 16, 2026); niche.com itself is bot-walled",
+     "url": "https://www.stacker.com/florida/best-public-high-schools-florida"
+    },
+    {
+     "label": "U.S. News 2025-26 Florida top 25 (Patch, Aug 2025)",
+     "url": "https://patch.com/florida/southtampa/top-25-high-schools-florida-2025-26-u-s-news-world-report"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (Harvard and Stanford are named only on an undated 'a few of the institutions our graduates have attended' list, so no window or count can be recorded)",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "selective"
+    ]
+   }
+  },
+  {
+   "id": "fl-the-frazer-school",
+   "name": "The Frazer School",
+   "state": "FL",
+   "city": "Gainesville",
+   "metro": "Gainesville",
+   "website": "https://www.frazerschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": null,
+   "enrollmentHS": 99,
+   "gradClassSize": 14,
+   "tuition": {
+    "day": 12000,
+    "boarding": null,
+    "lower": 12500,
+    "year": "2026-27",
+    "note": "Total annual tuition: $12,500 for K-3 and $12,000 for grades 4-12. Families pay a $4,000 contribution ($3,500 with early payment); the balance is covered by a Florida state scholarship (Step Up / FES-EO), which varies by student."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 school profile says seniors from the class of 2026 'are attending MIT, Stanford, Carnegie Mellon University, Princeton, Cornell, UC Berkeley, UCLA, University of Florida, Emory, and University of Chicago, among other colleges.' No counts are given, so MIT and Stanford are recorded as at least 1 each. Harvard is not named and the list is not complete. The school opened in 2024, so 2026 is one of its first graduating classes.",
+    "source": "https://img1.wsimg.com/blobby/go/c7f62878-ae4c-41c5-912d-5edbb2a3ea12/FrazerSchoolProfile-412ee87.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1547,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 11,
+     "year": 2027,
+     "source": "https://www.mainstreetdailynews.com/?p=150291"
+    },
+    "apCount": 26,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": null,
+    "text": "Level set by National Merit: 11 semifinalists in a senior class of 14 (79% of the class, per the school profile and Mainstreet Daily News, Sep 2026). The profile's 2025 SAT averages are 794 Math and 753 Reading (1547 combined). 26 AP courses, with the average graduate taking 19; 71% of the graduating class's AP exams scored 5. Not ranked by Niche on the lists that could be read. Accreditation with Cognia is still in process."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus BC, AP Statistics are the highest courses in the profile's list; Discrete Math is offered as a 'competition course'. The profile says many students dual-enroll at the University of Florida but names no courses.",
+    "via": null,
+    "source": "https://img1.wsimg.com/blobby/go/c7f62878-ae4c-41c5-912d-5edbb2a3ea12/FrazerSchoolProfile-412ee87.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "The profile lists Pre-algebra and Honors Algebra 1, Geometry and Algebra 2 but does not say which grades take them.",
+    "source": "https://img1.wsimg.com/blobby/go/c7f62878-ae4c-41c5-912d-5edbb2a3ea12/FrazerSchoolProfile-412ee87.pdf"
+   },
+   "volleyball": {
+    "level": null,
+    "text": "Could not determine. The profile names basketball, swim team and baseball 'and more' rather than a full sports list, and says students may join local high school teams for sports the school cannot offer.",
+    "source": null
+   },
+   "arts": {
+    "level": 1,
+    "text": "No arts courses appear in the secondary school profile beyond a one-credit fine arts graduation requirement; the elementary after-school program has music, drama and arts & crafts clubs.",
+    "source": "https://img1.wsimg.com/blobby/go/c7f62878-ae4c-41c5-912d-5edbb2a3ea12/FrazerSchoolProfile-412ee87.pdf"
+   },
+   "highlights": "K-12 school opened in 2024 and built around competitive academics: two straight Mu Alpha Theta national championships, national chess and Physics Bowl titles, and two straight MATHCOUNTS state titles, per its press page. 234 students in grades 6-12.",
+   "sources": [
+    {
+     "label": "2026-27 secondary school profile (PDF)",
+     "url": "https://img1.wsimg.com/blobby/go/c7f62878-ae4c-41c5-912d-5edbb2a3ea12/FrazerSchoolProfile-412ee87.pdf"
+    },
+    {
+     "label": "Elementary school profile (PDF)",
+     "url": "https://img1.wsimg.com/blobby/go/c7f62878-ae4c-41c5-912d-5edbb2a3ea12/Frazer%20School%20Elementary%20Profile.pdf"
+    },
+    {
+     "label": "2026-27 tuition and fee schedule",
+     "url": "https://www.frazerschool.org/tuition-and-fees"
+    },
+    {
+     "label": "Championships page",
+     "url": "https://www.frazerschool.org/championships"
+    },
+    {
+     "label": "Elementary overview",
+     "url": "https://www.frazerschool.org/overview"
+    },
+    {
+     "label": "Elementary after-school programs",
+     "url": "https://www.frazerschool.org/afterschool-programs"
+    },
+    {
+     "label": "Press page",
+     "url": "https://www.frazerschool.org/press"
+    },
+    {
+     "label": "Mainstreet Daily News: 11 Frazer seniors named 2027 National Merit semifinalists",
+     "url": "https://www.mainstreetdailynews.com/?p=150291"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollmentHS",
+     "gradClassSize",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "volleyball (confirmed not determinable)",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  }
+ ]
+}

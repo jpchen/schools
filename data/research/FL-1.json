@@ -1,0 +1,1565 @@
+{
+ "state": "FL",
+ "part": 1,
+ "schools": [
+  {
+   "id": "fl-pine-crest-school",
+   "name": "Pine Crest School",
+   "state": "FL",
+   "city": "Fort Lauderdale",
+   "metro": "Miami-Fort Lauderdale",
+   "website": "https://www.pinecrest.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 2693,
+   "enrollmentHS": 873,
+   "gradClassSize": 220,
+   "tuition": {
+    "day": 49670,
+    "boarding": null,
+    "lower": 39010,
+    "year": "2026-27",
+    "note": "Grades 9-12 $49,670; 6-8 $45,685; 1-5 $41,625; PK-K $39,010. One-time $1,500 matriculation fee. Lunch and textbooks included."
+   },
+   "hsm": {
+    "harvard": 10,
+    "stanford": 8,
+    "mit": 11,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's 2026-27 profile, 'Five year matriculation for five or more students 2022-26'. The list only shows colleges with 5+ matriculants, so it is complete for these three.",
+    "source": "https://info.pinecrest.edu/hubfs/College%20and%20Academic%20Advising/Pine%20Crest%20School%20Profile%202026-27.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1392,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 31,
+     "year": 2027,
+     "source": "https://www.pinecrest.edu/news/2026-09-22/thirty-members-of-pine-crest-s-class-of-2027-recognized-as-national-merit-semifinalists"
+    },
+    "apCount": 36,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in Florida (Niche 2027, via Stacker; listed as the Fort Lauderdale campus)",
+    "usNewsRank": null,
+    "text": "Level 4 on National Merit: 31 semifinalists in the class of 2027 (the school's Sept 22 2026 news article; its headline says thirty, its body says thirty-one) out of a senior class of 220, about 14%. Class of 2026 mean SAT 1392 (695 EBRW + 697 Math) and ACT 31 from the 2026-27 school profile would be level 3. Niche's national rank could not be opened (niche.com blocks automated access)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC; Multivariable Calculus Post-AP (the only math course beyond BC in the Upper School Curriculum Guide)",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1ko0025Z5oSpauq8aanZz2giWqZSjHPzB4LvvcREnGvs/edit?tab=t.0"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Geometry Honors offered in 8th grade (prerequisite Algebra I Honors in 7th); otherwise Algebra I or Algebra I Honors in 8th",
+    "source": "https://docs.google.com/document/d/1ZoyyedK-gU1M1FeXOAsliNpy0U1dc26lUUosEoZkDbE/edit?usp=sharing"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Boys Volleyball listed by the school at the Upper School level. Per MaxPreps (boys' schedule pages): 2026 went 15-5; in the playoffs beat Coral Springs Charter (Apr 21), lost to Cardinal Gibbons (Apr 23), beat Crooms Academy (Apr 30) and lost to Cardinal Gibbons (May 5). 2025 went 10-6; in the playoffs beat Calvary Christian Academy, lost to Cardinal Gibbons and lost at Atlantic Christian on May 6. 2024 went 6-8.",
+    "source": "https://www.maxpreps.com/fl/fort-lauderdale/pine-crest-panthers/volleyball/boys/spring/25-26/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band and instrumental music, chorus, orchestra and strings, dance, theater and visual arts from Lower through Upper School; the school counts 1,075 student musicians. No conservatory program or national ensemble award found on the pages opened.",
+    "source": "https://www.pinecrest.edu/student-experience/fine-arts"
+   },
+   "highlights": "One of the largest independent PK-12 schools in the US (2,693 students across Fort Lauderdale and Boca Raton campuses; the Upper School is in Fort Lauderdale); 36 AP and 21 Post-AP seminar courses; 48 University of Chicago matriculants in 2022-26.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.pinecrest.edu/admissions/tuition-fees-and-aid/tuition-and-fees"
+    },
+    {
+     "label": "School Profile 2026-27 (enrollment, class of 2027, test scores, AP, five-year matriculation)",
+     "url": "https://info.pinecrest.edu/hubfs/College%20and%20Academic%20Advising/Pine%20Crest%20School%20Profile%202026-27.pdf"
+    },
+    {
+     "label": "Pine Crest at a Glance (2,694 students, 9:1 ratio, 1,075 musicians)",
+     "url": "https://www.pinecrest.edu/discover-pine-crest/pine-crest-at-a-glance"
+    },
+    {
+     "label": "Upper School Curriculum Guide (math courses)",
+     "url": "https://docs.google.com/document/d/1ko0025Z5oSpauq8aanZz2giWqZSjHPzB4LvvcREnGvs/edit?tab=t.0"
+    },
+    {
+     "label": "Middle School Curriculum Guide (8th grade math)",
+     "url": "https://docs.google.com/document/d/1ZoyyedK-gU1M1FeXOAsliNpy0U1dc26lUUosEoZkDbE/edit?usp=sharing"
+    },
+    {
+     "label": "Athletics (Boys Volleyball listed)",
+     "url": "https://www.pinecrest.edu/student-experience/athletics/athletics"
+    },
+    {
+     "label": "Fine Arts",
+     "url": "https://www.pinecrest.edu/student-experience/fine-arts"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2025-26",
+     "url": "https://www.maxpreps.com/fl/fort-lauderdale/pine-crest-panthers/volleyball/boys/spring/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2024-25",
+     "url": "https://www.maxpreps.com/fl/fort-lauderdale/pine-crest-panthers/volleyball/boys/spring/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2023-24",
+     "url": "https://www.maxpreps.com/fl/fort-lauderdale/pine-crest-panthers/volleyball/boys/spring/23-24/schedule/"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records through 2025 (regional semifinals onward)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29 2026): rank, grade, enrollment, ratio",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    },
+    {
+     "label": "31 National Merit semifinalists, class of 2027 (school news, Sep 22 2026)",
+     "url": "https://www.pinecrest.edu/news/2026-09-22/thirty-members-of-pine-crest-s-class-of-2027-recognized-as-national-merit-semifinalists"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "nationalMerit.source: the At a Glance page does not carry the National Merit count; repointed to the school's Sept 22 2026 news article, which confirms 31",
+     "volleyball.text: removed the unsupported 'district final' label and restated the 2025 and 2026 playoff results exactly as MaxPreps lists them (level 2 unchanged)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-ransom-everglades-school",
+   "name": "Ransom Everglades School",
+   "state": "FL",
+   "city": "Miami (Coconut Grove)",
+   "metro": "Miami",
+   "website": "https://www.ransomeverglades.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1239,
+   "enrollmentHS": null,
+   "gradClassSize": 175,
+   "tuition": {
+    "day": 57300,
+    "boarding": null,
+    "lower": 57300,
+    "year": "2026-27",
+    "note": "One rate for grades 6-12, including daily lunch. $100 matriculation fee for new students; $2,500 enrollment fee is applied toward tuition."
+   },
+   "hsm": {
+    "harvard": 8,
+    "stanford": 11,
+    "mit": 14,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's matriculation list and 2026-27 profile: 'Five or more members of the Classes of 2022 through 2026 matriculated at the following institutions'. The list only shows colleges with 5+ matriculants.",
+    "source": "https://www.ransomeverglades.org/academics/college-counseling/matriculation-list"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1422,
+    "actAvg": 32,
+    "nationalMerit": {
+     "semifinalists": 21,
+     "year": 2027,
+     "source": "https://ransomeverglades.myschoolapp.com/ftpimages/748/download/download_3008610.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on test scores and National Merit: class of 2027 mean SAT 1422 (710 Reading + 712 Math) and mean ACT 32, with 21 National Merit semifinalists among 175 seniors (12%), all from the 2026-27 school profile. The school replaces some APs with its own 500/600-level advanced courses, so no AP count is published. Niche national rank not opened (niche.com blocks automated access)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC (MATH 651), Multivariable Calculus (MATH 652), Linear Algebra (MATH 611), Quantitative Finance and AI (MATH 621)",
+    "via": null,
+    "source": "https://ransomeverglades.myschoolapp.com/ftpimages/748/download/download_1768113.pdf"
+   },
+   "math8": {
+    "level": 4,
+    "text": "Placement by department approval: Algebra 1 is offered to qualified 6th graders, followed by Geometry and Analytical Algebra 2 in the middle school",
+    "source": "https://ransomeverglades.myschoolapp.com/ftpimages/748/download/download_1768113.pdf"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Boys varsity, JV and middle school volleyball listed by the school as spring teams. Per MaxPreps (boys' schedule pages): 2025 went 5-14; in the playoffs beat Mater Bay Academy, lost to TNCA on May 1 and lost again at TNCA on May 6. 2026 went 4-9; beat Mater Bay Academy and lost to TNCA in the playoffs (Apr 23). 2024 went 4-12 and lost its only playoff match to Coral Gables.",
+    "source": "https://www.maxpreps.com/fl/miami/ransom-everglades-raiders/volleyball/boys/spring/24-25/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "57 performing and visual arts courses; symphonic band, jazz combo, string orchestra, RE Symphony, theatre and studio art. Spring 2026 musical won an Arsht High School Musical Theater Award for vocal performance; three FMEA All-State musicians in fall 2026.",
+    "source": "https://www.ransomeverglades.org/student-life/arts"
+   },
+   "highlights": "Grades 6-12 on Biscayne Bay; 14 MIT, 11 Stanford and 8 Harvard matriculants across the classes of 2022-26 from senior classes of about 175.",
+   "sources": [
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://www.ransomeverglades.org/admission/affording-re"
+    },
+    {
+     "label": "School Profile 2026-27 (test scores, National Merit, class size, college enrollment 2022-26)",
+     "url": "https://ransomeverglades.myschoolapp.com/ftpimages/748/download/download_3008610.pdf"
+    },
+    {
+     "label": "Matriculation list, classes of 2022-26",
+     "url": "https://www.ransomeverglades.org/academics/college-counseling/matriculation-list"
+    },
+    {
+     "label": "College Transitions reading of the matriculation list",
+     "url": "https://www.collegetransitions.com/blog/ransom-everglades-college-matriculation-2022-2026/"
+    },
+    {
+     "label": "RE at a Glance (enrollment, class size, ratio, arts courses)",
+     "url": "https://www.ransomeverglades.org/about/re-at-a-glance"
+    },
+    {
+     "label": "2026-27 Course of Study (math, middle school math)",
+     "url": "https://ransomeverglades.myschoolapp.com/ftpimages/748/download/download_1768113.pdf"
+    },
+    {
+     "label": "Athletics (team list)",
+     "url": "https://www.ransomeverglades.org/student-life/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.ransomeverglades.org/student-life/arts"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2024-25",
+     "url": "https://www.maxpreps.com/fl/miami/ransom-everglades-raiders/volleyball/boys/spring/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2025-26",
+     "url": "https://www.maxpreps.com/fl/miami/ransom-everglades-raiders/volleyball/boys/spring/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2023-24",
+     "url": "https://www.maxpreps.com/fl/miami/ransom-everglades-raiders/volleyball/boys/spring/23-24/schedule/"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records through 2025 (regional semifinals onward)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29 2026): rank, grade, enrollment, ratio",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: restated results as MaxPreps lists them (opponent shown as 'TNCA'; 'district final' and 'regional' labels are not on the page) and added the 2024 and 2025 records; level 2 unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-american-heritage-broward",
+   "name": "American Heritage Schools, Broward Campus",
+   "state": "FL",
+   "city": "Plantation",
+   "metro": "Miami-Fort Lauderdale",
+   "website": "https://www.ahschool.com/broward-campus",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK3-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 3000,
+   "enrollmentHS": 1450,
+   "gradClassSize": 379,
+   "tuition": {
+    "day": 46500,
+    "boarding": null,
+    "lower": 37700,
+    "year": "2026-27",
+    "note": "2026-27 rates from the Wayback Machine snapshot of the school's tuition page (Jun 22 2026): grades 9-12 $46,500; 6-8 $43,400; 1-5 $40,600; K $37,700; PK3-PK4 $35,400. The live page now shows only 2027-28 rates (9-12 $49,800; K $40,300). Enrollment of about 3,000 is the profile's approximate figure."
+   },
+   "hsm": {
+    "harvard": 6,
+    "stanford": null,
+    "mit": 5,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList (third-party data source, not the school): 'Last 4 Years' for the Broward campus shows Harvard 6, Princeton 4, MIT 5; its newest single year, college class of 2026, shows Harvard 3, MIT 0. PolarisList organizes data by college graduation year, so college classes 2023-2026 correspond to high school classes of roughly 2019-2022. It does not track Stanford and says its dataset is about 87% complete, so these may be undercounts. The school's 2026 Top College Acceptances page also gives class of 2026 acceptance (not enrollment) counts for American Heritage Schools as a whole, without a campus split: Harvard 3, Stanford 5, MIT 6. No matriculation counts are published by the school.",
+    "source": "https://www.polarislist.com/schools/fl/american-heritage-school-broward-campus-177950"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1350,
+    "actAvg": 28,
+    "nationalMerit": {
+     "semifinalists": 65,
+     "year": 2027,
+     "source": "https://www.ahschool.com/nationalmerit"
+    },
+    "apCount": 31,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on National Merit: 65 semifinalists in the class of 2027, the most of any Florida school, out of 379 seniors (17%). The 2026-27 school profile lists an average SAT of 1350 and average ACT of 28 (level 3 on scores alone) and 31 AP plus 159 honors courses. Niche national rank not opened."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC; High Honors Multivariable Calculus, Differential Equations and Linear Algebra",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1789658225/ahschool/xvp3j81gcrdu9tail2wv/SchoolProfileforCollegesBroward2026-2027.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Junior high math sequence not found on the pages opened",
+    "source": null
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Boys JV and varsity volleyball listed by the school as a spring sport. Per MaxPreps (boys' schedule pages): 15-5 in 2026, 4-10 in 2025, 9-8 in 2024; eliminated in the first playoff (district) rounds each year (lost to St. Thomas Aquinas in 2026, Archbishop McCarthy in 2025, Western in 2024 after beating Plantation), with no later-round appearance.",
+    "source": "https://www.maxpreps.com/fl/plantation/american-heritage-patriots/volleyball/boys/spring/25-26/schedule/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "130+ fine arts courses with band, choir, dance, guitar, orchestra, piano and theatre at multiple levels, housed in a dedicated Fine Arts Building that hosts the Junior Thespians District Festival and the High School Choral State Festival. Recent honors listed by the school: a YoungArts National Winner with Distinction in theater, three Cappies, 2 Gold and 1 Silver at the national Scholastic Art & Writing Awards.",
+    "source": "https://www.ahschool.com/broward-campus/arts/performing-arts"
+   },
+   "highlights": "Most National Merit semifinalists of any Florida school (65 in the class of 2027); six pre-professional programs; math team ranked #1 among US private schools by the school's account. Also runs a homestay program for international students in grades 9-12, which it markets as boarding; there are no dormitories.",
+   "sources": [
+    {
+     "label": "Tuition, Aid & Fees (2027-28 rates)",
+     "url": "https://www.ahschool.com/broward-campus/admissions/tuition-aid-fees"
+    },
+    {
+     "label": "School Profile for Colleges, Broward 2026-27",
+     "url": "https://resources.finalsite.net/images/v1789658225/ahschool/xvp3j81gcrdu9tail2wv/SchoolProfileforCollegesBroward2026-2027.pdf"
+    },
+    {
+     "label": "National Merit 2027: 65 Broward, 30 Palm Beach",
+     "url": "https://www.ahschool.com/nationalmerit"
+    },
+    {
+     "label": "Heritage at a Glance, Broward",
+     "url": "https://www.ahschool.com/broward-campus/about-us/heritage-at-a-glance"
+    },
+    {
+     "label": "Athletics, Broward (sports list)",
+     "url": "https://www.ahschool.com/broward-campus/campus-life/athletics"
+    },
+    {
+     "label": "Performing Arts, Broward",
+     "url": "https://www.ahschool.com/broward-campus/arts/performing-arts"
+    },
+    {
+     "label": "Top college acceptances 2026 (counts for both campuses combined)",
+     "url": "https://www.ahschool.com/topcolleges"
+    },
+    {
+     "label": "International boarding (homestay) program",
+     "url": "https://www.ahschool.com/international/boarding"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2025-26",
+     "url": "https://www.maxpreps.com/fl/plantation/american-heritage-patriots/volleyball/boys/spring/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2024-25",
+     "url": "https://www.maxpreps.com/fl/plantation/american-heritage-patriots/volleyball/boys/spring/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2023-24",
+     "url": "https://www.maxpreps.com/fl/plantation/american-heritage-patriots/volleyball/boys/spring/23-24/schedule/"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records through 2025 (regional semifinals onward)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29 2026): rank, grade, enrollment, ratio",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    },
+    {
+     "label": "Tuition 2026-27 (Wayback Machine snapshot, Jun 22 2026)",
+     "url": "http://web.archive.org/web/20260622174010/https://www.ahschool.com/broward-campus/admissions/tuition-aid-fees"
+    },
+    {
+     "label": "PolarisList: American Heritage Broward Harvard/Princeton/MIT matriculation",
+     "url": "https://www.polarislist.com/schools/fl/american-heritage-school-broward-campus-177950"
+    },
+    {
+     "label": "PolarisList methodology",
+     "url": "https://www.polarislist.com/methodology"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition: replaced the 2027-28 rates ($49,800 / $40,300) with the 2026-27 rates ($46,500 grades 9-12, $37,700 K) found in an archived copy of the school's tuition page; year set to 2026-27",
+     "volleyball.text: added the 2024 record and named the eliminating opponents; level 1 unchanged",
+     "2026-12-31: hsm: added Harvard 6 and MIT 5 from PolarisList (dated); note now cites the combined-campus 2026 acceptance counts on the school site"
+    ],
+    "confirmed": [
+     "tuition",
+     "hsm (no counts published)",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-pine-view-school",
+   "name": "Pine View School",
+   "state": "FL",
+   "city": "Osprey",
+   "metro": "Sarasota",
+   "website": "https://www.sarasotacountyschools.net/o/pineview",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "2-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Full-time gifted school of Sarasota County Schools; admission by evaluation of intellectual ability (full-scale intellectual assessments), achievement and educator recommendations",
+   "enrollment": 1871,
+   "enrollmentHS": 711,
+   "gradClassSize": 167,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 profile (like the 2025-26 one) names Harvard, Stanford and MIT among 'notable destinations' for the classes of 2022-26 but gives no counts.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": 30.8,
+    "nationalMerit": {
+     "semifinalists": 36,
+     "year": 2027,
+     "source": "https://pvscollegecounseling.com/wp-content/uploads/2026/11/Pine-View-School-Profile-2026-27-FINAL.pdf"
+    },
+    "apCount": 36,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Florida (Niche 2027, via Stacker); #8 Best Public High Schools in America (Niche 2026, per school profile)",
+    "usNewsRank": "#13 National, #1 Florida (2026-27 edition, per the school's 2026-27 profile and Time Out Miami, Aug 27 2026); #12 National in 2025-26",
+    "text": "Level 5 on three criteria: #13 nationally and #1 in Florida in U.S. News 2026-27, #8 Best Public High Schools in America on Niche 2026 (both per the school's 2026-27 profile), and 36 National Merit semifinalists in the class of 2027 of 167 seniors (22%). Class of 2027 mean ACT composite 30.8; SAT middle 50% 1330-1480 (no SAT mean published). Earlier classes had 24 semifinalists (2026) and 27 (2025). Student-teacher ratio is the Niche figure via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC; DE Calculus III and DE Differential Equations",
+    "via": "dual enrollment (University of Florida, University of South Florida, State College of Florida)",
+    "source": "https://pvscollegecounseling.com/wp-content/uploads/2026/11/Pine-View-School-Profile-2026-27-FINAL.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The profile's graduation requirements count high school math 'beginning in 8th grade with Algebra 1 H'; whether individual students accelerate further was not found",
+    "source": "https://pvscollegecounseling.com/wp-content/uploads/2026/11/Pine-View-School-Profile-2026-27-FINAL.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball found: MaxPreps (the FHSAA's official partner) lists only golf and tennis teams for Pine View, and its boys' volleyball address for the school returns 'not found'. The school's own athletics page could not be opened, so this rests on MaxPreps alone.",
+    "source": "https://www.maxpreps.com/fl/osprey/pine-view-pythons/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Chorus, concert band, jazz ensemble, orchestra, vocal ensemble, guitar, AP Music Theory, theatre I-IV and 2-D, 3-D and digital studio art through AP, per the course list in the school profile.",
+    "source": "https://pvscollegecounseling.com/wp-content/uploads/2026/11/Pine-View-School-Profile-2026-27-FINAL.pdf"
+   },
+   "highlights": "Florida's only full-time, multigrade public gifted school (grades 2-12); the class of 2027 will have averaged 11.97 AP courses per senior.",
+   "sources": [
+    {
+     "label": "Pine View High School Profile 2026-27 (enrollment, class of 2027, courses, ACT mean, SAT range, National Merit, rankings)",
+     "url": "https://pvscollegecounseling.com/wp-content/uploads/2026/11/Pine-View-School-Profile-2026-27-FINAL.pdf"
+    },
+    {
+     "label": "Pine View High School Profile 2025-26 (prior-year figures)",
+     "url": "https://pvscollegecounseling.com/wp-content/uploads/2026/07/Pine-View-School-Profile-2025-2026-FinalComp.pdf"
+    },
+    {
+     "label": "U.S. News Florida top 10 with national ranks, as reported by Time Out Miami (Aug 27 2026)",
+     "url": "https://www.timeout.com/miami/news/this-miami-high-school-was-named-the-second-best-in-all-of-florida-and-31st-in-the-u-s-082726"
+    },
+    {
+     "label": "U.S. News 2025-26 Florida top 25 (Patch, Aug 19 2025)",
+     "url": "https://patch.com/florida/southtampa/top-25-high-schools-florida-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Florida, as republished by Stacker (Oct 16 2026): rank, grade, enrollment, ratio",
+     "url": "https://www.stacker.com/florida/best-public-high-schools-florida"
+    },
+    {
+     "label": "MaxPreps school page (sports list: golf and tennis only)",
+     "url": "https://www.maxpreps.com/fl/osprey/pine-view-pythons/"
+    },
+    {
+     "label": "Wikipedia (grades, gifted admission, 2024-25 enrollment)",
+     "url": "https://en.wikipedia.org/wiki/Pine_View_School_for_the_Gifted"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records through 2025 (regional semifinals onward)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "Found the school's newer 2026-27 profile, which the record did not use; updated enrollment 1,830 to 1,871, enrollmentHS 713 to 711, gradClassSize 182 to 167",
+     "academics.nationalMerit: 27 (class of 2025) replaced with 36 semifinalists, class of 2027",
+     "academics.actAvg: added 30.8 (class of 2027 mean composite, newly published)",
+     "academics.apCount: 35 to 36",
+     "academics.usNewsRank and text: now cite the 2026-27 profile; level 5 unchanged",
+     "math, math8 and arts sources repointed to the 2026-27 profile (same course list)",
+     "volleyball: level 0 kept but rests on MaxPreps only; the school's own sports list could not be opened"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.nationalMerit",
+     "math",
+     "math8",
+     "arts",
+     "hsm (no counts published)",
+     "tuition",
+     "studentTeacherRatio",
+     "grades",
+     "selective",
+     "hasHS/hasMS/hasES",
+     "volleyball (MaxPreps only)"
+    ]
+   }
+  },
+  {
+   "id": "fl-berkeley-preparatory-school",
+   "name": "Berkeley Preparatory School",
+   "state": "FL",
+   "city": "Tampa",
+   "metro": "Tampa Bay",
+   "website": "https://www.berkeleyprep.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1480,
+   "enrollmentHS": null,
+   "gradClassSize": 149,
+   "tuition": {
+    "day": 37040,
+    "boarding": null,
+    "lower": 24180,
+    "year": "2026-27",
+    "note": "Grades 9-12 $37,040; 6-8 $33,370; 1-5 $28,220; PK-K $24,180. Books, lunch, uniforms and laptops are extra."
+   },
+   "hsm": {
+    "harvard": 5,
+    "stanford": 5,
+    "mit": 5,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 profile groups destinations for the 781 graduates of 2022-26 in bands; Harvard, Stanford and MIT are each in the '5-7 graduates' band, so 5 is a floor. The class of 2026 list alone shows 1 Stanford.",
+    "source": "https://berkeleyprep.myschoolapp.com/ftpimages/428/download/download_8855672.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 8,
+     "year": 2026,
+     "source": "https://berkeleyprep.myschoolapp.com/ftpimages/428/download/download_8855672.pdf"
+    },
+    "apCount": 33,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 as a top-10 Florida private school on Niche (#4, 2027 edition via Stacker). The 2026-27 profile publishes no SAT or ACT averages; it reports 8 National Merit semifinalists/finalists and 11 commended in the class of 2026 (12% recognized), 33 AP and 13 post-AP courses, and 93% of AP scores at 3+. The 9:1 ratio is the Niche figure via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC; Honors Multivariable Calculus; Honors Mathematics Seminar: Advanced Topics (discrete math, number theory, linear algebra); Advanced Topics II: Differential Equations",
+    "via": null,
+    "source": "https://berkeleyprep.myschoolapp.com/ftpimages/428/download/download_11256204.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Honors Geometry in 8th grade for students who took Honors Pre-Algebra in 6th and Honors Algebra I in 7th; others take Algebra I or Honors Algebra I",
+    "source": "https://berkeleyprep.myschoolapp.com/ftpimages/428/download/download_1570396.pdf"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "The school's Teams and Coaches page lists 'Volleyball Boys Varsity', and MaxPreps has full boys' varsity schedules: 10-6 in 2026, 4-9 in 2025, 9-7 in 2024, eliminated in the first playoff (district) rounds each year (lost to Carrollwood Day in 2026, ZCA in 2025, and SLMHS in 2024 after beating Winter Haven). FHSAA state champion in 2014 per the FHSAA record book.",
+    "source": "https://www.maxpreps.com/fl/tampa/berkeley-prep-buccaneers/volleyball/boys/spring/25-26/schedule/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Lykes Center for the Arts with the 809-seat MacKechnie Family Theatre, 226-seat Gabos Family Recital Hall, two black box theatres, Straz Family Art Gallery, fabrication studio and ceramics studio; music, theatre and visual arts programs with All-State, Scholastic and Broadway Star of the Future honors.",
+    "source": "https://www.berkeleyprep.org/arts/the-arts/"
+   },
+   "highlights": "The top-ranked Florida private school outside South Florida on Niche 2027; post-AP honors seminars in math, computer science, sciences and languages.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.berkeleyprep.org/admissions/tuition-and-fees/"
+    },
+    {
+     "label": "School Profile 2026-27 (enrollment, class of 2027, AP, National Merit, matriculation bands 2022-26)",
+     "url": "https://berkeleyprep.myschoolapp.com/ftpimages/428/download/download_8855672.pdf"
+    },
+    {
+     "label": "College matriculations, class of 2026",
+     "url": "https://www.berkeleyprep.org/academics/college-counseling/college-matriculations/"
+    },
+    {
+     "label": "Upper Division Course Catalog (math)",
+     "url": "https://berkeleyprep.myschoolapp.com/ftpimages/428/download/download_11256204.pdf"
+    },
+    {
+     "label": "Middle Division Curriculum Guide (8th grade math)",
+     "url": "https://berkeleyprep.myschoolapp.com/ftpimages/428/download/download_1570396.pdf"
+    },
+    {
+     "label": "Athletics teams and coaches (lists Volleyball Boys Varsity)",
+     "url": "https://www.berkeleyprep.org/athletics/teams-coaches/"
+    },
+    {
+     "label": "Overview of the Arts (facilities)",
+     "url": "https://www.berkeleyprep.org/arts/the-arts/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2025-26",
+     "url": "https://www.maxpreps.com/fl/tampa/berkeley-prep-buccaneers/volleyball/boys/spring/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2024-25",
+     "url": "https://www.maxpreps.com/fl/tampa/berkeley-prep-buccaneers/volleyball/boys/spring/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2023-24",
+     "url": "https://www.maxpreps.com/fl/tampa/berkeley-prep-buccaneers/volleyball/boys/spring/23-24/schedule/"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records through 2025 (regional semifinals onward)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29 2026): rank, grade, enrollment, ratio",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: the record said the school's team page lists no boys' team; the page does list 'Volleyball Boys Varsity'. Corrected the text and the source label; level 1 unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-fau-high-school",
+   "name": "Florida Atlantic University High School (A.D. Henderson University School & FAU High)",
+   "state": "FL",
+   "city": "Boca Raton",
+   "metro": "Miami-Fort Lauderdale-West Palm Beach",
+   "website": "https://fauhigh.fau.edu",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "University laboratory school. FAU High (9-12): competitive application with grades, recommendations and an SAT, ACT or Accuplacer score. A.D. Henderson (K-8): lottery.",
+   "enrollment": 1323,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Public, no tuition, lab fees or book costs. Families pay an annual activity fee, an FAU transportation access fee, an orientation fee and a 9th grade iPad fee."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT figures published on the pages opened.",
+    "source": null
+   },
+   "classSize": 25,
+   "studentTeacherRatio": 22,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 23,
+     "year": 2026,
+     "source": "https://adhus.fau.edu/news/nmsc-semifinalists-and-commended-2026"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#15 Best Public High Schools in America and #2 in Florida (Niche 2027, per FAU news release Oct 1 2026)",
+    "usNewsRank": null,
+    "text": "Level 5 on rankings: FAU High is #15 nationally among Niche's 2027 Best Public High Schools (up from #23) and #2 in Florida, per an FAU news release of Oct 1 2026. National Merit: 23 semifinalists in the class of 2026, and the school says its 66 semifinalists and commended students are 38% of that class, which puts semifinalists at about 13% of roughly 174 seniors (level 4 on that criterion alone). The class of 2027 count could not be opened. Not in the U.S. News 2025-26 Florida top 25. No AP program: students dual-enroll at FAU instead. Enrollment (K-12 combined) and ratio are Niche figures via Stacker; class size of about 25 is from the school FAQ."
+   },
+   "math": {
+    "level": 5,
+    "courses": "Full-time FAU coursework from 10th grade 'within a major of their choosing'; seniors may also attend FAU's Wilkes Honors College through Early Admission, whose mathematics concentration requires Honors Modern Algebra and Honors Modern Analysis and offers Introductory Complex Analysis and Linear Algebra 2. The school publishes no math course list of its own.",
+    "via": "dual enrollment at Florida Atlantic University",
+    "source": "https://fauhigh.fau.edu/academics/"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the FAU High athletics page lists cross country, golf, swimming, girls volleyball, basketball, soccer, tennis and track & field only.",
+    "source": "https://fauhigh.fau.edu/owl-community/athletics/"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Arts are offered as clubs on the school's list: Chorus (Thanksgiving Feast and Spring Showcase performances), Dance, International Thespian Society/Drama (auditioned; district competition), Music & Ensemble and an art club (Studio Sessions). No band, orchestra or arts course sequence run by the high school was found.",
+    "source": "https://fauhigh.fau.edu/owl-community/clubs-and-organizations/"
+   },
+   "highlights": "Public dual-enrollment school on the FAU campus: after 9th grade students take university courses full time, and graduates average 95 FAU credits; some finish a bachelor's degree before their high school diploma.",
+   "sources": [
+    {
+     "label": "FAU High: About (dual enrollment model, costs)",
+     "url": "https://fauhigh.fau.edu/aboutus/"
+    },
+    {
+     "label": "FAU High: Academics",
+     "url": "https://fauhigh.fau.edu/academics/"
+    },
+    {
+     "label": "FAU High: Admissions",
+     "url": "https://fauhigh.fau.edu/admissions/"
+    },
+    {
+     "label": "FAU High: Athletics (sports list)",
+     "url": "https://fauhigh.fau.edu/owl-community/athletics/"
+    },
+    {
+     "label": "FAU High: FAQ (class size, 9th grade cohort)",
+     "url": "https://fauhigh.fau.edu/faq/"
+    },
+    {
+     "label": "A.D. Henderson: About and admissions (K-8 lottery)",
+     "url": "https://adhus.fau.edu/admissions/"
+    },
+    {
+     "label": "National Merit semifinalists, class of 2026 (Sep 10 2025)",
+     "url": "https://adhus.fau.edu/news/nmsc-semifinalists-and-commended-2026"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Florida, as republished by Stacker (Oct 16 2026): rank, grade, enrollment, ratio",
+     "url": "https://www.stacker.com/florida/best-public-high-schools-florida"
+    },
+    {
+     "label": "U.S. News 2025-26 Florida top 25 (Patch, Aug 19 2025)",
+     "url": "https://patch.com/florida/southtampa/top-25-high-schools-florida-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "FAU news release: Niche 2027 rankings (#15 Best Public High School nationally, #2 in Florida), Oct 1 2026",
+     "url": "https://www.fau.edu/newsdesk/articles/fau-lab-schools-ranked-top-in-nation-by-niche-2027.php"
+    },
+    {
+     "label": "FAU Wilkes Honors College: mathematics concentration (required courses)",
+     "url": "https://www.fau.edu/honors/academics/majors/mathematics/"
+    },
+    {
+     "label": "FAU High: clubs and organizations",
+     "url": "https://fauhigh.fau.edu/owl-community/clubs-and-organizations/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 4 to 5: an FAU news release (Oct 1 2026) reports Niche 2027 rank #15 Best Public High School in America, which meets the rubric's national top 50 criterion",
+     "academics.nicheRank: added the national rank and its source",
+     "2026-12-31: math level null -> 5 via FAU dual enrollment (school academics page plus the Wilkes Honors College math requirements); arts level null -> 1 from the school clubs page"
+    ],
+    "confirmed": [
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "tuition",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "selective",
+     "hsm (none published on pages opened)",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-american-heritage-palm-beach",
+   "name": "American Heritage Schools, Palm Beach Campus",
+   "state": "FL",
+   "city": "Delray Beach",
+   "metro": "Miami-Fort Lauderdale-West Palm Beach",
+   "website": "https://www.ahschool.com/palm-beach-campus",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK3-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 2000,
+   "enrollmentHS": 1030,
+   "gradClassSize": 250,
+   "tuition": {
+    "day": 46500,
+    "boarding": null,
+    "lower": 37700,
+    "year": "2026-27",
+    "note": "2026-27 rates from the Wayback Machine snapshot of the school's tuition page (May 21 2026): grades 9-12 $46,500; 6-8 $43,400; 1-5 $40,600; K $37,700; PK3-PK4 $35,400. The live page now shows only 2027-28 rates (9-12 $49,800; K $40,300). Enrollment of about 2,000 is the profile's approximate figure."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school's 2026 Top College Acceptances page also gives class of 2026 acceptance (not enrollment) counts for American Heritage Schools as a whole, without a campus split: Harvard 3, Stanford 5, MIT 6. These cannot be assigned to this campus, so the counts stay null. No campus matriculation counts are published by the school.",
+    "source": "https://www.ahschool.com/topcolleges"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1300,
+    "actAvg": 26,
+    "nationalMerit": {
+     "semifinalists": 30,
+     "year": 2027,
+     "source": "https://www.ahschool.com/nationalmerit"
+    },
+    "apCount": 29,
+    "nicheGrade": "A+",
+    "nicheRank": "#10 Best Private High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on National Merit: 30 semifinalists in the class of 2027, second in Florida behind the Broward campus, out of 250 seniors (12%). The 2026-27 school profile lists an average SAT of 1300 and average ACT of 26 (level 3 on scores alone) and 29 AP plus 136 honors courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC; High Honors Multivariable Calculus, Differential Equations and Linear Algebra",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1789658246/ahschool/d76vkiqrrjc3vffvzngp/SchoolProfileforCollegesPalmBeach2026-2027.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Junior high math sequence not found on the pages opened",
+    "source": null
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Boys junior high, JV and varsity volleyball listed by the school as a spring sport. Per MaxPreps (boys' schedule pages): 2026 went 8-8; in the playoffs beat DKJA, lost to SAC 3-2 (Apr 23) and lost to Cardinal Gibbons 3-0 (Apr 29). 2025 went 6-8, beat Lake Worth Christian and lost to SAC in the playoffs; 2024 went 4-12 and lost its only playoff match.",
+    "source": "https://www.maxpreps.com/fl/delray-beach/american-heritage-stallions/volleyball/boys/spring/25-26/schedule/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "130+ fine arts courses with band, choir, dance, guitar, orchestra, piano and theatre at multiple levels. Recent honors listed by the school: first-place Gold awards in every category at the National Heritage Music Festival, straight Superiors at FBA jazz assessments, student plays staged professionally at Palm Beach Dramaworks, and six national monologue writing awards.",
+    "source": "https://www.ahschool.com/palm-beach-campus/arts/performing-arts"
+   },
+   "highlights": "Second-most National Merit semifinalists in Florida (30 in the class of 2027); same curriculum and six pre-professional programs as the Broward campus. Also runs a homestay program for international students in grades 9-12, which it markets as boarding; there are no dormitories.",
+   "sources": [
+    {
+     "label": "Tuition, Aid & Fees (2027-28 rates)",
+     "url": "https://www.ahschool.com/palm-beach-campus/admissions/tuition-aid-fees"
+    },
+    {
+     "label": "School Profile for Colleges, Palm Beach 2026-27",
+     "url": "https://resources.finalsite.net/images/v1789658246/ahschool/d76vkiqrrjc3vffvzngp/SchoolProfileforCollegesPalmBeach2026-2027.pdf"
+    },
+    {
+     "label": "National Merit 2027: 65 Broward, 30 Palm Beach",
+     "url": "https://www.ahschool.com/nationalmerit"
+    },
+    {
+     "label": "Heritage at a Glance, Palm Beach",
+     "url": "https://www.ahschool.com/palm-beach-campus/about-us/heritage-at-a-glance"
+    },
+    {
+     "label": "Athletics, Palm Beach (sports list)",
+     "url": "https://www.ahschool.com/palm-beach-campus/campus-life/athletics"
+    },
+    {
+     "label": "Performing Arts, Palm Beach",
+     "url": "https://www.ahschool.com/palm-beach-campus/arts/performing-arts"
+    },
+    {
+     "label": "International boarding (homestay) program",
+     "url": "https://www.ahschool.com/international/boarding"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2025-26",
+     "url": "https://www.maxpreps.com/fl/delray-beach/american-heritage-stallions/volleyball/boys/spring/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2024-25",
+     "url": "https://www.maxpreps.com/fl/delray-beach/american-heritage-stallions/volleyball/boys/spring/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball schedule 2023-24",
+     "url": "https://www.maxpreps.com/fl/delray-beach/american-heritage-stallions/volleyball/boys/spring/23-24/schedule/"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records through 2025 (regional semifinals onward)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29 2026): rank, grade, enrollment, ratio",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    },
+    {
+     "label": "Tuition 2026-27 (Wayback Machine snapshot, May 21 2026)",
+     "url": "http://web.archive.org/web/20260521113246/https://www.ahschool.com/palm-beach-campus/admissions/tuition-aid-fees"
+    },
+    {
+     "label": "Top college acceptances 2026 (counts for both campuses combined)",
+     "url": "https://www.ahschool.com/topcolleges"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition: replaced the 2027-28 rates ($49,800 / $40,300) with the 2026-27 rates ($46,500 grades 9-12, $37,700 K) found in an archived copy of the school's tuition page; year set to 2026-27",
+     "volleyball.text: restated results as MaxPreps lists them and added the 2024 and 2025 records; level 2 unchanged",
+     "2026-12-31: hsm.note: added the combined-campus 2026 acceptance counts; per-campus counts stay null"
+    ],
+    "confirmed": [
+     "tuition",
+     "hsm (no counts published)",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-gulliver-preparatory-school",
+   "name": "Gulliver Preparatory School",
+   "state": "FL",
+   "city": "Pinecrest",
+   "metro": "Miami",
+   "website": "https://www.gulliverprep.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 2200,
+   "enrollmentHS": null,
+   "gradClassSize": 264,
+   "tuition": {
+    "day": 56100,
+    "boarding": null,
+    "lower": 36400,
+    "year": "2026-27",
+    "note": "Grades 5-12 $56,100; grades 1-4 $40,200; PK-SK $36,400. Lunch and textbooks included. $3,300 enrollment deposit is applied to tuition."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": null,
+    "mit": 4,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList (third-party data source, not the school): 'Last 4 Years' shows Harvard 3, Princeton 4, MIT 4; its newest single year, college class of 2026, shows Harvard 2, MIT 1. PolarisList organizes data by college graduation year, so college classes 2023-2026 correspond to high school classes of roughly 2019-2022. It does not track Stanford and says its dataset is about 87% complete, so these may be undercounts. The 2026-27 profile gives only 'a selection of acceptances' for the class of 2026 with no counts; Harvard, Stanford and MIT do not appear in that selection.",
+    "source": "https://www.polarislist.com/schools/fl/gulliver-preparatory-school-175259"
+   },
+   "classSize": 16,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1286,
+    "actAvg": 28,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2026,
+     "source": "https://www.gulliverprep.org/wp-content/uploads/2627-schoolprofile-1.pdf"
+    },
+    "apCount": 35,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Private High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 as a top-10 Florida private school on Niche (#7, 2027 edition via Stacker). Class of 2026 means from the 2026-27 profile are SAT 1286 (646 EBRW + 640 Math) and ACT 28, which alone would be level 2; 10 National Merit semifinalists in the class of 2026. Offers 35 AP courses and the IB Diploma."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC and IB Mathematics Analysis & Approaches HL are the highest listed; no post-BC course in the profile. Dual enrollment through the University of Miami, Miami Dade College and One Schoolhouse is mentioned without course names.",
+    "via": null,
+    "source": "https://www.gulliverprep.org/wp-content/uploads/2627-schoolprofile-1.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math sequence not found on the pages opened",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's Upper School team list has girls' JV and varsity volleyball in the fall and no boys' volleyball in any season.",
+    "source": "https://www.gulliverprep.org/athletics/teams/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Conservatory-level tracks in the course list: Dance Repertory Conservatory, Theatre Conservatory, Jazz Band Conservatory, String Ensemble Conservatory, Vocal Ensemble Conservatory and Wind Ensemble Conservatory, plus IB Dance, Music, Theatre and Visual Arts, AP Music Theory and architecture and industrial design studios.",
+    "source": "https://www.gulliverprep.org/wp-content/uploads/2627-schoolprofile-1.pdf"
+   },
+   "highlights": "Offers both AP (35 courses) and the IB Diploma, with signature programs in architecture, biomedical sciences, engineering and international diplomacy.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.gulliverprep.org/admissions/tuition/"
+    },
+    {
+     "label": "High School Profile 2026-27 (enrollment, test scores, National Merit, courses, acceptances)",
+     "url": "https://www.gulliverprep.org/wp-content/uploads/2627-schoolprofile-1.pdf"
+    },
+    {
+     "label": "Fast Facts (ratio, class size, AP count)",
+     "url": "https://www.gulliverprep.org/about/fast-facts/"
+    },
+    {
+     "label": "Athletics teams (full list)",
+     "url": "https://www.gulliverprep.org/athletics/teams/"
+    },
+    {
+     "label": "Arts overview",
+     "url": "https://www.gulliverprep.org/arts/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29 2026): rank, grade, enrollment, ratio",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    },
+    {
+     "label": "PolarisList: Gulliver Prep Harvard/Princeton/MIT matriculation",
+     "url": "https://www.polarislist.com/schools/fl/gulliver-preparatory-school-175259"
+    },
+    {
+     "label": "PolarisList methodology",
+     "url": "https://www.polarislist.com/methodology"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: hsm: added Harvard 3 and MIT 4 from PolarisList (dated)"
+    ],
+    "confirmed": [
+     "hsm (no counts published; Harvard, Stanford, MIT absent from the profile's list)",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-nsu-university-school",
+   "name": "NSU University School",
+   "state": "FL",
+   "city": "Davie",
+   "metro": "Miami-Fort Lauderdale",
+   "website": "https://www.uschool.nova.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1874,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 40300,
+    "boarding": null,
+    "lower": 27900,
+    "year": "2026-27",
+    "note": "Grades 9-12 $40,300; 6-8 $36,100; 1-5 $32,500; K $27,900; includes daily lunch and technology fees. Upper School international (Global Scholars) rate is $46,050."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school publishes a class of 2026 college acceptance list without counts; Harvard, Stanford and MIT do not appear on it.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 as a top-10 Florida private school on Niche (#6, 2027 edition via Stacker). No school profile, test averages or National Merit counts were found on the school site. Enrollment and ratio are Niche figures via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC; AT Multivariable Calculus and AT Differential Equations (AT is the school's post-AP designation)",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1781553826/uschoolnovaedu/t406baqupzslrpktvbs9/UpperSchoolCourseOfferings.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math sequence not found on the pages opened",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's Athletics Snapshot lists all teams by season, with girls' volleyball only.",
+    "source": "https://www.uschool.nova.edu/athletics/snapshot"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Theatre, band, orchestral ensemble, contemporary music ensemble, vocal ensemble, ceramics, drawing and painting and digital photography. A school arts sheet (posted 2023) cites eight Cappie awards, four All-State musicians and top honors at the Florida State Thespian Festival.",
+    "source": "https://resources.finalsite.net/images/v1696446870/uschoolnovaedu/u36pyobodc7k1na4lh1d/ArtsPage.pdf"
+   },
+   "highlights": "College-preparatory school on the Nova Southeastern University campus, from age 18 months through grade 12; speech and debate program described by the school as top 0.1% nationally.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.uschool.nova.edu/admissions/tuition-and-financial-aid"
+    },
+    {
+     "label": "Upper School Course Offerings (math)",
+     "url": "https://resources.finalsite.net/images/v1781553826/uschoolnovaedu/t406baqupzslrpktvbs9/UpperSchoolCourseOfferings.pdf"
+    },
+    {
+     "label": "Upper School page",
+     "url": "https://www.uschool.nova.edu/academics/upperschool"
+    },
+    {
+     "label": "Class of 2026 college acceptances (no counts)",
+     "url": "https://resources.finalsite.net/images/v1780071677/uschoolnovaedu/xxvcb9fthjd6zc0eucfa/UniSchool_Poster_CollegeAcceptances_2026.pdf"
+    },
+    {
+     "label": "Athletics Snapshot (full team list)",
+     "url": "https://www.uschool.nova.edu/athletics/snapshot"
+    },
+    {
+     "label": "Arts department sheet (posted 2023)",
+     "url": "https://resources.finalsite.net/images/v1696446870/uschoolnovaedu/u36pyobodc7k1na4lh1d/ArtsPage.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Florida, as republished by Stacker (Sep 29 2026): rank, grade, enrollment, ratio",
+     "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    }
+   ],
+   "dated": [
+    "arts"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (acceptance list has no counts and omits Harvard, Stanford, MIT)",
+     "tuition",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "fl-stanton-college-preparatory-school",
+   "name": "Stanton College Preparatory School",
+   "state": "FL",
+   "city": "Jacksonville",
+   "metro": "Jacksonville",
+   "website": "https://www.duvalschools.org/o/stanton",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Duval County Public Schools magnet, described as highly selective; the admission criteria could not be opened",
+   "enrollment": 1270,
+   "enrollmentHS": 1270,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT figures found; the school site could not be opened.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Public High School in Florida (Niche 2027, via Stacker)",
+    "usNewsRank": "#63 National, #7 Florida (latest edition as reported Aug 27 2026); #6 Florida in 2025-26",
+    "text": "Level 4 on rankings: #63 nationally and #7 in Florida in the U.S. News list reported in August 2026. Offers AP and the IB Diploma (Wikipedia). The school and district sites, U.S. News and Niche all refused automated access, so no test averages, National Merit count or AP count from an opened page. Enrollment and ratio are Niche figures via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, IB Math Analysis and Approaches SL and HL, AP Statistics. Taken from a third-party course listing (Varsity Tutors), not the school's own catalog; no course beyond BC / AA HL appears in it.",
+    "via": null,
+    "source": "https://www.varsitytutors.com/k12/school/stanton-college-preparatory-fl/12"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball found: MaxPreps (the FHSAA's official partner) lists about 30 Stanton teams, including girls' volleyball and beach volleyball, with no boys' volleyball, and its boys' volleyball address for the school returns 'not found'. The school's own athletics page could not be opened (bot wall), so this rests on MaxPreps alone.",
+    "source": "https://www.maxpreps.com/fl/jacksonville/stanton-blue-devils/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Bands 1-6 (marching and concert), Chorus, Theatre 1-4 and IB Theatre (Drama Club productions, Night of One Acts), visual art including 2-D Studio Art and Digital Art Imaging, and AP Music Theory, per a third-party course listing; an April 2020 student newspaper article also describes the marching band and chorus.",
+    "source": "https://www.varsitytutors.com/k12/school/stanton-college-preparatory-fl"
+   },
+   "highlights": "Duval County's first magnet school (1981), offering both AP and the IB Diploma; Wikipedia says it has frequently ranked first in the US in IB diplomas awarded.",
+   "sources": [
+    {
+     "label": "U.S. News Florida top 10 with national ranks, as reported by Time Out Miami (Aug 27 2026)",
+     "url": "https://www.timeout.com/miami/news/this-miami-high-school-was-named-the-second-best-in-all-of-florida-and-31st-in-the-u-s-082726"
+    },
+    {
+     "label": "U.S. News 2025-26 Florida top 25 (Patch, Aug 19 2025)",
+     "url": "https://patch.com/florida/southtampa/top-25-high-schools-florida-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Florida, as republished by Stacker (Oct 16 2026): rank, grade, enrollment, ratio",
+     "url": "https://www.stacker.com/florida/best-public-high-schools-florida"
+    },
+    {
+     "label": "Wikipedia (grades, magnet history, AP/IB, sports list)",
+     "url": "https://en.wikipedia.org/wiki/Stanton_College_Preparatory_School"
+    },
+    {
+     "label": "MaxPreps school page (sports list)",
+     "url": "https://www.maxpreps.com/fl/jacksonville/stanton-blue-devils/"
+    },
+    {
+     "label": "FHSAA boys volleyball championship records through 2025 (regional semifinals onward)",
+     "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+     "label": "Varsity Tutors: Stanton course list (arts)",
+     "url": "https://www.varsitytutors.com/k12/school/stanton-college-preparatory-fl"
+    },
+    {
+     "label": "Varsity Tutors: Stanton 12th grade course list (math)",
+     "url": "https://www.varsitytutors.com/k12/school/stanton-college-preparatory-fl/12"
+    },
+    {
+     "label": "Devil's Advocate student newspaper: band and chorus (Apr 2020)",
+     "url": "https://stanton-newspaper-e59d.squarespace.com/features-1/2020/4/8/keeping-in-tune"
+    }
+   ],
+   "dated": [],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: clarified that level 0 rests on MaxPreps only (school and district sites still refuse automated access); level unchanged",
+     "2026-12-31: math level null -> 2 and arts level null -> 2 from a third-party course listing (school site still blocked)"
+    ],
+    "confirmed": [
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "tuition",
+     "hasHS/hasMS/hasES",
+     "volleyball (MaxPreps only)"
+    ]
+   }
+  }
+ ]
+}

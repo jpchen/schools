@@ -1,0 +1,181 @@
+{
+  "state": "FL",
+  "target": 20,
+  "schools": [
+    {
+      "name": "Pine Crest School",
+      "city": "Fort Lauderdale",
+      "control": "private",
+      "why": "Niche 2027 #5 private HS in FL (via Stacker). School profile 2026-27 as read by College Transitions: Harvard 10, Stanford 8, MIT 11 matriculations for classes 2022-26; class of 2027 is 220 students. School news headline (seen in search results only, article not opened) reports 30 National Merit semifinalists in the class of 2027; 17 in 2026 and 25 in 2025."
+    },
+    {
+      "name": "Ransom Everglades School",
+      "city": "Miami (Coconut Grove)",
+      "control": "private",
+      "why": "Niche 2027 #1 private HS in FL (via Stacker). Five-year matriculation 2022-26 per College Transitions' reading of the school's list: Harvard 8, Stanford 11, MIT 14. Search-result snippets of school pages (not opened) report 21 National Merit semifinalists in the class of 2027 and 20 in 2026."
+    },
+    {
+      "name": "American Heritage Schools, Broward Campus",
+      "city": "Plantation",
+      "control": "private",
+      "why": "Niche 2027 #2 private HS in FL (via Stacker). 65 National Merit semifinalists in the class of 2027, the most of any Florida school for the 17th consecutive year per the school's announcement as reported by Miami Living Magazine."
+    },
+    {
+      "name": "Pine View School",
+      "city": "Osprey",
+      "control": "public",
+      "why": "Niche 2027 #1 public HS in FL (via Stacker); U.S. News #1 in Florida in both the 2025-26 edition (Patch list) and the 2026-27 edition (WWSB, Aug 26 2026)."
+    },
+    {
+      "name": "Berkeley Preparatory School",
+      "city": "Tampa",
+      "control": "private",
+      "why": "Niche 2027 #4 private HS in FL (via Stacker), the highest-ranked school outside South Florida. FHSAA boys volleyball state champion in 2014 (FHSAA records). National Merit counts for 2026-27 not found in this pass."
+    },
+    {
+      "name": "Florida Atlantic University High School (A.D. Henderson University School & FAU High)",
+      "city": "Boca Raton",
+      "control": "public",
+      "why": "Niche 2027 #2 public HS in FL (via Stacker). FAU reports 17 National Merit semifinalists in the class of 2027 and 23 in 2026 (search-result snippets; FAU page returned 404 on fetch)."
+    },
+    {
+      "name": "American Heritage Schools, Palm Beach Campus",
+      "city": "Delray Beach",
+      "control": "private",
+      "why": "Niche 2027 #10 private HS in FL (via Stacker). 30 National Merit semifinalists in the class of 2027, second in Florida behind the Broward campus per the school's announcement (Miami Living Magazine)."
+    },
+    {
+      "name": "Gulliver Preparatory School",
+      "city": "Pinecrest",
+      "control": "private",
+      "why": "Niche 2027 #7 private HS in FL (via Stacker). School headline (search result, not opened) reports 8 National Merit semifinalists in the class of 2027."
+    },
+    {
+      "name": "NSU University School",
+      "city": "Davie",
+      "control": "private",
+      "why": "Niche 2027 #6 private HS in FL (via Stacker). No National Merit or matriculation figures found in this pass."
+    },
+    {
+      "name": "Stanton College Preparatory School",
+      "city": "Jacksonville",
+      "control": "public",
+      "why": "Niche 2027 #5 public HS in FL (via Stacker); U.S. News #6 in Florida in the 2025-26 edition (Patch list)."
+    },
+    {
+      "name": "Saint Andrew's School",
+      "city": "Boca Raton",
+      "control": "private",
+      "why": "Niche 2027 #15 private HS in FL (via Stacker). School 'About' page snippet (not opened) says 82% of the class of 2026 was admitted to a top-100 college; no Harvard/Stanford/MIT figures found in this pass."
+    },
+    {
+      "name": "MAST@FIU Biscayne Bay Campus (Marine Academy of Science and Technology)",
+      "city": "North Miami",
+      "control": "public",
+      "why": "U.S. News 2026-27: #2 in Florida and #31 nationally (Miami-Dade County Public Schools release, Aug 21 2026); #8 in Florida in 2025-26. Niche 2027 #15 public HS in FL (via Stacker)."
+    },
+    {
+      "name": "NeoCity Academy",
+      "city": "Kissimmee",
+      "control": "public",
+      "why": "Niche 2027 #3 public HS in FL (via Stacker); U.S. News #2 in Florida in the 2025-26 edition (Patch list)."
+    },
+    {
+      "name": "Suncoast Community High School",
+      "city": "Riviera Beach",
+      "control": "public",
+      "why": "Niche 2027 #7 public HS in FL (via Stacker); U.S. News #12 in Florida in the 2025-26 edition (Patch list). Has fielded boys volleyball at the FHSAA state tournament (2016 quarterfinal, FHSAA records)."
+    },
+    {
+      "name": "Alexander W. Dreyfoos School of the Arts",
+      "city": "West Palm Beach",
+      "control": "public",
+      "why": "Niche 2027 #4 public HS in FL (via Stacker); U.S. News #14 in Florida in the 2025-26 edition (Patch list)."
+    },
+    {
+      "name": "Trinity Preparatory School",
+      "city": "Winter Park",
+      "control": "private",
+      "why": "Niche 2027 #22 private HS in FL (via Stacker), the top-ranked Orlando-area day school on that list after Lake Mary Prep, Montverde and Windermere Prep. Recent National Merit counts not found in this pass."
+    },
+    {
+      "name": "Carrollton School of the Sacred Heart",
+      "city": "Miami",
+      "control": "private",
+      "why": "Niche 2027 #12 private HS in FL (via Stacker). No National Merit or matriculation figures found in this pass."
+    },
+    {
+      "name": "Belen Jesuit Preparatory School",
+      "city": "Miami",
+      "control": "private",
+      "why": "Niche 2027 #21 private HS in FL (via Stacker). FHSAA Class 2A boys volleyball state semifinalist in 2026 (FHSAA championship preview). School page snippet (fetch returned 403) reports 6 National Merit semifinalists in the 2027 program."
+    },
+    {
+      "name": "West Shore Junior/Senior High School",
+      "city": "Melbourne",
+      "control": "public",
+      "why": "U.S. News #5 in Florida in the 2025-26 edition (Patch list); a Brevard Public Schools snippet (page did not render) gives #5 in Florida and #47 nationally for 2026-27. Niche 2027 #18 public HS in FL (via Stacker)."
+    },
+    {
+      "name": "The Frazer School",
+      "city": "Gainesville",
+      "control": "private",
+      "why": "11 National Merit semifinalists in the class of 2027 (Mainstreet Daily News, Sep 9 2026), more than several far larger schools on this list. Independent K-12 opened in 2024 by former Buchholz High math-team coach Will Frazer with a competitive-academics focus. Enrollment, rankings and matriculation not found; lowest-confidence pick."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Florida High School Athletic Association (FHSAA)",
+    "since": "2003 (first FHSAA boys volleyball state championship listed in FHSAA records)",
+    "season": "Spring (state championships held mid-May; 2026 finals May 14-16 at Polk State College, Winter Haven)",
+    "note": "Single classification through 2024; three classes (3A, 2A, 1A) since 2025. 2025 champions: Winter Park (3A), Lake Howell (2A), King's Academy (1A). The FHSAA records PDF opened here stops at 2025; 2026 champions were not confirmed in this pass. The 'since' year is the first championship in the records table, not a separately stated sanction date.",
+    "source": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Florida, top 23 (as republished by Stacker, Sep 29 2026; niche.com itself returned 403)",
+      "url": "https://stacker.com/stories/florida/best-private-high-schools-florida"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Florida, top 24 (as republished by Stacker, Oct 16 2026)",
+      "url": "https://www.stacker.com/florida/best-public-high-schools-florida"
+    },
+    {
+      "label": "U.S. News 2025-26 Best High Schools, Florida top 25 (Patch, Aug 19 2025; usnews.com timed out)",
+      "url": "https://patch.com/florida/southtampa/top-25-high-schools-florida-2025-26-u-s-news-world-report"
+    },
+    {
+      "label": "U.S. News 2026-27 ranks for Miami-Dade schools (M-DCPS release, Aug 21 2026)",
+      "url": "https://news.dadeschools.net/cmnc/new/37847"
+    },
+    {
+      "label": "Pine View ranked No. 1 in Florida by U.S. News (WWSB, Aug 26 2026)",
+      "url": "https://www.mysuncoast.com/2026/08/26/pine-view-school-ranked-no-1-high-school-florida/"
+    },
+    {
+      "label": "American Heritage 2027 National Merit semifinalists: 65 Broward, 30 Palm Beach (Miami Living Magazine)",
+      "url": "https://www.miamilivingmagazine.com/post/american-heritage-schools-leads-florida-national-merit-semifinalists"
+    },
+    {
+      "label": "Frazer School: 11 National Merit semifinalists, class of 2027 (Mainstreet Daily News, Sep 9 2026)",
+      "url": "https://www.mainstreetdailynews.com/?p=150291"
+    },
+    {
+      "label": "Ransom Everglades matriculation 2022-26 (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/ransom-everglades-college-matriculation-2022-2026/"
+    },
+    {
+      "label": "Pine Crest matriculation 2022-26 from 2026-27 school profile (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/pine-crest-school-college-matriculation-uchicago-takes-48/"
+    },
+    {
+      "label": "FHSAA boys volleyball championship records 2025-26 (PDF)",
+      "url": "https://s3.amazonaws.com/fhsaa.org/documents/2026/5/18/Volleyball_Boys_2025_2026.pdf"
+    },
+    {
+      "label": "FHSAA 2026 boys volleyball state championships preview",
+      "url": "https://fhsaa.com/news/2026/5/13/2026-boys-volleyball-state-championships-know-before-you-go.aspx"
+    }
+  ],
+  "notes": "Order below the top ~10 is a judgment call on thin evidence. Not opened or blocked this session: niche.com (403), usnews.com (timeout), a statewide 2027 National Merit list by school, and school profiles for most privates. Counts marked 'search-result snippet' come from search summaries of school pages, not from the pages themselves, and should be re-verified in per-school research. Considered but left out for lack of opened evidence: Lake Highland Preparatory (Orlando), The Bolles School (Jacksonville), Jesuit High School (Tampa; snippet reports a school-record 15 semifinalists in the class of 2026), Posnack Jewish Day School (Niche #3), Palmer Trinity (#13), Miami Country Day (#17), Shorecrest (#20), Archimedean Upper Conservatory (U.S. News #3 FL 2025-26), The Benjamin School, Community School of Naples. School for Advanced Studies campuses (Niche #6, #8, #9, #11 public) were excluded because they are grade 11-12 dual-enrollment programs, a fact recalled rather than verified this session. School type, gender, boarding and grade span were deliberately left out of the 'why' text because they were not verified on an opened page in this pass."
+}
