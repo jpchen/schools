@@ -1,0 +1,89 @@
+{
+  "state": "NH",
+  "target": 10,
+  "schools": [
+    {
+      "name": "Phillips Exeter Academy",
+      "city": "Exeter",
+      "control": "private",
+      "why": "Niche 2027 #1 private high school in NH (via Stacker, Sep 2026). 2026-27 Profile for Colleges (as summarized by College Transitions): 27 National Merit semifinalists in the class of 2027 and 23 in the class of 2026, SAT middle 50% 1360-1530, average class size 12, 6:1 ratio. Harvard and MIT are both in the school's '10 or more' matriculation band for the classes of 2024-26; Stanford is on the list below 10. Exact counts are not published (InGenius Prep 2026 shows only floors: >=9.2% Ivy+Stanford+MIT)."
+    },
+    {
+      "name": "St. Paul's School",
+      "city": "Concord",
+      "control": "private",
+      "why": "Niche 2027 #2 private high school in NH. InGenius Prep 2026 white paper: 22.1% of graduates enrolled at Ivy+Stanford+MIT and 21.4% at the Ivy League, among the highest rates of any boarding school listed. Profile for Colleges 2026-27 (via College Transitions): 13 Harvard matriculants across the Forms of 2025 and 2026; MIT and Stanford are not on the list of colleges with 2+ enrollees. 5:1 student-faculty ratio, 538 students, all boarding. The profile does not report test scores or National Merit."
+    },
+    {
+      "name": "Hanover High School",
+      "city": "Hanover",
+      "control": "public",
+      "why": "Niche 2027 #1 public high school in NH (via Stacker/AOL, Oct 2026) and #1 in NH / #428 nationally in the US News ranking cited by College Transitions (Dec 2025). School's 2025-26 profile reports National Merit semifinalists of 16 (2023), 10 (2024) and 8 (2025), the most found for any NH public school; March 2025 school-day SAT average 1240 (all juniors tested)."
+    },
+    {
+      "name": "Academy for Science and Design",
+      "city": "Nashua",
+      "control": "public",
+      "why": "US News 2026-27 #1 high school in New Hampshire and #183 nationally, #43 among charter schools, overall score 98.98 (school announcement of the Aug 19, 2026 release); tied #1 nationally on the state-assessment proficiency and performance ranks. Niche 2027 #2 public high school in NH. STEM charter serving grades 6-12."
+    },
+    {
+      "name": "Bedford High School",
+      "city": "Bedford",
+      "control": "public",
+      "why": "Niche 2027 #5 public high school in NH; #3 in NH / #949 nationally in the US News ranking cited by College Transitions (Dec 2025), with 47% AP participation. Large district public in the state's most affluent suburb of Manchester. No school-published National Merit count or Harvard/Stanford/MIT numbers found in this pass."
+    },
+    {
+      "name": "Hollis-Brookline High School",
+      "city": "Hollis",
+      "control": "public",
+      "why": "Niche 2027 #6 public high school in NH; #4 in NH / #1,130 nationally in the US News ranking cited by College Transitions (Dec 2025), 52% AP participation. Strongest boys' volleyball record among the academically top-ranked schools: NHIAA Division I state champion three straight years through 2024 (beat Souhegan 3-0 in the 2024 final) and 2025 state finalist (Nashua Telegraph)."
+    },
+    {
+      "name": "The Derryfield School",
+      "city": "Manchester",
+      "control": "private",
+      "why": "Niche 2027 #9 private high school in NH and the leading independent day school in the state (grades 6-12). School profile 2025-26: 383 students (268 upper school), senior class of 72, average class size 12, 7:1 ratio, 100% four-year college matriculation; Advanced Topics courses through Calculus II (BC equivalent) plus Malone Schools Online Network courses. The 2022-25 acceptance list includes Princeton, Yale (2), Brown, Johns Hopkins, University of Chicago (2) and Carnegie Mellon (2); Harvard, Stanford and MIT do not appear on it."
+    },
+    {
+      "name": "Kimball Union Academy",
+      "city": "Meriden",
+      "control": "private",
+      "why": "Niche 2027 #3 private high school in NH, the highest-ranked NH boarding school after Exeter and St. Paul's. Day and boarding, grades 9-12 plus PG. No school-published SAT average or Harvard/Stanford/MIT counts found; third-party SAT figures conflict (1250 to 1420) and are not relied on."
+    },
+    {
+      "name": "Coe-Brown Northwood Academy",
+      "city": "Northwood",
+      "control": "public",
+      "why": "Niche 2027 #3 public high school in NH; #6 in NH / #1,356 nationally in the US News ranking cited by College Transitions (Dec 2025). The state's top boys' volleyball program right now: NHIAA Division I state champion in 2025 (beat Hollis-Brookline in four sets, unbeaten season) and again in 2026 (beat No. 1 Salem 3-2 after trailing 2-0), per the Nashua Telegraph. Privately governed academy that serves as the public high school for its sending towns."
+    },
+    {
+      "name": "Holderness School",
+      "city": "Holderness",
+      "control": "private",
+      "why": "Niche 2027 #4 private high school in NH. Small Episcopal-heritage day and boarding school, grades 9-12. No school-published test scores or Harvard/Stanford/MIT counts found in this pass. Chosen for the tenth slot over Lebanon High (US News #2 in NH / #683 nationally per College Transitions, Niche 2027 #10 public), Windham High (Niche #8 public, US News #5) and Portsmouth High (Niche #4 public), which are the closest alternatives."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "New Hampshire Interscholastic Athletic Association (NHIAA)",
+    "since": null,
+    "season": "Spring",
+    "note": "Boys' volleyball is an NHIAA-sanctioned spring sport played in a single division (Division I) with a state tournament and final. Recent champions: Hollis-Brookline 2022-2024 (three straight), Coe-Brown Northwood 2025 and 2026; 2026 finalist Salem (No. 1 seed, unbeaten until the final). 2026 tournament teams named in coverage include Salem, Coe-Brown, Londonderry, Timberlane, Souhegan, Goffstown and Dover. The first year of NHIAA sanctioning could not be confirmed: the NHIAA champions-history pages returned 403/404 in this session. Hollis-Brookline's coach described the 2024 title as his fourth in nine years, so the championship dates back at least to the mid-2010s.",
+    "source": "https://www.nashuatelegraph.com/sports/high-schools/2026/06/14/hs-finals-roundup-astros-win-lax-title-trinity-wins-baseball-crown/"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in New Hampshire (via Stacker, Sep 29, 2026)", "url": "https://stacker.com/new-hampshire/best-private-high-schools-new-hampshire" },
+    { "label": "Niche 2027 Best Public High Schools in New Hampshire (via Stacker/AOL, Oct 16, 2026)", "url": "https://www.aol.com/best-public-high-schools-hampshire-150816150.html" },
+    { "label": "US News 2026-27: Academy for Science and Design #1 in NH, #183 national (school announcement)", "url": "https://asdnh.org/us-news-best-high-schools-2026" },
+    { "label": "College Transitions: Top high schools in New Hampshire (US News state and national ranks, Dec 2025)", "url": "https://www.collegetransitions.com/blog/top-high-schools-new-hampshire/" },
+    { "label": "College Transitions: Phillips Exeter matriculation and academic profile 2026 (from the 2026-27 Profile for Colleges)", "url": "https://www.collegetransitions.com/blog/phillips-exeter-academy-college-matriculation-and-academic-profile-2026/" },
+    { "label": "College Transitions: St. Paul's School matriculation and academic profile 2026 (from the 2026-27 Profile for Colleges)", "url": "https://www.collegetransitions.com/blog/st-pauls-school-college-matriculation-and-academic-profile-2026/" },
+    { "label": "InGenius Prep white paper: Top 100 boarding schools college placement 2026", "url": "https://ingeniusprep.com/wp-content/uploads/2026/10/White-Paper-1-Top-100-Boarding-Schools-College-Placement-2026.pdf" },
+    { "label": "Hanover High School 2025-26 school profile (National Merit, SAT)", "url": "https://hhs.sau70.org/uploaded/Hanover_High_School/Departments/Counseling/25-26_School_Profile.pdf" },
+    { "label": "The Derryfield School profile 2025-26", "url": "https://www.derryfield.org/wp-content/uploads/2025/08/FINAL_Profile_25-26.pdf" },
+    { "label": "Nashua Telegraph: 2026 finals roundup (Coe-Brown beats Salem for boys volleyball title)", "url": "https://www.nashuatelegraph.com/sports/high-schools/2026/06/14/hs-finals-roundup-astros-win-lax-title-trinity-wins-baseball-crown/" },
+    { "label": "Nashua Telegraph: 2025 Division I boys volleyball final (Coe-Brown over Hollis-Brookline)", "url": "https://www.nashuatelegraph.com/sports/high-schools/2025/06/15/finals-frustration-cavs-see-bid-for-a-fourpeat-come-up-short/" },
+    { "label": "Nashua Telegraph: 2024 Division I boys volleyball final (Hollis-Brookline threepeat)", "url": "https://www.nashuatelegraph.com/sports/high-schools/2024/06/09/champions-part-2-cavs-down-sabers-for-volleyball-threepeat/" },
+    { "label": "Wikipedia: NHIAA (boys volleyball, spring, one division)", "url": "https://en.wikipedia.org/wiki/New_Hampshire_Interscholastic_Athletic_Association" }
+  ]
+}

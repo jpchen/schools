@@ -1,0 +1,1375 @@
+{
+  "state": "NH",
+  "part": 1,
+  "schools": [
+    {
+      "id": "nh-phillips-exeter-academy",
+      "name": "Phillips Exeter Academy",
+      "state": "NH",
+      "city": "Exeter",
+      "metro": null,
+      "website": "https://www.exeter.edu",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "9-12, PG",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 1096,
+      "enrollmentHS": 1096,
+      "gradClassSize": 312,
+      "tuition": {
+        "day": 56077,
+        "boarding": 71797,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Books and supplies estimated at $900 on top of tuition."
+      },
+      "hsm": {
+        "harvard": 10,
+        "stanford": 1,
+        "mit": 10,
+        "window": "2024-26",
+        "years": 3,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Profile for Colleges 2026-27 publishes bands, not counts: Harvard and MIT are both in the '10 or more students' band for the classes of 2024-2026; Stanford is in the 'fewer than 10' band, so 1 is only the floor. Exact counts are not published.",
+        "source": "https://exeter.edu/app/uploads/2026/10/2026-27-PEA-College-Profile.pdf"
+      },
+      "classSize": 12,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": 17,
+        "note": "Boarding School Review 2026-27 profile; not found on the school's own pages",
+        "source": "https://www.boardingschoolreview.com/phillips-exeter-academy-profile"
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": 1437,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 27,
+          "year": 2027,
+          "source": "https://exeter.edu/app/uploads/2026/10/2026-27-PEA-College-Profile.pdf"
+        },
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Private High School in America and #1 in New Hampshire (Niche 2027; national rank via Aralia's reproduction of the Niche top 50, state rank via Stacker)",
+        "usNewsRank": null,
+        "text": "Niche 2027 #3 private high school in America (national top 50) sets level 5; the rank was read from Aralia's reproduction of Niche's top-50 list because niche.com itself is bot-walled. Profile for Colleges 2026-27: class of 2026 SAT averages 711 reading/writing + 726 math = 1437 (middle 50% 1360-1530), which alone would be level 4; ACT section averages 31-33 (middle 50% composite 31-35, no composite average published). 27 National Merit semifinalists in the class of 2027 (about 9% of 312 seniors). No AP courses; 82% of AP exams taken scored 4 or 5."
+      },
+      "math": {
+        "level": 5,
+        "courses": "MAT700 Foundations of Abstract Mathematics (proof-writing bridge to real analysis and abstract algebra), MAT790 Selected Topics (theorem-proof, requires MAT700), MAT690 Selected Topics, MAT640 Linear Algebra, MAT610/620 Multivariable Calculus",
+        "via": null,
+        "source": "https://exeter.edu/app/uploads/2026/04/PEA-COI-26-27_Web_4.7.2026.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "Boys' varsity and JV volleyball (spring). Not an NHIAA program; plays a New England prep schedule. Reached the New England Boys Volleyball Championship match in both 2025 (lost 2-3 to Andover) and 2026 (lost 1-3 at Andover) after semifinal wins over Choate; 7-2 in 2025, 7-3 in 2026.",
+        "source": "https://weareexeter.com/sports/mens-volleyball/schedule/2026"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Lamont Gallery (professional and student exhibitions) and Mayer Art Center on campus; Symphony Orchestra, Chamber Orchestra, Symphonia, Concert Choir (toured northern Italy) and Choral Union; theater and dance department with its own performance season.",
+        "source": "https://www.exeter.edu/arts/"
+      },
+      "highlights": "Home of the Harkness method (12 students around one table); 478 courses with none labeled AP and a math sequence that reaches proof-based abstract mathematics.",
+      "sources": [
+        {
+          "label": "Profile for Colleges 2026-27 (enrollment, SAT/ACT, National Merit, matriculation bands)",
+          "url": "https://exeter.edu/app/uploads/2026/10/2026-27-PEA-College-Profile.pdf"
+        },
+        {
+          "label": "Courses of Instruction 2026-27 (math, music, PE/athletics course list)",
+          "url": "https://exeter.edu/app/uploads/2026/04/PEA-COI-26-27_Web_4.7.2026.pdf"
+        },
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://exeter.edu/admissions/financial-aid/tuition-costs/"
+        },
+        {
+          "label": "Boys' volleyball 2026 schedule and results",
+          "url": "https://weareexeter.com/sports/mens-volleyball/schedule/2026"
+        },
+        {
+          "label": "Boys' volleyball 2025 schedule and results",
+          "url": "https://weareexeter.com/sports/mens-volleyball/schedule/2025"
+        },
+        {
+          "label": "Arts overview",
+          "url": "https://www.exeter.edu/arts/"
+        },
+        {
+          "label": "College Transitions summary of the 2026-27 profile",
+          "url": "https://www.collegetransitions.com/blog/phillips-exeter-academy-college-matriculation-and-academic-profile-2026/"
+        },
+        {
+          "label": "Boarding School Review profile (acceptance rate)",
+          "url": "https://www.boardingschoolreview.com/phillips-exeter-academy-profile"
+        },
+        {
+          "label": "Niche 2027 NH private ranking via Stacker",
+          "url": "https://stacker.com/new-hampshire/best-private-high-schools-new-hampshire"
+        },
+        {
+          "label": "Aralia: Niche 2027 top 50 private high schools in America (national rank)",
+          "url": "https://www.aralia.com/helpful-information/niche-high-school-rankings-2027-the-top-50-private-high-schools-in-america/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.level 4 -> 5: Niche 2027 national rank #3 (top 50) found via Aralia's reproduction of the Niche list; nicheRank and text updated, source added"
+        ],
+        "confirmed": [
+          "hsm (bands: Harvard and MIT >=10, Stanford <10, classes 2024-26, matriculation)",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "tuition",
+          "math",
+          "volleyball (boys' varsity; New England final losses to Andover 2025 and 2026; 7-2 and 7-3 records)",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "boarding",
+          "admitRate (Boarding School Review)",
+          "arts",
+          "nicheRank (state, Stacker)"
+        ]
+      }
+    },
+    {
+      "id": "nh-st-pauls-school",
+      "name": "St. Paul's School",
+      "state": "NH",
+      "city": "Concord",
+      "metro": null,
+      "website": "https://www.sps.edu",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "boarding",
+      "selective": null,
+      "enrollment": 538,
+      "enrollmentHS": 538,
+      "gradClassSize": 148,
+      "tuition": {
+        "day": null,
+        "boarding": 75400,
+        "lower": null,
+        "year": "2026-27",
+        "note": "All students board; no day option. School estimates total cost of attendance at $80,365."
+      },
+      "hsm": {
+        "harvard": 13,
+        "stanford": null,
+        "mit": null,
+        "window": "2025-26",
+        "years": 2,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Profile for Colleges 2026-27 lists every college where two or more students enrolled across the Forms of 2025 and 2026: Harvard 8 + 5 = 13. Stanford and MIT are not on the list, so each enrolled 0 or 1 over the two years; the exact figure is not published.",
+        "source": "https://sps.myschoolapp.com/ftpimages/36/download/download_3862020.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 5,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#12 Best Private High School in America and #2 in New Hampshire (Niche 2027; national rank via Aralia's reproduction of the Niche top 50, state rank via Stacker)",
+        "usNewsRank": null,
+        "text": "Niche 2027 #12 private high school in America (national top 50) sets level 5; the rank was read from Aralia's reproduction of Niche's top-50 list because niche.com itself is bot-walled. The Profile for Colleges 2026-27 reports no SAT/ACT averages and no National Merit counts, and the school offers no AP curriculum."
+      },
+      "math": {
+        "level": 4,
+        "courses": "MA570 Multivariable Calculus Honors (full year, through Green's and Divergence theorems, with proof writing); MA590 Mathematics Seminar Honors (term courses; recent topics: linear algebra and applications, discrete mathematics, number theory with cryptography; repeatable up to six terms)",
+        "via": null,
+        "source": "https://issuu.com/stpaulsschool/docs/sps_course_offerings_2026-27"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's published list of interscholastic sports has volleyball in the fall only, and the athletics site links it to the girls' volleyball team; no boys' volleyball among its spring sports (baseball, crew, golf, lacrosse, softball, tennis, track and field).",
+        "source": "https://www.sps.edu/athletics"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Arts carry full academic credit. Year-round ballet program with 10 ballet performances a year and 40+ years of Nutcracker productions; 8 fine-arts disciplines including glass-blowing; Crumpacker Gallery; orchestra, Chapel Choir and chamber ensembles with 18 music teachers; Keiser Concert Series; 5 arts program/performance spaces.",
+        "source": "https://www.sps.edu/arts"
+      },
+      "highlights": "Fully residential Episcopal school of 538 on 2,000 acres; 13 graduates enrolled at Harvard across the Forms of 2025 and 2026.",
+      "sources": [
+        {
+          "label": "Profile for Colleges 2026-27 (enrollment, ratio, matriculation counts)",
+          "url": "https://sps.myschoolapp.com/ftpimages/36/download/download_3862020.pdf"
+        },
+        {
+          "label": "Tuition and financial aid 2026-27",
+          "url": "https://www.sps.edu/admissions/financial-aid"
+        },
+        {
+          "label": "Course Offerings 2026-27 (Issuu; math pages read from page images)",
+          "url": "https://issuu.com/stpaulsschool/docs/sps_course_offerings_2026-27"
+        },
+        {
+          "label": "Athletics (full sports list)",
+          "url": "https://www.sps.edu/athletics"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.sps.edu/arts"
+        },
+        {
+          "label": "College Transitions summary of the 2026-27 profile",
+          "url": "https://www.collegetransitions.com/blog/st-pauls-school-college-matriculation-and-academic-profile-2026/"
+        },
+        {
+          "label": "Niche 2027 NH private ranking via Stacker",
+          "url": "https://stacker.com/new-hampshire/best-private-high-schools-new-hampshire"
+        },
+        {
+          "label": "Aralia: Niche 2027 top 50 private high schools in America (national rank)",
+          "url": "https://www.aralia.com/helpful-information/niche-high-school-rankings-2027-the-top-50-private-high-schools-in-america/"
+        },
+        {
+          "label": "SPS athletics site (fall volleyball is the girls' team)",
+          "url": "https://athletics.sps.edu/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.level 3 -> 5: Niche 2027 national rank #12 (top 50) found via Aralia's reproduction of the Niche list; nicheRank and text updated, source added",
+          "volleyball text clarified: the fall 'Volleyball' entry is confirmed as girls' volleyball on athletics.sps.edu",
+          "math level 4 left as is but note: linear algebra is a recent topic of the repeatable MA590 seminar, not a standing course; multivariable (MA570) is a standing course"
+        ],
+        "confirmed": [
+          "hsm (Harvard 8+5=13 for Forms of 2025 and 2026; Stanford and MIT absent from the 2+ list, so null; the profile's five-year list has no working link)",
+          "tuition",
+          "math courses (Issuu catalog page 38)",
+          "volleyball (no boys' team)",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "boarding",
+          "arts",
+          "academics.apCount",
+          "nicheRank (state, Stacker)"
+        ]
+      }
+    },
+    {
+      "id": "nh-hanover-high-school",
+      "name": "Hanover High School",
+      "state": "NH",
+      "city": "Hanover",
+      "metro": null,
+      "website": "https://hhs.sau70.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned: interstate public school for Hanover, NH and Norwich, VT; students from nearby towns without a public high school attend through school-choice programs",
+      "enrollment": 692,
+      "enrollmentHS": 692,
+      "gradClassSize": 161,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public; free to district residents."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2025",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "The 2025-26 school profile's 'Matriculation List Class of 2025' is grouped by 3+, 2 and 1 student per college and runs down to single-student destinations; Harvard, Stanford and MIT do not appear on it (Brown, Dartmouth, Yale, Princeton and Cornell do). One class only.",
+        "source": "https://hhs.sau70.org/uploaded/Hanover_High_School/Departments/Counseling/25-26_School_Profile.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 11,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1240,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 8,
+          "year": 2025,
+          "source": "https://hhs.sau70.org/uploaded/Hanover_High_School/Departments/Counseling/25-26_School_Profile.pdf"
+        },
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Public High School in New Hampshire (Niche 2027, via Stacker/AOL)",
+        "usNewsRank": "#1 in New Hampshire, #428 National (edition not stated; via College Transitions; ASD reports being #1 in NH in the 2026-27 edition, so this is not the current in-state rank)",
+        "text": "Niche 2027 #1 public high school in New Hampshire sets level 3. School profile 2025-26: March 2025 school-day SAT average 1240 (634 reading/writing, 606 math; taken by the whole grade, state average 1004); National Merit semifinalists 16 (2023), 10 (2024), 8 (2025) against a class of about 161. No AP courses by design; honors courses and nine dual-enrollment courses instead. US News page itself could not be opened. The College Transitions table omits Academy for Science and Design, which reports being #1 in New Hampshire in the 2026-27 edition, so these in-state ranks are from an earlier or differently filtered list."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Calculus 2 Honors (BC-equivalent, dual enrollment credit), then Math Modeling Honors (grade 12, calculus prerequisite: multivariable linear modeling, discrete dynamical systems, stochastic modeling); Probability and Statistics Honors. Students who finish these may take math at Dartmouth College.",
+        "via": null,
+        "source": "https://hhs.sau70.org/learning/program-of-studies/board-display-page/~board/program-of-studies/post/math-course-descriptions"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics site lists girls' volleyball (three teams) and no boys' volleyball among its boys' teams; Hanover is also absent from NHIAA's 15-school boys' volleyball alignment.",
+        "source": "http://hanoverathletics.com/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Symphonic Band, auditioned Wind Ensemble and Jazz Ensemble, Orchestra, Chorus, auditioned Footnotes chamber choir, Pop-Rock Ensemble; Footlighters theater company with fall and winter shows; art department.",
+        "source": "https://hhs.sau70.org/learning/program-of-studies/board-display-page/~board/program-of-studies/post/performing-arts-course-descriptions"
+      },
+      "highlights": "Interstate public high school next to Dartmouth; qualified juniors and seniors can take Dartmouth courses once they exhaust the school's offerings.",
+      "sources": [
+        {
+          "label": "School profile 2025-26 (enrollment, SAT, National Merit, matriculation list)",
+          "url": "https://hhs.sau70.org/uploaded/Hanover_High_School/Departments/Counseling/25-26_School_Profile.pdf"
+        },
+        {
+          "label": "Math course descriptions",
+          "url": "https://hhs.sau70.org/learning/program-of-studies/board-display-page/~board/program-of-studies/post/math-course-descriptions"
+        },
+        {
+          "label": "Math department (Dartmouth course policy)",
+          "url": "https://hhs.sau70.org/learning/departments/math"
+        },
+        {
+          "label": "Performing arts course descriptions",
+          "url": "https://hhs.sau70.org/learning/program-of-studies/board-display-page/~board/program-of-studies/post/performing-arts-course-descriptions"
+        },
+        {
+          "label": "Hanover athletics team list",
+          "url": "http://hanoverathletics.com/"
+        },
+        {
+          "label": "NHIAA 2026-27 volleyball manual (boys' alignment)",
+          "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/586/2026/08/17100155/2026-27-Volleyball-PP-APPROVED.pdf"
+        },
+        {
+          "label": "Niche 2027 NH public ranking via Stacker/AOL",
+          "url": "https://www.aol.com/best-public-high-schools-hampshire-150816150.html"
+        },
+        {
+          "label": "College Transitions: top NH high schools (US News ranks)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-new-hampshire/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "usNewsRank: added caveat that the College Transitions figures conflict with ASD's #1-in-NH claim for the 2026-27 edition"
+        ],
+        "confirmed": [
+          "hsm (class of 2025 matriculation list runs to single-student colleges; Harvard, Stanford, MIT absent)",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "nicheRank",
+          "enrollment",
+          "gradClassSize",
+          "math",
+          "volleyball (no boys' team; absent from NHIAA boys' alignment)",
+          "arts",
+          "studentTeacherRatio (Niche via AOL)",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "nh-academy-for-science-and-design",
+      "name": "Academy for Science and Design",
+      "state": "NH",
+      "city": "Nashua",
+      "metro": null,
+      "website": "https://asdnh.org",
+      "control": "public",
+      "kind": "Charter",
+      "religion": null,
+      "grades": "5-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Lottery-based chartered public school open to students statewide",
+      "enrollment": 675,
+      "enrollmentHS": 264,
+      "gradClassSize": 37,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": 0,
+        "year": "2025-26",
+        "note": "Tuition-free for New Hampshire residents."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2022-25",
+        "years": 4,
+        "kind": "admit",
+        "floor": false,
+        "note": "School profile 2025-26 lists Harvard, MIT and Stanford once each, without a multiplier, under 'College Acceptances & Matriculation (Classes of 2022-2025)'. The list mixes acceptances and matriculations and does not say which these are, so they are recorded as admits. Graduating classes are small (50 in 2025, 37 in 2026).",
+        "source": "https://drive.google.com/file/d/1wI9Zl7sLi6bQvewNdhTFtp6djXwYktuB/view?usp=sharing"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": null,
+        "note": "Lottery admission; rate not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1345,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2025,
+          "source": "https://drive.google.com/file/d/1wI9Zl7sLi6bQvewNdhTFtp6djXwYktuB/view?usp=sharing"
+        },
+        "apCount": 9,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Public High School in New Hampshire (Niche 2027, via Stacker/AOL)",
+        "usNewsRank": "#1 in New Hampshire, #183 National, #43 charter (2026-27)",
+        "text": "US News 2026-27 #183 nationally (school announcement of the Aug 19, 2026 release) sets level 4. School profile 2025-26: class of 2025 median (not mean) SAT 1345, 2 National Merit semifinalists and 2 finalists in a class of 50; 9 AP courses; 83% of AP exams scored 3+. The 264 high-school enrollment figure is Niche's via Stacker."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Advanced Calculus (AP Calculus equivalent), Multivariable Calculus, Linear Algebra, AP Statistics; dual-enrollment credit is available for Advanced Calculus, Multivariable Calculus and Linear Algebra",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1wI9Zl7sLi6bQvewNdhTFtp6djXwYktuB/view?usp=sharing"
+      },
+      "math8": {
+        "level": null,
+        "text": "The school says eighth graders 'begin high school mathematics' and that students start earning high school credit in 7th grade, but no grade-by-grade course list was found.",
+        "source": "https://asdnh.org/list/academics"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics page says its only on-campus team is middle school cross country (plus ski, hiking and recreation clubs); students may play for their home district's teams. No boys' volleyball.",
+        "source": "https://asdnh.org/athletics"
+      },
+      "arts": {
+        "level": 1,
+        "text": "Arts requirement is one credit met by Art I, Art II or Band; the profile itself notes limited non-STEM electives.",
+        "source": "https://drive.google.com/file/d/1wI9Zl7sLi6bQvewNdhTFtp6djXwYktuB/view?usp=sharing"
+      },
+      "highlights": "Statewide STEM charter with a required senior research project, 100-hour internship and math through multivariable calculus and linear algebra.",
+      "sources": [
+        {
+          "label": "School profile 2025-26",
+          "url": "https://drive.google.com/file/d/1wI9Zl7sLi6bQvewNdhTFtp6djXwYktuB/view?usp=sharing"
+        },
+        {
+          "label": "US News 2026-27 announcement",
+          "url": "https://asdnh.org/us-news-best-high-schools-2026"
+        },
+        {
+          "label": "Athletics",
+          "url": "https://asdnh.org/athletics"
+        },
+        {
+          "label": "Academics",
+          "url": "https://asdnh.org/list/academics"
+        },
+        {
+          "label": "Curriculum",
+          "url": "https://asdnh.org/list/curriculum"
+        },
+        {
+          "label": "Niche 2027 NH public ranking via Stacker/AOL",
+          "url": "https://www.aol.com/best-public-high-schools-hampshire-150816150.html"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (Harvard, MIT, Stanford each listed once, classes 2022-25, acceptances and matriculation mixed)",
+          "academics.usNewsRank (#183, school announcement)",
+          "academics.satAvg (a median, as noted)",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "nicheRank",
+          "math",
+          "volleyball (no school teams beyond MS cross country)",
+          "enrollment",
+          "enrollmentHS (Niche)",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades (5-12)",
+          "hasES",
+          "tuition",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "nh-bedford-high-school",
+      "name": "Bedford High School",
+      "state": "NH",
+      "city": "Bedford",
+      "metro": null,
+      "website": "https://sites.google.com/bedfordnhk12.net/bhsbulldogs/home",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned: serves the town of Bedford",
+      "enrollment": 1368,
+      "enrollmentHS": 1368,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public; free to district residents."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The school profile gives only post-secondary percentages (82% four-year college); no college-by-college list was found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 13,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1133,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 10,
+        "nicheGrade": "A-",
+        "nicheRank": "#5 Best Public High School in New Hampshire (Niche 2027, via Stacker/AOL)",
+        "usNewsRank": "#3 in New Hampshire, #949 National (edition not stated; via College Transitions; in-state rank predates or excludes ASD, #1 in the 2026-27 edition)",
+        "text": "Niche 2027 #5 public high school in New Hampshire sets level 3. School profile: class of 2027 mean SAT 1133 (572 reading/writing, 561 math; state 995). IB World School (first public one in NH) offering the IB Diploma plus 10 AP courses this year; on average 71% of students take at least one AP or IB course. The 13:1 ratio is Niche's via Stacker/AOL. US News page itself could not be opened. The College Transitions table omits Academy for Science and Design, which reports being #1 in New Hampshire in the 2026-27 edition, so these in-state ranks are from an earlier or differently filtered list."
+      },
+      "math": {
+        "level": 2,
+        "courses": "IB Math Analysis II HL [Calculus II]; AP Calculus AB / IB Math Analysis I HL; AP Statistics",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1SJZF1UD0r2LN2K0dOGgrHKljaZQZ83SAfrzSjO2JUvE/edit?tab=t.0"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "NHIAA's 2026-27 volleyball manual lists the 15 schools in the boys' volleyball alignment (Pinkerton, Dover, Londonderry, Keene, Salem, Winnacunnet, Windham, Timberlane, Portsmouth, Goffstown, Hollis/Brookline, Souhegan, Coe-Brown, John Stark, Mascenic); Bedford is not among them, and it plays NHIAA girls' volleyball only. The school's own sports-offerings dashboard could not be read.",
+        "source": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/586/2026/08/17100155/2026-27-Volleyball-PP-APPROVED.pdf"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert and Marching Band, Jazz Ensemble Honors, String Orchestra, Concert Choir, IB Music I & II, music theory and production, piano and guitar; IB Theater; annual IB art show.",
+        "source": "https://docs.google.com/document/d/1SJZF1UD0r2LN2K0dOGgrHKljaZQZ83SAfrzSjO2JUvE/edit?tab=t.0"
+      },
+      "highlights": "First authorized public International Baccalaureate World School in New Hampshire.",
+      "sources": [
+        {
+          "label": "School profile (enrollment, class of 2027 SAT)",
+          "url": "https://drive.google.com/file/d/1yWiiU8IO27HA1euEtHUhRvs5MWakpwcs/view"
+        },
+        {
+          "label": "Curriculum guides index (math and music course lists)",
+          "url": "https://docs.google.com/document/d/1SJZF1UD0r2LN2K0dOGgrHKljaZQZ83SAfrzSjO2JUvE/edit?tab=t.0"
+        },
+        {
+          "label": "AP at BHS (AP courses offered this year)",
+          "url": "https://sites.google.com/bedfordnhk12.net/bhs-ap-website/home"
+        },
+        {
+          "label": "School website",
+          "url": "https://sites.google.com/bedfordnhk12.net/bhsbulldogs/home"
+        },
+        {
+          "label": "NHIAA 2026-27 volleyball manual (boys' alignment)",
+          "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/586/2026/08/17100155/2026-27-Volleyball-PP-APPROVED.pdf"
+        },
+        {
+          "label": "Niche 2027 NH public ranking via Stacker/AOL",
+          "url": "https://www.aol.com/best-public-high-schools-hampshire-150816150.html"
+        },
+        {
+          "label": "College Transitions: top NH high schools (US News ranks)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-new-hampshire/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "usNewsRank: added caveat about the edition of the College Transitions figures"
+        ],
+        "confirmed": [
+          "hsm (none published; nulls correct)",
+          "academics.satAvg",
+          "academics.apCount",
+          "nicheRank",
+          "enrollment",
+          "math",
+          "volleyball (absent from NHIAA boys' alignment)",
+          "arts",
+          "studentTeacherRatio (Niche via AOL)",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "nh-hollis-brookline-high-school",
+      "name": "Hollis-Brookline High School",
+      "state": "NH",
+      "city": "Hollis",
+      "metro": null,
+      "website": "https://www.myhbhs.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned: cooperative district serving Hollis and Brookline",
+      "enrollment": 712,
+      "enrollmentHS": 712,
+      "gradClassSize": 186,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public; free to district residents."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2026",
+        "years": 1,
+        "kind": "admit",
+        "floor": false,
+        "note": "The school profile links a 'Full list of the Class of 2026 Post-Secondary Institutions' (a Google Doc headed 'The following Post-Secondary Institutions accepted members of the Hollis Brookline High School Class of 2026'). Harvard, Stanford and MIT are not on that full acceptance list (Johns Hopkins, University of Chicago, Bowdoin, Middlebury and Georgia Tech are). One class only; no counts are given.",
+        "source": "https://docs.google.com/document/d/1er3Bk-M5dV6g0R_qxPqvQZcJTI7xJNBY_H-ojhTqQ08/edit?usp=sharing"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 12,
+      "admitRate": {
+        "pct": null,
+        "note": "Public school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1141,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 3,
+          "year": 2026,
+          "source": "https://resources.finalsite.net/images/v1791899669/sau41org/yjcgmngqfxyunhcpfndj/finaldraftschoolprofile.pdf"
+        },
+        "apCount": 18,
+        "nicheGrade": "A-",
+        "nicheRank": "#6 Best Public High School in New Hampshire (Niche 2027, via Stacker/AOL)",
+        "usNewsRank": "#4 in New Hampshire, #1,130 National (edition not stated; via College Transitions; in-state rank predates or excludes ASD, #1 in the 2026-27 edition)",
+        "text": "Niche 2027 #6 public high school in New Hampshire (via Stacker/AOL; the school's own profile cites #3) sets level 3. School profile: class of 2026 mean school-day SAT 578 reading/writing + 563 math = 1141; National Merit semifinalists 3 (2026), 5 (2025), 2 (2024); 18 AP courses with 84% of AP students scoring 3+ in 2026. The 12:1 ratio is Niche's. US News page itself could not be opened. The College Transitions table omits Academy for Science and Design, which reports being #1 in New Hampshire in the 2026-27 edition, so these in-state ranks are from an earlier or differently filtered list."
+      },
+      "math": {
+        "level": 1,
+        "courses": "AP Calculus AB (the only AP calculus course in the 2026-27 Program of Studies), AP Statistics, Calculus, Honors Precalculus",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1769689028/sau41org/gcyl5lh5a3htfpkhaxso/HBHSProgramofStudies.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 4,
+        "text": "NHIAA Division I (the only boys' division) state champion 2022, 2023 and 2024 (beat Souhegan in the 2024 final); state finalist in 2025, losing to Coe-Brown in four sets. Also champion in 2016. Varsity and JV teams.",
+        "source": "https://www.nashuatelegraph.com/sports/high-schools/2025/06/15/finals-frustration-cavs-see-bid-for-a-fourpeat-come-up-short/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Band and Honors Concert Band, Jazz Band and Honors Jazz Band, Concert Choir and Honors Choir, guitar, music theory and composition, theatre studies and improvisational theatre, AP Art & Design; Tri-M and International Thespian Society chapters. Wikipedia (citing Hollis Brookline News) says the school went to a single music teacher for band and choir in 2026-27.",
+        "source": "https://resources.finalsite.net/images/v1769689028/sau41org/gcyl5lh5a3htfpkhaxso/HBHSProgramofStudies.pdf"
+      },
+      "highlights": "Three straight NHIAA boys' volleyball titles (2022-24) and a 2025 finals appearance.",
+      "sources": [
+        {
+          "label": "School profile (enrollment, SAT, National Merit, AP list)",
+          "url": "https://resources.finalsite.net/images/v1791899669/sau41org/yjcgmngqfxyunhcpfndj/finaldraftschoolprofile.pdf"
+        },
+        {
+          "label": "Program of Studies 2026-27",
+          "url": "https://resources.finalsite.net/images/v1769689028/sau41org/gcyl5lh5a3htfpkhaxso/HBHSProgramofStudies.pdf"
+        },
+        {
+          "label": "Program of Studies page",
+          "url": "https://www.myhbhs.org/resources/counseling-office/program-of-studies"
+        },
+        {
+          "label": "HB Athletics: boys' volleyball (state champions 2016, 2022, 2023, 2024)",
+          "url": "https://sites.google.com/sau41.org/hb-athletics/teams/high-school/volleyball-boys"
+        },
+        {
+          "label": "Nashua Telegraph: 2025 Division I boys' volleyball final",
+          "url": "https://www.nashuatelegraph.com/sports/high-schools/2025/06/15/finals-frustration-cavs-see-bid-for-a-fourpeat-come-up-short/"
+        },
+        {
+          "label": "Nashua Telegraph: 2024 Division I boys' volleyball final",
+          "url": "https://www.nashuatelegraph.com/sports/high-schools/2024/06/09/champions-part-2-cavs-down-sabers-for-volleyball-threepeat/"
+        },
+        {
+          "label": "NHIAA 2026-27 volleyball manual (boys' alignment)",
+          "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/586/2026/08/17100155/2026-27-Volleyball-PP-APPROVED.pdf"
+        },
+        {
+          "label": "Wikipedia: Hollis/Brookline High School (music staffing note)",
+          "url": "https://en.wikipedia.org/wiki/Hollis/Brookline_High_School"
+        },
+        {
+          "label": "Niche 2027 NH public ranking via Stacker/AOL",
+          "url": "https://www.aol.com/best-public-high-schools-hampshire-150816150.html"
+        },
+        {
+          "label": "College Transitions: top NH high schools (US News ranks)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-new-hampshire/"
+        },
+        {
+          "label": "Full list of colleges that accepted the class of 2026 (linked from the school profile)",
+          "url": "https://docs.google.com/document/d/1er3Bk-M5dV6g0R_qxPqvQZcJTI7xJNBY_H-ojhTqQ08/edit?usp=sharing"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm: added Harvard 0, Stanford 0, MIT 0 (admit, class of 2026) from the full acceptance list linked in the school profile, which the researcher had not opened",
+          "usNewsRank: added caveat about the edition of the College Transitions figures"
+        ],
+        "confirmed": [
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "nicheRank",
+          "enrollment",
+          "gradClassSize",
+          "math (AP Calculus AB ceiling)",
+          "volleyball (boys' state champion 2024 over Souhegan, finalist 2025 vs Coe-Brown; champions 2016, 2022-24 per school athletics page)",
+          "arts",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "nh-derryfield-school",
+      "name": "The Derryfield School",
+      "state": "NH",
+      "city": "Manchester",
+      "metro": null,
+      "website": "https://www.derryfield.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 383,
+      "enrollmentHS": 268,
+      "gradClassSize": 72,
+      "tuition": {
+        "day": 46990,
+        "boarding": null,
+        "lower": 46990,
+        "year": "2026-27",
+        "note": "One tuition rate for all grades, lunch included; books $75-$350, technology $625-$1,240 and activity fees $60-$300 are extra."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2022-25",
+        "years": 4,
+        "kind": "admit",
+        "floor": false,
+        "note": "School profile 2025-26 prints 'College Acceptances for Classes 2022-2025' (264 matriculants in all, matriculations in bold). Harvard, Stanford and MIT do not appear anywhere on the acceptance list, which does include Princeton, Yale (2), Brown, Dartmouth, Cornell (4) and Penn.",
+        "source": "https://www.derryfield.org/wp-content/uploads/2025/08/FINAL_Profile_25-26.pdf"
+      },
+      "classSize": 12,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#9 Best Private High School in New Hampshire (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Niche 2027 #9 private high school in New Hampshire sets level 3. The school profile publishes no SAT/ACT averages or National Merit counts. The school teaches its own Advanced Topics (AT) courses rather than labeled AP courses (AT Calculus I and II are described as AP Calculus AB and BC equivalents); 77% of junior-year grades were A's. Enrollment, class size and ratio are from the 2025-26 profile."
+      },
+      "math": {
+        "level": 4,
+        "courses": "On campus the ceiling is Advanced Topics Calculus II (AP Calculus BC equivalent). Juniors and seniors accepted to the Malone Schools Online Network can take Multivariable Calculus (year), Linear Algebra (fall) and Differential Equations (spring), all in the 2026-27 MSON catalog; Derryfield covers the cost.",
+        "via": "online consortium (Malone Schools Online Network)",
+        "source": "https://docs.google.com/document/d/1yj734UNOUgafkJSixoD-0XTtnX5w5ewWP2nr_gjU4vA/edit?usp=sharing"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Middle school math courses listed are Mathematics 6, Mathematics 7 and year-long Algebra I, with in-class extensions. The upper school profile adds that Derryfield students earn their geometry credit in middle school, but no separate middle school geometry course is listed.",
+        "source": "https://www.derryfield.org/courses/middle-school/ms-mathematics/"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's upper school athletics page lists every team by season; there is no volleyball for boys or girls. Derryfield is also absent from NHIAA's boys' volleyball alignment.",
+        "source": "https://www.derryfield.org/upper-school/athletics/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Choir and Instrumental Ensemble (students selected for NH All-State and All-Eastern honors ensembles), an upper school play and a musical each year with pit orchestra, drawing, ceramics, digital art and sculpture, and the Lyceum Gallery for student and professional shows.",
+        "source": "https://www.derryfield.org/upper-school/arts/"
+      },
+      "highlights": "The only New Hampshire member of the Malone Schools Online Network, which extends its math past Calculus BC.",
+      "sources": [
+        {
+          "label": "School profile 2025-26",
+          "url": "https://www.derryfield.org/wp-content/uploads/2025/08/FINAL_Profile_25-26.pdf"
+        },
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.derryfield.org/admission/affording-derryfield/"
+        },
+        {
+          "label": "Upper school mathematics courses",
+          "url": "https://www.derryfield.org/courses/upper-school/us-mathematics/"
+        },
+        {
+          "label": "Middle school mathematics courses",
+          "url": "https://www.derryfield.org/courses/middle-school/ms-mathematics/"
+        },
+        {
+          "label": "Upper school academics (MSON)",
+          "url": "https://www.derryfield.org/upper-school/academics/"
+        },
+        {
+          "label": "MSON course catalog 2026-27",
+          "url": "https://docs.google.com/document/d/1yj734UNOUgafkJSixoD-0XTtnX5w5ewWP2nr_gjU4vA/edit?usp=sharing"
+        },
+        {
+          "label": "Upper school athletics",
+          "url": "https://www.derryfield.org/upper-school/athletics/"
+        },
+        {
+          "label": "Upper school arts",
+          "url": "https://www.derryfield.org/upper-school/arts/"
+        },
+        {
+          "label": "NHIAA 2026-27 volleyball manual (boys' alignment)",
+          "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/586/2026/08/17100155/2026-27-Volleyball-PP-APPROVED.pdf"
+        },
+        {
+          "label": "Niche 2027 NH private ranking via Stacker",
+          "url": "https://stacker.com/new-hampshire/best-private-high-schools-new-hampshire"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (Harvard, Stanford, MIT absent from the 2022-25 acceptance list)",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "nicheRank",
+          "math (MSON 2026-27 catalog: Multivariable Calculus, Linear Algebra, Differential Equations)",
+          "math8",
+          "volleyball (no volleyball teams)",
+          "arts",
+          "grades"
+        ]
+      }
+    },
+    {
+      "id": "nh-kimball-union-academy",
+      "name": "Kimball Union Academy",
+      "state": "NH",
+      "city": "Meriden",
+      "metro": null,
+      "website": "https://www.kua.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "9-12, PG",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 339,
+      "enrollmentHS": 339,
+      "gradClassSize": 115,
+      "tuition": {
+        "day": 52500,
+        "boarding": 83300,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Base tuition includes textbooks and meals. Health insurance required; $3,500 international student fee."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 0,
+        "mit": 2,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "The school's college matriculation directory for 2022-2026 lists every destination with a count, down to single students. MIT shows 2; Harvard and Stanford are not on it (Dartmouth 5, Brown 4, Cornell 2, Columbia 1, Yale 1 are).",
+        "source": "https://www.kua.org/college-matriculation-list"
+      },
+      "classSize": 12,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": 28,
+        "note": "Boarding School Review 2026-27 profile; not found on the school's own pages",
+        "source": "https://www.boardingschoolreview.com/kimball-union-academy-profile"
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1360,
+        "actAvg": 31,
+        "nationalMerit": null,
+        "apCount": 20,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Private High School in New Hampshire (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on two criteria: Niche 2027 #3 private high school in New Hampshire, and an average SAT of 1360 / ACT 31. The SAT and ACT averages come from Boarding School Review's 2026-27 listing, not from the school; the school's own 2026-27 profile publishes no test scores or National Merit counts. The profile lists 20 AP courses; the 115 seniors include postgraduates."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Multivariable Calculus, Linear Algebra, AP Calculus BC, AP Statistics",
+        "via": null,
+        "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/169/misc/misc_243908.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's published team list (fall, winter, spring) has no volleyball for boys or girls.",
+        "source": "https://www.kua.org/athletics/kua-athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Flickinger Arts Center and Taylor Gallery; classical, jazz, rock and a cappella ensembles with private instruction; theater and dance; ceramics, studio art, AP Studio Art, AP Art History and AP Music Theory; two-year Arts Scholar certificate program with a senior capstone.",
+        "source": "https://www.kua.org/arts/the-arts-at-kua"
+      },
+      "highlights": "Boarding school of 339 near Dartmouth with Arts, Global and STEM Scholar certificate programs.",
+      "sources": [
+        {
+          "label": "School profile 2026-27 (enrollment, class size, advanced courses)",
+          "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/169/misc/misc_243908.pdf"
+        },
+        {
+          "label": "College matriculation list 2022-2026",
+          "url": "https://www.kua.org/college-matriculation-list"
+        },
+        {
+          "label": "Tuition and fees 2026-27",
+          "url": "https://www.kua.org/admission/tuition-and-financial-aid"
+        },
+        {
+          "label": "Athletics team list",
+          "url": "https://www.kua.org/athletics/kua-athletics"
+        },
+        {
+          "label": "The arts at KUA",
+          "url": "https://www.kua.org/arts/the-arts-at-kua"
+        },
+        {
+          "label": "Music",
+          "url": "https://www.kua.org/arts/performing-arts/music"
+        },
+        {
+          "label": "Boarding School Review profile (acceptance rate, SAT/ACT)",
+          "url": "https://www.boardingschoolreview.com/kimball-union-academy-profile"
+        },
+        {
+          "label": "Niche 2027 NH private ranking via Stacker",
+          "url": "https://stacker.com/new-hampshire/best-private-high-schools-new-hampshire"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (MIT 2; Harvard and Stanford absent from the 2022-26 directory)",
+          "tuition",
+          "academics.satAvg and actAvg (Boarding School Review)",
+          "academics.apCount",
+          "nicheRank",
+          "admitRate",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "math",
+          "volleyball (no volleyball teams)",
+          "arts",
+          "grades",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "nh-coe-brown-northwood-academy",
+      "name": "Coe-Brown Northwood Academy",
+      "state": "NH",
+      "city": "Northwood",
+      "metro": null,
+      "website": "https://coebrown.org",
+      "control": "public",
+      "kind": "Public academy",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "State-approved public academy governed by a board of trustees; serves Northwood, Strafford, Nottingham, Barrington, Deerfield and nearby towns, which send students on a tuition basis",
+      "enrollment": 643,
+      "enrollmentHS": 643,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Sending towns pay tuition on behalf of their residents; no charge to those families."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The school's 'Graduate Acceptances' page names Harvard University among colleges that have accepted and enrolled recent graduates, but gives no counts or years; Stanford and MIT are not on it.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": null,
+        "note": "Public academy; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 13,
+        "nicheGrade": "A",
+        "nicheRank": "#3 Best Public High School in New Hampshire (Niche 2027, via Stacker/AOL)",
+        "usNewsRank": "#6 in New Hampshire, #1,356 National (edition not stated; via College Transitions; in-state rank predates or excludes ASD, #1 in the 2026-27 edition)",
+        "text": "Niche 2027 #3 public high school in New Hampshire sets level 3. No school profile, SAT average or National Merit count was found. The 2026-27 Program of Studies lists 13 AP courses; the school reports a 99% graduation rate and about 80% of graduates continuing to post-secondary education. Enrollment (643) and the 10:1 ratio are Niche's via Stacker/AOL; the school says '650+'. The College Transitions table omits Academy for Science and Design, which reports being #1 in New Hampshire in the 2026-27 edition, so these in-state ranks are from an earlier or differently filtered list."
+      },
+      "math": {
+        "level": 1,
+        "courses": "Calculus (AP), a single AP calculus course that the catalog does not label AB or BC, so it is scored as AB; Calculus I Honors (dual enrollment with SNHU); AP Probability and Statistics. Nothing beyond calculus is listed.",
+        "via": null,
+        "source": "https://coebrown.org/wp-content/uploads/2026/03/Program-of-Studies-2026-2027-revisions.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 4,
+        "text": "NHIAA Division I (the only boys' division) state champion in 2025 (beat Hollis-Brookline in four sets to finish unbeaten) and 2026 (No. 2 seed, came back from 0-2 to beat No. 1 Salem 3-2). Varsity and JV teams.",
+        "source": "https://www.nashuatelegraph.com/sports/high-schools/2026/06/14/hs-finals-roundup-astros-win-lax-title-trinity-wins-baseball-crown/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band (CP and Honors) with pep band and jazz ensemble, Chorus (CP and Honors), guitar and piano, drama, acting and technical theatre courses, CBNA Theatre Company productions, AP Studio Art and a permanent art collection.",
+        "source": "https://coebrown.org/wp-content/uploads/2026/03/Program-of-Studies-2026-2027-revisions.pdf"
+      },
+      "highlights": "Back-to-back NHIAA boys' volleyball champion (2025, 2026) at a public academy founded in 1867.",
+      "sources": [
+        {
+          "label": "Program of Studies 2026-27",
+          "url": "https://coebrown.org/wp-content/uploads/2026/03/Program-of-Studies-2026-2027-revisions.pdf"
+        },
+        {
+          "label": "About (enrollment, sending towns)",
+          "url": "https://coebrown.org/about/"
+        },
+        {
+          "label": "Graduate acceptances",
+          "url": "https://coebrown.org/about/acceptances/"
+        },
+        {
+          "label": "Athletics team list",
+          "url": "https://athletics.coebrown.org/"
+        },
+        {
+          "label": "CBNA band program",
+          "url": "https://sites.google.com/coebrown.net/cbnabandprogram/home"
+        },
+        {
+          "label": "CBNA Theatre",
+          "url": "https://coebrown.org/theatre/"
+        },
+        {
+          "label": "Nashua Telegraph: 2026 finals roundup (boys' volleyball title)",
+          "url": "https://www.nashuatelegraph.com/sports/high-schools/2026/06/14/hs-finals-roundup-astros-win-lax-title-trinity-wins-baseball-crown/"
+        },
+        {
+          "label": "Nashua Telegraph: 2025 Division I boys' volleyball final",
+          "url": "https://www.nashuatelegraph.com/sports/high-schools/2025/06/15/finals-frustration-cavs-see-bid-for-a-fourpeat-come-up-short/"
+        },
+        {
+          "label": "NHIAA 2026-27 volleyball manual (boys' alignment)",
+          "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/586/2026/08/17100155/2026-27-Volleyball-PP-APPROVED.pdf"
+        },
+        {
+          "label": "Niche 2027 NH public ranking via Stacker/AOL",
+          "url": "https://www.aol.com/best-public-high-schools-hampshire-150816150.html"
+        },
+        {
+          "label": "College Transitions: top NH high schools (US News ranks)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-new-hampshire/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "usNewsRank: added caveat about the edition of the College Transitions figures"
+        ],
+        "confirmed": [
+          "hsm (Harvard named without counts; nulls correct)",
+          "academics.apCount (13)",
+          "nicheRank",
+          "enrollment (Niche)",
+          "math (single unlabeled AP Calculus course)",
+          "volleyball (boys' varsity and JV; state champion 2025 and 2026)",
+          "arts",
+          "kind",
+          "studentTeacherRatio (Niche via AOL)"
+        ]
+      }
+    },
+    {
+      "id": "nh-holderness-school",
+      "name": "Holderness School",
+      "state": "NH",
+      "city": "Holderness",
+      "metro": null,
+      "website": "https://www.holderness.org",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 304,
+      "enrollmentHS": 304,
+      "gradClassSize": 85,
+      "tuition": {
+        "day": 55900,
+        "boarding": 82400,
+        "lower": null,
+        "year": "2026-27",
+        "note": null
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 school profile says the class of 2026 (85 students) matriculated to 50 colleges but names none; no matriculation list with counts was found.",
+        "source": null
+      },
+      "classSize": 10,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": 45,
+        "note": "Boarding School Review 2026-27 profile; not found on the school's own pages",
+        "source": "https://www.boardingschoolreview.com/holderness-school-profile"
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1253,
+        "actAvg": 25,
+        "nationalMerit": null,
+        "apCount": 19,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Private High School in New Hampshire (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Niche 2027 #4 private high school in New Hampshire sets level 3. The average SAT of 1253 and ACT of 25 come from Boarding School Review's 2026-27 listing, not from the school, and on their own would be level 2. School profile 2026-27: 19 AP courses, 398 AP exams in 2026 with 81% scoring 3+ and 50% scoring 4 or 5; no test averages or National Merit counts published."
+      },
+      "math": {
+        "level": 4,
+        "courses": "MATH 602 Linear Algebra (offered 2026-27) and MATH 601 Differential Equations, semester courses offered in alternating years after AP Calculus BC",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1787930939/holdernessorg/e0lbdlfef6uzzhsivuva/CurriculumGuide2026-27.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's published team list (fall, winter, spring) has no volleyball for boys or girls.",
+        "source": "https://www.holderness.org/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Music Ensemble and Vocal Studio (four levels each), acting and creative movement, drawing and painting, ceramics, photography, film, AP Art & Design; one arts credit required; Artward Bound brings working artists to campus to work with the whole tenth grade.",
+        "source": "https://resources.finalsite.net/images/v1787930939/holdernessorg/e0lbdlfef6uzzhsivuva/CurriculumGuide2026-27.pdf"
+      },
+      "highlights": "Small Episcopal boarding school (304 students) where every junior does Out Back, a ten-day winter hike in the White Mountains with a three-day solo.",
+      "sources": [
+        {
+          "label": "School profile 2026-27",
+          "url": "https://resources.finalsite.net/images/v1792426289/holdernessorg/wxklhad6dbrzqiwzbiuk/2026_Holderness_SchoolProfile.pdf"
+        },
+        {
+          "label": "Curriculum Guide 2026-27",
+          "url": "https://resources.finalsite.net/images/v1787930939/holdernessorg/e0lbdlfef6uzzhsivuva/CurriculumGuide2026-27.pdf"
+        },
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.holderness.org/admission/tuition-financial-aid"
+        },
+        {
+          "label": "Athletics team list",
+          "url": "https://www.holderness.org/athletics"
+        },
+        {
+          "label": "Mathematics department",
+          "url": "https://www.holderness.org/academics/departments-curriculum/mathematics"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://www.holderness.org/academics/college-counseling"
+        },
+        {
+          "label": "Boarding School Review profile (acceptance rate, SAT/ACT)",
+          "url": "https://www.boardingschoolreview.com/holderness-school-profile"
+        },
+        {
+          "label": "Niche 2027 NH private ranking via Stacker",
+          "url": "https://stacker.com/new-hampshire/best-private-high-schools-new-hampshire"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (no list published; nulls correct)",
+          "tuition",
+          "academics.satAvg and actAvg (Boarding School Review)",
+          "academics.apCount",
+          "nicheRank",
+          "admitRate",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "math (Linear Algebra and Differential Equations in alternate years)",
+          "volleyball (no volleyball teams)",
+          "arts",
+          "grades",
+          "boarding"
+        ]
+      }
+    }
+  ]
+}
