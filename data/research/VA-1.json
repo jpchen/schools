@@ -1,0 +1,1601 @@
+{
+ "state": "VA",
+ "part": 1,
+ "schools": [
+  {
+   "id": "va-thomas-jefferson-high-school-for-science-and-technology",
+   "name": "Thomas Jefferson High School for Science and Technology",
+   "state": "VA",
+   "city": "Alexandria",
+   "metro": "Washington, DC",
+   "website": "https://tjhsst.fcps.edu",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Admission by application only; holistic review of GPA, student portrait sheet, problem-solving essay and experience factors; 550 seats offered per class (FCPS school profile)",
+   "enrollment": 2109,
+   "enrollmentHS": 2109,
+   "gradClassSize": 509,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT matriculation or admit counts found on the school's College and Career Center page or FCPS school profile; none published by a named source opened in this session.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "FCPS profile says 550 seats are offered each year; applicant count / admit rate not found",
+    "source": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:50:::::P0_CURRENT_SCHOOL_ID:300"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1518,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 113,
+     "year": 2026,
+     "source": "https://new.patch.com/virginia/oldtownalexandria/national-merit-scholarship-semifinalists-alexandria-named-2026"
+    },
+    "apCount": 26,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Virginia, #23 nationally (Niche 2027, via Stacker and Patch)",
+    "usNewsRank": "#6 National, #1 Virginia (2026-27)",
+    "text": "US News 2026-27 #6 nationally and #1 in Virginia (Fox 5 DC); Niche 2027 #1 Virginia public and #23 nationally. 113 National Merit semifinalists in the class of 2026 (Patch tally) against a senior class of about 509, roughly 22%. Mean SAT 1518 (774 Math, 743 EBRW) per College Transitions, July 2025, year of the cohort not stated."
+   },
+   "math": {
+    "level": 5,
+    "courses": "AP Calculus AB/BC, Multivariable Calculus, Linear Algebra, Differential Equations, Complex Analysis, Concrete Math, Advanced Mathematical Techniques, Advanced Statistical Models for Data Science",
+    "via": null,
+    "source": "https://tjhsst.fcps.edu/academics/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "VHSL varsity boys' volleyball (FCPS added the sport in 2024-25). Region playoff qualifier all three seasons: No. 1 seed in 2024 (lost region first round to Westfield 3-2), Class 6 Region B semifinalist 2025, Class 6 Region C semifinalist 2026 (lost to West Springfield). No region title or state berth.",
+    "source": "https://www.maxpreps.com/tournament/OCnlajEDGUC1luMetoqqXg/psZhmBMQFUayFLLthqfcYg/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-c.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra (Philharmonia, Symphonic), bands (Symphonic Wind Ensemble, Symphonic Band, Percussion Ensemble), Advanced Mixed Chorus, theatre arts and technical theatre, AP Music Theory, visual art; one fine arts credit required.",
+    "source": "https://tjhsst.fcps.edu/academics/fine-arts"
+   },
+   "highlights": "Regional Governor's School for science and technology; every senior completes a year-long research project in one of the on-campus research labs or through an outside mentorship.",
+   "sources": [
+    {
+     "label": "FCPS School Profile: TJHSST overview (enrollment Nov 2026-27, admissions, features)",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:50:::::P0_CURRENT_SCHOOL_ID:300"
+    },
+    {
+     "label": "FCPS School Profile: TJHSST membership by grade 2026-27",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:105::107:::P0_CURRENT_SCHOOL_ID,P0_EDSL:300,0"
+    },
+    {
+     "label": "TJHSST Mathematics department course list",
+     "url": "https://tjhsst.fcps.edu/academics/mathematics"
+    },
+    {
+     "label": "TJHSST Fine Arts",
+     "url": "https://tjhsst.fcps.edu/academics/fine-arts"
+    },
+    {
+     "label": "TJHSST College and Career Center",
+     "url": "https://tjhsst.fcps.edu/student-services/college-and-career-center"
+    },
+    {
+     "label": "US News 2026-27: TJHSST #6 nationally (Fox 5 DC, 2026-08-18)",
+     "url": "https://www.fox5dc.com/news/2026-2027-best-us-high-school-rankings-2-dc-area-schools-make-top-10"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Virginia (via Stacker, 2026-10-16)",
+     "url": "https://stacker.com/stories/virginia/best-public-high-schools-virginia"
+    },
+    {
+     "label": "Virginia 2026 rankings roundup: Niche #23 nationally (Patch, 2026-12-24)",
+     "url": "https://patch.com/virginia/across-va/vas-best-schools-2026-rankings-elementary-high-schools-colleges"
+    },
+    {
+     "label": "National Merit semifinalists, class of 2026, Alexandria area (Patch, 2025-09-10)",
+     "url": "https://new.patch.com/virginia/oldtownalexandria/national-merit-scholarship-semifinalists-alexandria-named-2026"
+    },
+    {
+     "label": "College Transitions: Fairfax County's top high schools (2025-07-18)",
+     "url": "https://www.collegetransitions.com/blog/fairfax-countys-top-high-schools-a-deep-dive-for-families-focused-on-college-admissions/"
+    },
+    {
+     "label": "MaxPreps: 2026 VHSL boys volleyball Class 6 Region C bracket",
+     "url": "https://www.maxpreps.com/tournament/OCnlajEDGUC1luMetoqqXg/psZhmBMQFUayFLLthqfcYg/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-c.htm"
+    },
+    {
+     "label": "MaxPreps: 2025 VHSL boys volleyball Class 6 Region B bracket",
+     "url": "https://www.maxpreps.com/tournament/Tg-cPW8FxEqeQpUQWm6t6A/ZRhZtzsx_EmR1ZwQz4LWew/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-b.htm"
+    },
+    {
+     "label": "MaxPreps: 2024 VHSL boys volleyball Class 6 Region D bracket",
+     "url": "https://www.maxpreps.com/tournament/EP_pQfY6IEynmkhXC1kDpQ/pGFcBNLkgUGt1705DnwLEg/boys-volleyball-fall-24/2024-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d-(class-6-c-d).htm"
+    },
+    {
+     "label": "FFXnow: FCPS adds varsity boys volleyball for 2024-25",
+     "url": "https://www.ffxnow.com/2024/08/12/fcps-gets-set-for-varsity-boys-volleyball-and-girls-wrestling-programs/"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.apCount"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "selective: removed the list of participating jurisdictions, which is not on the FCPS profile page opened"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.level",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES",
+     "hsm (no published counts found; left null)"
+    ]
+   }
+  },
+  {
+   "id": "va-the-potomac-school",
+   "name": "The Potomac School",
+   "state": "VA",
+   "city": "McLean",
+   "metro": "Washington, DC",
+   "website": "https://www.potomacschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1064,
+   "enrollmentHS": 470,
+   "gradClassSize": 122,
+   "tuition": {
+    "day": 54750,
+    "boarding": null,
+    "lower": 47175,
+    "year": "2026-27",
+    "note": "Grades 9-12 $54,750; K-3 $47,175; grades 4-6 $49,250; grades 7-8 $53,750. Optional Extended Day $5,775 per year (full-time)."
+   },
+   "hsm": {
+    "harvard": 10,
+    "stanford": 5,
+    "mit": 2,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's 'College Matriculation List 2023-2026' in the 2026-27 Academic Profile; same counts on the school's matriculation web page.",
+    "source": "https://resources.finalsite.net/images/v1789652709/potomac/az3pqx7ubm8y6adeon7h/2026-27AcademicProfile.pdf"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1412,
+    "actAvg": 32,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1789652709/potomac/az3pqx7ubm8y6adeon7h/2026-27AcademicProfile.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Private High School in Virginia (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Mean SAT 1412 (90 tested, middle 50% 1320-1520) and mean ACT 32 (38 tested) in the 2026-27 Academic Profile. 7 National Merit semifinalists and 30 commended in the class of 2027 (senior class 122); 9 semifinalists in the class of 2026 per Patch. The school dropped AP in 2022-23 and offers 42 'Advanced' college-level courses instead."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Advanced Calculus 1 and 2, Advanced Linear Algebra, Advanced Probability and Statistics; Honors Precalculus",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1789652709/potomac/az3pqx7ubm8y6adeon7h/2026-27AcademicProfile.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Intermediate School (grades 7-8) math placement not found on the public site",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "School's Upper School athletic offerings list girls' volleyball (varsity and JV) only; no boys' volleyball among the 23 interscholastic programs.",
+    "source": "https://www.potomacschool.org/athletics/offerings"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert band and jazz band, Concert Chorus, handbell ensemble, string orchestra, theater and visual arts; Visual and Performing Arts Concentration (VPAC). Three semesters of arts required.",
+    "source": "https://www.potomacschool.org/the-arts/music"
+   },
+   "highlights": "K-12 day school on a 90-acre McLean campus that replaced AP with its own Advanced courses; concentration programs in science research (SERC), global studies (GPAC), arts (VPAC) and economics/business (EFEB).",
+   "sources": [
+    {
+     "label": "Potomac 2026-27 Academic Profile (PDF)",
+     "url": "https://resources.finalsite.net/images/v1789652709/potomac/az3pqx7ubm8y6adeon7h/2026-27AcademicProfile.pdf"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.potomacschool.org/admission/tuition-financial-aid"
+    },
+    {
+     "label": "College matriculation (past four years)",
+     "url": "https://www.potomacschool.org/academics/college-counseling/matriculation"
+    },
+    {
+     "label": "College Counseling (links the profile)",
+     "url": "https://www.potomacschool.org/academics/college-counseling"
+    },
+    {
+     "label": "Upper School athletic offerings",
+     "url": "https://www.potomacschool.org/athletics/offerings"
+    },
+    {
+     "label": "Upper School mathematics department",
+     "url": "https://www.potomacschool.org/academics/upper-school/academic-departments-curriculum/mathematics"
+    },
+    {
+     "label": "Music program",
+     "url": "https://www.potomacschool.org/the-arts/music"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker, 2026-09-29): rank, 6:1 ratio",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "National Merit semifinalists, class of 2026, McLean (Patch, 2025-09-10)",
+     "url": "https://patch.com/virginia/mclean/66-mclean-seniors-named-2026-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "College Transitions tally of Potomac matriculation (2026-12-11)",
+     "url": "https://www.collegetransitions.com/blog/potomac-school-college-matriculation-four-years/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition.note: the $5,775 fee is Extended Day on the school's tuition page, not bus service"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "va-maggie-l-walker-governors-school",
+   "name": "Maggie L. Walker Governor's School",
+   "state": "VA",
+   "city": "Richmond",
+   "metro": "Richmond",
+   "website": "https://mlwgs.com",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Regional Governor's School for 14 Richmond-area school divisions; competitive application with on-site standardized testing and writing samples (over 1,100 eighth graders for about 200 seats)",
+   "enrollment": 793,
+   "enrollmentHS": 793,
+   "gradClassSize": 198,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school's class of 2026 destination list names Harvard without counts; the alumni matriculation list linked from the profile (bit.ly/alumni-colleges) requires a Google sign-in and could not be opened.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Profile: 'Over 1100 eighth graders competed for approximately 200 seats' (about 18%); exact rate not published",
+    "source": "https://mlwgs.com/wp-content/uploads/2026/10/MLWGS-Profile-2026-2027-FINAL-with-cover.pdf"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1395,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 18,
+     "year": 2026,
+     "source": "https://mlwgs.com/wp-content/uploads/2026/10/MLWGS-Profile-2026-2027-FINAL-with-cover.pdf"
+    },
+    "apCount": 26,
+    "nicheGrade": null,
+    "nicheRank": "#8 Best Public High School in America (Niche 2023, as cited on the school's profile page); not on the Niche 2027 Virginia top 25 reproduced by Stacker",
+    "usNewsRank": null,
+    "text": "Level set by the class of 2026 average SAT of 1395 and ACT of 31 (school profile page, labelled preliminary); the 2026-27 profile PDF table shows SAT 1374 / ACT 29.9. The profile PDF lists 18 National Merit semifinalists and 39 commendations under '2026 Designations', and the profile page gives the same 39 commendations for the class of 2026, so the 18 belongs to the class of 2026 (not 2027); that is under 10% of a class of roughly 190-200. The school cites a Niche 2023 national rank of #8, but it does not appear in the Niche 2027 Virginia list opened (Stacker) and its Niche page could not be opened, so that older rank was not used for the level. Not in the US News 2025-26 Virginia top 25."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, BC and AB+BC; Multivariable Calculus (Intensive); Linear Algebra (Intensive, 0.5); Math Reasoning (Intensive, 0.5); Math Modeling (Intensive); VCU MATH 200/201 and STAT 314 dual enrollment",
+    "via": null,
+    "source": "https://mlwgs.com/wp-content/uploads/2026/10/MLWGS-Profile-2026-2027-FINAL-with-cover.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "VHSL boys' varsity and JV volleyball. Class 4 state semifinalist in 2025 (beat Heritage 3-1 in the quarterfinal, lost to Atlee 1-3) and 2026 (seeded B1, beat Heritage 3-0, lost to Atlee 0-3).",
+    "source": "https://www.maxpreps.com/tournament/spQEHGB8_kae95lGw-wBCg/879uoAVZYE-n-zXw3zxX6g/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-state-brackets-(virginia)-class-4.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra (including audition-based Artist Orchestra), band, jazz band, percussion ensemble, chorus, drama, visual art through Art V, photography, AP Music Theory. 2024 VMEA Blue Ribbon Award with superior ratings for orchestra, band and chorus.",
+    "source": "https://mlwgs.com/about/school-profile/"
+   },
+   "highlights": "Governor's School for Government and International Studies: ten languages offered with two required, a senior seminar or mentorship capstone, and VCU dual-enrollment courses taught on campus.",
+   "sources": [
+    {
+     "label": "MLWGS School Profile page (AY27 overview, class of 2026 results)",
+     "url": "https://mlwgs.com/about/school-profile/"
+    },
+    {
+     "label": "MLWGS 2026-27 School Profile (PDF)",
+     "url": "https://mlwgs.com/wp-content/uploads/2026/10/MLWGS-Profile-2026-2027-FINAL-with-cover.pdf"
+    },
+    {
+     "label": "MLWGS Athletics (lists Volleyball - Boys, varsity and JV)",
+     "url": "https://mlwgs.com/academic-overview/co-curricular-overview/athletics/"
+    },
+    {
+     "label": "MaxPreps: 2026 VHSL boys volleyball Class 4 state bracket",
+     "url": "https://www.maxpreps.com/tournament/spQEHGB8_kae95lGw-wBCg/879uoAVZYE-n-zXw3zxX6g/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-state-brackets-(virginia)-class-4.htm"
+    },
+    {
+     "label": "MaxPreps: 2025 VHSL boys volleyball Class 4 state bracket",
+     "url": "https://www.maxpreps.com/tournament/BUiIW8_c-0-oSlPIMc1-WA/FZ-FOZfFYEeipX8lm6gL2w/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-state-brackets-(virginia)-class-4.htm"
+    },
+    {
+     "label": "MaxPreps: 2024 VHSL boys volleyball Class 4 state bracket (MLWGS not in it)",
+     "url": "https://www.maxpreps.com/tournament/1UYYVNTcAkCem3rpY1QzWw/0eH7plhIXkK0CkJ5sH_B7A/boys-volleyball-fall-24/2024-vhsl-boys-volleyball-state-brackets-(virginia)-class-4.htm"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Virginia (via Stacker; MLWGS absent)",
+     "url": "https://stacker.com/stories/virginia/best-public-high-schools-virginia"
+    },
+    {
+     "label": "US News 2025-26 top 25 Virginia high schools (via Patch; MLWGS absent)",
+     "url": "https://new.patch.com/virginia/mclean/top-25-high-schools-virginia-2025-26-u-s-news-world-report"
+    }
+   ],
+   "dated": [
+    "academics.nicheRank"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.nationalMerit.year: 2027 -> 2026 (profile lists the 18 semifinalists under '2026 Designations' alongside the class of 2026's 39 commendations)",
+     "volleyball.text: removed unverified statement that Class 4 is the lowest of three VHSL boys' volleyball classes; added match scores from the brackets"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "admitRate.note",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit.semifinalists",
+     "academics.apCount",
+     "math",
+     "volleyball.level",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "hsm (alumni list is behind a Google sign-in; left null)"
+    ]
+   }
+  },
+  {
+   "id": "va-basis-independent-mclean",
+   "name": "BASIS Independent McLean",
+   "state": "VA",
+   "city": "McLean",
+   "metro": "Washington, DC",
+   "website": "https://www.basisindependent.com/mclean",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 703,
+   "enrollmentHS": 170,
+   "gradClassSize": 29,
+   "tuition": {
+    "day": 42590,
+    "boarding": null,
+    "lower": 40730,
+    "year": "2027-28",
+    "note": "School's page now lists 2027-28 rates only: grades 5-12 $42,590; K-4 $40,730; PreK $36,330; toddlers $32,460. The 2026-27 schedule was no longer posted."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 3,
+    "mit": 1,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "admit",
+    "floor": true,
+    "note": "Admits, not enrollments, and floors only: the campus posts a list of colleges that accepted each class, without counts. Harvard is on the 2024 and 2026 lists, Stanford on all three, MIT on 2024 only; each appearance is counted as at least one admit.",
+    "source": "https://basisindependent.com/schools/va/mclean/about/blog/celebrating-the-college-acceptance-results-of-bims-class-of-2026/"
+   },
+   "classSize": 13,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1452,
+    "actAvg": 33,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2026,
+     "source": "https://patch.com/virginia/mclean/66-mclean-seniors-named-2026-national-merit-scholarship-semifinalists"
+    },
+    "apCount": 26,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Virginia (Niche 2027, via Stacker); #6 in Niche 2026",
+    "usNewsRank": null,
+    "text": "Level set by the average SAT of 1452 and ACT of 33 reported by College Transitions (Feb 2025), which fall in the level 4 bands. 9 National Merit semifinalists in the class of 2026 (Patch), but the size of that senior class was not found (College Transitions listed 29 seniors in Feb 2025, an earlier class), so the 20% semifinalist criterion could not be verified and was not used. The school's own College Admissions page shows '2026 Outcomes' of 1514 SAT and 34 ACT but does not say whether that is this campus or the whole BASIS Independent network, so it was not used either. Niche 2027 #3 among Virginia private high schools. AP courses begin in grade 9; the 2025-26 campus profile counts 26 AP and 13 post-AP courses."
+   },
+   "math": {
+    "level": 5,
+    "courses": "AP Calculus AB (graduation minimum), then post-AP capstones. The campus's 2025-26 profile lists as recent capstones Linear Algebra & Multivariable Calculus, Differential Equations, Fourier Series, and Graph Theory & Topology.",
+    "via": null,
+    "source": "https://web.archive.org/web/20260815160651/https://basisindependent.com/wp-content/uploads/2025/10/25.26-MCL-School-Profile.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Integrated algebra-and-geometry sequence typically begins by grade 7; the McLean grade 9 schedule lists Algebra & Geometry II as the minimum level, so grade 8 is at least Algebra & Geometry I",
+    "source": "https://www.basisindependent.com/mclean/math"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team. The campus sports page lists Volleyball (fall) and Co-Ed Volleyball (spring), and the 2025-26 school profile identifies the volleyball program as \"both Girl's and Coed\".",
+    "source": "https://web.archive.org/web/20260815160651/https://basisindependent.com/wp-content/uploads/2025/10/25.26-MCL-School-Profile.pdf"
+   },
+   "arts": {
+    "level": 1,
+    "text": "One fine art credit is required. Electives named in the 2024-25 campus profile are AP 2D Art and Design, Art Studio, Drama and Music Production; the 2025-26 profile adds a Theater Tech & Stage Production capstone. No band, orchestra or choir is named for this campus.",
+    "source": "https://web.archive.org/web/20250720200721/https://basisindependent.com/wp-content/uploads/2025/01/BIM-High-School-Profile-2024-25.pdf"
+   },
+   "highlights": "Age 2 through grade 12 school in Tysons on the BASIS curriculum: AP coursework from grade 9, AP Calculus required before senior year, and senior capstones and research projects.",
+   "sources": [
+    {
+     "label": "Tuition & Fees (2027-28)",
+     "url": "https://www.basisindependent.com/mclean/tuition-and-fees"
+    },
+    {
+     "label": "College Admissions (2026 outcomes and acceptances)",
+     "url": "https://www.basisindependent.com/mclean/college-admissions"
+    },
+    {
+     "label": "McLean grades 9-12 sample course schedule 2026-27 (PDF)",
+     "url": "https://www.basisindependent.com/documents/UabgjkMDQy-vhy9n7q4t3g/mclean-grades-9-12-profile.pdf"
+    },
+    {
+     "label": "Math curriculum",
+     "url": "https://www.basisindependent.com/mclean/math"
+    },
+    {
+     "label": "High School overview",
+     "url": "https://www.basisindependent.com/mclean/high-school"
+    },
+    {
+     "label": "Sports & Athletics",
+     "url": "https://www.basisindependent.com/mclean/sports-athletics"
+    },
+    {
+     "label": "Fine Arts",
+     "url": "https://www.basisindependent.com/mclean/fine-arts"
+    },
+    {
+     "label": "National Merit (network-wide figures)",
+     "url": "https://www.basisindependent.com/mclean/national-merit"
+    },
+    {
+     "label": "National Merit semifinalists, class of 2026, McLean (Patch, 2025-09-10)",
+     "url": "https://patch.com/virginia/mclean/66-mclean-seniors-named-2026-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "College Transitions: best private schools in Virginia (2025-02-24)",
+     "url": "https://www.collegetransitions.com/blog/best-private-school-in-virginia/"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker): rank, enrollment 703, 7:1",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "Niche 2026 top 10 private high schools in Virginia (Patch, 2025-10-02)",
+     "url": "https://patch.com/virginia/arlington-va/top-10-private-high-schools-va-revealed-new-ranking"
+    },
+    {
+     "label": "BASIS Independent McLean High School Profile 2025-26 (PDF, Wayback snapshot 2026-08-15)",
+     "url": "https://web.archive.org/web/20260815160651/https://basisindependent.com/wp-content/uploads/2025/10/25.26-MCL-School-Profile.pdf"
+    },
+    {
+     "label": "BASIS Independent McLean High School Profile 2024-25 (PDF, Wayback snapshot 2025-07-20)",
+     "url": "https://web.archive.org/web/20250720200721/https://basisindependent.com/wp-content/uploads/2025/01/BIM-High-School-Profile-2024-25.pdf"
+    },
+    {
+     "label": "BASIS Independent McLean Class of 2024 college acceptances",
+     "url": "https://basisindependent.com/schools/va/mclean/about/blog/class-of-2024-acceptances-to-date/"
+    },
+    {
+     "label": "BASIS Independent McLean Class of 2025 college acceptances",
+     "url": "https://basisindependent.com/schools/va/mclean/about/blog/bim-class-of-2025-college-acceptances-a-private-school-achievement/"
+    },
+    {
+     "label": "BASIS Independent McLean Class of 2026 college acceptances",
+     "url": "https://basisindependent.com/schools/va/mclean/about/blog/celebrating-the-college-acceptance-results-of-bims-class-of-2026/"
+    }
+   ],
+   "dated": [
+    "gradClassSize",
+    "academics.satAvg",
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level: 5 -> 4 (the 20% National Merit share mixed a 2026 semifinalist count with a senior-class size from an earlier year; the verified SAT 1452 / ACT 33 give level 4)",
+     "math.level: 3 -> null (no McLean course catalog; post-AP courses are named only on network pages that say offerings vary by campus)",
+     "2026-12-31: math null -> 5 from the capstone list in the campus's 2025-26 profile",
+     "2026-12-31: volleyball null -> 0 (campus profile: girls and co-ed volleyball only)",
+     "2026-12-31: arts null -> 1 from the campus profiles",
+     "2026-12-31: hsm null -> admit floors from the campus's 2024, 2025 and 2026 acceptance lists",
+     "2026-12-31: enrollmentHS 170, classSize 13 and apCount 26 added from the 2025-26 profile"
+    ],
+    "confirmed": [
+     "tuition",
+     "enrollment",
+     "studentTeacherRatio",
+     "gradClassSize (dated)",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "math8",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "va-episcopal-high-school",
+   "name": "Episcopal High School",
+   "state": "VA",
+   "city": "Alexandria",
+   "metro": "Washington, DC",
+   "website": "https://www.episcopalhighschool.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "boarding",
+   "selective": null,
+   "enrollment": 448,
+   "enrollmentHS": 448,
+   "gradClassSize": null,
+   "tuition": {
+    "day": null,
+    "boarding": 77700,
+    "lower": null,
+    "year": "2026-27",
+    "note": "100% boarding; comprehensive fee $77,700 covers tuition, room and board. No day option."
+   },
+   "hsm": {
+    "harvard": 4,
+    "stanford": 5,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's College Matriculation page for the classes of 2022 through 2026.",
+    "source": "https://www.episcopalhighschool.org/college-matriculation"
+   },
+   "classSize": 11,
+   "studentTeacherRatio": 4,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Private High School in Virginia (Niche 2027, via Stacker); #9 in Niche 2026",
+    "usNewsRank": null,
+    "text": "Level rests on Niche: #7 among Virginia private high schools in the 2027 edition. No SAT/ACT averages are published (College Transitions also lists them as not reported) and no school profile was found. No Episcopal students appear in Patch's class of 2026 National Merit semifinalist list for Alexandria. The school uses its own 'Advanced' courses rather than a published AP count."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Advanced Calculus AB and BC, Advanced Multivariable/Vector Calculus, Advanced Linear Algebra, Advanced Statistics",
+    "via": null,
+    "source": "https://www.episcopalhighschool.org/mathematics-and-computer-science"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's Afternoon Options list of offerings by season shows Girls' Volleyball (varsity and JV) only; no boys' volleyball.",
+    "source": "https://www.episcopalhighschool.org/afternoon-options"
+   },
+   "arts": {
+    "level": 3,
+    "text": "42,000-square-foot Ainslie Arts Center with black box theater, dance studio, recording studio and Pendleton Hall; full orchestra, jazz band, two choirs, percussion group and a cappella groups; three to four main-stage productions a year. Ensembles have performed at Carnegie Hall and the National Cathedral; the National Chamber Players (National Symphony Orchestra members) are in residence.",
+    "source": "https://www.episcopalhighschool.org/visual-and-performing-arts"
+   },
+   "highlights": "Founded 1839 and 100% boarding, a few miles from Washington, DC; 90% of faculty live on campus.",
+   "sources": [
+    {
+     "label": "Costs & Financial Aid (2026-27 comprehensive fee)",
+     "url": "https://www.episcopalhighschool.org/costs-and-financial-aid"
+    },
+    {
+     "label": "College Matriculation, classes of 2022-2026",
+     "url": "https://www.episcopalhighschool.org/college-matriculation"
+    },
+    {
+     "label": "Mathematics and Computer Science courses",
+     "url": "https://www.episcopalhighschool.org/mathematics-and-computer-science"
+    },
+    {
+     "label": "Afternoon Options (sports by season)",
+     "url": "https://www.episcopalhighschool.org/afternoon-options"
+    },
+    {
+     "label": "Teams",
+     "url": "https://www.episcopalhighschool.org/teams"
+    },
+    {
+     "label": "Visual and Performing Arts",
+     "url": "https://www.episcopalhighschool.org/visual-and-performing-arts"
+    },
+    {
+     "label": "FAQs (average class size 11)",
+     "url": "https://www.episcopalhighschool.org/faqs"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.episcopalhighschool.org/college-counseling"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker): rank, enrollment 448, 4:1",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "Niche 2026 top 10 private high schools in Virginia (Patch, 2025-10-02)",
+     "url": "https://patch.com/virginia/arlington-va/top-10-private-high-schools-va-revealed-new-ranking"
+    },
+    {
+     "label": "National Merit semifinalists, class of 2026, Alexandria (Patch)",
+     "url": "https://new.patch.com/virginia/oldtownalexandria/national-merit-scholarship-semifinalists-alexandria-named-2026"
+    },
+    {
+     "label": "College Transitions: best private schools in Virginia (2025-02-24)",
+     "url": "https://www.collegetransitions.com/blog/best-private-school-in-virginia/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "va-st-stephens-and-st-agnes-school",
+   "name": "St. Stephen's and St. Agnes School",
+   "state": "VA",
+   "city": "Alexandria",
+   "metro": "Washington, DC",
+   "website": "https://www.sssas.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1237,
+   "enrollmentHS": 478,
+   "gradClassSize": 115,
+   "tuition": {
+    "day": 57995,
+    "boarding": null,
+    "lower": 46455,
+    "year": "2026-27",
+    "note": "Grade 12 $57,995; grades 9-11 $57,695; grades 6-8 $51,865; grades 3-5 $46,970; K-2 $46,455; age 3 and JK $44,960. Inclusive tuition (lunch and most fees included in the Upper School)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school's 3-Year Matriculation List gives college names without counts; Harvard, Stanford and MIT do not appear on it, but the list does not state that it is complete.",
+    "source": null
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1350,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2026,
+     "source": "https://new.patch.com/virginia/oldtownalexandria/national-merit-scholarship-semifinalists-alexandria-named-2026"
+    },
+    "apCount": 32,
+    "nicheGrade": "A+",
+    "nicheRank": "#16 Best Private High School in Virginia (Niche 2027, via Stacker); #10 in Niche 2026 (Patch)",
+    "usNewsRank": null,
+    "text": "Level set by the average SAT of 1350 (206 responses) and ACT of 30 (66 responses) reported by Niche users, read from a Wayback snapshot of the school's Niche page dated 2025-11-01; the school's own 2026-27 profile publishes no SAT or ACT figures. Niche 2027 #16 among Virginia private high schools (#10 in the 2026 edition). 4 National Merit semifinalists in the class of 2026 (Patch). 32 AP courses listed in the profile."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC (marked as the highest-level course in the 2026-27 profile), AP Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1786971614/sssasorg/mqh0xgvmqz9iph9sqkjt/26-27SSSASPROFILE.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle School math placement not found on the public site",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's teams list has a single fall volleyball program (varsity, JV and two middle school teams) and no boys' volleyball; the 2026 varsity schedule is against girls' teams (Elizabeth Seton, National Cathedral School, Madeira).",
+    "source": "https://www.sssas.org/fs/pages/772"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School chorus, instrumental ensembles and jazz, fall play and spring musical, studio art (AP Studio Art 2D and 3D, AP Art History); Fine Arts Certificate Program with a capstone project.",
+    "source": "https://www.sssas.org/arts"
+   },
+   "highlights": "Age 3 through grade 12 Episcopal day school on three Alexandria campuses, with STEM, World Language and Fine Arts certificate programs and a required senior project.",
+   "sources": [
+    {
+     "label": "SSSAS 2026-27 School Profile (PDF)",
+     "url": "https://resources.finalsite.net/images/v1786971614/sssasorg/mqh0xgvmqz9iph9sqkjt/26-27SSSASPROFILE.pdf"
+    },
+    {
+     "label": "SSSAS 3-Year Matriculation List (PDF)",
+     "url": "https://resources.finalsite.net/images/v1790361977/sssasorg/krua4ifqepoehfuqsgbu/SSSAS3-YearMatriculationList.pdf"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.sssas.org/admission/tuition-and-financial-assistance"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.sssas.org/academics/college-counseling"
+    },
+    {
+     "label": "Athletic teams",
+     "url": "https://www.sssas.org/athletics/teams-schedules"
+    },
+    {
+     "label": "Varsity Volleyball team page",
+     "url": "https://www.sssas.org/fs/pages/772"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.sssas.org/arts"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker): rank, 7:1",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "Niche 2026 top 10 private high schools in Virginia (Patch, 2025-10-02)",
+     "url": "https://patch.com/virginia/arlington-va/top-10-private-high-schools-va-revealed-new-ranking"
+    },
+    {
+     "label": "National Merit semifinalists, class of 2026, Alexandria (Patch, 2025-09-10)",
+     "url": "https://new.patch.com/virginia/oldtownalexandria/national-merit-scholarship-semifinalists-alexandria-named-2026"
+    },
+    {
+     "label": "Niche school page, Wayback snapshot 2025-11-01 (user-reported average SAT/ACT)",
+     "url": "https://web.archive.org/web/20251101020029/https://www.niche.com/k12/st-stephens-and-st-agnes-school-alexandria-va/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.satAvg/actAvg: added Niche user-reported averages (1350 / 30) from a 2025-11-01 Wayback snapshot; level 3 now rests on the SAT band instead of a superseded Niche 2026 state rank (the school is #16 in Niche 2027)",
+     "volleyball.level: null -> 0 (full teams list has no boys' volleyball; the one volleyball program plays girls' schools)"
+    ],
+    "confirmed": [
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "arts",
+     "hsm (list has no counts and omits Harvard/Stanford/MIT; left null)",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "va-langley-high-school",
+   "name": "Langley High School",
+   "state": "VA",
+   "city": "McLean",
+   "metro": "Washington, DC",
+   "website": "https://langleyhs.fcps.edu",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Fairfax County Public Schools attendance area",
+   "enrollment": 2240,
+   "enrollmentHS": 2240,
+   "gradClassSize": 554,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts published on the school's College and Career Center page or FCPS school profile.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1267,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 23,
+     "year": 2026,
+     "source": "https://patch.com/virginia/mclean/66-mclean-seniors-named-2026-national-merit-scholarship-semifinalists"
+    },
+    "apCount": 37,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Virginia (Niche 2027, via Stacker)",
+    "usNewsRank": "#3 Virginia (2025-26)",
+    "text": "Level rests on Niche 2027 (#3 among Virginia public high schools) and US News 2025-26 (#3 in Virginia; national rank not found). Mean SAT 1267 for the class of 2023 per College Transitions. 23 National Merit semifinalists in the class of 2026 (Patch), about 4% of a senior class of roughly 550. 37 AP courses per College Transitions."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB/BC, Multivariable Calculus (AV), Linear Algebra (AV), AP Statistics",
+    "via": null,
+    "source": "https://insys.fcps.edu/CourseCatOnline/courselist/415/10/0/0/0/1"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "VHSL varsity boys' volleyball (FCPS added the sport in 2024-25). Region 6D playoff qualifier each year: lost in the 2024 first round to South County, the 2025 quarterfinal to Oakton and the 2026 quarterfinal to Westfield (3-2).",
+    "source": "https://www.maxpreps.com/tournament/OCnlajEDGUC1luMetoqqXg/JtGiLKGznEigNrn0xP-TLw/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, chorus, orchestra and drama programs with separate course offerings.",
+    "source": "https://langleyhs.fcps.edu/department/performing-arts"
+   },
+   "highlights": "Zoned McLean/Great Falls high school with the largest AP catalog of the Fairfax schools profiled by College Transitions and on-campus multivariable calculus and linear algebra.",
+   "sources": [
+    {
+     "label": "FCPS School Profile overview (enrollment Nov 2026-27)",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:50:::::P0_CURRENT_SCHOOL_ID:020"
+    },
+    {
+     "label": "FCPS School Profile membership by grade 2026-27",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:105::107:::P0_CURRENT_SCHOOL_ID,P0_EDSL:020,0"
+    },
+    {
+     "label": "FCPS course catalog 2027-28: Mathematics",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/415/10/0/0/0/1"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Virginia (via Stacker, 2026-10-16)",
+     "url": "https://stacker.com/stories/virginia/best-public-high-schools-virginia"
+    },
+    {
+     "label": "US News 2025-26 top 25 Virginia high schools (via Patch, 2025-08-19)",
+     "url": "https://new.patch.com/virginia/mclean/top-25-high-schools-virginia-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "FFXnow: FCPS adds varsity boys volleyball for 2024-25",
+     "url": "https://www.ffxnow.com/2024/08/12/fcps-gets-set-for-varsity-boys-volleyball-and-girls-wrestling-programs/"
+    },
+    {
+     "label": "Langley Performing Arts",
+     "url": "https://langleyhs.fcps.edu/department/performing-arts"
+    },
+    {
+     "label": "Langley College and Career Center",
+     "url": "https://langleyhs.fcps.edu/student-services/college-and-career-center"
+    },
+    {
+     "label": "National Merit semifinalists, class of 2026, McLean (Patch, 2025-09-10)",
+     "url": "https://patch.com/virginia/mclean/66-mclean-seniors-named-2026-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "College Transitions: Fairfax County's top high schools (2025-07-18)",
+     "url": "https://www.collegetransitions.com/blog/fairfax-countys-top-high-schools-a-deep-dive-for-families-focused-on-college-admissions/"
+    },
+    {
+     "label": "MaxPreps: 2026 VHSL boys volleyball Class 6 Region D bracket",
+     "url": "https://www.maxpreps.com/tournament/OCnlajEDGUC1luMetoqqXg/JtGiLKGznEigNrn0xP-TLw/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+    },
+    {
+     "label": "MaxPreps: 2025 Class 6 Region D bracket",
+     "url": "https://www.maxpreps.com/tournament/Tg-cPW8FxEqeQpUQWm6t6A/R4FFhKC-kUWd2s6aVOc7aw/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+    },
+    {
+     "label": "MaxPreps: 2024 Class 6 Region D bracket",
+     "url": "https://www.maxpreps.com/tournament/EP_pQfY6IEynmkhXC1kDpQ/pGFcBNLkgUGt1705DnwLEg/boys-volleyball-fall-24/2024-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d-(class-6-c-d).htm"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.usNewsRank",
+    "academics.apCount"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "arts.text: removed a visual-arts statement that is not on the page cited"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.level",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts.level",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "hsm (no published counts found; left null)"
+    ]
+   }
+  },
+  {
+   "id": "va-mclean-high-school",
+   "name": "McLean High School",
+   "state": "VA",
+   "city": "McLean",
+   "metro": "Washington, DC",
+   "website": "https://mcleanhs.fcps.edu",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Fairfax County Public Schools attendance area",
+   "enrollment": 2210,
+   "enrollmentHS": 2210,
+   "gradClassSize": 559,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts published on the school's College and Career Center page or FCPS school profile.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1292,
+    "actAvg": 29.6,
+    "nationalMerit": {
+     "semifinalists": 20,
+     "year": 2026,
+     "source": "https://patch.com/virginia/mclean/66-mclean-seniors-named-2026-national-merit-scholarship-semifinalists"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Virginia (Niche 2027, via Stacker)",
+    "usNewsRank": "#8 Virginia (2025-26)",
+    "text": "Level rests on Niche 2027 (#4 among Virginia public high schools); US News 2025-26 #8 in Virginia (national rank not found). Mean SAT 1292 for the class of 2023 and mean ACT 29.6 (year not stated) per College Transitions. 20 National Merit semifinalists in the class of 2026 (Patch), under 4% of a senior class of roughly 560."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB/BC, Multivariable Calculus (DE), Linear Algebra (DE), Discrete Math, AP Statistics",
+    "via": "dual enrollment (FCPS 'DE' sections in the McLean HS catalog; partner college not named there)",
+    "source": "https://insys.fcps.edu/CourseCatOnline/courselist/438/10/0/0/0/1"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "VHSL varsity boys' volleyball (FCPS added the sport in 2024-25). 2024 Class 6 Region D (Northern Region) champion and Class 6 state semifinalist (beat Grassfield, lost to eventual champion Kellam); 2025 region runner-up and state quarterfinalist; 2026 region semifinalist.",
+    "source": "https://www.maxpreps.com/tournament/1UYYVNTcAkCem3rpY1QzWw/OD75UdY8h0qXXZglUeT4Dw/boys-volleyball-fall-24/2024-vhsl-boys-volleyball-state-brackets-(virginia)-class-6.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choir, orchestra, band and theatre programs.",
+    "source": "https://mcleanhs.fcps.edu/student-life-activities/performing-arts"
+   },
+   "highlights": "Zoned McLean high school whose first-year varsity boys' volleyball team won the 2024 Northern Region title and reached the state semifinals.",
+   "sources": [
+    {
+     "label": "FCPS School Profile overview (enrollment Nov 2026-27)",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:50:::::P0_CURRENT_SCHOOL_ID:030"
+    },
+    {
+     "label": "FCPS School Profile membership by grade 2026-27",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:105::107:::P0_CURRENT_SCHOOL_ID,P0_EDSL:030,0"
+    },
+    {
+     "label": "FCPS course catalog 2027-28: Mathematics",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/438/10/0/0/0/1"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Virginia (via Stacker, 2026-10-16)",
+     "url": "https://stacker.com/stories/virginia/best-public-high-schools-virginia"
+    },
+    {
+     "label": "US News 2025-26 top 25 Virginia high schools (via Patch, 2025-08-19)",
+     "url": "https://new.patch.com/virginia/mclean/top-25-high-schools-virginia-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "FFXnow: FCPS adds varsity boys volleyball for 2024-25",
+     "url": "https://www.ffxnow.com/2024/08/12/fcps-gets-set-for-varsity-boys-volleyball-and-girls-wrestling-programs/"
+    },
+    {
+     "label": "McLean HS course selection (links the school catalog)",
+     "url": "https://mcleanhs.fcps.edu/student-services/course-selection"
+    },
+    {
+     "label": "McLean Performing Arts",
+     "url": "https://mcleanhs.fcps.edu/student-life-activities/performing-arts"
+    },
+    {
+     "label": "McLean College and Career Center",
+     "url": "https://mcleanhs.fcps.edu/student-services/college-and-career-center"
+    },
+    {
+     "label": "National Merit semifinalists, class of 2026, McLean (Patch, 2025-09-10)",
+     "url": "https://patch.com/virginia/mclean/66-mclean-seniors-named-2026-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "College Transitions: Fairfax County's top high schools (2025-07-18)",
+     "url": "https://www.collegetransitions.com/blog/fairfax-countys-top-high-schools-a-deep-dive-for-families-focused-on-college-admissions/"
+    },
+    {
+     "label": "MaxPreps: 2024 VHSL boys volleyball Class 6 state bracket",
+     "url": "https://www.maxpreps.com/tournament/1UYYVNTcAkCem3rpY1QzWw/OD75UdY8h0qXXZglUeT4Dw/boys-volleyball-fall-24/2024-vhsl-boys-volleyball-state-brackets-(virginia)-class-6.htm"
+    },
+    {
+     "label": "MaxPreps: 2024 Class 6 Region D bracket",
+     "url": "https://www.maxpreps.com/tournament/EP_pQfY6IEynmkhXC1kDpQ/pGFcBNLkgUGt1705DnwLEg/boys-volleyball-fall-24/2024-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d-(class-6-c-d).htm"
+    },
+    {
+     "label": "MaxPreps: 2025 Class 6 state bracket",
+     "url": "https://www.maxpreps.com/tournament/BUiIW8_c-0-oSlPIMc1-WA/L9xJ7Dp9i0iPJzQQDbGNMg/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-state-brackets-(virginia)-class-6.htm"
+    },
+    {
+     "label": "MaxPreps: 2025 Class 6 Region D bracket",
+     "url": "https://www.maxpreps.com/tournament/Tg-cPW8FxEqeQpUQWm6t6A/R4FFhKC-kUWd2s6aVOc7aw/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+    },
+    {
+     "label": "MaxPreps: 2026 Class 6 Region D bracket",
+     "url": "https://www.maxpreps.com/tournament/OCnlajEDGUC1luMetoqqXg/JtGiLKGznEigNrn0xP-TLw/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg",
+    "academics.usNewsRank"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.courses: removed Differential Equations, which is not in the McLean HS 2027-28 mathematics catalog (level 4 unchanged: multivariable calculus and linear algebra are listed)",
+     "arts.text: removed a visual-arts statement that is not on the page cited"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math.level",
+     "volleyball",
+     "arts.level",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "hsm (no published counts found; left null)"
+    ]
+   }
+  },
+  {
+   "id": "va-oakton-high-school",
+   "name": "Oakton High School",
+   "state": "VA",
+   "city": "Vienna",
+   "metro": "Washington, DC",
+   "website": "https://oaktonhs.fcps.edu",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Fairfax County Public Schools attendance area",
+   "enrollment": 2632,
+   "enrollmentHS": 2632,
+   "gradClassSize": 665,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts published on the school's College and Career Center page or FCPS school profile.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 25,
+     "year": 2026,
+     "source": "https://patch.com/virginia/vienna/national-merit-scholarship-semifinalists-vienna-oakton-named-2026"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Public High School in Virginia (Niche 2027, via Stacker)",
+    "usNewsRank": "#6 Virginia (2025-26)",
+    "text": "Level rests on Niche 2027 (#5 among Virginia public high schools); US News 2025-26 #6 in Virginia (national rank not found). 25 National Merit semifinalists in the class of 2026 (Patch), under 4% of a senior class of roughly 660. No school-level SAT/ACT average was found."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB/BC, Multivariable Calculus (AV and DE), Linear Algebra (AV and DE), AP Statistics",
+    "via": null,
+    "source": "https://insys.fcps.edu/CourseCatOnline/courselist/458/10/0/0/0/1"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "VHSL varsity boys' volleyball (FCPS added the sport in 2024-25). 2025 Class 6 Region D champion (beat McLean 3-2) and state quarterfinalist; 2024 region runner-up and state quarterfinalist; 2026 region quarterfinalist.",
+    "source": "https://www.maxpreps.com/tournament/Tg-cPW8FxEqeQpUQWm6t6A/R4FFhKC-kUWd2s6aVOc7aw/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Performing arts department of over 600 students: band, chorus, orchestra and theatre arts.",
+    "source": "https://oaktonhs.fcps.edu/department/performing-arts"
+   },
+   "highlights": "Largest of the three zoned Fairfax schools here, with the most National Merit semifinalists of them in the class of 2026 and a 2025 regional boys' volleyball title.",
+   "sources": [
+    {
+     "label": "FCPS School Profile overview (enrollment Nov 2026-27)",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:50:::::P0_CURRENT_SCHOOL_ID:050"
+    },
+    {
+     "label": "FCPS School Profile membership by grade 2026-27",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:105::107:::P0_CURRENT_SCHOOL_ID,P0_EDSL:050,0"
+    },
+    {
+     "label": "FCPS course catalog 2027-28: Mathematics",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/458/10/0/0/0/1"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Virginia (via Stacker, 2026-10-16)",
+     "url": "https://stacker.com/stories/virginia/best-public-high-schools-virginia"
+    },
+    {
+     "label": "US News 2025-26 top 25 Virginia high schools (via Patch, 2025-08-19)",
+     "url": "https://new.patch.com/virginia/mclean/top-25-high-schools-virginia-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "FFXnow: FCPS adds varsity boys volleyball for 2024-25",
+     "url": "https://www.ffxnow.com/2024/08/12/fcps-gets-set-for-varsity-boys-volleyball-and-girls-wrestling-programs/"
+    },
+    {
+     "label": "Oakton Performing Arts",
+     "url": "https://oaktonhs.fcps.edu/department/performing-arts"
+    },
+    {
+     "label": "Oakton College & Career Center",
+     "url": "https://oaktonhs.fcps.edu/student-services/college-career-center"
+    },
+    {
+     "label": "National Merit semifinalists, class of 2026, Vienna/Oakton (Patch, 2025-09-10)",
+     "url": "https://patch.com/virginia/vienna/national-merit-scholarship-semifinalists-vienna-oakton-named-2026"
+    },
+    {
+     "label": "MaxPreps: 2025 VHSL boys volleyball Class 6 Region D bracket",
+     "url": "https://www.maxpreps.com/tournament/Tg-cPW8FxEqeQpUQWm6t6A/R4FFhKC-kUWd2s6aVOc7aw/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+    },
+    {
+     "label": "MaxPreps: 2025 Class 6 state bracket",
+     "url": "https://www.maxpreps.com/tournament/BUiIW8_c-0-oSlPIMc1-WA/L9xJ7Dp9i0iPJzQQDbGNMg/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-state-brackets-(virginia)-class-6.htm"
+    },
+    {
+     "label": "MaxPreps: 2024 Class 6 Region D bracket",
+     "url": "https://www.maxpreps.com/tournament/EP_pQfY6IEynmkhXC1kDpQ/pGFcBNLkgUGt1705DnwLEg/boys-volleyball-fall-24/2024-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d-(class-6-c-d).htm"
+    },
+    {
+     "label": "MaxPreps: 2024 Class 6 state bracket",
+     "url": "https://www.maxpreps.com/tournament/1UYYVNTcAkCem3rpY1QzWw/OD75UdY8h0qXXZglUeT4Dw/boys-volleyball-fall-24/2024-vhsl-boys-volleyball-state-brackets-(virginia)-class-6.htm"
+    },
+    {
+     "label": "MaxPreps: 2026 Class 6 Region D bracket",
+     "url": "https://www.maxpreps.com/tournament/OCnlajEDGUC1luMetoqqXg/JtGiLKGznEigNrn0xP-TLw/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+    }
+   ],
+   "dated": [
+    "academics.usNewsRank"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "arts.text: removed photography / AP Studio Art, which are not on the page cited"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts.level",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "hsm (no published counts found; left null)"
+    ]
+   }
+  },
+  {
+   "id": "va-collegiate-school",
+   "name": "Collegiate School",
+   "state": "VA",
+   "city": "Richmond",
+   "metro": "Richmond",
+   "website": "https://www.collegiate-va.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1698,
+   "enrollmentHS": 564,
+   "gradClassSize": 135,
+   "tuition": {
+    "day": 35430,
+    "boarding": null,
+    "lower": 28670,
+    "year": "2026-27",
+    "note": "Grades 9-12 $35,430; grades 5-8 $32,980; grades 2-4 $29,250; K-1 $28,670; Junior Kindergarten $21,560. Books, supplies and a required Upper School laptop are extra."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 2,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's '2023-26 4-Year College Enrollments' list with a count for every college: MIT 2; Harvard and Stanford do not appear. The separate four-year acceptances list shows Stanford 1 and MIT 2 and no Harvard.",
+    "source": "https://www.collegiate-va.org/college-counseling"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1320,
+    "actAvg": 30,
+    "nationalMerit": null,
+    "apCount": 21,
+    "nicheGrade": "A+",
+    "nicheRank": "#11 Best Private High School in Virginia (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by the average SAT of 1320 (162 responses) and ACT of 30 (81 responses) reported by Niche users, read from a Wayback snapshot of the school's Niche page dated 2023-12-03 (dated). The school publishes no mean scores; its profile gives class of 2027 middle-50% ranges of SAT ERW 600-690 and Math 600-700 and ACT 25-33 (classes of 2024-26: 590-700, 590-720, ACT 26-32). Niche 2027 #11 among Virginia private high schools. 21 AP and 38 Honors courses. College Transitions reports 57 National Merit recognitions over four years without a semifinalist count."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB and BC, Honors Multivariable Calculus, Honors Linear Algebra, Honors Math Modeling, AP Statistics",
+    "via": null,
+    "source": "https://collegiate-va.myschoolapp.com/ftpimages/21/download/download_9889596.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle School math placement not found on the public site",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The teams page lists one volleyball program (varsity, two JV teams and middle school) with no boys' team; its varsity schedule includes the girls' schools St. Catherine's and Saint Gertrude.",
+    "source": "https://www.collegiate-va.org/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "700+ seat Oates Theater and a black box theater, multiple dance studios; jazz band, orchestra and guitar ensembles, choral program with audition-only Camerata, honors music, theatre, dance and studio art.",
+    "source": "https://www.collegiate-va.org/arts-overview"
+   },
+   "highlights": "JK-12 coeducational day school founded in 1915 in Richmond's west end; all seniors complete a required Senior Capstone.",
+   "sources": [
+    {
+     "label": "Collegiate school profile for the class of 2027 (PDF)",
+     "url": "https://collegiate-va.myschoolapp.com/ftpimages/21/download/download_9889596.pdf"
+    },
+    {
+     "label": "College Counseling (class of 2026 and 2023-26 acceptances and enrollments)",
+     "url": "https://www.collegiate-va.org/college-counseling"
+    },
+    {
+     "label": "Tuition & Financial Assistance 2026-27",
+     "url": "https://www.collegiate-va.org/tuition-and-financial-assistance"
+    },
+    {
+     "label": "Teams",
+     "url": "https://www.collegiate-va.org/teams"
+    },
+    {
+     "label": "Varsity volleyball schedule (LIS)",
+     "url": "https://www.collegiaterva.org/volleyball-varsity"
+    },
+    {
+     "label": "Arts overview",
+     "url": "https://www.collegiate-va.org/arts-overview"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker): rank, 8:1",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "College Transitions: best private schools in Virginia (2025-02-24)",
+     "url": "https://www.collegetransitions.com/blog/best-private-school-in-virginia/"
+    },
+    {
+     "label": "Niche school page, Wayback snapshot 2023-12-03 (user-reported average SAT/ACT)",
+     "url": "https://web.archive.org/web/20231203065920/https://www.niche.com/k12/collegiate-school-richmond-va/"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.satAvg/actAvg: added Niche user-reported averages (1320 / 30) from a 2023-12-03 Wayback snapshot, marked dated; level 3 now rests on a rubric criterion instead of a judgment from the middle-50% ranges",
+     "volleyball.text: removed the League of Independent Schools statement, which is not on the pages cited (level 0 unchanged)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "volleyball.level",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

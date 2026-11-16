@@ -1,0 +1,1565 @@
+{
+ "state": "VA",
+ "part": 2,
+ "schools": [
+  {
+   "id": "va-woodberry-forest-school",
+   "name": "Woodberry Forest School",
+   "state": "VA",
+   "city": "Woodberry Forest",
+   "metro": null,
+   "website": "https://www.woodberry.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "boarding",
+   "selective": null,
+   "enrollment": 390,
+   "enrollmentHS": 390,
+   "gradClassSize": 88,
+   "tuition": {
+    "day": null,
+    "boarding": 72300,
+    "lower": null,
+    "year": "2025-26",
+    "note": "All-boarding; no day option. The school's tuition page (opened Dec 2026) still states the 2025-2026 figure of $72,300, covering room, board and all activities with no extra fees. Boarding School Review lists $69,850, so the two sources disagree; the school's own page is used."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's list 'Colleges Admitting Woodberry Graduates, 2024-2026' gives no counts. Harvard is shown in orange (at least one student enrolled), so 1 is a floor. Stanford and MIT do not appear on the list of admitting colleges at all, recorded as 0.",
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/51/misc/misc_243728.pdf"
+   },
+   "classSize": 9,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": 51,
+    "note": "Boarding School Review listing (2026-27 quick facts)",
+    "source": "https://www.boardingschoolreview.com/woodberry-forest-school-profile"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1290,
+    "actAvg": 29,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Virginia (Niche 2027, via Stacker); #7 on Niche 2026 (via Patch)",
+    "usNewsRank": null,
+    "text": "Level 3 on the Niche 2027 rank of #4 among Virginia private high schools. Boarding School Review lists an average SAT of 1290 (25th-75th percentile 1170-1400) and ACT 29, year not stated; the school's own 2026-27 profile publishes no test scores. The school does not use AP labels: honors courses are described as college-level."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Honors Calculus B, then Seminar in Advanced Math: Multivariable Calculus, Linear Algebra; Honors Statistics",
+    "via": null,
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/51/misc/misc_244491.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No volleyball on the school's full Teams and Schedules list (fall: cross country, football, golf, mountain biking, soccer, clay target).",
+    "source": "https://www.woodberry.org/athletics/teams-and-schedules"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Eight music ensembles (beginning and concert band, jazz band, beginning strings, string ensemble, pipe and drum band, chapel choir, the Dozen) with nearly 40% of students taking part; five major theater productions a year; ceramics, drawing, painting, photography, printmaking, sculpture, filmmaking; Baker Gallery; The Talon literary-arts magazine.",
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/51/misc/misc_244491.pdf"
+   },
+   "highlights": "All-boys, all-boarding school on a 1,200-acre campus with a student-run honor system; 95% of faculty live on campus.",
+   "sources": [
+    {
+     "label": "Tuition and tuition assistance (2025-26 figure)",
+     "url": "https://www.woodberry.org/admission/tuition-and-tuition-assistance"
+    },
+    {
+     "label": "2026-2027 School Profile (enrollment, senior class, curriculum, arts)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/51/misc/misc_244491.pdf"
+    },
+    {
+     "label": "Colleges Admitting Woodberry Graduates 2024-2026",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/51/misc/misc_243728.pdf"
+    },
+    {
+     "label": "College counseling page",
+     "url": "https://www.woodberry.org/academics/college-counseling"
+    },
+    {
+     "label": "Teams and schedules (full sports list)",
+     "url": "https://www.woodberry.org/athletics/teams-and-schedules"
+    },
+    {
+     "label": "Arts page",
+     "url": "https://www.woodberry.org/arts"
+    },
+    {
+     "label": "About page",
+     "url": "https://www.woodberry.org/about"
+    },
+    {
+     "label": "Boarding School Review profile (SAT, ACT, class size, ratio, acceptance rate)",
+     "url": "https://www.boardingschoolreview.com/woodberry-forest-school-profile"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker)",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "Niche 2026 top 10 private high schools in Virginia (via Patch)",
+     "url": "https://patch.com/virginia/arlington-va/top-10-private-high-schools-va-revealed-new-ranking"
+    },
+    {
+     "label": "College Transitions: best private schools in Virginia (Feb 2025)",
+     "url": "https://www.collegetransitions.com/blog/best-private-school-in-virginia/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "va-madeira-school",
+   "name": "The Madeira School",
+   "state": "VA",
+   "city": "McLean",
+   "metro": "Washington, DC",
+   "website": "https://www.madeira.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Girls",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 342,
+   "enrollmentHS": 342,
+   "gradClassSize": 88,
+   "tuition": {
+    "day": 60000,
+    "boarding": 77100,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Comprehensive fee that includes meals for boarding and day students."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2021-25",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "From the school's Five-Year Matriculation List, which gives no counts. The list's title on the page reads 'Madeira Graduates 2022-2026' but the heading inside the list itself reads '2021-2025', so the exact five classes are ambiguous; the inner heading is used for the window. Harvard is in bold with an asterisk ('3 or more alums currently enrolled'); Stanford and MIT are listed without bold (1 or 2 each). All three numbers are floors. Separately, the Class of 2026 destinations list (88 graduates, as of July 8, 2026) shows Stanford (no count, so 1) and does not list Harvard or MIT.",
+    "source": "https://www.madeira.org/programs/college-counseling"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 4,
+   "admitRate": {
+    "pct": 37,
+    "note": "Boarding School Review listing (school verified)",
+    "source": "https://www.boardingschoolreview.com/the-madeira-school-profile"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2026,
+     "source": "https://patch.com/virginia/mclean/66-mclean-seniors-named-2026-national-merit-scholarship-semifinalists"
+    },
+    "apCount": 9,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Virginia (Niche 2027, via Stacker); #2 on Niche 2026 (via Patch)",
+    "usNewsRank": null,
+    "text": "Level 3 on the Niche 2027 rank of #6 among Virginia private high schools (#2 on Niche 2026). 4 National Merit semifinalists in the 2026 program from a class of 88 (4.5%). No average SAT or ACT is published by the school. The 2026-27 catalog lists 9 AP courses (Calculus AB and BC, Biology, Chemistry, Physics C: Mechanics, English Literature, French, Latin, Spanish)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC, then Multivariable Calculus, Linear Algebra and Differential Equations (offered in rotation, one per year; Differential Equations in 2026-27, Multivariable next in 2027-28); Statistics",
+    "via": null,
+    "source": "https://www.madeira.org/userfiles/tmsmvc/documents/26-27%20Course%20Catalog/Madeira%20Course%20Catalog%202026-2027_6_29_26.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "Girls' school; the volleyball team listed is a girls' team.",
+    "source": "https://www.madeira.org/programs/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Chamber Orchestra, Madeira Chorus, theater, Madeira Dance Company; studio art in drawing, painting, printmaking, 3D design, ceramics, fashion design; darkroom, digital and alternative-process photography.",
+    "source": "https://www.madeira.org/userfiles/tmsmvc/documents/26-27%20Course%20Catalog/Madeira%20Course%20Catalog%202026-2027_6_29_26.pdf"
+   },
+   "highlights": "Girls' boarding and day school with a four-year Co-Curriculum internship program (including a placement on Capitol Hill) and a modular schedule.",
+   "sources": [
+    {
+     "label": "Madeira at a Glance (enrollment, ratio)",
+     "url": "https://www.madeira.org/about-madeira/madeira-at-a-glance"
+    },
+    {
+     "label": "Tuition and financial aid 2026-27",
+     "url": "https://www.madeira.org/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "College counseling: Class of 2026 destinations and five-year matriculation list",
+     "url": "https://www.madeira.org/programs/college-counseling"
+    },
+    {
+     "label": "Course catalog 2026-27",
+     "url": "https://www.madeira.org/userfiles/tmsmvc/documents/26-27%20Course%20Catalog/Madeira%20Course%20Catalog%202026-2027_6_29_26.pdf"
+    },
+    {
+     "label": "Academics page (average class size 12)",
+     "url": "https://www.madeira.org/programs/academics"
+    },
+    {
+     "label": "Athletics teams",
+     "url": "https://www.madeira.org/programs/athletics/teams"
+    },
+    {
+     "label": "Arts page",
+     "url": "https://www.madeira.org/programs/arts"
+    },
+    {
+     "label": "Boarding School Review profile (acceptance rate)",
+     "url": "https://www.boardingschoolreview.com/the-madeira-school-profile"
+    },
+    {
+     "label": "National Merit semifinalists, McLean, 2026 program (Patch)",
+     "url": "https://patch.com/virginia/mclean/66-mclean-seniors-named-2026-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker)",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "Niche 2026 top 10 private high schools in Virginia (via Patch)",
+     "url": "https://patch.com/virginia/arlington-va/top-10-private-high-schools-va-revealed-new-ranking"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.note: recorded that the page titles the five-year list 2022-2026 while the list's own heading says 2021-2025; counts unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "va-norfolk-academy",
+   "name": "Norfolk Academy",
+   "state": "VA",
+   "city": "Norfolk",
+   "metro": "Hampton Roads",
+   "website": "https://www.norfolkacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "1-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1181,
+   "enrollmentHS": null,
+   "gradClassSize": 117,
+   "tuition": {
+    "day": 30600,
+    "boarding": null,
+    "lower": 24500,
+    "year": "2026-27",
+    "note": "Grades 10-12 $30,600; grades 7-9 $29,100; grades 4-6 $25,900; grades 1-3 $24,500. Bus transportation is extra."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 2,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's College Matriculation 2022-2026 list; counts above 1 are shown in parentheses, MIT is listed with no number (1).",
+    "source": "https://resources.finalsite.net/images/v1795453279/norfolkacademyorg/qawtjhm2wmgcjzyzw9qa/MatriculationList22-26.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1272,
+    "actAvg": 25,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#12 Best Private High School in Virginia (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 2 on the school profile's mean best SAT of 1272 for the class of 2026 (middle 50% 1170-1400; 1300 for 2025, 1308 for 2024); mean ACT 25.0. The school does not label courses AP, but 165 students took 371 AP exams in 2026 with 92% scoring 3 or higher. Student-teacher ratio 8:1 is the Niche figure reproduced by Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Calculus BC, then Linear Algebra and Multivariable Calculus (a year-long course new in 2026-27: linear algebra first semester, multivariable second); Advanced Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1789656826/norfolkacademyorg/l8szgq8k6vqjeexskfb2/2026-2027Profile.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The Middle School course offerings page says Form II (8th grade) students take 'mathematics (typically Algebra 1)' and Form III (9th grade) 'mathematics (typically Geometry)'; 7th grade lists Pre-Algebra. No published 8th-grade geometry option was found.",
+    "source": "https://www.norfolkacademy.org/academics/middle-school/course-offerings"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's list of 74 teams has a single fall volleyball program (varsity, JV, Junior Orange, Bulldog) with no boys' volleyball entry, while every sport offered to both genders is split into Boys and Girls teams.",
+    "source": "https://www.norfolkacademy.org/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, orchestra and new Chamber Orchestra, chorus and Academy Singers, dance, drama with fall and spring plays and a winter musical (100+ students a year), studio art, art history, film studies; 575-seat Johnson Theater, Perrel Art Gallery, dance studios.",
+    "source": "https://www.norfolkacademy.org/fine-arts/fine-arts-faculty-and-facilities"
+   },
+   "highlights": "Founded in 1728; Batten Center for Civic and Global Leadership with five selective Fellows programs and a three-week Maymester.",
+   "sources": [
+    {
+     "label": "About page (2026-27 enrollment)",
+     "url": "https://www.norfolkacademy.org/about"
+    },
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://www.norfolkacademy.org/admissions/tuition-and-financial-aid"
+    },
+    {
+     "label": "2026-2027 School Profile (seniors, SAT/ACT, curriculum)",
+     "url": "https://resources.finalsite.net/images/v1789656826/norfolkacademyorg/l8szgq8k6vqjeexskfb2/2026-2027Profile.pdf"
+    },
+    {
+     "label": "College Matriculation 2022-2026",
+     "url": "https://resources.finalsite.net/images/v1795453279/norfolkacademyorg/qawtjhm2wmgcjzyzw9qa/MatriculationList22-26.pdf"
+    },
+    {
+     "label": "College counseling page",
+     "url": "https://www.norfolkacademy.org/academics/college-counseling"
+    },
+    {
+     "label": "Upper school course catalog",
+     "url": "https://www.norfolkacademy.org/academics/upper-school/tunstall-course-catalog"
+    },
+    {
+     "label": "Athletics teams and schedules",
+     "url": "https://www.norfolkacademy.org/athletics/teams"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://www.norfolkacademy.org/fine-arts"
+    },
+    {
+     "label": "Fine arts faculty and facilities",
+     "url": "https://www.norfolkacademy.org/fine-arts/fine-arts-faculty-and-facilities"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker)",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "Middle School course offerings (8th grade math)",
+     "url": "https://www.norfolkacademy.org/academics/middle-school/course-offerings"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math8: level 2 kept but re-sourced; the original text inferred it from the upper school catalog, now confirmed directly on the Middle School course offerings page ('typically Algebra 1' in 8th grade)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "va-st-christophers-school",
+   "name": "St. Christopher's School",
+   "state": "VA",
+   "city": "Richmond",
+   "metro": "Richmond",
+   "website": "https://www.stchristophers.com",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "JK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1054,
+   "enrollmentHS": 360,
+   "gradClassSize": 97,
+   "tuition": {
+    "day": 36300,
+    "boarding": null,
+    "lower": 28715,
+    "year": "2026-27",
+    "note": "Grades 9-12 $36,300; grades 6-8 $34,150; grades 3-5 $32,050; grades 1-2 $29,465; kindergarten $28,715; junior kindergarten $25,165."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From '2022-2026 Colleges attended by St. Christopher's Graduates' in the upper school profile, which gives a count for every college. Harvard and MIT are not on the list.",
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/231/misc/misc_299579.pdf"
+   },
+   "classSize": 16,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": null,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#23 Best Private High School in Virginia (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "No level assigned: the school publishes only middle-50% SAT ranges for the class of 2026 (EBRW 600-720, Math 560-710) and no average, College Transitions lists its average SAT and ACT as 'Not Reported', and its Niche 2027 state rank (#23 among Virginia private high schools) is outside the top 10, so no rubric criterion can be verified. Verified facts: 25 AP courses; in 2026, 194 students sat 474 AP exams with 85% scoring 3 or higher. Student-teacher ratio 9:1 is the Niche figure reproduced by Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC, then Honors Calculus III and Honors Linear Algebra; AP Statistics, Discrete Math Topics",
+    "via": null,
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/231/misc/misc_299579.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math sequence not found on the pages opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No volleyball on the school's full list of team pages across fall, winter and spring.",
+    "source": "https://www.stchristophers.com/athletics/saints-athletics/team-pages"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Glee Club, Beaux Ties a cappella, concert band, jazz band, orchestra and chamber orchestra (ensembles shared with St. Catherine's), acting, technical theater and directing, ceramics, woodworking, sculpture, digital arts; Arts Center with the 450-seat Ryan Recital Hall and Armfield Gallery.",
+    "source": "https://www.stchristophers.com/arts/arts-facilities"
+   },
+   "highlights": "Largest all-boys school in Virginia; upper school classes are coordinated with sister school St. Catherine's, and nearly every class is coed by senior year.",
+   "sources": [
+    {
+     "label": "Upper School Profile 2026-2027 (enrollment, class size, SAT ranges, AP, curriculum, matriculation)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/231/misc/misc_299579.pdf"
+    },
+    {
+     "label": "Affording StC: tuition 2026-2027",
+     "url": "https://www.stchristophers.com/admissions/affording-stc"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.stchristophers.com/academics/college-counseling"
+    },
+    {
+     "label": "Team pages (full sports list)",
+     "url": "https://www.stchristophers.com/athletics/saints-athletics/team-pages"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.stchristophers.com/arts/music"
+    },
+    {
+     "label": "Arts facilities",
+     "url": "https://www.stchristophers.com/arts/arts-facilities"
+    },
+    {
+     "label": "Middle school page",
+     "url": "https://www.stchristophers.com/academics/middle-school"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker)",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "College Transitions: best private schools in Virginia (Feb 2025)",
+     "url": "https://www.collegetransitions.com/blog/best-private-school-in-virginia/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level: 2 -> null. The level had been estimated from the midpoint of the published middle-50% SAT ranges; no average SAT/ACT, National Merit count or qualifying ranking is published, so no rubric criterion is met literally"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "va-flint-hill-school",
+   "name": "Flint Hill School",
+   "state": "VA",
+   "city": "Oakton",
+   "metro": "Washington, DC",
+   "website": "https://www.flinthill.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "JK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1069,
+   "enrollmentHS": 578,
+   "gradClassSize": 138,
+   "tuition": {
+    "day": 56965,
+    "boarding": null,
+    "lower": 44845,
+    "year": "2026-27",
+    "note": "Upper School (9-12) $56,965 including MacBook Air and lunch; Middle School (7-8) $52,850; Lower School (JK-6) $44,845."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "From the school's College Destinations lists for the classes of 2024, 2025 and 2026, which name colleges without counts. Stanford appears for the class of 2026 (at least 1). Harvard and MIT appear in none of the three destination lists nor in the acceptance lists on the same page.",
+    "source": "https://www.flinthill.org/college-advising/"
+   },
+   "classSize": 18,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1320,
+    "actAvg": 28,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2026,
+     "source": "https://patch.com/virginia/vienna/national-merit-scholarship-semifinalists-vienna-oakton-named-2026"
+    },
+    "apCount": 23,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": null,
+    "text": "Level 3 on the average SAT of 1320 (middle 50% 1210-1450) in the school's 2024-25 profile, for the class of 2025 through September 2024; the same profile gives an average ACT of 28. The school is not in the Niche 2027 Virginia private top 24 reproduced by Stacker. 4 National Merit semifinalists in the 2026 program; 23 AP and 3 post-AP offerings and an average class size of 18 per College Transitions (Feb 2025)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC, then Multivariable Calculus: Post-AP and Linear Algebra: Post-AP; AP Statistics, Discrete Mathematics",
+    "via": null,
+    "source": "https://www.flinthill.org/upper-school/"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math sequence not found on the pages opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics menu lists one fall volleyball program with no boys' entry, while sports offered to both genders (soccer, basketball, lacrosse, tennis) are listed as separate Boys' and Girls' teams.",
+    "source": "https://www.flinthill.org/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band from 4th grade, theatre arts for grades 5-12 with multiple productions a year, studio art, ceramics studio, digital arts (graphic design, animation, photography, video), AP Studio Art; College Transitions counts 63 fine arts courses.",
+    "source": "https://www.flinthill.org/arts/"
+   },
+   "highlights": "JK-12 day school on two Oakton campuses; physics-first science sequence and post-AP math courses.",
+   "sources": [
+    {
+     "label": "Home page (enrollment and ratios by division)",
+     "url": "https://www.flinthill.org/"
+    },
+    {
+     "label": "Tuition and financial aid 2026-27",
+     "url": "https://www.flinthill.org/tuition-and-financial-aid/"
+    },
+    {
+     "label": "College advising: destinations and acceptances, classes of 2024-2026",
+     "url": "https://www.flinthill.org/college-advising/"
+    },
+    {
+     "label": "Upper School curriculum (math and AP course lists)",
+     "url": "https://www.flinthill.org/upper-school/"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.flinthill.org/athletics"
+    },
+    {
+     "label": "Volleyball team page",
+     "url": "https://www.flinthill.org/athletics/athletics-volleyball/"
+    },
+    {
+     "label": "Fine arts program",
+     "url": "https://www.flinthill.org/arts/"
+    },
+    {
+     "label": "National Merit semifinalists, Vienna/Oakton, 2026 program (Patch)",
+     "url": "https://patch.com/virginia/vienna/national-merit-scholarship-semifinalists-vienna-oakton-named-2026"
+    },
+    {
+     "label": "College Transitions: best private schools in Virginia (Feb 2025)",
+     "url": "https://www.collegetransitions.com/blog/best-private-school-in-virginia/"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker)",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "Flint Hill 2024-25 profile (PDF, Wayback snapshot 2025-05-21): SAT/ACT averages, senior class size",
+     "url": "https://web.archive.org/web/20250521192028/https://www.flinthill.org/wp-content/uploads/2024/10/2024-25-Flint-Hill-HS-Profile.pdf"
+    }
+   ],
+   "dated": [
+    "classSize",
+    "academics",
+    "gradClassSize"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: academics.level null -> 3, satAvg 1320 and actAvg 28 from the 2024-25 school profile",
+     "2026-12-31: gradClassSize 138 added from the same profile"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "classSize",
+     "math",
+     "volleyball",
+     "enrollment",
+     "enrollmentHS",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "va-ideaventions-academy",
+   "name": "Ideaventions Academy for Math and Science",
+   "state": "VA",
+   "city": "Reston",
+   "metro": "Washington, DC",
+   "website": "https://www.ideaventionsacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "1-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 80,
+   "enrollmentHS": 27,
+   "gradClassSize": 9,
+   "tuition": {
+    "day": 32750,
+    "boarding": null,
+    "lower": 26750,
+    "year": "2026-27",
+    "note": "2026-27 tuition from the school's tuition page as archived on 2026-05-14: grades 9-12 $32,750; grades 4-8 $30,750; grades 1-3 $26,750. The live page (Dec 2026) now shows only the 2027-28 schedule: grades 9-12 $34,750; grades 4-8 $32,600; grades 1-3 $28,350."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2021-26",
+    "years": 6,
+    "kind": "admit",
+    "floor": false,
+    "note": "The school's 'Classes of 2021-2026 Outcomes' list of acceptances (matriculations starred) does not include Harvard, Stanford or MIT; Princeton is a starred matriculation. Graduating classes are very small (2 to 9 students).",
+    "source": "https://www.ideaventionsacademy.org/college-counseling1.html"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1537,
+    "actAvg": 32.8,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2025,
+     "source": "https://www.ideaventionsacademy.org/uploads/3/1/3/4/31341577/2026_-_2027_ideaventions_academy_school_profile.pdf"
+    },
+    "apCount": 19,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Virginia (Niche 2027, via Stacker); #29 Best Private High School in America (Niche 2027, via Aralia Education); #3 in Virginia on Niche 2026 (via Patch)",
+    "usNewsRank": null,
+    "text": "Level 5 on the school profile's average SAT of 1537 (ACT 32.8) for the classes of 2024-2027; also #29 nationally on Niche's 2027 private high school list as reproduced by Aralia Education. National Merit: 2 finalists in the class of 2025 (3 graduates) and 3 finalists in the class of 2024 (8 graduates); the class of 2027 (9 students) has 4 commended scholars and no semifinalist listed. 19 AP courses; 226 AP exams in five years with a 97.8% pass rate. Student-teacher ratio 5:1 is the Niche figure reproduced by Stacker; middle school class size is capped at 12."
+   },
+   "math": {
+    "level": 5,
+    "courses": "AP Calculus BC, then post-AP Multivariable Calculus, Linear Algebra, Differential Equations and Numerical Methods; college-level Introduction to Proofs and Mathematics for Engineers; Number Theory & Probability",
+    "via": null,
+    "source": "https://www.ideaventionsacademy.org/uploads/3/1/3/4/31341577/2026_-_2027_ideaventions_academy_school_profile.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Algebra I must be completed before 9th grade; the school says students complete Algebra by 8th grade, 'many in 6th or 7th grade or earlier', which puts those students in Honors Geometry or beyond by 8th grade.",
+    "source": "https://www.ideaventionsacademy.org/middle-school---fast-facts.html"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Only co-ed middle and upper school volleyball teams in the Independent Small Schools Athletic Conference; no boys' team.",
+    "source": "https://www.ideaventionsacademy.org/sports.html"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Half-credit electives in digital studio, media and design, art techniques, theater lab, improv and screen acting; at least one fall and one spring play each year. No band, orchestra or choir found.",
+    "source": "https://www.ideaventionsacademy.org/uploads/3/1/3/4/31341577/2026_-_2027_ideaventions_academy_school_profile.pdf"
+   },
+   "highlights": "Tiny STEM school for gifted students (80 students, 27 in grades 9-12) with post-AP math, science and AI research courses; two-time national champion in Advanced Vertical Robotics.",
+   "sources": [
+    {
+     "label": "2026-2027 School Profile (enrollment, test scores, curriculum, class sizes, National Merit)",
+     "url": "https://www.ideaventionsacademy.org/uploads/3/1/3/4/31341577/2026_-_2027_ideaventions_academy_school_profile.pdf"
+    },
+    {
+     "label": "College counseling: scores and Classes of 2021-2026 outcomes",
+     "url": "https://www.ideaventionsacademy.org/college-counseling1.html"
+    },
+    {
+     "label": "Tuition (live page, 2027-28 schedule)",
+     "url": "https://www.ideaventionsacademy.org/tuition.html"
+    },
+    {
+     "label": "Upper school curriculum",
+     "url": "https://www.ideaventionsacademy.org/curriculum.html"
+    },
+    {
+     "label": "Middle School fast facts",
+     "url": "https://www.ideaventionsacademy.org/middle-school---fast-facts.html"
+    },
+    {
+     "label": "Sports",
+     "url": "https://www.ideaventionsacademy.org/sports.html"
+    },
+    {
+     "label": "Arts and theatre",
+     "url": "https://www.ideaventionsacademy.org/arts--theatre.html"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker)",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "Niche 2026 top 10 private high schools in Virginia (via Patch)",
+     "url": "https://patch.com/virginia/arlington-va/top-10-private-high-schools-va-revealed-new-ranking"
+    },
+    {
+     "label": "Tuition 2026-27 (Wayback Machine snapshot, 2026-05-14)",
+     "url": "https://web.archive.org/web/20260514041755/https://www.ideaventionsacademy.org/tuition.html"
+    },
+    {
+     "label": "Niche 2027 top 50 private high schools in America (via Aralia Education)",
+     "url": "https://www.aralia.com/helpful-information/niche-high-school-rankings-2027-the-top-50-private-high-schools-in-america/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition: 2027-28 figures ($34,750 day / $28,350 lower) replaced with the 2026-27 figures ($32,750 / $26,750) found on the archived tuition page; year set to 2026-27",
+     "academics.nicheRank: added Niche 2027 national rank #29 (third-party reproduction)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "va-george-c-marshall-high-school",
+   "name": "George C. Marshall High School",
+   "state": "VA",
+   "city": "Falls Church",
+   "metro": "Washington, DC",
+   "website": "https://marshallhs.fcps.edu",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Fairfax County public school (Marshall pyramid); IB Diploma Programme school",
+   "enrollment": 2040,
+   "enrollmentHS": 2040,
+   "gradClassSize": 571,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard / Stanford / MIT counts published by the school or FCPS were found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1233,
+    "actAvg": 26,
+    "nationalMerit": {
+     "semifinalists": 15,
+     "year": 2026,
+     "source": "https://patch.com/virginia/vienna/national-merit-scholarship-semifinalists-vienna-oakton-named-2026"
+    },
+    "apCount": null,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": "#9 in Virginia (US News 2026-27, via Northern Virginia Magazine; also #9 in 2025-26, via Patch); national rank not found",
+    "text": "Level 2 on the class of 2024 averages in the school's 2024-25 profile: SAT 1233 (621 reading/writing, 612 math) and ACT 26.0. The US News national rank could not be opened, so a higher level could not be checked, and the school is not in the Niche 2027 Virginia public top 25. #9 in Virginia in both the US News 2026-27 and 2025-26 editions; 15 National Merit semifinalists in the 2026 program against a senior class of 571 (2.6%); IB school where the school says about 70% of each graduating class are IB diploma or course candidates."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus the ceiling is IB Math Analysis & Approaches HL 2; the school's catalog also lists AP Calculus BC, Multivariable Calculus DE and Linear Algebra DE through the FCPS Online Campus",
+    "via": "FCPS Online Campus dual-enrollment courses (Multivariable Calculus DE, Linear Algebra DE)",
+    "source": "https://insys.fcps.edu/CourseCatOnline/courselist/435/10/0/0/0/1"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "VHSL Class 6 Region D semifinalist in 2025 (beat Chantilly 3-0, lost to eventual region champion Oakton) and region qualifier in 2024, the first varsity season in Fairfax County; not in the 2026 region bracket.",
+    "source": "https://www.maxpreps.com/tournament/Tg-cPW8FxEqeQpUQWm6t6A/R4FFhKC-kUWd2s6aVOc7aw/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert and symphonic band, wind symphony, jazz and percussion ensembles, four orchestras, four choirs, guitar ensembles; theatre arts and technical theatre through IB Theatre HL; studio art, photography, digital art, ceramics and IB Visual Arts HL.",
+    "source": "https://insys.fcps.edu/CourseCatOnline/courselist/435/3/0/0/0/2"
+   },
+   "highlights": "Fairfax County IB school near Tysons with one of the district's largest IB Diploma cohorts.",
+   "sources": [
+    {
+     "label": "School home page",
+     "url": "https://marshallhs.fcps.edu/"
+    },
+    {
+     "label": "FCPS school profile overview (enrollment Nov 2026)",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:50:::::P0_CURRENT_SCHOOL_ID:070"
+    },
+    {
+     "label": "FCPS school profile membership by grade 2026-27",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:105::107:::P0_CURRENT_SCHOOL_ID,P0_EDSL:070,0"
+    },
+    {
+     "label": "FCPS school profile staffing",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:11:::::P0_CURRENT_SCHOOL_ID,P0_EDSL:070,0"
+    },
+    {
+     "label": "International Baccalaureate at Marshall",
+     "url": "https://marshallhs.fcps.edu/academics/international-baccalaureate-ib"
+    },
+    {
+     "label": "FCPS course catalog 2027-28, Marshall HS mathematics",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/435/10/0/0/0/1"
+    },
+    {
+     "label": "FCPS course catalog 2027-28, Marshall HS music",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/435/3/0/0/0/2"
+    },
+    {
+     "label": "FCPS course catalog 2027-28, Marshall HS theatre",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/435/3/0/0/0/3"
+    },
+    {
+     "label": "FCPS course catalog 2027-28, Marshall HS visual arts",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/435/3/0/0/0/4"
+    },
+    {
+     "label": "Marshall athletics site",
+     "url": "https://www.gcmstatesmensports.com/"
+    },
+    {
+     "label": "MaxPreps 2025 VHSL Class 6 Region D boys volleyball bracket",
+     "url": "https://www.maxpreps.com/tournament/Tg-cPW8FxEqeQpUQWm6t6A/R4FFhKC-kUWd2s6aVOc7aw/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+    },
+    {
+     "label": "MaxPreps 2024 VHSL Class 6 Region D boys volleyball bracket",
+     "url": "https://www.maxpreps.com/tournament/EP_pQfY6IEynmkhXC1kDpQ/pGFcBNLkgUGt1705DnwLEg/boys-volleyball-fall-24/2024-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d-(class-6-c-d).htm"
+    },
+    {
+     "label": "MaxPreps 2026 VHSL Class 6 Region D boys volleyball bracket",
+     "url": "https://www.maxpreps.com/tournament/OCnlajEDGUC1luMetoqqXg/JtGiLKGznEigNrn0xP-TLw/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-d.htm"
+    },
+    {
+     "label": "MaxPreps Virginia boys volleyball playoff brackets",
+     "url": "https://www.maxpreps.com/va/volleyball/boys/playoffs/"
+    },
+    {
+     "label": "National Merit semifinalists, Vienna/Oakton incl. Marshall, 2026 program (Patch)",
+     "url": "https://patch.com/virginia/vienna/national-merit-scholarship-semifinalists-vienna-oakton-named-2026"
+    },
+    {
+     "label": "US News 2025-26 top 25 Virginia high schools (via Patch)",
+     "url": "https://new.patch.com/virginia/mclean/top-25-high-schools-virginia-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Virginia (via Stacker)",
+     "url": "https://stacker.com/stories/virginia/best-public-high-schools-virginia"
+    },
+    {
+     "label": "US News 2026-27 Virginia ranks for Northern Virginia schools (Northern Virginia Magazine, Aug 18, 2026)",
+     "url": "https://northernvirginiamag.com/family/education/2026/08/18/northern-virginia-high-school-ranks-no-6-in-the-u-s/"
+    },
+    {
+     "label": "Marshall HS profile 2024-25 (PDF): SAT/ACT averages, class of 2024",
+     "url": "https://marshallhs.fcps.edu/sites/default/files/media/inline-files/GCMHS%20Profile%202024-2025.pdf"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.usNewsRank: added the newer US News 2026-27 state rank (#9), which the record had missed",
+     "2026-12-31: academics.level null -> 2, satAvg 1233 and actAvg 26 from the 2024-25 school profile (class of 2024)"
+    ],
+    "confirmed": [
+     "hsm (confirmed nothing published was found)",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "va-open-high-school",
+   "name": "Open High School",
+   "state": "VA",
+   "city": "Richmond",
+   "metro": "Richmond",
+   "website": "https://ohs.rvaschools.net",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Richmond Public Schools specialty high school founded in 1972 as an alternative school; admission process not found on the pages opened",
+   "enrollment": 175,
+   "enrollmentHS": 175,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published. The school's at-a-glance sheet names Dartmouth, UVA, William & Mary, Spelman and Richmond as college destinations, without counts.",
+    "source": null
+   },
+   "classSize": 15.1,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 16,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Public High School in Virginia (Niche 2027, via Stacker)",
+    "usNewsRank": "#2 in Virginia (US News 2025-26, via Patch); national rank not found",
+    "text": "Level 3 on the Niche 2027 rank of #6 among Virginia public high schools. US News 2025-26 ranks it #2 in Virginia, but the national rank could not be opened, so a higher level could not be verified. The school's undated at-a-glance sheet lists 16 AP, 8 honors and 19 dual-enrollment courses, an average class size of 15.1 and a 100% graduation rate. No SAT average found. Student-teacher ratio 9:1 is the Niche figure reproduced by Stacker."
+   },
+   "math": {
+    "level": null,
+    "courses": "The division-wide 2025-26 High School Program of Studies tops out at AP Calculus BC, but it does not say which courses Open High itself offers, so the school's ceiling is not confirmed.",
+    "via": null,
+    "source": "https://files.smartsites.parentsquare.com/11846/_25_26highschoolprogramofstudies.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school fields no teams of its own: its at-a-glance sheet says students take part in athletics at their zoned school.",
+    "source": "https://files.smartsites.parentsquare.com/11878/ohs_at-a-glance-1.pdf"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Arts appear only in the Thursday Elective Program (guitar, ceramics, crochet) and a Film Club; no band, orchestra, choir or theater program found.",
+    "source": "https://files.smartsites.parentsquare.com/11878/ohs_at-a-glance-1.pdf"
+   },
+   "highlights": "About 175 students who build individualized schedules and move around the city for classes; teachers and students are on a first-name basis.",
+   "sources": [
+    {
+     "label": "About Our School",
+     "url": "https://ohs.rvaschools.net/about-our-school-2"
+    },
+    {
+     "label": "OHS At-a-Glance (enrollment, class size, advanced courses, athletics)",
+     "url": "https://files.smartsites.parentsquare.com/11878/ohs_at-a-glance-1.pdf"
+    },
+    {
+     "label": "School home page",
+     "url": "https://ohs.rvaschools.net/"
+    },
+    {
+     "label": "VDOE School Quality Profile page",
+     "url": "https://ohs.rvaschools.net/vdoe-school-quality-profile"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Virginia (via Stacker)",
+     "url": "https://stacker.com/stories/virginia/best-public-high-schools-virginia"
+    },
+    {
+     "label": "US News 2025-26 top 25 Virginia high schools (via Patch)",
+     "url": "https://new.patch.com/virginia/mclean/top-25-high-schools-virginia-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Richmond Public Schools 2025-26 High School Program of Studies (PDF)",
+     "url": "https://files.smartsites.parentsquare.com/11846/_25_26highschoolprogramofstudies.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: math.courses filled from the division Program of Studies; level left null (no school-specific course list found)"
+    ],
+    "confirmed": [
+     "tuition",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "classSize",
+     "studentTeacherRatio",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "va-w-t-woodson-high-school",
+   "name": "Carter G. Woodson High School",
+   "state": "VA",
+   "city": "Fairfax",
+   "metro": "Washington, DC",
+   "website": "https://woodsonhs.fcps.edu",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Fairfax County public school",
+   "enrollment": 2498,
+   "enrollmentHS": 2498,
+   "gradClassSize": 607,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard / Stanford / MIT counts published by the school or FCPS were found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": null,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#14 Best Public High School in Virginia (Niche 2027, via Stacker)",
+    "usNewsRank": "#7 in Virginia (US News 2026-27, via Northern Virginia Magazine); #5 in Virginia in 2025-26 (via Patch); national rank not found",
+    "text": "No level assigned: no average SAT/ACT or National Merit count was found, the US News national rank could not be opened (usnews.com did not load), and the Niche 2027 state rank (#14) is outside the top 10. Verified facts: #7 in Virginia in US News 2026-27 (#5 in 2025-26); Niche grade A+; in 2022-23 (newest year in the FCPS profile) 67-82% of juniors and seniors in the two largest student groups took AP courses and about 85% of their exam takers scored 3 or higher. Student-teacher ratio 13:1 is the Niche figure reproduced by Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC, then Multivariable Calculus DE and Linear Algebra DE (one semester each); AP Statistics, Discrete Math",
+    "via": "dual enrollment courses in the school's own course list (partner college not named in the catalog list)",
+    "source": "https://insys.fcps.edu/CourseCatOnline/courselist/534/10/0/0/0/1"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "2026 VHSL Class 6 state semifinalist: Region C runner-up (beat Justice and top seed Robinson, lost the final to West Springfield), beat Independence 3-0 in the state quarterfinal, lost 1-3 to eventual champion Cosby in the semifinal. Not in the 2025 region bracket.",
+    "source": "https://www.maxpreps.com/tournament/spQEHGB8_kae95lGw-wBCg/a-cAbfxNPEelUM8B-3rGXQ/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-state-brackets-(virginia)-class-6.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Three concert bands plus percussion ensemble, six orchestras, six choirs, guitar, AP Music Theory; four levels of theatre arts and technical theatre; studio art, photography, digital art, ceramics and four AP art courses.",
+    "source": "https://insys.fcps.edu/CourseCatOnline/courselist/534/3/0/0/0/2"
+   },
+   "highlights": "Renamed from W. T. Woodson to Carter G. Woodson High School; Niche and MaxPreps still list it as W. T. Woodson or Woodson. Boys' volleyball reached the 2026 VHSL Class 6 state semifinals.",
+   "sources": [
+    {
+     "label": "School home page",
+     "url": "https://woodsonhs.fcps.edu/"
+    },
+    {
+     "label": "FCPS school profile overview (enrollment Nov 2026)",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:50:::::P0_CURRENT_SCHOOL_ID:130"
+    },
+    {
+     "label": "FCPS school profile membership by grade 2026-27",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:105::107:::P0_CURRENT_SCHOOL_ID,P0_EDSL:130,0"
+    },
+    {
+     "label": "FCPS school profile test results (AP 2022-23)",
+     "url": "https://schoolprofiles.fcps.edu/schlprfl/f?p=108:20:::::P0_CURRENT_SCHOOL_ID,P0_EDSL:130,0"
+    },
+    {
+     "label": "FCPS course catalog 2027-28, Woodson HS mathematics",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/534/10/0/0/0/1"
+    },
+    {
+     "label": "FCPS course catalog 2027-28, Woodson HS music",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/534/3/0/0/0/2"
+    },
+    {
+     "label": "FCPS course catalog 2027-28, Woodson HS theatre",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/534/3/0/0/0/3"
+    },
+    {
+     "label": "FCPS course catalog 2027-28, Woodson HS visual arts",
+     "url": "https://insys.fcps.edu/CourseCatOnline/courselist/534/3/0/0/0/4"
+    },
+    {
+     "label": "Woodson athletics site (boys varsity volleyball results)",
+     "url": "https://www.woodsonsports.com/"
+    },
+    {
+     "label": "MaxPreps 2026 VHSL Class 6 state boys volleyball bracket",
+     "url": "https://www.maxpreps.com/tournament/spQEHGB8_kae95lGw-wBCg/a-cAbfxNPEelUM8B-3rGXQ/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-state-brackets-(virginia)-class-6.htm"
+    },
+    {
+     "label": "MaxPreps 2026 VHSL Class 6 Region C boys volleyball bracket",
+     "url": "https://www.maxpreps.com/tournament/OCnlajEDGUC1luMetoqqXg/psZhmBMQFUayFLLthqfcYg/boys-volleyball-fall-26/2026-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-c.htm"
+    },
+    {
+     "label": "MaxPreps 2025 VHSL Class 6 Region C boys volleyball bracket",
+     "url": "https://www.maxpreps.com/tournament/Tg-cPW8FxEqeQpUQWm6t6A/TQJstlx66EmxFBpbgI-F_w/boys-volleyball-fall-25/2025-vhsl-boys-volleyball-region-brackets-(virginia)-class-6-region-c.htm"
+    },
+    {
+     "label": "Performing arts department",
+     "url": "https://woodsonhs.fcps.edu/department/performing-arts"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Virginia (via Stacker)",
+     "url": "https://stacker.com/stories/virginia/best-public-high-schools-virginia"
+    },
+    {
+     "label": "US News 2025-26 top 25 Virginia high schools (via Patch)",
+     "url": "https://new.patch.com/virginia/mclean/top-25-high-schools-virginia-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "US News 2026-27 Virginia ranks for Northern Virginia schools (Northern Virginia Magazine, Aug 18, 2026)",
+     "url": "https://northernvirginiamag.com/family/education/2026/08/18/northern-virginia-high-school-ranks-no-6-in-the-u-s/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "name: 'W. T. Woodson High School' -> 'Carter G. Woodson High School', the name on the school's own website (id left unchanged)",
+     "academics.usNewsRank: updated to the US News 2026-27 state rank (#7); the record only had the 2025-26 rank",
+     "highlights: removed the unsupported claim that 2026 was the program's third varsity season"
+    ],
+    "confirmed": [
+     "hsm (confirmed nothing published was found)",
+     "tuition",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "va-veritas-collegiate-academy",
+   "name": "Veritas Collegiate Academy",
+   "state": "VA",
+   "city": "Arlington",
+   "metro": "Washington, DC",
+   "website": "https://www.veritasacademydc.com",
+   "control": "private",
+   "kind": "Christian",
+   "religion": "Christian (classical)",
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 191,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": null,
+    "boarding": null,
+    "lower": null,
+    "year": null,
+    "note": "No tuition figure is published on the school's website pages opened (admissions page lists only a $395 registration fee)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": null,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "admit",
+    "floor": true,
+    "note": "The school's acceptances page says it covers 'the past four years' and lists colleges without counts; the exact classes are not stated, so the window is approximate. Stanford is listed (at least 1 acceptance). Harvard and MIT are not listed, but the page is a highlights list and does not claim to be complete.",
+    "source": "https://www.veritasacademydc.com/college-mat"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1410,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 30,
+    "nicheGrade": "A+",
+    "nicheRank": "#36 Best Private High School in America (Niche 2027, via Aralia Education); #2 Best Private High School in Virginia (Niche 2027, via Stacker); #1 in Virginia and 58th nationally on Niche 2026 (via Patch)",
+    "usNewsRank": null,
+    "text": "Level 5 on the Niche 2027 national rank of #36 among private high schools, as reproduced in Aralia Education's top-50 table (which names 'Veritas Collegiate Academy, Virginia' without a campus; Stacker's Niche 2027 list has the Arlington campus at #2 in Virginia behind Ideaventions, #29 in the same table, and the Chesapeake campus at #5). Niche 2026 had it 58th nationally per Patch. The school's 2024-25 profile gives an average SAT of 1410 for 2024, which it attributes to Niche rather than its own records. The school says it offers 30 AP courses and had 24 AP Scholars at this campus in 2026. Enrollment of 191 is the Niche figure reproduced by Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB and BC, AP Statistics, then Calculus III (Multivariable Calculus) and Linear Algebra",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1QzDOga9P8nV0tjdLXQiyfDoD2_Ei5HMt/view?usp=sharing"
+   },
+   "math8": {
+    "level": null,
+    "text": "The Logic School (grades 7-8) page describes math only in general terms; no course sequence found.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's sports list has varsity girls' volleyball only; boys' sports are basketball, wrestling, tennis, cross country, swimming, sailing, track and golf.",
+    "source": "https://www.veritasacademydc.com/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Theater program with an annual production, studio art (AP 2D, 3D, Drawing and Art History), music program with AP Music Theory and the Veritas Conservatorium ensembles (founded 2021), classical guitar and dance. The site does not name a band, orchestra or choir specifically.",
+    "source": "https://www.veritasacademydc.com/arts"
+   },
+   "highlights": "Classical Christian K-12 school in Arlington's National Landing, part of an eight-campus network with sister campuses in Chesapeake, China and Hungary; juniors and seniors write and defend a 25-35 page thesis.",
+   "sources": [
+    {
+     "label": "School home page (ratio, AP count, address)",
+     "url": "https://www.veritasacademydc.com/"
+    },
+    {
+     "label": "Niche 2027 announcement",
+     "url": "https://www.veritasacademydc.com/niche-2027"
+    },
+    {
+     "label": "University and college acceptances",
+     "url": "https://www.veritasacademydc.com/college-mat"
+    },
+    {
+     "label": "College guidance",
+     "url": "https://www.veritasacademydc.com/college"
+    },
+    {
+     "label": "2024-25 High School Profile, Arlington campus",
+     "url": "https://drive.google.com/file/d/1QzDOga9P8nV0tjdLXQiyfDoD2_Ei5HMt/view?usp=sharing"
+    },
+    {
+     "label": "AP course listing",
+     "url": "https://www.veritasacademydc.com/ap-courses"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.veritasacademydc.com/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.veritasacademydc.com/arts"
+    },
+    {
+     "label": "Veritas Conservatorium",
+     "url": "https://www.veritasacademydc.com/veritas-conservatorium"
+    },
+    {
+     "label": "Rhetoric School (grades 9-12)",
+     "url": "https://www.veritasacademydc.com/rhetoric"
+    },
+    {
+     "label": "Logic School (grades 7-8)",
+     "url": "https://www.veritasacademydc.com/logic"
+    },
+    {
+     "label": "How to apply",
+     "url": "https://www.veritasacademydc.com/how-to-apply"
+    },
+    {
+     "label": "Our history",
+     "url": "https://www.veritasacademydc.com/our-history"
+    },
+    {
+     "label": "Campus locations (Chesapeake site)",
+     "url": "https://www.veritasca.com/vca-campus-locations"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Virginia (via Stacker)",
+     "url": "https://stacker.com/stories/virginia/best-private-high-schools-virginia"
+    },
+    {
+     "label": "Niche 2026 top 10 private high schools in Virginia (via Patch)",
+     "url": "https://patch.com/virginia/arlington-va/top-10-private-high-schools-va-revealed-new-ranking"
+    },
+    {
+     "label": "Niche 2027 top 50 private high schools in America (via Aralia Education)",
+     "url": "https://www.aralia.com/helpful-information/niche-high-school-rankings-2027-the-top-50-private-high-schools-in-america/"
+    }
+   ],
+   "dated": [
+    "math",
+    "academics"
+   ],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level: 4 -> 5 and academics.nicheRank updated: the Niche 2027 national rank the record said was 'not found' is #36 in a third-party reproduction of Niche's top 50, which meets the level-5 criterion (Niche national top 50)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "tuition (confirmed not published)",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  }
+ ]
+}
