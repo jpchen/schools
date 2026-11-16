@@ -1,0 +1,149 @@
+{
+  "state": "MD",
+  "target": 20,
+  "schools": [
+    {
+      "name": "Montgomery Blair High School",
+      "city": "Silver Spring",
+      "control": "public",
+      "why": "Home of the MCPS science, math and computer science magnet (100 seats per class, competitive admission). Most National Merit semifinalists of any Montgomery County school: 42 in the class of 2025 (MyMCMedia). Niche 2026 #12 public high school in Maryland (Patch)."
+    },
+    {
+      "name": "Poolesville High School",
+      "city": "Poolesville",
+      "control": "public",
+      "why": "Whole-school magnet. Niche 2026 #1 public high school in Maryland and #30 nationally (Patch); US News 2025-26 #4 in Maryland, #272 nationally; 21 National Merit semifinalists in the class of 2025."
+    },
+    {
+      "name": "Holton-Arms School",
+      "city": "Bethesda",
+      "control": "private",
+      "why": "Girls' school. Niche 2027 #4 private high school in Maryland (Stacker); highest reported average SAT among Maryland privates profiled by College Transitions (1440, ACT 32); 5 National Merit semifinalists in the class of 2025, the most of any Montgomery County independent school, from a senior class of about 89."
+    },
+    {
+      "name": "Richard Montgomery High School",
+      "city": "Rockville",
+      "control": "public",
+      "why": "Hosts the countywide criteria-based IB magnet. 24 National Merit semifinalists in the class of 2025 (second among MCPS schools); Niche 2026 #6 public in Maryland; US News 2025-26 #11 in Maryland."
+    },
+    {
+      "name": "River Hill High School",
+      "city": "Columbia",
+      "control": "public",
+      "why": "Zoned Howard County public. 27 National Merit semifinalists in the class of 2025, most in Howard County (Patch); Niche 2026 #3 public in Maryland and #72 nationally; US News 2025-26 #7 in Maryland, #394 nationally."
+    },
+    {
+      "name": "Gilman School",
+      "city": "Baltimore",
+      "control": "private",
+      "why": "Boys' school. Niche 2027 #3 private high school in Maryland (Stacker); included in College Transitions' Maryland private school profile (mean SAT 1345, senior class about 121); the school's counseling page names Princeton, Harvard and Yale among destinations. 2024 MIAA A Conference boys' volleyball champion and 2025 finalist."
+    },
+    {
+      "name": "Georgetown Preparatory School",
+      "city": "North Bethesda",
+      "control": "private",
+      "why": "Jesuit boys' day and boarding school. Niche 2027 #2 private high school in Maryland (Stacker); 3 National Merit semifinalists in the class of 2025; mid-50% SAT 1210-1480 per College Transitions."
+    },
+    {
+      "name": "The Bryn Mawr School",
+      "city": "Baltimore",
+      "control": "private",
+      "why": "Girls' school. Niche #1 private high school in Maryland in both the 2026 and 2027 lists; mid-50% SAT 1240-1490 per College Transitions; 6:1 student-teacher ratio per Niche via Stacker."
+    },
+    {
+      "name": "Walt Whitman High School",
+      "city": "Bethesda",
+      "control": "public",
+      "why": "Zoned MCPS public. US News 2025-26 #2 in Maryland and #130 nationally; Niche 2026 #4 public in Maryland and #80 nationally; 10 National Merit semifinalists in the class of 2025."
+    },
+    {
+      "name": "Winston Churchill High School",
+      "city": "Potomac",
+      "control": "public",
+      "why": "Zoned MCPS public. Niche 2026 #2 public in Maryland and #71 nationally; US News 2025-26 #8 in Maryland, #402 nationally; 10 National Merit semifinalists in the class of 2025."
+    },
+    {
+      "name": "Thomas S. Wootton High School",
+      "city": "Rockville",
+      "control": "public",
+      "why": "Zoned MCPS public. US News 2025-26 #3 in Maryland and #191 nationally; Niche 2026 #8 public in Maryland; 5 National Merit semifinalists in the class of 2025."
+    },
+    {
+      "name": "Walter Johnson High School",
+      "city": "North Bethesda",
+      "control": "public",
+      "why": "Zoned MCPS public. 15 National Merit semifinalists in the class of 2025 (fourth among MCPS schools); Niche 2026 #7 public in Maryland; US News 2025-26 #14 in Maryland."
+    },
+    {
+      "name": "McDonogh School",
+      "city": "Owings Mills",
+      "control": "private",
+      "why": "Coed day and boarding school. Listed first in College Transitions' profile of top Maryland privates (senior class about 165, SAT range 1180-1430); Niche 2027 #18 private high school in Maryland, A+ (Stacker)."
+    },
+    {
+      "name": "Landon School",
+      "city": "Bethesda",
+      "control": "private",
+      "why": "Boys' school. Niche 2027 #12 private high school in Maryland, A+ (Stacker); profiled by College Transitions (average SAT 1345, senior class about 94); 1 National Merit semifinalist in the class of 2025."
+    },
+    {
+      "name": "Stone Ridge School of the Sacred Heart",
+      "city": "Bethesda",
+      "control": "private",
+      "why": "Catholic girls' school. Niche 2027 #5 private high school in Maryland, A+ (Stacker); profiled by College Transitions (average SAT 1324, ACT 28.6, senior class about 85)."
+    },
+    {
+      "name": "Marriotts Ridge High School",
+      "city": "Marriottsville",
+      "control": "public",
+      "why": "Zoned Howard County public. 13 National Merit semifinalists in the class of 2025; Niche 2026 #5 public in Maryland; US News 2025-26 #12 in Maryland."
+    },
+    {
+      "name": "Centennial High School",
+      "city": "Ellicott City",
+      "control": "public",
+      "why": "Zoned Howard County public. 11 National Merit semifinalists in the class of 2025; Niche 2026 #9 public in Maryland; US News 2025-26 #22 in Maryland."
+    },
+    {
+      "name": "Eastern Technical High School",
+      "city": "Essex",
+      "control": "public",
+      "why": "Baltimore County magnet. US News 2025-26 #1 in Maryland and #125 nationally (also #1 in Maryland in the US News STEM ranking per CBS Baltimore); Niche 2026 #11 public in Maryland."
+    },
+    {
+      "name": "The Park School of Baltimore",
+      "city": "Baltimore",
+      "control": "private",
+      "why": "Coed progressive day school. Profiled by College Transitions among top Maryland privates (half of test takers scored 1300+ SAT / 30+ ACT; 367 students in grades 9-12); Niche 2027 #22 private high school in Maryland, A+."
+    },
+    {
+      "name": "Rochambeau, The French International School",
+      "city": "Bethesda",
+      "control": "private",
+      "why": "Coed French international school. Niche 2027 #6 private high school in Maryland, A+ (Stacker). Included on the Niche rank alone; no test-score or matriculation data was opened for it in this selection pass."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "MPSSAA (public schools) does not sponsor boys' volleyball; it is run locally by Montgomery County Public Schools and, for private boys' schools, by the MIAA league",
+    "since": null,
+    "season": "Spring in Montgomery County Public Schools; fall in the MIAA (private schools, championship in early November)",
+    "note": "The MPSSAA volleyball championship page lists only Girls Volleyball (fall) and no boys' state tournament. MCPS records boys' volleyball champions at division and county level only (no region or state level); a May 2016 student-press report called that year's final the 25th annual MCPS county championship, and an MCPS 2026-27 offerings sheet lists varsity and JV boys' volleyball among spring sports. Private boys' schools play in the Maryland Interscholastic Athletic Association, a league rather than a state association, which crowns A and B Conference champions in the fall (2025: Loyola Blakefield in A, Boys' Latin in B; 2024: Gilman in A). The MIAA pages returned 403 to direct fetch, so the MIAA details come from search-result excerpts of those pages. No start year for either competition was found on an official page, so 'since' is null.",
+    "source": "https://www.mpssaa.org/state-championships/volleyball"
+  },
+  "listSources": [
+    { "label": "Niche 2027 best private high schools in Maryland (via Stacker)", "url": "https://stacker.com/stories/maryland/best-private-high-schools-maryland" },
+    { "label": "Niche 2026 best public high schools in Maryland, top 50 (via Patch, 2025-09-29)", "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis" },
+    { "label": "Niche 2023 best public high schools in Maryland (via Stacker; dated, cross-check only)", "url": "https://stacker.com/maryland/best-public-high-schools-maryland" },
+    { "label": "US News 2025-26 top 25 Maryland high schools (via Patch)", "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report" },
+    { "label": "National Merit semifinalists, class of 2025, Montgomery County public and independent schools (MyMCMedia)", "url": "https://www.mymcmedia.org/?p=146843" },
+    { "label": "National Merit semifinalists, class of 2025, Howard County (Patch)", "url": "https://patch.com/maryland/ellicottcity/74-seniors-howard-co-named-national-merit-scholarship-semifinalists-2025" },
+    { "label": "National Merit semifinalists, class of 2026, Baltimore County public schools (Patch)", "url": "https://patch.com/maryland/perryhall/11-baltimore-county-students-are-national-merit-scholarship-semifinalists" },
+    { "label": "National Merit semifinalists 2026, MCPS (schools named, no per-school counts)", "url": "https://www.montgomeryschoolsmd.org/news/mcps-news/2025/09/national-merit-scholarships-semifinalists-2026/" },
+    { "label": "College Transitions: Best Private Schools in Maryland (2025-02-24, unranked profiles with SAT/ACT)", "url": "https://www.collegetransitions.com/blog/best-private-schools-in-maryland/" },
+    { "label": "MPSSAA volleyball state championships (girls only)", "url": "https://www.mpssaa.org/state-championships/volleyball" },
+    { "label": "MCPS athletics: boys' volleyball champions, division and county", "url": "https://www.montgomeryschoolsmd.org/departments/athletics/archive/programs/default/372983/" },
+    { "label": "25th annual MCPS boys' volleyball county championship (The Tide, 2016-05-17)", "url": "https://thermtide.com/3221/popular/boys-volleyball-defeats-sherwood-in-straight-sets-for-mcps-championship/" },
+    { "label": "MIAA volleyball champions (search excerpt only; page returned 403)", "url": "https://www.miaasports.net/championship/volleyball_championship" }
+  ]
+}

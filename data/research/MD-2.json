@@ -1,0 +1,1598 @@
+{
+  "state": "MD",
+  "part": 2,
+  "schools": [
+    {
+      "id": "md-thomas-s-wootton-high-school",
+      "name": "Thomas S. Wootton High School",
+      "state": "MD",
+      "city": "Rockville",
+      "metro": "Washington, DC",
+      "website": "https://www.montgomeryschoolsmd.org/schools/woottonhs/",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Montgomery County public school (Wootton cluster); no admission test",
+      "enrollment": 1911,
+      "enrollmentHS": 1911,
+      "gradClassSize": 534,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard / Stanford / MIT counts published by the school or MCPS were found.",
+        "source": null
+      },
+      "classSize": 21.4,
+      "studentTeacherRatio": 13.8,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1288,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2025,
+          "source": "https://www.mymcmedia.org/?p=146843"
+        },
+        "apCount": null,
+        "nicheGrade": null,
+        "nicheRank": "#8 Best Public High School in Maryland (Niche 2026, via Patch)",
+        "usNewsRank": "#5 in Maryland, #259 National (US News 2026-27); was #3 in Maryland, #191 National in 2025-26",
+        "text": "Level 3 on the Niche 2026 rank of #8 among Maryland public high schools. US News 2026-27 ranks it #259 nationally (#5 in Maryland), outside the national top 250; it was #191 in the 2025-26 list. The newest MCPS 'Schools at a Glance' sheet that could be opened gives a mean SAT of 1288 (634 ERW / 654 math, 75.1% tested) for the class of 2022; 5 National Merit semifinalists in the class of 2025."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus BC, then Multivariable Calculus (also AP Statistics)",
+        "via": null,
+        "source": "https://www.montgomeryschoolsmd.org/siteassets/schools/high-schools/r-w/woottonhs/uploadedfiles/academics/math/course20sequence20revised2020151.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 3,
+        "text": "MCPS county champion in 2024-25 (spring 2025) and 2022-23; MCPS North Division champion in 2023-24 and 2024-25. Boys' volleyball is not an MPSSAA state sport, so the county title is the highest one available to Montgomery County public schools.",
+        "source": "https://drive.google.com/open?id=1D50pwexF76-Ggwbhsgu_tEIg_NiUFY7RcSdPP8oaFSE"
+      },
+      "arts": {
+        "level": 2,
+        "text": "MCPS Humanities and Arts signature program. Jazz Band, Symphonic and Concert Band, Symphonic and Concert Orchestra, Chorus and Chamber Singers, AP Music Theory; theatre through Advanced Acting, Play Directing, Stage Design and Musical Theatre; ceramics, studio art, photography (AP levels) and fashion.",
+        "source": "https://www.montgomeryschoolsmd.org/schools/woottonhs/academics/arts/"
+      },
+      "highlights": "Two-time National Blue Ribbon school; MCPS boys' volleyball county champion in spring 2025.",
+      "sources": [
+        {
+          "label": "School home page",
+          "url": "https://www.montgomeryschoolsmd.org/schools/woottonhs/"
+        },
+        {
+          "label": "School info page (Blue Ribbon, AP and college-going statements)",
+          "url": "https://www.montgomeryschoolsmd.org/schools/woottonhs/schoolinfo/info/"
+        },
+        {
+          "label": "MCPS Schools at a Glance, Wootton HS (2022-23 enrollment, class size, staff ratio; class of 2022 SAT)",
+          "url": "https://ww2.montgomeryschoolsmd.org/departments/regulatoryaccountability/glance/currentyear/schools/04234.pdf"
+        },
+        {
+          "label": "Wootton recommended math course sequences (revised 2015)",
+          "url": "https://www.montgomeryschoolsmd.org/siteassets/schools/high-schools/r-w/woottonhs/uploadedfiles/academics/math/course20sequence20revised2020151.pdf"
+        },
+        {
+          "label": "MCPS 2026-27 course catalog, MV Calc/Dif Eq (MAT2038)",
+          "url": "https://coursecatalog.montgomeryschoolsmd.org/CourseDetails/Index/MAT2038A"
+        },
+        {
+          "label": "Wootton arts department",
+          "url": "https://www.montgomeryschoolsmd.org/schools/woottonhs/academics/arts/"
+        },
+        {
+          "label": "MCPS boys' volleyball county champions",
+          "url": "https://drive.google.com/open?id=1D50pwexF76-Ggwbhsgu_tEIg_NiUFY7RcSdPP8oaFSE"
+        },
+        {
+          "label": "MCPS boys' volleyball division champions",
+          "url": "https://drive.google.com/open?id=17-Wxh8Lg8El2uFERY-HYXXLbbE_158E4BR6o0yB5qKo"
+        },
+        {
+          "label": "MCPS athletics boys' volleyball page",
+          "url": "https://www.mcpsathleticzone.com/mcps-sports/boys-volleyball/"
+        },
+        {
+          "label": "MaxPreps Wootton boys volleyball",
+          "url": "https://www.maxpreps.com/md/rockville/wootton-patriots/volleyball/boys/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2025, Montgomery County (MyMCMedia)",
+          "url": "https://www.mymcmedia.org/?p=146843"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "US News 2026-2027 Best High Schools in Maryland (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/maryland/rankings"
+        }
+      ],
+      "dated": [
+        "enrollment",
+        "enrollmentHS",
+        "gradClassSize",
+        "classSize",
+        "studentTeacherRatio",
+        "academics",
+        "math"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.usNewsRank updated to the current US News 2026-27 list (#5 MD, #259 national); the file had only the 2025-26 rank (#191)",
+          "academics.level 4 -> 3: the current US News national rank (#259) is outside the 51-250 band, so the strongest verified criterion is Niche top 10 in state (#8, Niche 2026)",
+          "academics.text rewritten to match; removed the unverified \"79.0% of graduates scoring 3+ on an AP exam\" figure"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-walter-johnson-high-school",
+      "name": "Walter Johnson High School",
+      "state": "MD",
+      "city": "North Bethesda",
+      "metro": "Washington, DC",
+      "website": "https://www.montgomeryschoolsmd.org/schools/wjhs/",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Montgomery County public school (Walter Johnson cluster); no admission test",
+      "enrollment": 2942,
+      "enrollmentHS": 2942,
+      "gradClassSize": 729,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard / Stanford / MIT counts published by the school or MCPS were found; the school profile link on the school site points to a local file and does not open.",
+        "source": null
+      },
+      "classSize": 25.6,
+      "studentTeacherRatio": 14.5,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1192,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 15,
+          "year": 2025,
+          "source": "https://www.mymcmedia.org/?p=146843"
+        },
+        "apCount": null,
+        "nicheGrade": null,
+        "nicheRank": "#7 Best Public High School in Maryland (Niche 2026, via Patch)",
+        "usNewsRank": "#14 in Maryland, #579 National (US News 2026-27)",
+        "text": "Level 3 on the Niche 2026 rank of #7 among Maryland public high schools. The newest MCPS 'Schools at a Glance' sheet that could be opened gives a mean SAT of 1192 (604 ERW / 588 math, 78.8% tested) for the class of 2022; 15 National Merit semifinalists in the class of 2025."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus BC, then Multivariable Calculus & Differential Equations (one year-long course); AP Statistics",
+        "via": null,
+        "source": "https://www.montgomeryschoolsmd.org/schools/wjhs/departments/math/"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "MCPS county champion in 2016-17, 2017-18 and 2018-19 (spring 2019); MCPS Blue Division champion in 2021-22. Fields a varsity team each spring; no county or division title in 2024-2026.",
+        "source": "https://drive.google.com/open?id=1D50pwexF76-Ggwbhsgu_tEIg_NiUFY7RcSdPP8oaFSE"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Band, Symphonic Band, Wind Ensemble, Jazz Ensemble, orchestras and choirs, piano, guitar, music technology and AP Music Theory; visual arts, art history and dance. Ensemble names are from the school's 2020-21 music course bulletin.",
+        "source": "https://www.montgomeryschoolsmd.org/schools/wjhs/departments/music/"
+      },
+      "highlights": "AP Capstone Diploma program; three straight MCPS boys' volleyball county titles in 2017-2019.",
+      "sources": [
+        {
+          "label": "School home page",
+          "url": "https://www.montgomeryschoolsmd.org/schools/wjhs/"
+        },
+        {
+          "label": "MCPS Schools at a Glance, Walter Johnson HS (2022-23 enrollment, class size, staff ratio; class of 2022 SAT)",
+          "url": "https://ww2.montgomeryschoolsmd.org/departments/regulatoryaccountability/glance/currentyear/schools/04424.pdf"
+        },
+        {
+          "label": "WJ math department (course list)",
+          "url": "https://www.montgomeryschoolsmd.org/schools/wjhs/departments/math/"
+        },
+        {
+          "label": "WJ math course bulletin 2020-21 (sequences)",
+          "url": "https://www.montgomeryschoolsmd.org/siteassets/schools/high-schools/r-w/wjhs/coursebook/mathematics-department-20-21.pdf"
+        },
+        {
+          "label": "MCPS 2026-27 course catalog, MV Calc/Dif Eq (MAT2038)",
+          "url": "https://coursecatalog.montgomeryschoolsmd.org/CourseDetails/Index/MAT2038A"
+        },
+        {
+          "label": "WJ music department",
+          "url": "https://www.montgomeryschoolsmd.org/schools/wjhs/departments/music/"
+        },
+        {
+          "label": "WJ music course bulletin 2020-21",
+          "url": "https://www.montgomeryschoolsmd.org/siteassets/schools/high-schools/r-w/wjhs/coursebook/music-department-20-21.pdf"
+        },
+        {
+          "label": "WJ art department",
+          "url": "https://www.montgomeryschoolsmd.org/schools/wjhs/departments/art/"
+        },
+        {
+          "label": "MCPS boys' volleyball county champions",
+          "url": "https://drive.google.com/open?id=1D50pwexF76-Ggwbhsgu_tEIg_NiUFY7RcSdPP8oaFSE"
+        },
+        {
+          "label": "MCPS boys' volleyball division champions",
+          "url": "https://drive.google.com/open?id=17-Wxh8Lg8El2uFERY-HYXXLbbE_158E4BR6o0yB5qKo"
+        },
+        {
+          "label": "MaxPreps Walter Johnson boys volleyball 2025-26 schedule",
+          "url": "https://www.maxpreps.com/md/bethesda/walter-johnson-wildcats/volleyball/boys/25-26/schedule/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2025, Montgomery County (MyMCMedia)",
+          "url": "https://www.mymcmedia.org/?p=146843"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "US News 2026-2027 Best High Schools in Maryland (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/maryland/rankings"
+        }
+      ],
+      "dated": [
+        "enrollment",
+        "enrollmentHS",
+        "gradClassSize",
+        "classSize",
+        "studentTeacherRatio",
+        "academics",
+        "arts"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.usNewsRank updated to the current US News 2026-27 list (#14 MD, #579 national); the file had the 2025-26 list with no national rank",
+          "highlights: removed \"APEX Scholars signature program\", which could not be found on the school pages opened"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-mcdonogh-school",
+      "name": "McDonogh School",
+      "state": "MD",
+      "city": "Owings Mills",
+      "metro": "Baltimore",
+      "website": "https://www.mcdonogh.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 1445,
+      "enrollmentHS": 670,
+      "gradClassSize": 174,
+      "tuition": {
+        "day": 44600,
+        "boarding": 59500,
+        "lower": 37700,
+        "year": "2026-27",
+        "note": "Tuition includes bus transportation and lunch. Boarding is five-day only (Monday to Friday, Upper School): the school lists a $14,900 full-year boarding charge separately from the $44,600 grades 9-12 tuition, and the boarding figure here is the sum of the two. Lower figure is kindergarten/prefirst; prekindergarten is $26,800."
+      },
+      "hsm": {
+        "harvard": 3,
+        "stanford": 7,
+        "mit": 0,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School's four-year matriculation list for the classes of 2023-2026 (655 graduates, 193 institutions, each with a count, including schools with one student). MIT does not appear on it, so it is recorded as 0. Class of 2026 alone: Harvard 1, Stanford 0, MIT 0.",
+        "source": "https://www.mcdonogh.org/academics/college-counseling/college-choices"
+      },
+      "classSize": 16,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#18 Best Private High School in Maryland (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "The school publishes no average: its 2026-27 profile gives class of 2026 middle-50% ranges of SAT 1230-1480 (141 tested) and ACT 27-34 (29 tested). Level 3 is assigned from those ranges, which centre on the level-3 band. McDonogh dropped the AP curriculum in 2022-23 and labels its top courses Honors and Advanced, many eligible for dual college credit."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Calculus Accelerated, Differential Equations & Advanced Integration, Linear Algebra, Series/Power Series/Polar & Parametric Equations, and Topics in Advanced Mathematics (a one-semester proof-based survey of number theory, set theory, graph theory, abstract algebra and complex variables); Advanced Statistics",
+        "via": null,
+        "source": "https://www.mcdonogh.org/formengine/forms/374.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Accelerated track, by teacher recommendation from sixth grade, puts seventh graders in Algebra I and eighth graders in Geometry; the standard eighth-grade course is algebra.",
+        "source": "https://www.mcdonogh.org/academics/middle-school/curriculum"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's fall, winter and spring team lists show one volleyball team, in the fall, and the school's own team listing tags it as a girls' team (varsity, JV and middle school). No boys' volleyball team.",
+        "source": "https://www.mcdonogh.org/athletics/teams-schedules/season/fall"
+      },
+      "arts": {
+        "level": 2,
+        "text": "PK-12 program: choirs, concert band, jazz band, string orchestra, a cappella groups, music technology; theatre in the Ceres M. Horn Theatre; dance through a Dance Company; studio art, fashion, photography and movie-making with a Senior Art Capstone shown in the Tuttle Gallery.",
+        "source": "https://www.mcdonogh.org/arts"
+      },
+      "highlights": "800-acre campus with a five-day boarding option for Upper School students; 31 varsity teams; dual-credit courses taught on campus with Washington College, Notre Dame of Maryland and St. Mary's College of Maryland.",
+      "sources": [
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.mcdonogh.org/admissions/tuition-financial-aid"
+        },
+        {
+          "label": "School profile 2026-27 (enrollment, test ranges, class of 2026 matriculations)",
+          "url": "https://www.mcdonogh.org/formengine/forms/402.pdf"
+        },
+        {
+          "label": "Four-year matriculations, classes of 2023-2026",
+          "url": "https://www.mcdonogh.org/academics/college-counseling/college-choices"
+        },
+        {
+          "label": "Upper School Course Description Guide 2026-27",
+          "url": "https://www.mcdonogh.org/formengine/forms/374.pdf"
+        },
+        {
+          "label": "Middle School curriculum",
+          "url": "https://www.mcdonogh.org/academics/middle-school/curriculum"
+        },
+        {
+          "label": "About (class size, ratio)",
+          "url": "https://www.mcdonogh.org/about"
+        },
+        {
+          "label": "Fall teams",
+          "url": "https://www.mcdonogh.org/athletics/teams-schedules/season/fall"
+        },
+        {
+          "label": "Winter teams",
+          "url": "https://www.mcdonogh.org/athletics/teams-schedules/season/winter"
+        },
+        {
+          "label": "Spring teams",
+          "url": "https://www.mcdonogh.org/athletics/teams-schedules/season/spring"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.mcdonogh.org/arts"
+        },
+        {
+          "label": "Five-day boarding",
+          "url": "https://www.mcdonogh.org/student-life/boarding"
+        },
+        {
+          "label": "Niche 2027 best private high schools in Maryland (via Stacker)",
+          "url": "https://stacker.com/stories/maryland/best-private-high-schools-maryland"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball: level 0 kept, but the MaxPreps page would not load, so the text now rests only on the school's own team list (volleyball is tagged girls) and the MaxPreps source was dropped",
+          "no value changed. Note: academics.level 3 rests on the midpoint of the published middle-50% ranges (SAT 1230-1480, ACT 27-34), because the school publishes no average"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics (ranges, no-AP statement, nicheRank)",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-landon-school",
+      "name": "Landon School",
+      "state": "MD",
+      "city": "Bethesda",
+      "metro": "Washington, DC",
+      "website": "https://www.landon.net",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "3-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Boys",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 720,
+      "enrollmentHS": null,
+      "gradClassSize": 89,
+      "tuition": {
+        "day": 59000,
+        "boarding": null,
+        "lower": 53500,
+        "year": "2026-27",
+        "note": "From the school's 2026-27 Tuition and Fees page: grades 3-5 $53,500, grades 6-12 $59,000. Lunch, snacks and academic field trips are included; new student enrollment fee $2,000."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School's 'College Admittance 2023-2026' list: all 227 colleges that admitted members of the four most recent classes, with the number of Landon graduates currently enrolled at each. Harvard shows 1. Stanford and MIT do not appear on the list at all, so no graduate of these classes was admitted there and both are recorded as 0. Counts are 'currently enrolled', which can differ slightly from first-year matriculation.",
+        "source": "https://www.landon.net/academics/college-counseling"
+      },
+      "classSize": 14,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1370,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 1,
+          "year": 2025,
+          "source": "https://www.mymcmedia.org/?p=146843"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#12 Best Private High School in Maryland (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on average SAT: Private School Review lists 1370 (College Transitions, Feb 2025, reports 1345); both are third-party figures. The school itself publishes only middle-50% ranges: SAT 1240-1470 and ACT 25-30. Its top courses are labelled Honors and Advanced rather than AP."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Honors and Advanced options offered up through multivariate calculus (the school's Upper School curriculum page; the full Course of Study is behind a login)",
+        "via": null,
+        "source": "https://www.landon.net/academics/grades-9-12"
+      },
+      "math8": {
+        "level": 3,
+        "text": "All students complete Algebra I by the end of Middle School (grades 7-8), and some advanced students progress through Geometry before Upper School.",
+        "source": "https://www.landon.net/academics/grades-7-8"
+      },
+      "volleyball": {
+        "level": 1,
+        "text": "Volleyball is an Upper School club sport, not a varsity team: the school's fall sports page lists four varsity sports (cross country, football, soccer, water polo) and says volleyball is offered as a club. The club played interscholastic matches in fall 2026 (lost 1-3 to Mount Saint Joseph, beat Georgetown Prep 3-0 twice). No league or playoff result.",
+        "source": "https://www.landon.net/athletics/club-sports"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, chorus, handbells and string orchestra ensembles from Lower School up; stage productions; studio arts. The Upper School lists 22 courses in music, theater and studio art and requires two years of arts.",
+        "source": "https://www.landon.net/arts/performing-arts"
+      },
+      "highlights": "Boys' day school for grades 3-12 competing in the Interstate Athletic Conference; every Upper School boy takes part in athletics each season.",
+      "sources": [
+        {
+          "label": "Tuition and Fees 2026-27",
+          "url": "https://www.landon.net/admissions/tuition-fees"
+        },
+        {
+          "label": "About (enrollment, class size, ratio, test ranges, class of 2026)",
+          "url": "https://www.landon.net/about"
+        },
+        {
+          "label": "College Counseling (College Admittance 2023-2026 list)",
+          "url": "https://www.landon.net/academics/college-counseling"
+        },
+        {
+          "label": "Upper School academics (grades 9-12)",
+          "url": "https://www.landon.net/academics/grades-9-12"
+        },
+        {
+          "label": "Middle School academics (grades 7-8)",
+          "url": "https://www.landon.net/academics/grades-7-8"
+        },
+        {
+          "label": "Fall sports (varsity list)",
+          "url": "https://www.landon.net/athletics/fall-sports"
+        },
+        {
+          "label": "Club sports (volleyball)",
+          "url": "https://www.landon.net/athletics/club-sports"
+        },
+        {
+          "label": "Performing arts",
+          "url": "https://www.landon.net/arts/performing-arts"
+        },
+        {
+          "label": "Private School Review profile (average SAT)",
+          "url": "https://www.privateschoolreview.com/landon-school-profile"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Maryland (2025-02-24)",
+          "url": "https://www.collegetransitions.com/blog/best-private-schools-in-maryland/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2025, Montgomery County (MyMCMedia)",
+          "url": "https://www.mymcmedia.org/?p=146843"
+        },
+        {
+          "label": "Niche 2027 best private high schools in Maryland (via Stacker)",
+          "url": "https://stacker.com/stories/maryland/best-private-high-schools-maryland"
+        }
+      ],
+      "dated": [
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "the school site does load in a headless browser; the record had relied on third-party pages",
+          "tuition.day 55750 -> 59000 and tuition.lower 50250 -> 53500 (school 2026-27 Tuition and Fees page); source fixed",
+          "hsm added from the school's College Admittance 2023-2026 list: Harvard 1, Stanford 0, MIT 0 (4 classes, enrolled counts); the file had no counts",
+          "enrollment 710 -> 720 and gradClassSize 94 -> 89 (class of 2026), both from the school",
+          "academics.actAvg 32 -> null: the third-party figure is above the school's own middle-50% ACT range of 25-30",
+          "academics.apCount 32 -> null: no AP count on any page opened; the school labels its top courses Honors and Advanced",
+          "math added: level 3 (through multivariate calculus); math8 added: level 3 (Geometry for some eighth graders)",
+          "volleyball text corrected: a school-run club team, not \"fall varsity\"; unverified MaxPreps records replaced by the school's 2026 results; level 1 unchanged",
+          "arts source moved to the school site; removed the unverified claim about joint productions with Holton-Arms"
+        ],
+        "confirmed": [
+          "tuition",
+          "hsm",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg (as listed by Private School Review)",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-stone-ridge-school-of-the-sacred-heart",
+      "name": "Stone Ridge School of the Sacred Heart",
+      "state": "MD",
+      "city": "Bethesda",
+      "metro": "Washington, DC",
+      "website": "https://www.stoneridgeschool.org",
+      "control": "private",
+      "kind": "Catholic",
+      "religion": "Catholic (Sacred Heart)",
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Girls",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 757,
+      "enrollmentHS": 385,
+      "gradClassSize": 93,
+      "tuition": {
+        "day": 51700,
+        "boarding": null,
+        "lower": 38050,
+        "year": "2026-27",
+        "note": "From the school's 2026-2027 tuition table: Pre-K and Kindergarten $38,050, grades 1-4 $39,450, grades 5-8 $44,800, grades 9-12 $51,700. Little Hearts (infant, toddler, preschool) is $27,500."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": null,
+        "mit": 1,
+        "window": "2025",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School's 2025-2026 College Profile lists a three-year sampling of acceptances with the colleges attended by the class of 2025 in bold and a count where more than one student enrolled. Harvard and MIT are bold with no count (one student each). Stanford is not on the list, but the list is described as a sampling, so Stanford is left null rather than 0. The school's 2022-2026 matriculation page is marked 'Coming Soon'.",
+        "source": "https://www.stoneridgeschool.org/ams/US_2526_CollegeProfileFinal-402.pdf"
+      },
+      "classSize": 14,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1309,
+        "actAvg": 27.8,
+        "nationalMerit": null,
+        "apCount": 22,
+        "nicheGrade": "A+",
+        "nicheRank": "#5 Best Private High School in Maryland (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on average SAT and on the Niche 2027 rank of #5 among Maryland private high schools. The school's 2025-2026 profile gives, for all 2025 test-takers, SAT means of 671 (reading and writing) and 638 (math), which sum to 1309, and a mean ACT composite of 27.8. The profile lists 22 AP courses and 5 National Merit Commended scholars in the class of 2026; it names no semifinalists."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, Honors Multivariable Calculus, AP Statistics",
+        "via": null,
+        "source": "https://www.stoneridgeschool.org/ams/US_2526_CollegeProfileFinal-402.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Grades 7 and 8 are placed by readiness in Pre-Algebra, Algebra or Geometry (each with an Analysis variant for the first two); Geometry is reached by some students.",
+        "source": "https://www.stoneridgeschool.org/ms-mathematics"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "School for girls (the school's own profile); no boys' teams.",
+        "source": "https://www.stoneridgeschool.org/ams/US_2526_CollegeProfileFinal-402.pdf"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, orchestra, chorus and a cappella; drama with acting and technical theater in the Cokie Boggs Roberts '60 Theater in the Mater Center; ceramics, drawing and painting, photography, and AP Drawing, 2-D, 3-D and Art History.",
+        "source": "https://www.stoneridgeschool.org/performing-arts"
+      },
+      "highlights": "Member of the Network of Sacred Heart Schools; competes in the Independent School League.",
+      "sources": [
+        {
+          "label": "Tuition and Affordability 2026-2027",
+          "url": "https://www.stoneridgeschool.org/tuition-and-affordability"
+        },
+        {
+          "label": "College Profile 2025-2026 (enrollment, test means, courses, class of 2025 matriculation)",
+          "url": "https://www.stoneridgeschool.org/ams/US_2526_CollegeProfileFinal-402.pdf"
+        },
+        {
+          "label": "College Counseling",
+          "url": "https://www.stoneridgeschool.org/college-counseling"
+        },
+        {
+          "label": "Middle School mathematics",
+          "url": "https://www.stoneridgeschool.org/ms-mathematics"
+        },
+        {
+          "label": "Performing arts",
+          "url": "https://www.stoneridgeschool.org/performing-arts"
+        },
+        {
+          "label": "Upper School arts",
+          "url": "https://www.stoneridgeschool.org/us-arts"
+        },
+        {
+          "label": "Athletics (ISL titles)",
+          "url": "https://www.stoneridgeschool.org/athletics"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Maryland (2025-02-24)",
+          "url": "https://www.collegetransitions.com/blog/best-private-schools-in-maryland/"
+        },
+        {
+          "label": "Niche 2027 best private high schools in Maryland (via Stacker)",
+          "url": "https://stacker.com/stories/maryland/best-private-high-schools-maryland"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "the school site does load in a headless browser; the record had relied on third-party pages",
+          "hsm added from the school's 2025-2026 College Profile: Harvard 1 and MIT 1 matriculants in the class of 2025; Stanford left null (list is a sampling)",
+          "enrollment 774 -> 757, gradClassSize 85 -> 93, classSize 16 -> 14, studentTeacherRatio 6 -> 7, enrollmentHS null -> 385 (all from the school profile)",
+          "academics.satAvg 1324 -> 1309 and actAvg 28.6 -> 27.8 (school profile, 2025 test-takers); apCount 21 -> 22 (AP courses listed on the profile)",
+          "math added: level 3 (Honors Multivariable Calculus); math8 added: level 3",
+          "tuition figures confirmed on the school's own page; note and source fixed",
+          "volleyball and arts sources moved to school pages; highlights: removed the unverified statement that pre-kindergarten and kindergarten are coed"
+        ],
+        "confirmed": [
+          "tuition",
+          "hsm",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "md-marriotts-ridge-high-school",
+      "name": "Marriotts Ridge High School",
+      "state": "MD",
+      "city": "Marriottsville",
+      "metro": "Baltimore",
+      "website": "https://mrhs.hcpss.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Howard County public school; no admission test",
+      "enrollment": 1701,
+      "enrollmentHS": 1701,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard / Stanford / MIT counts published by the school or HCPSS were found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1256,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 13,
+          "year": 2026,
+          "source": "https://patch.com/maryland/ellicottcity/74-seniors-howard-co-named-national-merit-scholarship-semifinalists-2025"
+        },
+        "apCount": null,
+        "nicheGrade": null,
+        "nicheRank": "#5 Best Public High School in Maryland (Niche 2026, via Patch)",
+        "usNewsRank": "#12 in Maryland, #469 National (US News 2026-27)",
+        "text": "Level 3 on the Niche 2026 rank of #5 among Maryland public high schools. The HCPSS school profile (updated December 2023) gives a class of 2023 mean SAT of 1256 (623 ERW / 633 math, 80.2% participating); 13 National Merit semifinalists in the class of 2026 (announced September 2025)."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Calculus C/Multivariate Calculus - AP (AP Calculus BC), Linear Algebra - G/T, Differential Equations - G/T, Discrete Mathematics - G/T (HCPSS catalog of approved courses; which sections run at a given school depends on enrollment)",
+        "via": null,
+        "source": "https://www.hcpss.org/f/academics/hs-catalog-2026-27.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "Howard County's list of high school sports has volleyball for girls only, and the school's fall teams and MaxPreps show no boys' team.",
+        "source": "https://www.hcpss.org/athletics/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Band, Wind Ensemble, Marching Band, Jazz Ensemble, Percussion Ensemble, four choirs, two orchestras, piano; Theatre Company and Musical Theatre Ensemble; Dance Company; art and photography through AP portfolio level. The 2023 school profile reports a four-time state champion marching band and 65 students in MMEA All-State ensembles in 2023.",
+        "source": "https://mrhs.hcpss.org/fine-arts"
+      },
+      "highlights": "Zoned Howard County school whose 2023 profile reports 65 All-State music selections in one year and a four-time state champion marching band.",
+      "sources": [
+        {
+          "label": "School home page",
+          "url": "https://mrhs.hcpss.org/"
+        },
+        {
+          "label": "HCPSS school profile, Marriotts Ridge HS (updated December 2023)",
+          "url": "https://www.hcpss.org/f/schools/profiles/prof_hs_marriottsridge.pdf"
+        },
+        {
+          "label": "HCPSS Catalog of Approved High School Courses 2026-27",
+          "url": "https://www.hcpss.org/f/academics/hs-catalog-2026-27.pdf"
+        },
+        {
+          "label": "Marriotts Ridge athletics (teams by season)",
+          "url": "https://mrhs.hcpss.org/athletics"
+        },
+        {
+          "label": "HCPSS athletics (sports offered, by gender)",
+          "url": "https://www.hcpss.org/athletics/"
+        },
+        {
+          "label": "MaxPreps Marriotts Ridge team list",
+          "url": "https://www.maxpreps.com/md/marriottsville/marriotts-ridge-mustangs/"
+        },
+        {
+          "label": "Marriotts Ridge fine arts",
+          "url": "https://mrhs.hcpss.org/fine-arts"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2026, Howard County (Patch, September 2025)",
+          "url": "https://patch.com/maryland/ellicottcity/74-seniors-howard-co-named-national-merit-scholarship-semifinalists-2025"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "US News 2026-2027 Best High Schools in Maryland (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/maryland/rankings"
+        }
+      ],
+      "dated": [
+        "enrollment",
+        "enrollmentHS",
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.nationalMerit.year 2025 -> 2026: the Patch list was published in September 2025 and names seniors of the class of 2026; count of 13 confirmed",
+          "academics.usNewsRank updated to the current US News 2026-27 list (#12 MD, #469 national)",
+          "note: math level 4 rests on the HCPSS district catalog of approved courses (Linear Algebra G/T, Differential Equations G/T); which sections run at this school was not confirmed"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "tuition",
+          "enrollment",
+          "academics.satAvg",
+          "academics.nationalMerit (count)",
+          "academics.nicheRank",
+          "academics.level",
+          "math (district catalog)",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-centennial-high-school",
+      "name": "Centennial High School",
+      "state": "MD",
+      "city": "Ellicott City",
+      "metro": "Baltimore",
+      "website": "https://chs.hcpss.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Howard County public school; no admission test",
+      "enrollment": 1364,
+      "enrollmentHS": 1364,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard / Stanford / MIT counts published by the school or HCPSS were found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1291,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 11,
+          "year": 2026,
+          "source": "https://patch.com/maryland/ellicottcity/74-seniors-howard-co-named-national-merit-scholarship-semifinalists-2025"
+        },
+        "apCount": 37,
+        "nicheGrade": null,
+        "nicheRank": "#9 Best Public High School in Maryland (Niche 2026, via Patch)",
+        "usNewsRank": "#13 in Maryland, #566 National (US News 2026-27)",
+        "text": "Level 3 on the Niche 2026 rank of #9 among Maryland public high schools. The HCPSS school profile (updated December 2023) gives a class of 2023 mean SAT of 1291 (641 ERW / 651 math, 81.1% participating); 11 National Merit semifinalists in the class of 2026 (announced September 2025). The school's AP page lists 37 AP course entries."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Calculus C/Multivariate Calculus - AP (AP Calculus BC, listed on the school's AP page), Linear Algebra - G/T, Differential Equations - G/T, Discrete Mathematics - G/T (HCPSS catalog of approved courses; which sections run at a given school depends on enrollment)",
+        "via": null,
+        "source": "https://www.hcpss.org/f/academics/hs-catalog-2026-27.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "Howard County's list of high school sports has volleyball for girls only, and MaxPreps lists only girls' volleyball for Centennial.",
+        "source": "https://www.hcpss.org/athletics/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Choirs, orchestras, concert bands, jazz ensemble, steel drums and the Marching Eagles band; a Humanities program with art, music and theatre classes each quarter; AP art, photography and music theory.",
+        "source": "https://www.centennialmusic.org/"
+      },
+      "highlights": "Zoned Howard County school; its 2023 profile cites a Science Olympiad state title and a top-40 Regeneron Science Talent Search scholar.",
+      "sources": [
+        {
+          "label": "School home page",
+          "url": "https://chs.hcpss.org/"
+        },
+        {
+          "label": "HCPSS school profile, Centennial HS (updated December 2023)",
+          "url": "https://www.hcpss.org/f/schools/profiles/prof_hs_centennial.pdf"
+        },
+        {
+          "label": "Centennial Advanced Placement information (course list)",
+          "url": "https://chs.hcpss.org/advanced-placement-information"
+        },
+        {
+          "label": "HCPSS Catalog of Approved High School Courses 2026-27",
+          "url": "https://www.hcpss.org/f/academics/hs-catalog-2026-27.pdf"
+        },
+        {
+          "label": "HCPSS athletics (sports offered, by gender)",
+          "url": "https://www.hcpss.org/athletics/"
+        },
+        {
+          "label": "MaxPreps Centennial team list",
+          "url": "https://www.maxpreps.com/md/ellicott-city/centennial-eagles/"
+        },
+        {
+          "label": "Centennial music department",
+          "url": "https://www.centennialmusic.org/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2026, Howard County (Patch, September 2025)",
+          "url": "https://patch.com/maryland/ellicottcity/74-seniors-howard-co-named-national-merit-scholarship-semifinalists-2025"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "US News 2026-2027 Best High Schools in Maryland (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/maryland/rankings"
+        }
+      ],
+      "dated": [
+        "enrollment",
+        "enrollmentHS",
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.nationalMerit.year 2025 -> 2026: the Patch list was published in September 2025 and names seniors of the class of 2026; count of 11 confirmed",
+          "academics.usNewsRank #22 in Maryland (2025-26) -> #13 in Maryland, #566 national (current US News 2026-27 list)",
+          "note: math level 4 rests on the HCPSS district catalog of approved courses; which sections run at this school was not confirmed"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "tuition",
+          "enrollment",
+          "academics.satAvg",
+          "academics.nationalMerit (count)",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "math (district catalog)",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-eastern-technical-high-school",
+      "name": "Eastern Technical High School",
+      "state": "MD",
+      "city": "Essex",
+      "metro": "Baltimore",
+      "website": "https://easterntechhs.bcps.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Baltimore County magnet school: admission by BCPS magnet application to one of its nine career programs",
+      "enrollment": 1330,
+      "enrollmentHS": 1330,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard / Stanford / MIT counts published by the school were found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 19.9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 0,
+          "year": 2026,
+          "source": "https://patch.com/maryland/perryhall/11-baltimore-county-students-are-national-merit-scholarship-semifinalists"
+        },
+        "apCount": null,
+        "nicheGrade": null,
+        "nicheRank": "#11 Best Public High School in Maryland (Niche 2026, via Patch)",
+        "usNewsRank": "#1 in Maryland, #46 National (US News 2026-27); #125 National in the 2025-26 list",
+        "text": "Level 5 on the US News 2026-27 national rank of #46 (#1 in Maryland), read on the US News list itself and also stated on the school's website; it was #125 in the 2025-26 list. The school also reports being the top-ranked K-12 school on the October 2026 Maryland School Report Card (94.0%). No average SAT was found, and no Eastern Tech student appears among the 11 Baltimore County Public Schools National Merit semifinalists for the class of 2026."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics, Calculus, Pre-Calculus (math department course list)",
+        "via": null,
+        "source": "https://easterntechhs.bcps.org/academics___support/math_department"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics site lists every team by gender: volleyball appears under girls only, and the boys' list (baseball, basketball, cross country, football, golf, indoor track, lacrosse, soccer, track and field, wrestling) has no volleyball.",
+        "source": "https://easterntechathletics.digitalsports.com/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Music department with more than 400 students: Concert Band, Wind Ensemble, Concert and Chamber Orchestra, Concert Chorus, Jazz Band and AP Music Theory, with All-County and All-State selections; an Interactive Media Production magnet. Theatre and visual-art offerings were not confirmed.",
+        "source": "https://easterntechhs.bcps.org/academics___support/music_department"
+      },
+      "highlights": "Career-and-technology magnet with nine career majors, including engineering, health professions, IT networking, and law and public policy.",
+      "sources": [
+        {
+          "label": "School home page (rankings, programs)",
+          "url": "https://easterntechhs.bcps.org/"
+        },
+        {
+          "label": "Math department",
+          "url": "https://easterntechhs.bcps.org/academics___support/math_department"
+        },
+        {
+          "label": "Music department",
+          "url": "https://easterntechhs.bcps.org/academics___support/music_department"
+        },
+        {
+          "label": "Magnet programs",
+          "url": "https://easterntechhs.bcps.org/magnet_programs"
+        },
+        {
+          "label": "Wikipedia: Eastern Technical High School (NCES 2024-25 enrollment and staffing)",
+          "url": "https://en.wikipedia.org/wiki/Eastern_Technical_High_School"
+        },
+        {
+          "label": "MaxPreps Eastern Tech team list",
+          "url": "https://www.maxpreps.com/md/baltimore/eastern-tech-mavericks/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2026, Baltimore County (Patch)",
+          "url": "https://patch.com/maryland/perryhall/11-baltimore-county-students-are-national-merit-scholarship-semifinalists"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "Eastern Tech athletics (teams by gender)",
+          "url": "https://easterntechathletics.digitalsports.com/"
+        },
+        {
+          "label": "US News 2026-2027 Best High Schools in Maryland (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/maryland/rankings"
+        }
+      ],
+      "dated": [
+        "enrollment",
+        "enrollmentHS",
+        "studentTeacherRatio"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball null -> 0: the school athletics site, which the researcher could not open, lists volleyball for girls only",
+          "academics.usNewsRank: #46 national and #1 in Maryland confirmed directly on the US News 2026-27 list; text and source updated",
+          "selective: removed the description of the assessment content (English, math, critical thinking); the assessment guidelines page would not load, and its source was dropped"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "tuition",
+          "enrollment",
+          "studentTeacherRatio",
+          "academics.usNewsRank",
+          "academics.nicheRank",
+          "academics.nationalMerit",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-park-school-of-baltimore",
+      "name": "The Park School of Baltimore",
+      "state": "MD",
+      "city": "Baltimore",
+      "metro": "Baltimore",
+      "website": "https://www.parkschool.net",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 788,
+      "enrollmentHS": 367,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 42685,
+        "boarding": null,
+        "lower": 33965,
+        "year": "2026-27",
+        "note": "Pre-K $23,650, Kindergarten $33,965, Lower School $37,530, Middle School $40,180, Upper School $42,685. Lower figure is kindergarten."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": null,
+        "mit": null,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "School's 'College Choices 2022-2026' list of matriculations over five years (updated June 3, 2026) gives no counts; bold marks colleges chosen by more than one student. Harvard is bold, so it is recorded as 2 with floor set (2 or more). Stanford and MIT are not on the list, but the page does not state that the list is complete, so they are left null rather than 0.",
+        "source": "https://parkschool.net/college-counseling/college-acceptance-choices/"
+      },
+      "classSize": 15,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#22 Best Private High School in Maryland (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "The school publishes no averages. For the class of 2026 it reports that over 60% of SAT takers scored 1300 or above and 50% of ACT takers scored 30 or above, which puts the median ACT at about 30 (level 3). 98% of AP test-takers scored 3 or better; courses are labelled Accelerated rather than AP."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Advanced Calculus (Accelerated), which covers the AP Calculus BC material, and Linear Algebra (Accelerated), which blends applications with proof; Statistics (Accelerated), Discrete Mathematics 1 and 2",
+        "via": null,
+        "source": "https://parkschool.net/academics/upper-school/program-of-studies/mathematics/"
+      },
+      "math8": {
+        "level": null,
+        "text": "Integrated eighth-grade course (quadratic and exponential functions, algebra applied to geometry, introductory trigonometry); the page names no Algebra I or Geometry placement and no acceleration.",
+        "source": "https://parkschool.net/academics/middle-school/programs-of-studies/mathematics/"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's teams page lists volleyball for girls only (varsity and JV); no boys' volleyball.",
+        "source": "https://parkschool.net/athletics/teams-schedules/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Park Strings, Wind Ensemble, Park Jazz Collective, Parksingers and two auditioned a cappella groups; a fall musical and other Upper School productions (typically three major productions a year) in the 300-seat Meyerhoff Theater; visual arts in the Wyman Arts Center.",
+        "source": "https://parkschool.net/arts/performing-arts/"
+      },
+      "highlights": "Progressive Pre-K to 12 day school founded in 1912; 41% of students receive tuition assistance.",
+      "sources": [
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://parkschool.net/admission-tuition-assistance/affording-park/"
+        },
+        {
+          "label": "Park by the Numbers (enrollment, class size, class of 2026 scores)",
+          "url": "https://parkschool.net/about/park-by-the-numbers/"
+        },
+        {
+          "label": "About / quick facts",
+          "url": "https://parkschool.net/about/"
+        },
+        {
+          "label": "Upper School mathematics program of studies",
+          "url": "https://parkschool.net/academics/upper-school/program-of-studies/mathematics/"
+        },
+        {
+          "label": "Middle School mathematics program of studies",
+          "url": "https://parkschool.net/academics/middle-school/programs-of-studies/mathematics/"
+        },
+        {
+          "label": "Teams and schedules",
+          "url": "https://parkschool.net/athletics/teams-schedules/"
+        },
+        {
+          "label": "Performing arts",
+          "url": "https://parkschool.net/arts/performing-arts/"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://parkschool.net/college-counseling/"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Maryland (2025-02-24; grades 9-12 enrollment)",
+          "url": "https://www.collegetransitions.com/blog/best-private-schools-in-maryland/"
+        },
+        {
+          "label": "Niche 2027 best private high schools in Maryland (via Stacker)",
+          "url": "https://stacker.com/stories/maryland/best-private-high-schools-maryland"
+        },
+        {
+          "label": "College Acceptances and Choices (College Choices 2022-2026)",
+          "url": "https://parkschool.net/college-counseling/college-acceptance-choices/"
+        }
+      ],
+      "dated": [
+        "enrollmentHS"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm added from the school's College Choices 2022-2026 page, which the researcher did not find: Harvard 2+ (bold = multiple students, floor true); Stanford and MIT not listed, left null",
+          "arts.text trimmed slightly: ensembles and the Meyerhoff Theater confirmed on the school's performing arts page; the Macks-Fidler Theater and the gallery detail were not found on the pages opened and were removed",
+          "note: academics.level 3 rests on the published shares (over 60% of SAT takers at 1300+, 50% of ACT takers at 30+), because the school publishes no average"
+        ],
+        "confirmed": [
+          "tuition",
+          "hsm",
+          "enrollment",
+          "classSize",
+          "studentTeacherRatio",
+          "academics (published shares, nicheRank)",
+          "math",
+          "math8 (no placement named)",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-rochambeau-the-french-international-school",
+      "name": "Rochambeau, The French International School",
+      "state": "MD",
+      "city": "Bethesda",
+      "metro": "Washington, DC",
+      "website": "https://www.rochambeau.org",
+      "control": "private",
+      "kind": "International",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1291,
+      "enrollmentHS": null,
+      "gradClassSize": 76,
+      "tuition": {
+        "day": 33580,
+        "boarding": null,
+        "lower": 27965,
+        "year": "2026-27",
+        "note": "From the school's Tuition and Fees 2026-2027 table: Maternelle and Elementary (1st-5th) $27,965, Middle School (6th-9th) $28,840, High School (10th-12th) $33,580. New family enrollment fee $2,500; enrollment fee $850 per child."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The school's 'Class of 2023 - Class of 2026 Offers of Admission' list (bold = matriculation) does not include Harvard, Stanford or MIT. The list does not state that it is complete, so the counts are left null rather than 0.",
+        "source": "https://resources.finalsite.net/images/v1791388007/rochambeau/buydkdqbl69adnuzfcqb/Classof2023-2026.pdf"
+      },
+      "classSize": 18.7,
+      "studentTeacherRatio": 9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1280,
+        "actAvg": 28,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#6 Best Private High School in Maryland (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on the Niche 2027 rank of #6 among Maryland private high schools. The school's 2026-2027 profile gives a class of 2025 average SAT of 1280 and average ACT of 28. The school follows the French national curriculum to the Baccalaureat (with the BFI international option) and offers an IB Diploma track; it does not offer the AP curriculum."
+      },
+      "math": {
+        "level": 2,
+        "courses": "IB Mathematics Analysis and Approaches SL/HL and Applications and Interpretation SL/HL; French Baccalaureat mathematics specialty with Advanced Mathematics (Honors) in 12th grade",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1791387624/rochambeau/h5byqaykwatia9uubmhs/2026-2027SchoolProfile.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Not found",
+        "source": null
+      },
+      "volleyball": {
+        "level": 1,
+        "text": "The school's athletics page says that in the spring 'a mixed league and a boys' championship' are played in the PVAC league; the girls' teams play in the fall. No boys' result found.",
+        "source": "https://www.rochambeau.org/student-life/athletics"
+      },
+      "arts": {
+        "level": 1,
+        "text": "Limited to visual and dramatic arts: the high school curriculum page and 2026-27 profile list visual arts, art history, theatre and film options, including IB Film and Visual Arts, and theatre students perform publicly. No high school band, orchestra or choir was found.",
+        "source": "https://fr.rochambeau.org/fs/pages/790"
+      },
+      "highlights": "The largest of the French schools in the United States per Wikipedia, on two Bethesda campuses, teaching mainly in French toward the French Baccalaureat or the IB Diploma.",
+      "sources": [
+        {
+          "label": "Tuition and Fees 2026-2027",
+          "url": "https://www.rochambeau.org/admissions/tuition-fees"
+        },
+        {
+          "label": "School Profile 2026-2027 (class size, ratio, test averages, courses)",
+          "url": "https://resources.finalsite.net/images/v1791387624/rochambeau/h5byqaykwatia9uubmhs/2026-2027SchoolProfile.pdf"
+        },
+        {
+          "label": "Class of 2023 - Class of 2026 offers of admission",
+          "url": "https://resources.finalsite.net/images/v1791388007/rochambeau/buydkdqbl69adnuzfcqb/Classof2023-2026.pdf"
+        },
+        {
+          "label": "Athletics",
+          "url": "https://www.rochambeau.org/student-life/athletics"
+        },
+        {
+          "label": "Private School Review profile (total enrollment)",
+          "url": "https://www.privateschoolreview.com/rochambeau-the-french-international-school-profile"
+        },
+        {
+          "label": "Wikipedia: Rochambeau French International School",
+          "url": "https://en.wikipedia.org/wiki/Rochambeau_French_International_School"
+        },
+        {
+          "label": "Niche 2027 best private high schools in Maryland (via Stacker)",
+          "url": "https://stacker.com/stories/maryland/best-private-high-schools-maryland"
+        },
+        {
+          "label": "High School Curriculum Overview (arts options)",
+          "url": "https://fr.rochambeau.org/fs/pages/790"
+        },
+        {
+          "label": "Theatre option students, public performance (April 2025)",
+          "url": "https://fr.rochambeau.org/vie-de-lecole/news-detail/~board/headlines/post/lyceens-en-scene"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "the school site does load in a headless browser; the record had relied on third-party pages",
+          "tuition.day 33930 -> 33580 and tuition.lower 28315 -> 27965 (school 2026-2027 table); source fixed",
+          "academics.satAvg 1290 -> 1280 and actAvg 24 -> 28 (school profile, class of 2025)",
+          "classSize 20 -> 18.7 and gradClassSize null -> 76 (class of 2026), from the school profile; the profile's \"High School Enrollment 352\" was not used for enrollmentHS because the school counts high school from 8th grade",
+          "math added: level 2 (IB Mathematics AA HL is the mapped ceiling)",
+          "volleyball null -> 1: the school athletics page describes a boys' spring championship in the PVAC league",
+          "hsm: counts stay null; note and source now cite the school's 2023-2026 offers list, on which none of the three appears",
+          "arts text replaced with what the school profile lists; level left null",
+          "2026-12-31: arts null -> 1 from the high school curriculum page"
+        ],
+        "confirmed": [
+          "tuition",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment (Private School Review)",
+          "academics",
+          "math",
+          "volleyball",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding"
+        ]
+      }
+    }
+  ]
+}

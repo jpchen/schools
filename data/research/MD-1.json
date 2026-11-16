@@ -1,0 +1,1652 @@
+{
+  "state": "MD",
+  "part": 1,
+  "schools": [
+    {
+      "id": "md-montgomery-blair-high-school",
+      "name": "Montgomery Blair High School",
+      "state": "MD",
+      "city": "Silver Spring",
+      "metro": "Washington, DC",
+      "website": "https://mbhs.edu",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned (Downcounty Consortium choice); the Science, Mathematics and Computer Science Magnet and the Communication Arts Program admit by competitive application",
+      "enrollment": 3195,
+      "enrollmentHS": 3195,
+      "gradClassSize": 719,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No per-college matriculation or admit counts published by the school were found: the MCPS standardized school profile 2026-27 lists only the top 5 colleges applied to, and mbhs.edu itself returned HTTP 502 on 2026-12-30 (its archived copy and the counseling site were opened instead).",
+        "source": null
+      },
+      "classSize": 21,
+      "classSizeNote": "MCPS Schools at a Glance 2022-23: average class size 20.6 in English, 21.0 in other subjects",
+      "studentTeacherRatio": 13.4,
+      "admitRate": {
+        "pct": null,
+        "note": "Magnet admit rate not found",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1201,
+        "actAvg": 29,
+        "nationalMerit": {
+          "semifinalists": 42,
+          "year": 2025,
+          "source": "https://www.mymcmedia.org/?p=146843"
+        },
+        "apCount": null,
+        "nicheGrade": null,
+        "nicheRank": "#12 Best Public High School in Maryland (2026, via Patch)",
+        "usNewsRank": null,
+        "text": "Level 3 on the whole-school mean ACT of 29 (class of 2026, only 57 tested), the strongest rubric criterion that could be verified; the mean SAT is 1201 (609 reading + 592 math, 632 tested), which alone would be level 2 (MCPS school profile 2026-27). 42 National Merit semifinalists in the class of 2025 per MyMCMedia (the article states 42 and lists 45 names), the most of any Montgomery County school but under 10% of a senior class of about 719; Niche 2026 #12 public in Maryland; not in the US News 2025-26 Maryland top 25. The rubric measures the whole 3,200-student school, not the magnet cohort."
+      },
+      "math": {
+        "level": 5,
+        "courses": "Magnet sequence: Multivariable Calculus/Differential Equations, Linear Algebra, Complex Analysis, Discrete Math, Logic, Magnet Analysis",
+        "via": null,
+        "source": "https://coursecatalog.montgomeryschoolsmd.org/CourseDetails/Index/MAT2055"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "Fields boys' varsity and JV volleyball (spring, MCPS). MCPS South Division champion in 2023-24 and 2024-25; no county title in 2024-2026 (last county titles 2010-11 and 2011-12). Maryland has no state boys' volleyball championship.",
+        "source": "https://docs.google.com/document/d/17-Wxh8Lg8El2uFERY-HYXXLbbE_158E4BR6o0yB5qKo"
+      },
+      "arts": {
+        "level": 2,
+        "text": "School profile 2026-27 lists Symphonic Orchestra, Philharmonic Orchestra, Symphonic Band, Wind Ensemble, Jazz Ensemble, Chorus, Theatre and Advanced Acting, Digital Art, Advanced Photography and Animation, plus AP Music Theory and AP 2D/3D Art & Design; the school also houses the Communication Arts Program and a Media & the Arts academy.",
+        "source": "https://drive.google.com/file/d/1ZIP6kos15mNytVBNjq1H5oEbFHTRzjYZ/view"
+      },
+      "highlights": "Home of the MCPS Science, Mathematics and Computer Science Magnet, whose catalog includes Complex Analysis and Linear Algebra, and of the Communication Arts Program; both admit by competitive application.",
+      "sources": [
+        {
+          "label": "MCPS Schools at a Glance 2022-23: Montgomery Blair HS",
+          "url": "https://ww2.montgomeryschoolsmd.org/departments/regulatoryaccountability/glance/currentyear/schools/04757.pdf"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2025, Montgomery County (MyMCMedia, 2024-09-11)",
+          "url": "https://www.mymcmedia.org/?p=146843"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch, 2025-09-29)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "MCPS 2026-27 High School Course Catalog: Mathematics",
+          "url": "https://coursecatalog.montgomeryschoolsmd.org/CourseLists/Index/234"
+        },
+        {
+          "label": "MCPS course catalog: MAT2055 Complex Analysis (Blair and Poolesville magnets)",
+          "url": "https://coursecatalog.montgomeryschoolsmd.org/CourseDetails/Index/MAT2055"
+        },
+        {
+          "label": "MCPS boys' volleyball division champions (MCPS athletics document)",
+          "url": "https://docs.google.com/document/d/17-Wxh8Lg8El2uFERY-HYXXLbbE_158E4BR6o0yB5qKo"
+        },
+        {
+          "label": "MCPS boys' volleyball county champions (MCPS athletics document)",
+          "url": "https://docs.google.com/document/d/1D50pwexF76-Ggwbhsgu_tEIg_NiUFY7RcSdPP8oaFSE"
+        },
+        {
+          "label": "MCPS athletics champions index",
+          "url": "https://www.montgomeryschoolsmd.org/departments/athletics/archive/programs/default/372983/"
+        },
+        {
+          "label": "Blair Blazers athletics site (lists Boys Varsity and JV Volleyball)",
+          "url": "https://blairblazersathletics.com/"
+        },
+        {
+          "label": "Wikipedia: Montgomery Blair High School (enrollment 3,261 in 2023-24, magnet programs)",
+          "url": "https://en.wikipedia.org/wiki/Montgomery_Blair_High_School"
+        },
+        {
+          "label": "MCPS school overview: Montgomery Blair HS",
+          "url": "https://ww2.montgomeryschoolsmd.org/schoolodex/schooloverview.aspx?s=04757"
+        },
+        {
+          "label": "Montgomery Blair HS School Profile 2026-27 (class of 2026 data)",
+          "url": "https://drive.google.com/file/d/1ZIP6kos15mNytVBNjq1H5oEbFHTRzjYZ/view"
+        },
+        {
+          "label": "Blair school counseling site (links the profile)",
+          "url": "https://sites.google.com/mcpsmd.net/mbhs-schoolcounseling-team/home"
+        },
+        {
+          "label": "mbhs.edu home page, Wayback Machine snapshot (live site returned 502)",
+          "url": "https://web.archive.org/web/2026/https://mbhs.edu/"
+        }
+      ],
+      "dated": [
+        "classSize",
+        "studentTeacherRatio",
+        "academics.nationalMerit",
+        "academics.usNewsRank"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "enrollment 3261 (2023-24, Wikipedia) -> 3195 and senior class 736 -> 719 from the school's 2026-27 profile, which the researcher had not found",
+          "satAvg 1205 (class of 2022) -> 1201 (class of 2026, school profile 2026-27)",
+          "actAvg null -> 29 (class of 2026, 57 tested, school profile)",
+          "academics.level 2 -> 3: rubric applied literally to the mean ACT of 29 (28.5-31.4 band); caveat on the small tested group recorded in text",
+          "arts null -> level 2 from the ensemble and arts courses listed in the school profile",
+          "math.courses trimmed to courses seen in the school profile / MCPS catalog (Vector Calculus and 'Analysis 1' not seen for Blair)",
+          "highlights: removed unverified claim that Blair is Maryland's largest high school",
+          "hsm stays null: no published counts found"
+        ],
+        "confirmed": [
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "md-poolesville-high-school",
+      "name": "Poolesville High School",
+      "state": "MD",
+      "city": "Poolesville",
+      "metro": "Washington, DC",
+      "website": "https://www.montgomeryschoolsmd.org/schools/poolesvillehs/",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Whole-school magnet: Global Ecology, Humanities and Science/Math/Computer Science houses admit by application; students zoned to Poolesville attend through the Independent Studies Program",
+      "enrollment": 1376,
+      "enrollmentHS": 1376,
+      "gradClassSize": 332,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No per-college matriculation or admit counts published by the school were found (the MCPS standardized school profile lists only the top 5 colleges applied to).",
+        "source": null
+      },
+      "classSize": 21,
+      "classSizeNote": "MCPS Schools at a Glance 2022-23: average class size 17.9 in English, 21.0 in other subjects",
+      "studentTeacherRatio": 13.9,
+      "admitRate": {
+        "pct": null,
+        "note": "Magnet admit rate not found",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": 1321,
+        "actAvg": 29,
+        "nationalMerit": {
+          "semifinalists": 21,
+          "year": 2025,
+          "source": "https://www.mymcmedia.org/?p=146843"
+        },
+        "apCount": 30,
+        "nicheGrade": null,
+        "nicheRank": "#1 Best Public High School in Maryland, #30 in America (2026, via Patch)",
+        "usNewsRank": "#272 National, #4 Maryland (2025-26, via Patch)",
+        "text": "Level 5 on Niche 2026 national rank #30 among public high schools. School profile 2026-27: mean SAT 664 reading + 657 math (1321, 309 tested) and ACT 29 (60 tested); 93.4% of the class of 2026 scored 3+ on an AP exam; profile lists 32 AP course lines (30 distinct AP subjects)."
+      },
+      "math": {
+        "level": 5,
+        "courses": "Multivariable Calculus/Differential Equations, Linear Algebra, Vector Calculus, Complex Analysis, Discrete Math, Analysis 1, Logic",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1rLgzFXN41oNO4wowKXtMLULxb6Guz3ZG/view"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Fields boys' varsity and JV volleyball (spring, MCPS). No division or county title in 2019-2026 (last division title 2014-15). Maryland has no state boys' volleyball championship.",
+        "source": "https://poolesvilleathletics.com/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "School profile lists Symphonic Band, Philharmonic Orchestra, Chorus, Guitar, Theatre, Advanced 2D Studio Art, Ceramics/Sculpture and Photography, plus AP Music Theory, AP Art History, AP Drawing, AP 2D Photography and AP 3D Art & Design.",
+        "source": "https://drive.google.com/file/d/1rLgzFXN41oNO4wowKXtMLULxb6Guz3ZG/view"
+      },
+      "highlights": "The only whole-school magnet in Montgomery County; post-AP courses include Complex Analysis, Linear Algebra, Vector Calculus, Quantum Physics, Thermodynamics and Organic Chemistry.",
+      "sources": [
+        {
+          "label": "Poolesville HS School Profile 2026-27 (class of 2026 data)",
+          "url": "https://drive.google.com/file/d/1rLgzFXN41oNO4wowKXtMLULxb6Guz3ZG/view"
+        },
+        {
+          "label": "Poolesville HS counseling: college and career page (links the profile)",
+          "url": "https://sites.google.com/mcpsmd.net/phscounseling/home/college-career"
+        },
+        {
+          "label": "Poolesville HS academics (courses beyond AP)",
+          "url": "https://www.montgomeryschoolsmd.org/schools/poolesvillehs/departments/"
+        },
+        {
+          "label": "MCPS Schools at a Glance 2022-23: Poolesville HS",
+          "url": "https://ww2.montgomeryschoolsmd.org/departments/regulatoryaccountability/glance/currentyear/schools/04152.pdf"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2025, Montgomery County (MyMCMedia, 2024-09-11)",
+          "url": "https://www.mymcmedia.org/?p=146843"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch, 2025-09-29)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "MCPS course catalog: MAT2055 Complex Analysis (Blair and Poolesville magnets)",
+          "url": "https://coursecatalog.montgomeryschoolsmd.org/CourseDetails/Index/MAT2055"
+        },
+        {
+          "label": "Poolesville athletics site (lists Boys Varsity and JV Volleyball)",
+          "url": "https://poolesvilleathletics.com/"
+        },
+        {
+          "label": "MCPS boys' volleyball division champions (MCPS athletics document)",
+          "url": "https://docs.google.com/document/d/17-Wxh8Lg8El2uFERY-HYXXLbbE_158E4BR6o0yB5qKo"
+        },
+        {
+          "label": "MCPS boys' volleyball county champions (MCPS athletics document)",
+          "url": "https://docs.google.com/document/d/1D50pwexF76-Ggwbhsgu_tEIg_NiUFY7RcSdPP8oaFSE"
+        }
+      ],
+      "dated": [
+        "classSize",
+        "studentTeacherRatio",
+        "academics.nationalMerit"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "No corrections. hsm stays null: the school profile lists only the top 5 colleges applied to."
+        ],
+        "confirmed": [
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "md-holton-arms-school",
+      "name": "Holton-Arms School",
+      "state": "MD",
+      "city": "Bethesda",
+      "metro": "Washington, DC",
+      "website": "https://www.holton-arms.edu",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "3-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Girls",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 665,
+      "enrollmentHS": 356,
+      "gradClassSize": 88,
+      "tuition": {
+        "day": 60535,
+        "boarding": null,
+        "lower": 60535,
+        "year": "2026-27",
+        "note": "Single tuition for grades 3-12 per the school's Tuition & Financial Aid page (2026-2027 school year); includes breakfast, lunch and most materials."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Harvard 2 and Stanford 1 from the 'College Matriculations 2023-2026' table in the school profile 2026-27 (a college with no number has one matriculant). That table omits MIT, but the school's own Class of 2026 college list shows one MIT matriculant, so MIT is recorded as 1 and could be higher; the same class-of-2026 list shows no Harvard or Stanford.",
+        "source": "https://resources.finalsite.net/images/v1796315403/holtonarms/u3bqomflihqdgcvwtolt/schoolprofile2627.pdf"
+      },
+      "classSize": 15,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1413,
+        "actAvg": 32,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2025,
+          "source": "https://www.mymcmedia.org/?p=146843"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Private High School in Maryland (2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 4 on the mean SAT of 1413 (class of 2026; ACT mean 32) in the school profile 2026-27; earlier classes: 1386 (2025), 1396 (2024), 1424 (2023). 5 National Merit semifinalists in the class of 2025 (MyMCMedia); Niche 2027 #4 private high school in Maryland, A+. The school offers no AP courses: since 2019-20 they have been replaced by its own Advanced-level courses."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Calculus I, Calculus I & II (equivalent to AP Calculus BC), Multivariable Calculus, Statistics",
+        "via": null,
+        "source": "https://www.holton-arms.edu/academics/course-of-study"
+      },
+      "math8": {
+        "level": 2,
+        "text": "All grade 8 students complete Algebra 1 (standard or the faster-paced Algebra 1 with Analysis); Geometry is taken in grade 9 or 10.",
+        "source": "https://www.holton-arms.edu/academics/course-of-study"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Girls' school; the school's teams page lists only girls' teams (its volleyball teams are girls' varsity, JV and middle school).",
+        "source": "https://www.holton-arms.edu/athletics/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Middle and Upper School ensembles include Chorus, Handbells, String Orchestra and Wind Ensemble, with Chamber Orchestra and Jazz Band also listed; Orchesis and Junior Orchesis dance companies; drama productions with technical theater; visual arts. Arts are a graduation requirement.",
+        "source": "https://www.holton-arms.edu/arts/performing-arts"
+      },
+      "highlights": "Girls' day school for grades 3-12 in Bethesda, founded in 1901; AP courses were replaced in 2019-20 by the school's own Advanced-level courses, and Multivariable Calculus is offered after Calculus I & II.",
+      "sources": [
+        {
+          "label": "Private School Review: Holton-Arms School (2026-27, school verified)",
+          "url": "https://www.privateschoolreview.com/holton-arms-school-profile"
+        },
+        {
+          "label": "Niche 2027 best private high schools in Maryland (via Stacker, 2026-09-29)",
+          "url": "https://stacker.com/stories/maryland/best-private-high-schools-maryland"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Maryland (2025-02-24)",
+          "url": "https://www.collegetransitions.com/blog/best-private-schools-in-maryland/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2025, Montgomery County (MyMCMedia, 2024-09-11)",
+          "url": "https://www.mymcmedia.org/?p=146843"
+        },
+        {
+          "label": "Wikipedia: Holton-Arms School (tuition 2026-27, divisions)",
+          "url": "https://en.wikipedia.org/wiki/Holton-Arms_School"
+        },
+        {
+          "label": "Holton-Arms School Profile 2026-27 (enrollment, testing, matriculations 2023-2026)",
+          "url": "https://resources.finalsite.net/images/v1796315403/holtonarms/u3bqomflihqdgcvwtolt/schoolprofile2627.pdf"
+        },
+        {
+          "label": "Holton-Arms college counseling (links profile and 2026 college list)",
+          "url": "https://www.holton-arms.edu/academics/college-counseling"
+        },
+        {
+          "label": "Holton-Arms 2026 College List",
+          "url": "https://www.holton-arms.edu/academics/college-counseling/2026-college-list"
+        },
+        {
+          "label": "Holton-Arms Tuition & Financial Aid 2026-27",
+          "url": "https://www.holton-arms.edu/admission/tuition-financial-aid"
+        },
+        {
+          "label": "Holton-Arms Course of Study",
+          "url": "https://www.holton-arms.edu/academics/course-of-study"
+        },
+        {
+          "label": "Holton-Arms athletics teams",
+          "url": "https://www.holton-arms.edu/athletics/teams"
+        },
+        {
+          "label": "Holton-Arms performing arts",
+          "url": "https://www.holton-arms.edu/arts/performing-arts"
+        }
+      ],
+      "dated": [
+        "academics.nationalMerit"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm null -> Harvard 2, Stanford 1, MIT 1 matriculations for classes 2023-26, from the school profile and the school's 2026 college list (the researcher did not get past the 403; the pages open in a headless browser)",
+          "satAvg 1440 (College Transitions, undated) -> 1413 (class of 2026, school profile); actAvg 32 confirmed for class of 2026",
+          "enrollmentHS null -> 356; gradClassSize 89 -> 88 (class of 2027, school profile)",
+          "math null -> level 3 (Multivariable Calculus is the ceiling in the school's course of study)",
+          "math8 null -> level 2 (all 8th graders take Algebra 1)",
+          "volleyball and arts sources moved from Private School Review to the school's own pages",
+          "tuition note: figure now confirmed on the school's own tuition page",
+          "highlights: removed unverified '57-acre campus' and 'highest reported average SAT' claims"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "grades",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-richard-montgomery-high-school",
+      "name": "Richard Montgomery High School",
+      "state": "MD",
+      "city": "Rockville",
+      "metro": "Washington, DC",
+      "website": "https://www.montgomeryschoolsmd.org/schools/rmhs/",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned, plus the countywide IB magnet by competitive application (about 125 freshmen a year from roughly 1,100 applicants)",
+      "enrollment": 2376,
+      "enrollmentHS": 2376,
+      "gradClassSize": 581,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No per-college matriculation or admit counts published by the school were found (the MCPS standardized school profile lists only the top 5 colleges applied to).",
+        "source": null
+      },
+      "classSize": 19,
+      "classSizeNote": "MCPS Schools at a Glance 2022-23: average class size 13.2 in English, 18.7 in other subjects",
+      "studentTeacherRatio": 13.8,
+      "admitRate": {
+        "pct": null,
+        "note": "IB magnet: about 125 freshmen from roughly 1,100 applicants a year (school profile 2026-27); the number of offers is not published",
+        "source": "https://drive.google.com/file/d/1ebTbYSbxDcvdJmpexxOzFJUkfMBLjl9z/view"
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1232,
+        "actAvg": 29,
+        "nationalMerit": {
+          "semifinalists": 37,
+          "year": 2026,
+          "source": "https://drive.google.com/file/d/1ebTbYSbxDcvdJmpexxOzFJUkfMBLjl9z/view"
+        },
+        "apCount": 26,
+        "nicheGrade": null,
+        "nicheRank": "#6 Best Public High School in Maryland (2026, via Patch)",
+        "usNewsRank": "#11 Maryland (2025-26, via Patch; national rank not given)",
+        "text": "Level 3 on Niche 2026 state rank #6. School profile 2026-27: whole-school mean SAT 621 reading + 611 math (1232) and ACT 29; 37 National Merit semifinalists in the class of 2026 (senior class 581). The IB magnet cohort alone (about a quarter of the school) averaged SAT 1493 and all 135 IB candidates in 2026 earned the diploma. 26 AP courses plus the full IB Diploma Programme."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Multivariable Calculus and Differential Equations (after AP Calculus BC); IB Mathematics: Analysis and Approaches",
+        "via": null,
+        "source": "https://www.montgomeryschoolsmd.org/contentassets/791d9e3ecf514dffa7e5f8b8cffd2a27/26-27-ib-course-handbook.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Fields boys' varsity and JV volleyball (spring, MCPS). No division or county title in 2019-2026 (last county title 2015-16). Maryland has no state boys' volleyball championship.",
+        "source": "https://rocketathletics.org/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "School profiles list Symphonic Orchestra, Philharmonic Orchestra, Symphonic Band, Jazz Ensemble, Chamber Singers, Chorus, Guitar, Piano, Theatre and Musical Theatre, ceramics, painting, photography and studio art, plus IB Theatre, IB Film, IB Art Design and AP Music Theory.",
+        "source": "https://www.montgomeryschoolsmd.org/contentassets/85ddf5c7e43e4729af561245c7f8fce8/5482_26_rmhs-profile-trifold.pdf"
+      },
+      "highlights": "Whole-school IB (MYP for all 9th and 10th graders) with a countywide IB Diploma magnet; 100% of 135 IB candidates earned the diploma in 2026.",
+      "sources": [
+        {
+          "label": "RMHS School Profile 2026-27 with addendum (class of 2026 data)",
+          "url": "https://drive.google.com/file/d/1ebTbYSbxDcvdJmpexxOzFJUkfMBLjl9z/view"
+        },
+        {
+          "label": "RMHS Profile 2024-25 (class of 2025 data, course lists)",
+          "url": "https://www.montgomeryschoolsmd.org/contentassets/85ddf5c7e43e4729af561245c7f8fce8/5482_26_rmhs-profile-trifold.pdf"
+        },
+        {
+          "label": "RM IB Magnet Profile (class of 2026)",
+          "url": "https://www.montgomeryschoolsmd.org/contentassets/791d9e3ecf514dffa7e5f8b8cffd2a27/fy27-rmhs-ib-profile.pdf"
+        },
+        {
+          "label": "RM IB Course Handbook 2026-27",
+          "url": "https://www.montgomeryschoolsmd.org/contentassets/791d9e3ecf514dffa7e5f8b8cffd2a27/26-27-ib-course-handbook.pdf"
+        },
+        {
+          "label": "RMHS IB programs page",
+          "url": "https://www.montgomeryschoolsmd.org/schools/rmhs/ib/"
+        },
+        {
+          "label": "RMHS College and Career Center (links the 2026-27 profile)",
+          "url": "https://sites.google.com/mcpsmd.net/rmhs-college-career-center/home"
+        },
+        {
+          "label": "MCPS Schools at a Glance 2022-23: Richard Montgomery HS",
+          "url": "https://ww2.montgomeryschoolsmd.org/departments/regulatoryaccountability/glance/currentyear/schools/04201.pdf"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch, 2025-09-29)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2025, Montgomery County (MyMCMedia, 2024-09-11)",
+          "url": "https://www.mymcmedia.org/?p=146843"
+        },
+        {
+          "label": "Rockets athletics site (lists Boys Varsity and JV Volleyball)",
+          "url": "https://rocketathletics.org/"
+        },
+        {
+          "label": "MCPS boys' volleyball division champions (MCPS athletics document)",
+          "url": "https://docs.google.com/document/d/17-Wxh8Lg8El2uFERY-HYXXLbbE_158E4BR6o0yB5qKo"
+        },
+        {
+          "label": "MCPS boys' volleyball county champions (MCPS athletics document)",
+          "url": "https://docs.google.com/document/d/1D50pwexF76-Ggwbhsgu_tEIg_NiUFY7RcSdPP8oaFSE"
+        }
+      ],
+      "dated": [
+        "classSize",
+        "studentTeacherRatio"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "No corrections. hsm stays null: the school profile lists only the top 5 colleges applied to."
+        ],
+        "confirmed": [
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "selective",
+          "grades",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "md-river-hill-high-school",
+      "name": "River Hill High School",
+      "state": "MD",
+      "city": "Clarksville",
+      "metro": "Baltimore",
+      "website": "https://rhhs.hcpss.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned (Howard County Public School System)",
+      "enrollment": 1462,
+      "enrollmentHS": 1462,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No per-college matriculation or admit counts published by the school were found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1314,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 27,
+          "year": 2026,
+          "source": "https://patch.com/maryland/ellicottcity/74-seniors-howard-co-named-national-merit-scholarship-semifinalists-2025"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Public High School in Maryland, #72 in America (2026, via Patch)",
+        "usNewsRank": "#394 National, #7 Maryland (2025-26, via Patch)",
+        "text": "Level 4 on Niche 2026 national rank #72 among public high schools. HCPSS school profile (updated Dec 2023): senior mean SAT 1314 in 2022-23 (647 ERW + 667 math, 84.8% participating). 27 National Merit semifinalists named in September 2025 (2026 competition), the most in Howard County. The A+ Niche grade is as stated on the school profile."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus C/Multivariate Calculus, Differential Equations G/T, Linear Algebra G/T, Discrete Mathematics G/T",
+        "via": "HCPSS district catalog of approved courses (Linear Algebra also via Howard Community College); which of these run at River Hill each year was not confirmed",
+        "source": "https://www.hcpss.org/f/academics/hs-catalog-2026-27.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's published list of sports teams and coaches (linked from its athletics page) has Volleyball only as a fall sport (the MPSSAA girls' season) and no volleyball among spring sports (baseball, lacrosse, track, softball, tennis, allied softball).",
+        "source": "https://docs.google.com/spreadsheets/d/1JLjzRcyf80w9Qx_r6aVDZIwiAnsiluvuPzp5DlVxW2E/edit?gid=0#gid=0"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band (marching and pep band), orchestra, curricular choirs, guitar and piano; school profile cites 46 students accepted into All-State ensembles in 2022 and Art, Music and Dance honor societies.",
+        "source": "https://www.riverhillmusic.org/"
+      },
+      "highlights": "Zoned Howard County school; the school's own address is Clarksville (some rankings list it under Columbia). 52 state team titles since 1996 per the school profile.",
+      "sources": [
+        {
+          "label": "HCPSS River Hill HS profile (updated December 2023)",
+          "url": "https://www.hcpss.org/f/schools/profiles/prof_hs_riverhill.pdf"
+        },
+        {
+          "label": "River Hill HS about page (address, Niche award)",
+          "url": "https://rhhs.hcpss.org/about"
+        },
+        {
+          "label": "River Hill HS athletics page",
+          "url": "https://rhhs.hcpss.org/athletics"
+        },
+        {
+          "label": "River Hill sports teams and coaching staff (linked from athletics page)",
+          "url": "https://docs.google.com/spreadsheets/d/1JLjzRcyf80w9Qx_r6aVDZIwiAnsiluvuPzp5DlVxW2E/edit?gid=0#gid=0"
+        },
+        {
+          "label": "HCPSS Catalog of Approved High School Courses 2026-27",
+          "url": "https://www.hcpss.org/f/academics/hs-catalog-2026-27.pdf"
+        },
+        {
+          "label": "HCPSS course catalogs page",
+          "url": "https://www.hcpss.org/academics/course-catalogs/"
+        },
+        {
+          "label": "Howard County National Merit semifinalists (Patch, 2025-09-10)",
+          "url": "https://patch.com/maryland/ellicottcity/74-seniors-howard-co-named-national-merit-scholarship-semifinalists-2025"
+        },
+        {
+          "label": "River Hill music program site",
+          "url": "https://www.riverhillmusic.org/"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch, 2025-09-29)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "MPSSAA volleyball state championships (girls only)",
+          "url": "https://www.mpssaa.org/state-championships/volleyball"
+        }
+      ],
+      "dated": [
+        "enrollment",
+        "academics.satAvg",
+        "arts"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball source pointed at the school's sports-team list itself (level 0 unchanged)",
+          "hsm stays null: no published counts found"
+        ],
+        "confirmed": [
+          "enrollment",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "md-gilman-school",
+      "name": "Gilman School",
+      "state": "MD",
+      "city": "Baltimore",
+      "metro": "Baltimore",
+      "website": "https://www.gilman.edu",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Boys",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1040,
+      "enrollmentHS": 480,
+      "gradClassSize": 118,
+      "tuition": {
+        "day": 41775,
+        "boarding": null,
+        "lower": 29010,
+        "year": "2026-27",
+        "note": "School's 2026-2027 tuition table: Pre-K $23,535, Kindergarten $29,010, Prep-One to grade 4 $38,085, grades 5-8 $39,235, grades 9-12 $41,775; estimated fees of $400-$650 extra in grades 5-12."
+      },
+      "hsm": {
+        "harvard": 7,
+        "stanford": 4,
+        "mit": 1,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "'Gilman College Matriculations: 2022-2026' on the school's college counseling page; the same counts appear in the College Enrollment list of the school profile 2026-27.",
+        "source": "https://www.gilman.edu/experience/college-counseling"
+      },
+      "classSize": 16,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1345,
+        "actAvg": 30,
+        "nationalMerit": {
+          "semifinalists": 8,
+          "year": 2026,
+          "source": "https://resources.finalsite.net/images/v1788896146/gilman/thzjgjllnf1cznl0ao9r/Gilman-School-Profile.pdf"
+        },
+        "apCount": 24,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Private High School in Maryland (2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on the mean SAT of 1345 (673 reading + 672 math; class of 2027 through junior year, 112 tested; middle 50% 1250-1460) in the school profile 2026-27, and Niche 2027 #3 private high school in Maryland. The profile's National Merit table shows 8 semifinalists for 2026 (5 for 2025), under 10% of a senior class of 118. ACT average 30 is from the Private School Review listing only; the school profile gives no ACT figure. 12 AP courses are taught at Gilman and 12 more are open through the Bryn Mawr / Roland Park coordinate program."
+      },
+      "math": {
+        "level": 5,
+        "courses": "Honors Abstract Algebra (post-AP, taught at Gilman); AP Calculus AB and BC, AP Statistics; Honors Multivariable Calculus and Honors Topics in College Math through the Bryn Mawr / Roland Park coordinate program",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1788896146/gilman/thzjgjllnf1cznl0ao9r/Gilman-School-Profile.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Not found (school site returned HTTP 403)",
+        "source": null
+      },
+      "volleyball": {
+        "level": 3,
+        "text": "Fall boys' varsity volleyball in the MIAA (Baltimore-area private boys' league). MIAA A Conference champion in 2024 (3-0 over Mount St. Joseph) and 2026 (3-1 over Archbishop Spalding; 14-1 overall), and A Conference finalist in 2025 (lost 0-3 to Loyola Blakefield); also champion in 2021. Maryland has no state boys' volleyball championship.",
+        "source": "https://www.miaasports.net/championship/volleyball_championship"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Visual arts (drawing, painting, ceramics, woodworking, photography, digital media, architectural design), instrumental and choral music (bands, string ensemble, Upper School jazz band, bell choirs) and theater in all divisions; 12 students selected for All-State ensembles and bands placed first at a Music in the Parks festival per school news.",
+        "source": "https://www.gilman.edu/experience/arts"
+      },
+      "highlights": "Boys' PK-12 day school founded in 1897 as the nation's first country day school; coordinates Upper School classes with Bryn Mawr and Roland Park Country School.",
+      "sources": [
+        {
+          "label": "Private School Review: Gilman School (2026-27, school verified)",
+          "url": "https://www.privateschoolreview.com/gilman-school-profile"
+        },
+        {
+          "label": "Niche 2027 best private high schools in Maryland (via Stacker, 2026-09-29)",
+          "url": "https://stacker.com/stories/maryland/best-private-high-schools-maryland"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Maryland (2025-02-24)",
+          "url": "https://www.collegetransitions.com/blog/best-private-schools-in-maryland/"
+        },
+        {
+          "label": "Wikipedia: Gilman School (sports list, MIAA titles by year, tuition range)",
+          "url": "https://en.wikipedia.org/wiki/Gilman_School"
+        },
+        {
+          "label": "Wikipedia: Bryn Mawr School (tri-school coordination)",
+          "url": "https://en.wikipedia.org/wiki/Bryn_Mawr_School"
+        },
+        {
+          "label": "Gilman School Profile 2026-27 (enrollment, SAT, National Merit, college enrollment 2022-2026, courses)",
+          "url": "https://resources.finalsite.net/images/v1788896146/gilman/thzjgjllnf1cznl0ao9r/Gilman-School-Profile.pdf"
+        },
+        {
+          "label": "Gilman college counseling: matriculations 2022-2026",
+          "url": "https://www.gilman.edu/experience/college-counseling"
+        },
+        {
+          "label": "Gilman tuition 2026-27 (Affording Gilman)",
+          "url": "https://www.gilman.edu/admissions/affording-gilman"
+        },
+        {
+          "label": "MIAA volleyball champions by year",
+          "url": "https://www.miaasports.net/championship/volleyball_championship"
+        },
+        {
+          "label": "MIAA 2026 volleyball schedule and playoff results",
+          "url": "https://www.miaasports.net/sports/mvball/2026-27/schedule"
+        },
+        {
+          "label": "MIAA 2025 volleyball schedule and playoff results",
+          "url": "https://www.miaasports.net/sports/mvball/2025-26/schedule"
+        },
+        {
+          "label": "MIAA 2024 volleyball schedule and playoff results",
+          "url": "https://www.miaasports.net/sports/mvball/2024-25/schedule"
+        },
+        {
+          "label": "MIAA 2026 volleyball standings",
+          "url": "https://www.miaasports.net/sports/mvball/2026-27/standings_all"
+        },
+        {
+          "label": "Gilman arts",
+          "url": "https://www.gilman.edu/experience/arts"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm null -> Harvard 7, Stanford 4, MIT 1 matriculations for classes 2022-26, from the school's college counseling page and profile (pages open in a headless browser; the researcher stopped at the 403)",
+          "satAvg 1369 (Private School Review) -> 1345 (school profile 2026-27, class of 2027)",
+          "nationalMerit null -> 8 semifinalists (2026) from the school profile",
+          "math null -> level 5: the school profile lists Honors Abstract Algebra as a post-AP course taught at Gilman",
+          "volleyball: results re-sourced from Wikipedia to the MIAA's own champions list and schedules; 2026 A Conference title and 2025 final confirmed, level 3 unchanged",
+          "tuition.lower 23535 (Pre-K) -> 29010 (Kindergarten); full 2026-27 table from the school's page recorded in the note",
+          "enrollment 1050 -> 1040, enrollmentHS 479 -> 480, studentTeacherRatio 6 -> 7 (school profile 2026-27)",
+          "arts text rewritten from the school's arts page; removed MaxPreps source that returned no content",
+          "math8 left null: middle school math placement not found"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-georgetown-preparatory-school",
+      "name": "Georgetown Preparatory School",
+      "state": "MD",
+      "city": "North Bethesda",
+      "metro": "Washington, DC",
+      "website": "https://www.gprep.org",
+      "control": "private",
+      "kind": "Jesuit",
+      "religion": "Catholic (Jesuit)",
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Boys",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 496,
+      "enrollmentHS": 496,
+      "gradClassSize": 119,
+      "tuition": {
+        "day": 47450,
+        "boarding": 78015,
+        "lower": null,
+        "year": "2026-27",
+        "note": "School's Tuition and Financial Aid page, 2026-2027: day student tuition $47,450; resident tuition $78,015 (US)."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 0,
+        "mit": 1,
+        "window": "2024-26",
+        "years": 3,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The school's list of colleges that admitted students from the classes of 2024-2026 marks colleges that enrolled at least one student in bold and those that enrolled three or more with an asterisk. Harvard and MIT are bold without an asterisk (1 or 2 enrolled each, recorded as 1). Stanford does not appear on the list of admitting colleges at all, so 0. Boarding School Review's undated top-10 list shows Stanford (5), which the school's current list does not support.",
+        "source": "https://www.gprep.org/academics/college-counseling"
+      },
+      "classSize": 15,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 3,
+          "year": 2025,
+          "source": "https://www.mymcmedia.org/?p=146843"
+        },
+        "apCount": 28,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Private High School in Maryland (2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche 2027 #2 private high school in Maryland. No average SAT/ACT found: College Transitions (Feb 2025) gives only a mid-50% SAT of 1210-1480 and ACT of 27-31. 3 National Merit semifinalists in the class of 2025. 28 AP courses per Boarding School Review."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Multivariable Calculus and Linear Algebra, after AP Calculus AB, BC or AB/BC; AP Statistics",
+        "via": null,
+        "source": "https://www.gprep.org/academics/academic-courses"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "No volleyball among the teams on the school's own athletics page (cross country, football, soccer, basketball, hockey, indoor and outdoor track, swimming & diving, wrestling, baseball, clay target, fencing, golf, lacrosse, rugby, tennis); the Private School Review and Boarding School Review listings also show none.",
+        "source": "https://www.gprep.org/athletics/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Music: Freshmen Instrumental Ensemble, Chamber Orchestra, Jazz Band, Prep Singers and the A Cupola Hoyas choir, plus a recording studio. Theater: Prep Players stage a fall play and a spring musical in the 520-seat Figge Theater. Visual arts courses include studio art and ceramics.",
+        "source": "https://www.gprep.org/arts/music"
+      },
+      "highlights": "Founded 1789; the nation's oldest Catholic boarding and day school for boys and the only Jesuit boarding school in the country, on a 93-acre campus in North Bethesda.",
+      "sources": [
+        {
+          "label": "Boarding School Review: Georgetown Preparatory School (2026-27, school verified)",
+          "url": "https://www.boardingschoolreview.com/georgetown-preparatory-school-profile"
+        },
+        {
+          "label": "Private School Review: Georgetown Preparatory School (2026-27, school verified)",
+          "url": "https://www.privateschoolreview.com/georgetown-preparatory-school-profile"
+        },
+        {
+          "label": "Niche 2027 best private high schools in Maryland (via Stacker, 2026-09-29)",
+          "url": "https://stacker.com/stories/maryland/best-private-high-schools-maryland"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Maryland (2025-02-24)",
+          "url": "https://www.collegetransitions.com/blog/best-private-schools-in-maryland/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2025, Montgomery County (MyMCMedia, 2024-09-11)",
+          "url": "https://www.mymcmedia.org/?p=146843"
+        },
+        {
+          "label": "Wikipedia: Georgetown Preparatory School (tuition 2026-27, athletics)",
+          "url": "https://en.wikipedia.org/wiki/Georgetown_Preparatory_School"
+        },
+        {
+          "label": "Georgetown Prep college counseling: colleges admitting and enrolling the classes of 2024-2026",
+          "url": "https://www.gprep.org/academics/college-counseling"
+        },
+        {
+          "label": "Georgetown Prep tuition and financial aid 2026-27",
+          "url": "https://www.gprep.org/admissions/tuition-and-financial-aid"
+        },
+        {
+          "label": "Georgetown Prep academic courses",
+          "url": "https://www.gprep.org/academics/academic-courses"
+        },
+        {
+          "label": "Georgetown Prep athletics teams",
+          "url": "https://www.gprep.org/athletics/teams"
+        },
+        {
+          "label": "Georgetown Prep music",
+          "url": "https://www.gprep.org/arts/music"
+        },
+        {
+          "label": "Georgetown Prep performing arts",
+          "url": "https://www.gprep.org/arts/performing-arts"
+        },
+        {
+          "label": "Georgetown Prep about page",
+          "url": "https://www.gprep.org/about"
+        }
+      ],
+      "dated": [
+        "academics.nationalMerit"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm null -> Harvard 1+, MIT 1+ (bands: 1-2 enrolled each), Stanford 0, classes 2024-26, from the school's college counseling page (opens in a headless browser)",
+          "math null -> level 4: Multivariable Calculus and Linear Algebra are both in the school's course catalog",
+          "volleyball level 0 re-sourced to the school's own teams page",
+          "tuition confirmed on the school's own page; note updated",
+          "arts text rewritten from the school's music and performing-arts pages",
+          "highlights: campus corrected from 90 to 93 acres (school's About page); removed unverified 'about a quarter of students boarding'"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-bryn-mawr-school",
+      "name": "The Bryn Mawr School",
+      "state": "MD",
+      "city": "Baltimore",
+      "metro": "Baltimore",
+      "website": "https://www.brynmawrschool.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Girls",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 746,
+      "enrollmentHS": 350,
+      "gradClassSize": 95,
+      "tuition": {
+        "day": 44470,
+        "boarding": null,
+        "lower": 35600,
+        "year": "2026-27",
+        "note": "School's 2026-2027 tuition rates: Pre-K $26,000, Kindergarten $35,600, grades 1-5 $40,740, Middle School $42,620, Upper School $44,470; activities fees of $275-$505 extra."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 2,
+        "mit": 1,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School profile 2026-27, 'Matriculation to Colleges and Universities' for the classes of 2023-2026; the number in parentheses is the number of graduates in attendance and a college with no number has one. The class of 2026 page shows one Stanford matriculant and no Harvard or MIT acceptance that year.",
+        "source": "https://resources.finalsite.net/images/v1790200137/brynmawrschoolorg/kx9ss79ycwwcmfovb7ch/2026-2027BrynMawrSchoolProfile.pdf"
+      },
+      "classSize": 14,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": 50,
+        "note": "Acceptance rate per Private School Review (school-verified listing, 2026-27); year of the figure not stated",
+        "source": "https://www.privateschoolreview.com/the-bryn-mawr-school-profile"
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1349,
+        "actAvg": 30,
+        "nationalMerit": {
+          "semifinalists": 8,
+          "year": 2027,
+          "source": "https://resources.finalsite.net/images/v1790200137/brynmawrschoolorg/kx9ss79ycwwcmfovb7ch/2026-2027BrynMawrSchoolProfile.pdf"
+        },
+        "apCount": 22,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Private High School in Maryland (2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on average SAT 1349 / ACT 30 (Private School Review, school-verified 2026-27 listing) and Niche 2027 #1 private high school in Maryland; its Niche national rank was not found. The school's own profile 2026-27 gives only mid-50% ranges for the class of 2026 (SAT 1210-1440, ACT 27-30) and 8 National Merit semifinalists and 24 commended for 2027, under 10% of a senior class of 95 on campus plus 3 online. The profile lists 22 AP courses (some taught at Gilman or Roland Park) plus post-AP honors courses."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB and BC, AP Statistics; post-AP Honors Introduction to Multivariable Calculus and Honors Analysis & Discrete Structures",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1790200137/brynmawrschoolorg/kx9ss79ycwwcmfovb7ch/2026-2027BrynMawrSchoolProfile.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Typical sequence is pre-algebra in seventh grade and algebra in eighth grade.",
+        "source": "https://www.brynmawrschool.org/academics/middle-school/middle-school-curriculum"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Girls' school (boys only in the coed preschool); its varsity teams, including volleyball, compete in the girls' IAAM.",
+        "source": "https://www.brynmawrschool.org/the-bryn-mawr-experience/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Dance, drama, music and visual arts in all divisions: theater productions including a fall musical, choral groups, instrumental and string ensembles, a Dance Company, and on-campus Dance and Music Schools; one arts credit and a dance program are required. 21 students were accepted into 2027 All-State ensembles per school news.",
+        "source": "https://www.brynmawrschool.org/the-bryn-mawr-experience/arts"
+      },
+      "highlights": "Girls' PK-12 day school founded in 1885 (coed preschool and infant care); Upper School classes are coordinated with Gilman and Roland Park Country School.",
+      "sources": [
+        {
+          "label": "Private School Review: The Bryn Mawr School (2026-27, school verified)",
+          "url": "https://www.privateschoolreview.com/the-bryn-mawr-school-profile"
+        },
+        {
+          "label": "Niche 2027 best private high schools in Maryland (via Stacker, 2026-09-29)",
+          "url": "https://stacker.com/stories/maryland/best-private-high-schools-maryland"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Maryland (2025-02-24)",
+          "url": "https://www.collegetransitions.com/blog/best-private-schools-in-maryland/"
+        },
+        {
+          "label": "Wikipedia: Bryn Mawr School (graduation requirements, coordination, athletics)",
+          "url": "https://en.wikipedia.org/wiki/Bryn_Mawr_School"
+        },
+        {
+          "label": "Bryn Mawr School Profile 2026-27 (enrollment, testing, National Merit, matriculation 2023-2026, courses)",
+          "url": "https://resources.finalsite.net/images/v1790200137/brynmawrschoolorg/kx9ss79ycwwcmfovb7ch/2026-2027BrynMawrSchoolProfile.pdf"
+        },
+        {
+          "label": "Bryn Mawr matriculations and acceptances, class of 2026",
+          "url": "https://www.brynmawrschool.org/academics/college-counseling/matriculations-and-acceptances"
+        },
+        {
+          "label": "Bryn Mawr tuition 2026-27",
+          "url": "https://www.brynmawrschool.org/admissions/tuition-affordability"
+        },
+        {
+          "label": "Bryn Mawr Middle School curriculum",
+          "url": "https://www.brynmawrschool.org/academics/middle-school/middle-school-curriculum"
+        },
+        {
+          "label": "Bryn Mawr Upper School curriculum",
+          "url": "https://www.brynmawrschool.org/academics/upper-school/upper-school-curriculum"
+        },
+        {
+          "label": "Bryn Mawr athletics",
+          "url": "https://www.brynmawrschool.org/the-bryn-mawr-experience/athletics"
+        },
+        {
+          "label": "Bryn Mawr arts",
+          "url": "https://www.brynmawrschool.org/the-bryn-mawr-experience/arts"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm null -> Harvard 1, Stanford 2, MIT 1 matriculations for classes 2023-26, from the school profile 2026-27 (the researcher stopped at the 403)",
+          "removed the claim that College Transitions names MIT for Bryn Mawr: its list names Harvard and Stanford only",
+          "tuition.day 44000 (rounded listing) -> 44470 and tuition.lower null -> 35600 (Kindergarten), from the school's 2026-27 tuition page",
+          "enrollment 843 -> 746 (PK-12) and enrollmentHS 352 -> 350, from the school profile 2026-27",
+          "nationalMerit null -> 8 semifinalists (2027) from the school profile",
+          "apCount 21 -> 22 (counted from the school profile's AP list)",
+          "math.courses corrected to the profile's post-AP list ('Honors Analysis & Discrete Structures', not 'Topics in College Math'); level 3 unchanged",
+          "math8 null -> level 2 (algebra in eighth grade)",
+          "volleyball and arts re-sourced to the school's own pages"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "admitRate",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "grades",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "md-walt-whitman-high-school",
+      "name": "Walt Whitman High School",
+      "state": "MD",
+      "city": "Bethesda",
+      "metro": "Washington, DC",
+      "website": "https://www.montgomeryschoolsmd.org/schools/whitmanhs/",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned (the Leadership Academy for Social Justice is a lottery program that also takes out-of-area students)",
+      "enrollment": 1999,
+      "enrollmentHS": 1999,
+      "gradClassSize": 481,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No per-college matriculation or admit counts published by the school were found (the MCPS standardized school profile lists only the top 5 colleges applied to).",
+        "source": null
+      },
+      "classSize": 22,
+      "classSizeNote": "MCPS Schools at a Glance 2022-23: average class size 20.6 in English, 22.1 in other subjects",
+      "studentTeacherRatio": 12.4,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1321,
+        "actAvg": 28,
+        "nationalMerit": {
+          "semifinalists": 10,
+          "year": 2025,
+          "source": "https://www.mymcmedia.org/?p=146843"
+        },
+        "apCount": 33,
+        "nicheGrade": null,
+        "nicheRank": "#4 Best Public High School in Maryland, #80 in America (2026, via Patch)",
+        "usNewsRank": "#188 National, #4 Maryland (as stated in the school's 2026-27 profile; edition not stated). 2025-26 edition via Patch: #130 National, #2 Maryland",
+        "text": "Level 4 on Niche 2026 national rank #80 and US News national rank in the 51-250 band. School profile 2026-27: mean SAT 660 reading + 661 math (1321, 373 tested) and ACT 28 (111 tested); 33 AP classes with 88% AP participation; 95.4% of the class of 2026 scored 3+ on an AP exam."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Multivariable Calculus/Differential Equations and a one-year Linear Algebra course (after AP Calculus BC)",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1ytOvkdRYThJH52885wKuVrzA8kdo8pcr/view"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Fields boys' varsity and JV volleyball (spring, MCPS). No division or county title in 2019-2026 (last county title 2002-03). Maryland has no state boys' volleyball championship.",
+        "source": "https://whitmanathletics.net/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Music department runs 10 ensemble classes and 5 general music classes for more than 400 students (Philharmonic Orchestra, Symphonic Band, Wind Ensemble, Jazz Ensemble, Chamber Singers, Chorus, Piano); visual arts department with ceramics, photography and studio art; AP Music Theory, AP Art History, AP Drawing and AP 2D/3D Art.",
+        "source": "https://www.whitmanmusic.org/"
+      },
+      "highlights": "Zoned Bethesda school with 33 AP classes and an 88% AP participation rate; over 90% of parents are college graduates per the school profile.",
+      "sources": [
+        {
+          "label": "Walt Whitman HS School Profile 2026-27 (class of 2026 data)",
+          "url": "https://drive.google.com/file/d/1ytOvkdRYThJH52885wKuVrzA8kdo8pcr/view"
+        },
+        {
+          "label": "Whitman College and Career: college application resources (links the profile)",
+          "url": "https://sites.google.com/mcpsmd.net/whitman-college-and-career/whitman-college-app-resources"
+        },
+        {
+          "label": "Whitman HS academic departments",
+          "url": "https://www.montgomeryschoolsmd.org/schools/whitmanhs/academics/"
+        },
+        {
+          "label": "Walt Whitman HS Music",
+          "url": "https://www.whitmanmusic.org/"
+        },
+        {
+          "label": "MCPS Schools at a Glance 2022-23: Walt Whitman HS",
+          "url": "https://ww2.montgomeryschoolsmd.org/departments/regulatoryaccountability/glance/currentyear/schools/04427.pdf"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2025, Montgomery County (MyMCMedia, 2024-09-11)",
+          "url": "https://www.mymcmedia.org/?p=146843"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch, 2025-09-29)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "Whitman athletics site (lists Boys Varsity and JV Volleyball)",
+          "url": "https://whitmanathletics.net/"
+        },
+        {
+          "label": "MCPS boys' volleyball division champions (MCPS athletics document)",
+          "url": "https://docs.google.com/document/d/17-Wxh8Lg8El2uFERY-HYXXLbbE_158E4BR6o0yB5qKo"
+        },
+        {
+          "label": "MCPS boys' volleyball county champions (MCPS athletics document)",
+          "url": "https://docs.google.com/document/d/1D50pwexF76-Ggwbhsgu_tEIg_NiUFY7RcSdPP8oaFSE"
+        }
+      ],
+      "dated": [
+        "classSize",
+        "studentTeacherRatio",
+        "academics.nationalMerit"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "No corrections. hsm stays null: the school profile lists only the top 5 colleges applied to."
+        ],
+        "confirmed": [
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "md-winston-churchill-high-school",
+      "name": "Winston Churchill High School",
+      "state": "MD",
+      "city": "Potomac",
+      "metro": "Washington, DC",
+      "website": "https://www.montgomeryschoolsmd.org/schools/churchillhs/",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned",
+      "enrollment": 2165,
+      "enrollmentHS": 2165,
+      "gradClassSize": 580,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No per-college matriculation or admit counts published by the school were found (the MCPS standardized school profile lists only the top 5 colleges applied to).",
+        "source": null
+      },
+      "classSize": 23,
+      "classSizeNote": "MCPS Schools at a Glance 2022-23: average class size 20.0 in English, 22.6 in other subjects",
+      "studentTeacherRatio": 12.8,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1297,
+        "actAvg": 28,
+        "nationalMerit": {
+          "semifinalists": 12,
+          "year": 2026,
+          "source": "https://drive.google.com/file/d/1UTQthlvUS6GueMxCyde_RpqOre4v25oU/view"
+        },
+        "apCount": 35,
+        "nicheGrade": null,
+        "nicheRank": "#2 Best Public High School in Maryland, #71 in America (2026, via Patch)",
+        "usNewsRank": "#402 National, #8 Maryland (2025-26, via Patch)",
+        "text": "Level 4 on Niche 2026 national rank #71 among public high schools. School profile 2026-27: mean SAT 641 reading + 656 math (1297) and ACT 28 (143 tested); 12 National Merit semifinalists and 63 commended in the class of 2026 (10 and 47 in the class of 2025); 35 distinct AP courses listed."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Multivariable Calculus/Differential Equations, Linear Algebra, Discrete Math (after AP Calculus BC)",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1UTQthlvUS6GueMxCyde_RpqOre4v25oU/view"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 3,
+        "text": "MCPS county champion in 2023-24 and 2025-26 (spring 2024 and 2026) and division champion in 2022-23, 2023-24, 2024-25 and 2025-26. The MCPS county title is the highest level played: Maryland has no state boys' volleyball championship.",
+        "source": "https://docs.google.com/document/d/1D50pwexF76-Ggwbhsgu_tEIg_NiUFY7RcSdPP8oaFSE"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Theatre (acting, play directing, stage design), the annual Blast show, choral music (Chorus, Show Choir) and instrumental music (Symphonic and Philharmonic Orchestra, Symphonic Band, Wind Ensemble, Jazz Ensemble); studio art, ceramics, photography, digital art and fashion; AP Music Theory and AP art courses.",
+        "source": "https://www.wchsarts.com/"
+      },
+      "highlights": "Zoned Potomac school and the strongest recent boys' volleyball program among Maryland public schools in this set: MCPS county champion in 2024 and 2026.",
+      "sources": [
+        {
+          "label": "Winston Churchill HS School Profile 2026-27 with supplement (class of 2026 data)",
+          "url": "https://drive.google.com/file/d/1UTQthlvUS6GueMxCyde_RpqOre4v25oU/view"
+        },
+        {
+          "label": "Churchill HS about page (links the profile)",
+          "url": "https://www.montgomeryschoolsmd.org/schools/churchillhs/about/"
+        },
+        {
+          "label": "WCHS Arts",
+          "url": "https://www.wchsarts.com/"
+        },
+        {
+          "label": "MCPS Schools at a Glance 2022-23: Winston Churchill HS",
+          "url": "https://ww2.montgomeryschoolsmd.org/departments/regulatoryaccountability/glance/currentyear/schools/04602.pdf"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2025, Montgomery County (MyMCMedia, 2024-09-11)",
+          "url": "https://www.mymcmedia.org/?p=146843"
+        },
+        {
+          "label": "Niche 2026 best public high schools in Maryland (via Patch, 2025-09-29)",
+          "url": "https://patch.com/maryland/across-md/mds-best-public-high-schools-ranked-new-analysis"
+        },
+        {
+          "label": "US News 2025-26 top 25 Maryland high schools (via Patch)",
+          "url": "https://patch.com/maryland/belair/top-25-high-schools-maryland-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "Churchill athletics site (lists Boys Varsity and JV Volleyball)",
+          "url": "https://churchillathletics.com/"
+        },
+        {
+          "label": "MCPS boys' volleyball county champions (MCPS athletics document)",
+          "url": "https://docs.google.com/document/d/1D50pwexF76-Ggwbhsgu_tEIg_NiUFY7RcSdPP8oaFSE"
+        },
+        {
+          "label": "MCPS boys' volleyball division champions (MCPS athletics document)",
+          "url": "https://docs.google.com/document/d/17-Wxh8Lg8El2uFERY-HYXXLbbE_158E4BR6o0yB5qKo"
+        },
+        {
+          "label": "MCPS athletics champions index",
+          "url": "https://www.montgomeryschoolsmd.org/departments/athletics/archive/programs/default/372983/"
+        },
+        {
+          "label": "MPSSAA volleyball state championships (girls only)",
+          "url": "https://www.mpssaa.org/state-championships/volleyball"
+        }
+      ],
+      "dated": [
+        "classSize",
+        "studentTeacherRatio"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "No corrections. hsm stays null: the school profile lists only the top 5 colleges applied to."
+        ],
+        "confirmed": [
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "tuition"
+        ]
+      }
+    }
+  ]
+}
