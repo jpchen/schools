@@ -1,0 +1,188 @@
+{
+  "state": "NC",
+  "target": 15,
+  "schools": [
+    {
+      "name": "North Carolina School of Science and Mathematics",
+      "city": "Durham",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in North Carolina (A+, via Stacker); Niche's own pages label it the #1 public high school nationally for 2027 (search-result reading; Niche page itself returned 403). State residential STEM school for grades 11-12 (Durham campus plus Morganton). PolarisList 2015-17 ranked it #1 in NC for Harvard/Princeton/MIT matriculants (24, via Patch). College Transitions (June 2025) cites SAT median ~1410, ACT median 31 and 70 National Merit Finalists. Boys' volleyball: NCSSM-Durham was runner-up in the 2026 NC Boys Volleyball Association 1A-4A final and goes varsity in spring 2027 (ncssm.edu)."
+    },
+    {
+      "name": "Durham Academy",
+      "city": "Durham",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in North Carolina (A+, via Stacker). School's College Matriculation 2021-2025 list shows 2 Harvard, 5 Stanford, 4 Princeton, 3 Yale (MIT not on the list), per College Transitions' reading (Dec 2026). PolarisList 2015-17: #2 in NC with 13 Harvard/Princeton/MIT matriculants. Listed among NC boys' volleyball schools on MaxPreps."
+    },
+    {
+      "name": "Cary Academy",
+      "city": "Cary",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in North Carolina (A+). School's own 2022-2024 matriculation list (119 in Class of 2024) puts Stanford in the 5-15 students band and Harvard, MIT, Princeton and Yale in the 'less than 5' band. PolarisList 2015-17: #4 in NC (6). Listed among NC boys' volleyball schools on MaxPreps."
+    },
+    {
+      "name": "The Early College at Guilford",
+      "city": "Greensboro",
+      "control": "public",
+      "why": "#1 public high school in North Carolina and #26 nationally in U.S. News 2026-27 (EdNC, Guilford College); #2 on Niche's 2027 NC public list (A+). Selective early college on the Guilford College campus; students can earn up to two years of college credit. School's 2023-24 profile (search-result reading) lists mean SAT 725 math / 721 EBRW and 16 National Merit Finalists."
+    },
+    {
+      "name": "Raleigh Charter High School",
+      "city": "Raleigh",
+      "control": "public",
+      "why": "#4 on Niche's 2027 NC public list (A+) and #5 in NC / #177 nationally in U.S. News 2026-27. PolarisList 2015-17 credited it with 3 Harvard/Princeton/MIT matriculants; College Transitions names it with NCSSM, Durham Academy and Cary Academy as Triangle schools that send students to Ivy/MIT-level colleges annually. Not on MaxPreps' NC boys' volleyball school list."
+    },
+    {
+      "name": "Providence Day School",
+      "city": "Charlotte",
+      "control": "private",
+      "why": "#4 on Niche's 2027 NC private list (A+). Class of 2026: 9 National Merit Finalists, SAT middle 50% 1160-1420 (Menlo Coaching, citing the school's 2026-27 profile); 176 graduates with 1 to Harvard, 1 to MIT, 1 to Princeton, 2 to Dartmouth (College Transitions reading of the school's College Decisions 2026 graphic). PolarisList 2015-17: 4. Listed among NC boys' volleyball schools on MaxPreps."
+    },
+    {
+      "name": "Charlotte Latin School",
+      "city": "Charlotte",
+      "control": "private",
+      "why": "12 National Merit Semifinalists in the Class of 2026 (Menlo Coaching, citing school news); graduates of 2023-2025 enrolled at Harvard, Yale and MIT among others (no per-college counts published). PolarisList 2015-17: 5 Harvard/Princeton/MIT matriculants, tied #5 in NC. #21 on Niche's 2027 NC private list (A+). Listed among NC boys' volleyball schools on MaxPreps."
+    },
+    {
+      "name": "East Chapel Hill High School",
+      "city": "Chapel Hill",
+      "control": "public",
+      "why": "PolarisList 2015-17 ranked it #3 in NC (top district public) with 9 Harvard/Princeton/MIT matriculants. College Transitions (June 2025) cites SAT mean 1306 and 21 National Merit Finalists in 2023. Zoned district public in Chapel Hill-Carrboro City Schools. Not in Niche's 2027 NC public top 25. Listed among NC boys' volleyball schools on MaxPreps."
+    },
+    {
+      "name": "Charlotte Country Day School",
+      "city": "Charlotte",
+      "control": "private",
+      "why": "#12 on Niche's 2027 NC private list (A+). Class of 2026: 5 National Merit Finalists and 13 Commended; SAT middle 50% 1170-1400; Stanford among listed destinations (Menlo Coaching, citing the school's 2026-27 profile). 12 National Merit semifinalists in the 2022 program (Patch, dated). Not on MaxPreps' NC boys' volleyball school list."
+    },
+    {
+      "name": "The STEM Early College at N.C. A&T",
+      "city": "Greensboro",
+      "control": "public",
+      "why": "#2 in North Carolina and #48 nationally in U.S. News 2026-27 (EdNC). Guilford County Schools early college on the N.C. A&T campus. Not in Niche's 2027 NC public top 25."
+    },
+    {
+      "name": "Wake STEM Early College High School",
+      "city": "Cary",
+      "control": "public",
+      "why": "#3 on Niche's 2027 NC public list (A+) and #4 in NC / #148 nationally in U.S. News 2026-27 (listed there as Wake NCSU STEM Early College). Wake County early college partnered with NC State; the school's 2025-26 profile gives a Cary address (2205 Walnut St), older materials a Raleigh one."
+    },
+    {
+      "name": "Green Level High School",
+      "city": "Cary",
+      "control": "public",
+      "why": "Highest-ranked traditional district public in both lists: #7 on Niche's 2027 NC public list (A+) and #8 in NC / #317 nationally in U.S. News 2026-27. Wake County. Listed among NC boys' volleyball schools on MaxPreps."
+    },
+    {
+      "name": "Ardrey Kell High School",
+      "city": "Charlotte",
+      "control": "public",
+      "why": "#12 on Niche's 2027 NC public list (A+). Largest National Merit count found for a Charlotte school: 28 semifinalists in the 2022 program (Patch, Sept 2021; dated). Charlotte-Mecklenburg district public. Listed among NC boys' volleyball schools on MaxPreps."
+    },
+    {
+      "name": "Asheville School",
+      "city": "Asheville",
+      "control": "private",
+      "why": "#8 on Niche's 2027 NC private list (A+); the state's leading coed boarding school (day+boarding). College Transitions lists Harvard and Stanford among graduates' colleges since 2020 and an average class of 14. Third-party SAT figures are modest (Boarding School Review average 1307, 2024 data). Not on MaxPreps' NC boys' volleyball school list."
+    },
+    {
+      "name": "Chapel Hill High School",
+      "city": "Chapel Hill",
+      "control": "public",
+      "why": "#19 on Niche's 2027 NC public list (A+). PolarisList 2015-17: 5 Harvard/Princeton/MIT matriculants, tied #5 in NC. Chapel Hill-Carrboro City Schools district public. Listed among NC boys' volleyball schools on MaxPreps."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "NCHSAA (North Carolina High School Athletic Association)",
+    "since": "Approved May 6, 2026; first sanctioned season spring 2027 (2026-27 school year)",
+    "season": "Spring",
+    "note": "The NCHSAA Board voted on May 6, 2026 to sanction men's volleyball as a championship sport; the season is in the spring and the first NCHSAA championships are in May 2027. So 2024-2026 seasons were NOT NCHSAA-sanctioned: they were run by the independent North Carolina Boys Volleyball Association (started 2017 with four teams; championships at Queens University, Charlotte; divisions 1-4A, 5-6A, 7A, 8A in 2026). NCHSAA board data: 109 member-school teams in 2024-25 and 120 in 2025-26, all playing in spring. Private schools: no NCISAA boys' volleyball championship could be confirmed in this session (a Woodlawn School page says its boys' varsity 'plays club in the spring'); treat NCISAA status as not determined.",
+    "source": "https://www.nchsaa.org/?p=66119"
+  },
+  "runnersUp": [
+    "Christ School (Asheville, private boys' boarding; #3 Niche 2027 NC private)",
+    "Onslow Early College High School (#3 NC / #89 national U.S. News 2026-27; #5 Niche public)",
+    "William G. Enloe High School (Raleigh magnet; #17 Niche public)",
+    "Ravenscroft School (Raleigh; #17 Niche private)",
+    "Weddington High School (16 National Merit semifinalists, Class of 2027, per Menlo Coaching)",
+    "Trinity School of Durham & Chapel Hill (#9 Niche private)",
+    "Saint Mary's School (Raleigh girls' boarding; #6 Niche private)"
+  ],
+  "notes": "No statewide per-school list of 2027 National Merit semifinalists could be found for North Carolina; National Merit counts cited are the newest per-school figures located and are dated where noted. Niche's own pages returned HTTP 403, so Niche ranks are read from Stacker's republication of the 2027 lists. PolarisList 2015-17 counts are Harvard/Princeton/MIT (not Stanford) and are old; they are used only as a secondary signal.",
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in North Carolina (via Stacker, Sept 29 2026)",
+      "url": "https://stacker.com/stories/north-carolina/best-private-high-schools-north-carolina"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in North Carolina (via Stacker, Oct 16 2026)",
+      "url": "https://stacker.com/stories/north-carolina/best-public-high-schools-north-carolina"
+    },
+    {
+      "label": "U.S. News 2026-27 top NC public high schools (EdNC, Aug 18 2026)",
+      "url": "https://www.ednc.org/08-18-2026-where-are-the-top-public-high-schools-in-nc/"
+    },
+    {
+      "label": "Early College at Guilford U.S. News 2026 rank (Guilford College)",
+      "url": "https://www.guilford.edu/news/2026/08/early-college-guilford-again-tops-north-carolina-high-school-rankings"
+    },
+    {
+      "label": "PolarisList 2015-17 Harvard/Princeton/MIT counts for NC schools (Patch, Aug 2018)",
+      "url": "https://patch.com/north-carolina/charlotte/here-s-how-many-students-nc-schools-place-elite-universities"
+    },
+    {
+      "label": "Durham Academy matriculation 2021-2025 (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/durham-academy-college-matriculation-2021-2025/"
+    },
+    {
+      "label": "Cary Academy matriculation 2022-2024 (school profile PDF)",
+      "url": "https://www.caryacademy.org/app/uploads/Matriculation_College-Counseling-School-Profile-24-25_FINAL.pdf"
+    },
+    {
+      "label": "Providence Day Class of 2026 matriculation (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/providence-day-school-college-matriculation-unc-leads-clemson-follows/"
+    },
+    {
+      "label": "Charlotte high schools data: Providence Day, Charlotte Latin, Country Day, Weddington (Menlo Coaching, updated Dec 3 2026)",
+      "url": "https://menlocoaching.com/college-admissions/charlotte-high-schools/"
+    },
+    {
+      "label": "Triangle top high schools (College Transitions, June 2025)",
+      "url": "https://www.collegetransitions.com/blog/the-triangle-top-high-schools/"
+    },
+    {
+      "label": "Top high schools in Asheville (College Transitions, Feb 2025)",
+      "url": "https://www.collegetransitions.com/blog/top-high-schools-asheville-nc/"
+    },
+    {
+      "label": "Charlotte National Merit semifinalists, 2022 program (Patch, Sept 2021)",
+      "url": "https://patch.com/north-carolina/charlotte/86-charlotte-seniors-are-national-merit-scholarship-semifinalists"
+    },
+    {
+      "label": "NCHSAA sanctions men's volleyball (May 6 2026)",
+      "url": "https://www.nchsaa.org/?p=66119"
+    },
+    {
+      "label": "NCHSAA Spring 2026 board packet: boys volleyball proposal and participation data",
+      "url": "https://www.nchsaa.org/wp-content/uploads/2026/04/Spring2026_FullBoardConsideration.pdf"
+    },
+    {
+      "label": "AVCA: NCHSAA sanctions boys volleyball",
+      "url": "https://www.avca.org/blog/nchsaa-sanctions-boys-volleyball/"
+    },
+    {
+      "label": "UNC Media Hub: NC boys volleyball history (2017, four teams)",
+      "url": "https://mediahub.unc.edu/?p=15628"
+    },
+    {
+      "label": "NCSSM men's varsity volleyball (Sept 3 2026)",
+      "url": "https://www.ncssm.edu/news/mens-varsity-volleyball-arrives-at-ncssm"
+    },
+    {
+      "label": "MaxPreps NC boys volleyball school list",
+      "url": "https://www.maxpreps.com/nc/volleyball/boys/schools"
+    }
+  ]
+}

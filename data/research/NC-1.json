@@ -1,0 +1,1141 @@
+{
+ "state": "NC",
+ "part": 1,
+ "schools": [
+  {
+   "id": "nc-north-carolina-school-of-science-and-mathematics",
+   "name": "North Carolina School of Science and Mathematics",
+   "state": "NC",
+   "city": "Durham",
+   "metro": "Raleigh-Durham (Research Triangle)",
+   "website": "https://www.ncssm.edu",
+   "control": "public",
+   "kind": "State residential",
+   "religion": null,
+   "grades": "11-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "boarding",
+   "selective": "Statewide application in 10th grade (NC residents only); review of STEM commitment, NCSSM math assessment, grades and activities; seats allocated by congressional district",
+   "enrollment": 980,
+   "enrollmentHS": 980,
+   "gradClassSize": 470,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public; tuition and room-and-board are free (part of the UNC System). Enrollment figure covers both residential campuses: 680 Durham, 300 Morganton."
+   },
+   "hsm": {
+    "harvard": 11,
+    "stanford": 12,
+    "mit": 4,
+    "window": "2025-26",
+    "years": 2,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Enrolled counts from the school's 2026-27 Residential Profile, Classes of 2025 and 2026 combined, both campuses (Durham and Morganton). Acceptances over the same window: Harvard 14, Stanford 15, MIT 5. Self-reported data.",
+    "source": "https://drive.google.com/file/d/175Zkjf03Vapo_grR9O9GoaMInoZ4soDq/view?usp=sharing"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published on the pages opened",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1417,
+    "actAvg": 30.8,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in North Carolina (Niche 2027, via Stacker); school profile cites Niche's No. 1 public high school in America for 2026",
+    "usNewsRank": null,
+    "text": "Niche 2027 #1 public high school in North Carolina (via Stacker); the school's 2026-27 profile says Niche ranked it the No. 1 public high school in America for 2026. Class of 2026: mean SAT 1417 (median 1440; 75.7% of the class tested), mean ACT 30.8 (median 32), 67 National Merit Finalists (semifinalist count not published). All courses are honors level or higher; AP course count is not stated. Class of 2026 size (about 470) is derived from the profile's '356 students (75.7% of Class of 2026)'. 8:1 ratio is Niche's figure via Stacker. Not found in the U.S. News 2026-27 NC list (EdNC)."
+   },
+   "math": {
+    "level": 5,
+    "courses": "Calculus I/II, Multivariable Calculus, Modeling with Differential Equations, Linear Algebra with Applications, Numerical Analysis, Combinatorics & Game Theory, Advanced Combinatorics, Topics in Theoretical Math (number theory, abstract algebra; proof experience required), Graph Theory, Cryptography, Complex Systems and Modern Networks, Research in Math",
+    "via": null,
+    "source": "https://math.ncssm.edu/durham-courses"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "NCSSM-Durham ran a school club team 2023-2026 in the independent NC Boys Volleyball Association (the sport was not NCHSAA-sanctioned until spring 2027): conference champion 2024, state playoff quarterfinalist 2025, runner-up in the 2026 NCBVA 1A-4A division championship. Becomes NCHSAA varsity in spring 2027. Level 3 treats the 1A-4A division final as a lower-division state final of an unsanctioned association.",
+    "source": "https://www.ncssm.edu/news/mens-varsity-volleyball-arrives-at-ncssm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Art, music and drama courses offered as electives outside the five-course core load; profile cites 'extensive fine arts and music opportunities'; Fine Arts Series exhibitions. Specific ensembles not itemized on the pages opened.",
+    "source": "https://www.ncssm.edu/residential/academics/courses"
+   },
+   "highlights": "The nation's first public residential STEM high school (juniors and seniors), part of the UNC System, with campuses in Durham and Morganton; averages seven Regeneron Science Talent Search semifinalists a year.",
+   "sources": [
+    {
+     "label": "NCSSM Residential Profile 2026-2027 (PDF)",
+     "url": "https://drive.google.com/file/d/175Zkjf03Vapo_grR9O9GoaMInoZ4soDq/view?usp=sharing"
+    },
+    {
+     "label": "NCSSM Counseling (links the profile)",
+     "url": "https://www.ncssm.edu/residential/counseling"
+    },
+    {
+     "label": "NCSSM About (campus enrollments)",
+     "url": "https://www.ncssm.edu/about"
+    },
+    {
+     "label": "NCSSM Durham math courses",
+     "url": "https://math.ncssm.edu/durham-courses"
+    },
+    {
+     "label": "NCSSM Durham Athletics (varsity list)",
+     "url": "https://www.ncssm.edu/residential/durham-athletics"
+    },
+    {
+     "label": "NCSSM news: Men's varsity volleyball arrives at NCSSM (Sept 3, 2026)",
+     "url": "https://www.ncssm.edu/news/mens-varsity-volleyball-arrives-at-ncssm"
+    },
+    {
+     "label": "NCSSM Courses overview",
+     "url": "https://www.ncssm.edu/residential/academics/courses"
+    },
+    {
+     "label": "NCHSAA sanctions men's volleyball (May 6, 2026)",
+     "url": "https://www.nchsaa.org/?p=66119"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NC (via Stacker)",
+     "url": "https://stacker.com/stories/north-carolina/best-public-high-schools-north-carolina"
+    },
+    {
+     "label": "U.S. News 2026-27 NC public high schools (EdNC)",
+     "url": "https://www.ednc.org/08-18-2026-where-are-the-top-public-high-schools-in-nc/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.level",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nc-durham-academy",
+   "name": "Durham Academy",
+   "state": "NC",
+   "city": "Durham",
+   "metro": "Raleigh-Durham (Research Triangle)",
+   "website": "https://www.da.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1267,
+   "enrollmentHS": 460,
+   "gradClassSize": 114,
+   "tuition": {
+    "day": 37500,
+    "boarding": null,
+    "lower": 28700,
+    "year": "2026-27",
+    "note": "Grades 9-12 $37,500; Pre-K & K $28,700; grades 1-4 $33,500; grades 5-8 $35,100. One-time $3,000 capital fee for new students; textbooks $500-$700/yr in grades 5-12."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 5,
+    "mit": 0,
+    "window": "2021-25",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's 'College Matriculation 2021-2025' list (updated July 2025): Harvard (2), Stanford (5); MIT does not appear on the five-year matriculation list, recorded as 0.",
+    "source": "https://www.da.org/student-experience/college-counseling/colleges-attended"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in North Carolina (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Niche 2027 #1 private high school in North Carolina (via Stacker); Niche national rank could not be opened, so the level rests on the top-10-in-state criterion. The school's 2025-26 College Profile reports 58 National Merit Finalists over the last five years and publishes no SAT/ACT averages. No AP-labeled courses: the highest level is 'ADV' (400/450/500-level) courses."
+   },
+   "math": {
+    "level": 3,
+    "courses": "ADV Differential Calculus, ADV Integral Calculus, ADV Multivariable Calculus 1 and 2 (MATH 500), ADV Special Topics in Mathematics, ADV Mathematical Modeling, ADV Statistics and Data Science 1-2",
+    "via": null,
+    "source": "https://www.da.org/academics/upper-school/math"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Grade 8 placements are Elements of Algebra, Algebra 1 or Geometry (placement test required for Geometry)",
+    "source": "https://www.da.org/academics/middle-school/math"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's full team list has no boys' volleyball (volleyball is a fall sport alongside the girls' teams; spring boys' sports are baseball, tennis, track, golf, lacrosse). MaxPreps has an empty boys' volleyball shell page (0-0, no schedule data).",
+    "source": "https://www.da.org/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Dance & movement, music, theatre and visual arts programs across divisions; auditioned music ensemble (In The Pocket) offered at the 400 level.",
+    "source": "https://www.da.org/arts"
+   },
+   "highlights": "Six national speech and debate championships in the five years to 2024, per the school profile.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.da.org/admissions/affording-da"
+    },
+    {
+     "label": "Durham Academy College Profile 2025-2026 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1756475961/durham/ocwtyym7ajgxcyhoazwv/CollegeProfile.pdf"
+    },
+    {
+     "label": "College Matriculation 2021-2025",
+     "url": "https://www.da.org/student-experience/college-counseling/colleges-attended"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.da.org/student-experience/college-counseling"
+    },
+    {
+     "label": "Upper School math curriculum",
+     "url": "https://www.da.org/academics/upper-school/math"
+    },
+    {
+     "label": "Middle School math curriculum",
+     "url": "https://www.da.org/academics/middle-school/math"
+    },
+    {
+     "label": "Athletics (team list)",
+     "url": "https://www.da.org/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.da.org/arts"
+    },
+    {
+     "label": "MaxPreps Durham Academy boys volleyball (empty page)",
+     "url": "https://www.maxpreps.com/nc/durham/durham-academy-cavaliers/volleyball/boys/"
+    },
+    {
+     "label": "Niche 2027 best private high schools in NC (via Stacker)",
+     "url": "https://stacker.com/stories/north-carolina/best-private-high-schools-north-carolina"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nc-cary-academy",
+   "name": "Cary Academy",
+   "state": "NC",
+   "city": "Cary",
+   "metro": "Raleigh-Durham (Research Triangle)",
+   "website": "https://www.caryacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 809,
+   "enrollmentHS": 503,
+   "gradClassSize": 122,
+   "tuition": {
+    "day": 35700,
+    "boarding": null,
+    "lower": 34300,
+    "year": "2026-27",
+    "note": "Upper School $35,700; Middle School (6-8) $34,300. Plus required $1,500 dining fee; $3,000 new student fee."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 5,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Published only as bands in the school's College Matriculation 2024-2026 list (as of Sept 1, 2026): MIT is in the '5-19 students' band; Harvard and Stanford are in the 'Less than 5 students' band (1-4 each). Values recorded are the band minimums.",
+    "source": "https://coursecatalog.cary.academy/wp-content/uploads/2026/09/Matriculation-College-Counseling-2024-to-2026.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in North Carolina (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Class of 2026 (121-122 seniors): 16 National Merit Finalists, i.e. at least 13% of the class were semifinalists (semifinalist count itself not published), plus 18 Commended; SAT middle 50% EBRW 660-740 / Math 650-760 and ACT 26-33 (no averages published). Niche 2027 #2 NC private (via Stacker). No AP courses: 22 year-long and 26 semester 'Advanced' courses instead; 244 students still sat 656 AP exams in May 2026 (94% scored 3+). Total enrollment 809 and 8:1 ratio are Niche figures via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "ADV Calculus I & II, ADV Calculus III & Differential Equations (stated in the school profile as the highest-level math course), Analytics and Statistics (ADV)",
+    "via": null,
+    "source": "https://www.caryacademy.org/app/uploads/School-Profile_2026_27.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle School math placement not found (online course catalog lists Upper School courses only)",
+    "source": null
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Varsity boys' volleyball on MaxPreps since 2022-23 (not on the school's own team list). 2024: 8-8 with a playoff match (lost to Covenant Day, May 11, 2024); 2025: 2-2 in reported matches; 2026: 5-7, no playoff match listed. Seasons were played under the unsanctioned NC Boys Volleyball Association.",
+    "source": "https://www.maxpreps.com/nc/cary/cary-academy-chargers/volleyball/boys/23-24/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Performing arts: chorus, theater, dance, orchestra and band; visual arts in 2-D, 3-D and digital media; 2 Fine Arts credits required for graduation.",
+    "source": "https://www.caryacademy.org/ca-experience/the-arts/"
+   },
+   "highlights": "Grades 6-12 school founded in 1996; every sophomore takes part in a world language exchange program, and tuition includes a Discovery Term travel experience.",
+   "sources": [
+    {
+     "label": "Tuition and Fees 2026-27",
+     "url": "https://www.caryacademy.org/admissions/tuition-and-fees/"
+    },
+    {
+     "label": "School Profile 2026-2027 (PDF)",
+     "url": "https://www.caryacademy.org/app/uploads/School-Profile_2026_27.pdf"
+    },
+    {
+     "label": "College Matriculation 2024-2026 (PDF, linked from profile via bit.ly/camatriculation)",
+     "url": "https://coursecatalog.cary.academy/wp-content/uploads/2026/09/Matriculation-College-Counseling-2024-to-2026.pdf"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.caryacademy.org/ca-experience/upper-school/college-counseling/"
+    },
+    {
+     "label": "Course catalog: Mathematics",
+     "url": "https://coursecatalog.cary.academy/mathematics/"
+    },
+    {
+     "label": "Athletics (team list)",
+     "url": "https://www.caryacademy.org/athletics/"
+    },
+    {
+     "label": "The Arts",
+     "url": "https://www.caryacademy.org/ca-experience/the-arts/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2023-24 schedule",
+     "url": "https://www.maxpreps.com/nc/cary/cary-academy-chargers/volleyball/boys/23-24/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2024-25 schedule",
+     "url": "https://www.maxpreps.com/nc/cary/cary-academy-chargers/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys volleyball 2025-26 schedule",
+     "url": "https://www.maxpreps.com/nc/cary/cary-academy-chargers/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "Niche 2027 best private high schools in NC (via Stacker)",
+     "url": "https://stacker.com/stories/north-carolina/best-private-high-schools-north-carolina"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "arts",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nc-early-college-at-guilford",
+   "name": "The Early College at Guilford",
+   "state": "NC",
+   "city": "Greensboro",
+   "metro": "Greensboro-High Point (Piedmont Triad)",
+   "website": "https://ecatguilfordhs.gcsnc.com",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Guilford County Schools 'early entrance' high school for highly academically gifted students, by application; admission criteria page details were not retrievable",
+   "enrollment": 193,
+   "enrollmentHS": 193,
+   "gradClassSize": 47,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT count is published. The school's 2024-25 profile (the newest one linked on the school site) prints a 'College/University Acceptance Class of 2024' list with enrolled counts in bold; Harvard, Stanford and MIT are not on it. The list does not claim to be complete, its caption mixes the Classes of 2023 and 2024, and its enrolled counts sum to 42, so the earlier 0/0/0 was removed rather than kept as a confirmed zero.",
+    "source": "https://drive.google.com/file/d/1p6UAEfM4esoBQWWq35u8KtH8wTiUq-DS/view?usp=sharing"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 21,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published on the pages opened",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1463,
+    "actAvg": 32.1,
+    "nationalMerit": null,
+    "apCount": 10,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in North Carolina (Niche 2027, via Stacker)",
+    "usNewsRank": "#26 National, #1 North Carolina (2026-27)",
+    "text": "U.S. News 2026-27 #26 nationally and #1 in North Carolina (EdNC; Guilford College; school site), #10 STEM. Class of 2024 mean SAT 731 Math + 732 EBRW (1463) and mean ACT 32.1, with 9 National Merit Finalists, per the 2024-25 school profile (dated). 9th-10th graders take honors/AP courses (10 AP courses listed); 11th-12th graders enroll directly in Guilford College courses. 193 students; 21:1 ratio is Niche's figure via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics (9th-10th grade); Multivariable Calculus and Linear Algebra as Guilford College courses (11th-12th grade)",
+    "via": "Guilford College courses taken on campus by juniors and seniors (the school's core model)",
+    "source": "https://drive.google.com/file/d/1p6UAEfM4esoBQWWq35u8KtH8wTiUq-DS/view?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "School profile: 'The Early College does not offer an athletic program; students participate in sports at the schools in their attendance zone.'",
+    "source": "https://drive.google.com/file/d/1p6UAEfM4esoBQWWq35u8KtH8wTiUq-DS/view?usp=sharing"
+   },
+   "arts": {
+    "level": 1,
+    "text": "The 2024-25 NC School Report Card shows no music, visual art, theater or dance classes at the school. Arts are available only as Guilford College electives (e.g. Modern Art) and student clubs.",
+    "source": "https://ncreports.ondemand.sas.com/src/school?school=410395&year=2025"
+   },
+   "highlights": "North Carolina's first early college high school, on the Guilford College campus; juniors and seniors take college courses alongside undergraduates and can graduate with up to two years of college credit.",
+   "sources": [
+    {
+     "label": "The Early College at Guilford School Profile 2024-2025 (PDF)",
+     "url": "https://drive.google.com/file/d/1p6UAEfM4esoBQWWq35u8KtH8wTiUq-DS/view?usp=sharing"
+    },
+    {
+     "label": "School site: Discover (U.S. News rank, model)",
+     "url": "https://ecatguilfordhs.gcsnc.com/our-school/discover"
+    },
+    {
+     "label": "Guilford College news: ECG again tops NC rankings (Aug 2026)",
+     "url": "https://www.guilford.edu/news/2026/08/early-college-guilford-again-tops-north-carolina-high-school-rankings"
+    },
+    {
+     "label": "U.S. News 2026-27 NC public high schools (EdNC)",
+     "url": "https://www.ednc.org/08-18-2026-where-are-the-top-public-high-schools-in-nc/"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NC (via Stacker)",
+     "url": "https://stacker.com/stories/north-carolina/best-public-high-schools-north-carolina"
+    },
+    {
+     "label": "NC School Report Card 2024-25 (arts classes)",
+     "url": "https://ncreports.ondemand.sas.com/src/school?school=410395&year=2025"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg",
+    "academics.apCount",
+    "gradClassSize",
+    "math"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.harvard, hsm.stanford, hsm.mit changed from 0 to null (with window, years, kind): the Class of 2024 acceptance list omits all three but does not claim to be complete, which the brief requires before recording 0",
+     "2026-12-31: arts null -> 1 from the 2024-25 NC School Report Card, on the same basis as the other NC early colleges"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "academics.apCount",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nc-raleigh-charter-high-school",
+   "name": "Raleigh Charter High School",
+   "state": "NC",
+   "city": "Raleigh",
+   "metro": "Raleigh-Durham (Research Triangle)",
+   "website": "https://www.raleighcharterhs.org",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Open to all NC residents; random public lottery (about 15% of non-sibling applicants admitted over the last five years)",
+   "enrollment": 552,
+   "enrollmentHS": 552,
+   "gradClassSize": 128,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public charter school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile gives no per-college matriculation list (only '123 members of the Class of 2026 matriculated into 43 institutions'); no Harvard/Stanford/MIT counts found.",
+    "source": null
+   },
+   "classSize": 17,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": 15,
+    "note": "Lottery: approximately 15% of non-sibling lottery applicants admitted over the last five years (2026-27 profile)",
+    "source": "https://www.raleighcharterhs.org/_files/ugd/bcbadc_e0e675e6e95d4bd5b77627e9bdcbf3ba.pdf"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 12,
+     "year": 2027,
+     "source": "https://www.raleighcharterhs.org/_files/ugd/bcbadc_e0e675e6e95d4bd5b77627e9bdcbf3ba.pdf"
+    },
+    "apCount": 19,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in North Carolina (Niche 2027, via Stacker)",
+    "usNewsRank": "#177 National, #5 North Carolina, #41 charter (2026-27)",
+    "text": "U.S. News 2026-27 #177 nationally (EdNC). Class of 2027: 128 seniors, 12 National Merit Semifinalists (9.4%); SAT middle 50% 1240-1470 and ACT composite 24-33 (no averages published; ACT taken by 100%). 19 AP courses; 97% of AP test takers scored 3+ in 2025-26. Class of 2026 had 8 National Merit Finalists among 133. Enrollment 552 is Niche's figure via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Honors Calculus 3 with Linear Algebra (one course: proof-based linear algebra followed by multivariable and vector calculus; AP Calculus BC prerequisite)",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1tlQKUAIuRSDE-34jztCFDFQo_Cd03xWVEWWdSw01Fa8/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "School's varsity list has women's volleyball only (fall); no men's volleyball among fall, winter or spring sports on the athletics page or the 2026-27 profile.",
+    "source": "https://www.raleighcharterhs.org/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (beginning to advanced), vocal music, strings (Raleigh Charter String Ensemble led by a North Carolina Symphony violinist), drama 1-4, visual arts 1-4, AP Studio Art (Drawing; 2D), music history.",
+    "source": "https://www.raleighcharterhs.org/fateam/fine-arts"
+   },
+   "highlights": "Lottery-admission charter school in downtown Raleigh with Flex Days and Community Work Days built into the calendar.",
+   "sources": [
+    {
+     "label": "RCHS School Profile 2026-2027 (PDF)",
+     "url": "https://www.raleighcharterhs.org/_files/ugd/bcbadc_e0e675e6e95d4bd5b77627e9bdcbf3ba.pdf"
+    },
+    {
+     "label": "RCHS Profile page",
+     "url": "https://www.raleighcharterhs.org/rchsprofile"
+    },
+    {
+     "label": "RCHS Curriculum",
+     "url": "https://www.raleighcharterhs.org/curriculum"
+    },
+    {
+     "label": "2026-2027 RCHS Course Guide",
+     "url": "https://docs.google.com/document/d/1tlQKUAIuRSDE-34jztCFDFQo_Cd03xWVEWWdSw01Fa8/edit?usp=sharing"
+    },
+    {
+     "label": "RCHS Athletics",
+     "url": "https://www.raleighcharterhs.org/athletics"
+    },
+    {
+     "label": "RCHS Fine Arts faculty",
+     "url": "https://www.raleighcharterhs.org/fateam/fine-arts"
+    },
+    {
+     "label": "U.S. News 2026-27 NC public high schools (EdNC)",
+     "url": "https://www.ednc.org/08-18-2026-where-are-the-top-public-high-schools-in-nc/"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NC (via Stacker)",
+     "url": "https://stacker.com/stories/north-carolina/best-public-high-schools-north-carolina"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (none published)",
+     "academics.nationalMerit",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "academics.apCount",
+     "volleyball",
+     "tuition",
+     "math",
+     "classSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "gradClassSize",
+     "enrollment",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nc-providence-day-school",
+   "name": "Providence Day School",
+   "state": "NC",
+   "city": "Charlotte",
+   "metro": "Charlotte",
+   "website": "https://www.providenceday.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "TK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 2060,
+   "enrollmentHS": 754,
+   "gradClassSize": 179,
+   "tuition": {
+    "day": 36325,
+    "boarding": null,
+    "lower": 25510,
+    "year": "2026-27",
+    "note": "Grades 6-12 $36,325; grades 1-5 $32,960; Kindergarten $28,010; Transitional Kindergarten $25,510. Includes textbooks, technology and AP exam fees."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 0,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's 'College Decisions 2026' destinations list for the 176-member Class of 2026: Harvard (1), MIT (1); Stanford is not on the list. The school's 2023-2026 acceptance list shows Harvard, Stanford and MIT all in bold (at least one enrollee each over the Classes of 2023-2026), without counts.",
+    "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1779982566/provday/l6f8iwhhsa6jtxe3kv8u/CollegeDecisions26Infographic_FINAL.jpg"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1288,
+    "actAvg": 25,
+    "nationalMerit": null,
+    "apCount": 30,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in North Carolina (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Niche 2027 #4 private high school in North Carolina (via Stacker), which is the criterion used. Class of 2026 mean SAT 1288 (middle 50% 1160-1420, 147 testers) and mean ACT 25 (171 testers) per the 2026-27 profile; 9 National Merit Finalists and 18 Commended among 176 graduates. About 30 AP courses (Physics C and Art & Design each counted once); 1,282 AP exams in May 2026, 94% of students scoring 3+. 9:1 ratio is Niche's figure via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; post-AP Advanced courses: Calculus III, Differential Equations, Linear Algebra",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1788362356/provday/lefyqhx5ttu0r4ajnpha/2026-2027UpperSchoolCourseofStudy.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle School math placement not found on the pages opened",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "School athletics site lists girls' volleyball only (JV, varsity, two middle school teams); no boys' volleyball among fall, winter or spring teams. MaxPreps has an empty boys' volleyball shell page (0-0, no schedule).",
+    "source": "https://www.pdschargers.com/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School band, orchestra, chorus, jazz ensemble, a cappella, AP Music Theory; theater and technical theater; visual arts including AP Studio Art and AP Art History; school cites repeated Blumey Awards recognition. McMahon Fine Arts Center.",
+    "source": "https://www.providenceday.org/arts/upper-school-arts"
+   },
+   "highlights": "Offers a Global Studies Diploma alongside the regular diploma (375 graduates since 2007).",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.providenceday.org/admissions/tuition"
+    },
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787160331/provday/uoyzvocbz4fm51bh8lqd/Collegeguidancecollegeprofile26-27updated.pdf"
+    },
+    {
+     "label": "College Decisions 2026 infographic",
+     "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1779982566/provday/l6f8iwhhsa6jtxe3kv8u/CollegeDecisions26Infographic_FINAL.jpg"
+    },
+    {
+     "label": "College Acceptances 2023-2026",
+     "url": "https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances"
+    },
+    {
+     "label": "Upper School Course of Study 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1788362356/provday/lefyqhx5ttu0r4ajnpha/2026-2027UpperSchoolCourseofStudy.pdf"
+    },
+    {
+     "label": "Athletics site (team list)",
+     "url": "https://www.pdschargers.com/"
+    },
+    {
+     "label": "Upper School Arts",
+     "url": "https://www.providenceday.org/arts/upper-school-arts"
+    },
+    {
+     "label": "MaxPreps Providence Day boys volleyball (empty page)",
+     "url": "https://www.maxpreps.com/nc/charlotte/providence-day-chargers/volleyball/boys/"
+    },
+    {
+     "label": "Niche 2027 best private high schools in NC (via Stacker)",
+     "url": "https://stacker.com/stories/north-carolina/best-private-high-schools-north-carolina"
+    },
+    {
+     "label": "Menlo Coaching: Charlotte high schools (Dec 3, 2026)",
+     "url": "https://menlocoaching.com/college-admissions/charlotte-high-schools/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nicheRank",
+     "academics.level",
+     "academics.apCount",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nc-charlotte-latin-school",
+   "name": "Charlotte Latin School",
+   "state": "NC",
+   "city": "Charlotte",
+   "metro": "Charlotte",
+   "website": "https://www.charlottelatin.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "TK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1555,
+   "enrollmentHS": 589,
+   "gradClassSize": 151,
+   "tuition": {
+    "day": 36500,
+    "boarding": null,
+    "lower": 27600,
+    "year": "2026-27",
+    "note": "Grades 9-12 $36,500; 6-8 $35,200; 1-5 $32,600; TK and K $27,600. Textbooks extra in grades 6-12."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 0,
+    "mit": 1,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 Upper School Profile's 'College Admission Summary 2024-26' marks colleges where at least one student matriculated: Harvard and MIT are marked (1 or more each, no counts published); Stanford is listed as an admitting college without the matriculation mark (0 enrolled).",
+    "source": "https://resources.finalsite.net/images/v1794922992/charlottelatin/mfhyykzvh2qript0b4yr/UpperSchoolProfileforADM2026.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": null,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 12,
+     "year": 2026,
+     "source": "https://menlocoaching.com/college-admissions/charlotte-high-schools/"
+    },
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#21 Best Private High School in North Carolina (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "No rubric criterion could be verified, so the level is left null: the school publishes no SAT/ACT figures, Niche 2027 ranks it #21 among NC private high schools (outside the state top 10), and National Merit semifinalists are below 10% of a class (27 over the 2024-26 programs per the school profile; 12 in the Class of 2026 per Menlo Coaching). AP offered in 24 subjects; 833 AP exams in 2025-26 with a 4.10 mean score and 92% at 3+. 8:1 ratio is Niche's figure via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; honors electives (Introduction to Probability and Statistics, Mathematics of Social Choice and Management Science, Data Analytics). No post-BC course listed.",
+    "via": null,
+    "source": "https://www.charlottelatin.org/academics/upper-school/course-offerings"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Middle School math tops out at Algebra I / Advanced Algebra (Algebra IA for a two-year pace); no geometry listed",
+    "source": "https://www.charlottelatin.org/academics/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "School lists 17 sports, split by gender where both exist; volleyball appears once and its team page sits under Girls' Sports on the athletics site. No boys' volleyball. MaxPreps has no boys' volleyball pages for 2023-24, 2024-25 or 2025-26 (404).",
+    "source": "https://www.charlottelatin.org/athletics/athletic-teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, orchestra (grades 5-12), choir and theater in Middle and Upper School with a full concert and production series; visual arts; senior capstone film project.",
+    "source": "https://www.charlottelatin.org/the-arts/performing"
+   },
+   "highlights": "North Carolina's only Malone Scholars School and a Fab Academy partner (MIT-linked digital fabrication program); national speech and debate champions.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.charlottelatin.org/admissions/tuition-financial-assistance"
+    },
+    {
+     "label": "Upper School Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1794922992/charlottelatin/mfhyykzvh2qript0b4yr/UpperSchoolProfileforADM2026.pdf"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.charlottelatin.org/academics/college-counseling"
+    },
+    {
+     "label": "Upper School course offerings",
+     "url": "https://www.charlottelatin.org/academics/upper-school/course-offerings"
+    },
+    {
+     "label": "Middle School",
+     "url": "https://www.charlottelatin.org/academics/middle-school"
+    },
+    {
+     "label": "Athletic teams",
+     "url": "https://www.charlottelatin.org/athletics/athletic-teams"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://www.charlottelatin.org/the-arts/performing"
+    },
+    {
+     "label": "MaxPreps Charlotte Latin boys volleyball 2012-13",
+     "url": "https://www.maxpreps.com/nc/charlotte/charlotte-latin-hawks/volleyball/boys/12-13/schedule/"
+    },
+    {
+     "label": "Menlo Coaching: Charlotte high schools (Dec 3, 2026)",
+     "url": "https://menlocoaching.com/college-admissions/charlotte-high-schools/"
+    },
+    {
+     "label": "Niche 2027 best private high schools in NC (via Stacker)",
+     "url": "https://stacker.com/stories/north-carolina/best-private-high-schools-north-carolina"
+    },
+    {
+     "label": "Charlotte Latin athletics: varsity volleyball team page (listed under Girls' Sports)",
+     "url": "https://clshawks.com/sports/2022/11/16/charlotte-latin-varsity-volleyball.aspx"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text reworded to what the pages show (volleyball is under Girls' Sports; MaxPreps boys' pages for 2023-24 to 2025-26 return 404); level 0 unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.apCount",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "nc-east-chapel-hill-high-school",
+   "name": "East Chapel Hill High School",
+   "state": "NC",
+   "city": "Chapel Hill",
+   "metro": "Raleigh-Durham (Research Triangle)",
+   "website": "https://echhs.chccs.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district school (Chapel Hill-Carrboro City Schools)",
+   "enrollment": null,
+   "enrollmentHS": null,
+   "gradClassSize": 346,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile publishes only an application list (e.g. 'Harvard College (20)' applications), not admits or matriculations; no Harvard/Stanford/MIT outcome counts found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1300,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 32,
+    "nicheGrade": null,
+    "nicheRank": "Not in Niche's 2027 top 25 public high schools in North Carolina (via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the average SAT of 1300 in the 2023-24 NC School Report Card (50% participation), which is right at the bottom of the level 3 band. The 2026-27 school profile gives no SAT/ACT averages, and the school is outside Niche's 2027 NC public top 25 (Stacker) and outside the U.S. News 2026-27 NC top ten (EdNC). Profile figures: National Merit Finalists 14 (Class of 2026), 13 (2025), 19 (2024) against 346 graduates in 2026 (about 4%; semifinalist counts not published); 876 students took 2,486 AP exams with 84% scoring 3+; about 32 AP courses listed. Total enrollment was not found on the pages opened."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus, Discrete Math for Computer Science (district 2026-27 coursebook; its one post-BC course, Advanced Statistics and Applied Mathematics, is marked Chapel Hill High only). The school's 2026-27 profile lists 'Linear Algebra' among honors-weighted courses, but no such course is in the coursebook, so it is not counted.",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1Wn5VM8wpYBQvV8ikDP1pnCRQckgF0hxE6d99zvA0mSs/edit?tab=t.0"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Varsity boys' volleyball listed on MaxPreps for spring 2025 and 2026 (not on the school's own athletics site): 0-8 in 2025 with four forfeits, one forfeit loss recorded in 2026. No playoff result found.",
+    "source": "https://www.maxpreps.com/nc/chapel-hill/east-chapel-hill-wildcats/volleyball/boys/24-25/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphonic band, orchestra, jazz ensemble, chorus (ensembles have performed at Carnegie Hall and Lincoln Center), AP Music Theory, piano, theatre I-IV, visual arts, graphic design, AP Art History, AP Studio Art; one arts credit required.",
+    "source": "https://echhs.chccs.org/academics/arts-department"
+   },
+   "highlights": "District high school next to UNC-Chapel Hill with more than 100 student clubs and 24 varsity sports.",
+   "sources": [
+    {
+     "label": "ECHHS School Profile 2026-2027 (Google Doc embedded on the school profile page)",
+     "url": "https://docs.google.com/document/d/1cocXk7YdKI5U_AMy9FQFcZPrY3tfO8-mCkCPQcrCNeM/preview"
+    },
+    {
+     "label": "ECHHS School Profile page",
+     "url": "https://echhs.chccs.org/our-school/echhs-school-profile"
+    },
+    {
+     "label": "ECHHS Arts Department",
+     "url": "https://echhs.chccs.org/academics/arts-department"
+    },
+    {
+     "label": "East Chapel Hill Wildcats athletics (team list)",
+     "url": "https://eastwildcats.com/"
+    },
+    {
+     "label": "MaxPreps East Chapel Hill boys volleyball 2024-25 schedule",
+     "url": "https://www.maxpreps.com/nc/chapel-hill/east-chapel-hill-wildcats/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "Niche 2027 best public high schools in NC (via Stacker)",
+     "url": "https://stacker.com/stories/north-carolina/best-public-high-schools-north-carolina"
+    },
+    {
+     "label": "U.S. News 2026-27 NC public high schools (EdNC)",
+     "url": "https://www.ednc.org/08-18-2026-where-are-the-top-public-high-schools-in-nc/"
+    },
+    {
+     "label": "CHCCS 2026-2027 High School Coursebook",
+     "url": "https://docs.google.com/document/d/1Wn5VM8wpYBQvV8ikDP1pnCRQckgF0hxE6d99zvA0mSs/edit?tab=t.0"
+    },
+    {
+     "label": "MaxPreps East Chapel Hill boys volleyball 2025-26 schedule",
+     "url": "https://www.maxpreps.com/nc/chapel-hill/east-chapel-hill-wildcats/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "NC School Report Card 2023-24 (average SAT 1300, 49.9% participation)",
+     "url": "https://ncreports.ondemand.sas.com/src/school?school=681314&year=2024"
+    }
+   ],
+   "dated": [
+    "academics.satAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.level 3 -> 2: the 2026-27 district coursebook has no Linear Algebra course and tops out at AP Calculus BC for this school; source changed to the coursebook",
+     "volleyball.text: removed the unverified claim that 2027 matches are scheduled; source changed to the 2024-25 schedule page that was opened; level 1 unchanged",
+     "2026-12-31: academics.level null -> 3 and satAvg 1300 from the 2023-24 NC School Report Card"
+    ],
+    "confirmed": [
+     "hsm (only an application list is published)",
+     "academics.apCount",
+     "volleyball",
+     "tuition",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}
