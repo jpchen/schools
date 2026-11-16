@@ -1,0 +1,1252 @@
+{
+  "state": "GA",
+  "part": 1,
+  "schools": [
+    {
+      "id": "ga-westminster-schools",
+      "name": "The Westminster Schools",
+      "state": "GA",
+      "city": "Atlanta",
+      "metro": "Atlanta",
+      "website": "https://www.westminster.net",
+      "control": "private",
+      "kind": "Independent",
+      "religion": "Christian",
+      "grades": "K-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1888,
+      "enrollmentHS": null,
+      "gradClassSize": 202,
+      "tuition": {
+        "day": 42865,
+        "boarding": null,
+        "lower": 37525,
+        "year": "2026-27",
+        "note": "School tuition page: sixth through twelfth grades $42,865, pre-first through fifth grades $37,525 (the 'lower' figure); payment schedule runs February 2026 to February 2027."
+      },
+      "hsm": {
+        "harvard": 8,
+        "stanford": 20,
+        "mit": 3,
+        "window": "2021-25",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Read directly from the school's 'College Matriculation Data, Classes 2021-2025' PDF, which the college counseling page links as its matriculation data (1,010 enrollments over five classes).",
+        "source": "https://resources.finalsite.net/images/v1754065249/westminsternet/jpp1djlykrbozlwytnfr/CollegeMatriculationClassesof2021-2025.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": 25,
+        "note": "Private School Review listing; not confirmed on a school page",
+        "source": "https://www.privateschoolreview.com/the-westminster-schools-profile"
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1450,
+        "actAvg": 33,
+        "nationalMerit": {
+          "semifinalists": 29,
+          "year": 2024,
+          "source": "https://www.collegetransitions.com/blog/best-private-high-schools-atlanta/"
+        },
+        "apCount": 24,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Private High School in Georgia (Niche 2027, via Stacker); #146 nationally in Niche 2026 (Patch)",
+        "usNewsRank": null,
+        "text": "Level 4 on three criteria: median SAT 1450 and median ACT 33 for the class of 2026 (school's 'Class of 2026 Snapshot'; medians, not means), 29 National Merit semifinalists in the class of 2024 (College Transitions) against about 200 graduates a year, roughly 14%, and No. 146 nationally among private high schools in Niche's 2026 ranking (Patch, Sept 30, 2025). The snapshot also reports '38 National Merit Semifinalists and Finalists' for the class of 2026 without splitting the two. 24 AP courses per the school's Upper School page. Niche's 2027 national rank could not be opened."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Multivariable Calculus is the top of the sequence: the school's own Upper School math-teacher posting describes 'Upper School math courses from Geometry to Multivariable Calculus'. The full course list sits in a pop-up on the curriculum page that could not be read, so linear algebra or other post-BC courses are not confirmed.",
+        "via": null,
+        "source": "https://www.westminster.net/about-us/employment-opportunities"
+      },
+      "math8": {
+        "level": null,
+        "text": "Not found: the Middle School curriculum page lists Math only as a pop-up whose content could not be read",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Confirmed none: the school's athletics site lists every team by season and volleyball appears only under girls' fall sports; the boys' list has no volleyball in any season.",
+        "source": "https://westminsterathletics.net/"
+      },
+      "arts": {
+        "level": 3,
+        "text": "School lists 'intensive and accomplished programs in band, chorus, drama, filmmaking, orchestra, and visual arts'. Facilities per Wikipedia: Broyles Arts Center with the 463-seat Kellett Theatre, the 500-seat Taylor Auditorium (2024), choral and orchestra rooms in Pressly Hall, and visual-arts space in the Blake Center (2026).",
+        "source": "https://en.wikipedia.org/wiki/The_Westminster_Schools"
+      },
+      "highlights": "Georgia's top-ranked private school on Niche 2027; 20 Stanford, 8 Harvard and 3 MIT matriculants across the classes of 2021-2025.",
+      "sources": [
+        {
+          "label": "College Matriculation Data, Classes 2021-2025 (school PDF)",
+          "url": "https://resources.finalsite.net/images/v1754065249/westminsternet/jpp1djlykrbozlwytnfr/CollegeMatriculationClassesof2021-2025.pdf"
+        },
+        {
+          "label": "College Transitions reading of the matriculation list",
+          "url": "https://www.collegetransitions.com/blog/westminster-schools-atlanta-college-matriculation-2021-2025/"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Atlanta (NMSF class of 2024, AP count, median SAT/ACT)",
+          "url": "https://www.collegetransitions.com/blog/best-private-high-schools-atlanta/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Georgia via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/georgia/best-private-high-schools-georgia"
+        },
+        {
+          "label": "Private School Review profile (acceptance rate, SAT/ACT, sports)",
+          "url": "https://www.privateschoolreview.com/the-westminster-schools-profile"
+        },
+        {
+          "label": "Wikipedia (arts facilities, affiliation)",
+          "url": "https://en.wikipedia.org/wiki/The_Westminster_Schools"
+        },
+        {
+          "label": "Tuition 2026-27 (school)",
+          "url": "https://www.westminster.net/admissions/tuition-and-financial-assistance"
+        },
+        {
+          "label": "Class of 2026 Snapshot: median SAT/ACT, National Merit (school image)",
+          "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1786382469/westminsternet/y2ovwyn8halbzkklrfgh/CollegeCounselingSnapshot1.png"
+        },
+        {
+          "label": "College counseling page (links the snapshot and matriculation data)",
+          "url": "https://www.westminster.net/catalysts/college-counseling"
+        },
+        {
+          "label": "Upper School curriculum page (24 AP courses)",
+          "url": "https://www.westminster.net/academics/upper-school/academics"
+        },
+        {
+          "label": "Employment page: Upper School math teacher posting (Geometry to Multivariable Calculus)",
+          "url": "https://www.westminster.net/about-us/employment-opportunities"
+        },
+        {
+          "label": "Westminster athletics site (teams by season)",
+          "url": "https://westminsterathletics.net/"
+        },
+        {
+          "label": "Arts at Westminster (school)",
+          "url": "https://www.westminster.net/arts/arts-at-westminster"
+        },
+        {
+          "label": "Niche 2026 national ranks as reported by Patch (Sept 30, 2025)",
+          "url": "https://patch.com/georgia/atlanta/top-10-private-high-schools-ga-revealed-new-ranking"
+        }
+      ],
+      "dated": [
+        "nationalMerit"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "tuition: confirmed $42,865 on the school's own page (was from a search summary); added lower-school $37,525",
+          "academics: added median SAT 1450 / ACT 33 (class of 2026, school snapshot) and Niche 2026 national rank #146; level stays 4",
+          "math: was null; set level 3 from the school's math-teacher posting naming Multivariable Calculus",
+          "volleyball: was null; set 0 from the school's athletics site (volleyball is girls only)",
+          "arts: text now cites the school's own arts page for the programs",
+          "removed MaxPreps and unread-tuition-page source entries"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "nationalMerit",
+          "apCount",
+          "nicheRank",
+          "enrollment",
+          "studentTeacherRatio",
+          "admitRate",
+          "arts",
+          "religion",
+          "grades"
+        ]
+      }
+    },
+    {
+      "id": "ga-gwinnett-school-of-mathematics-science-and-technology",
+      "name": "Gwinnett School of Mathematics, Science and Technology",
+      "state": "GA",
+      "city": "Lawrenceville",
+      "metro": "Atlanta",
+      "website": "https://gsmst.gcpsk12.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "County-wide random lottery among Gwinnett students who meet eligibility requirements (school admissions page); about 375 drawn a year (College Transitions, 2025)",
+      "enrollment": 1304,
+      "enrollmentHS": 1304,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No published counts found on the school site (counseling and achievements pages checked)",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 17,
+      "admitRate": {
+        "pct": null,
+        "note": "Lottery; rate not published",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": 1347,
+        "actAvg": 30,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Public High School in Georgia (Niche 2027, via Stacker)",
+        "usNewsRank": "#7 National, #1 Georgia (2026-27)",
+        "text": "Level 5 on U.S. News: No. 7 nationally in the 2026-27 Best High Schools list and leading Georgia (East Cobb News, Aug 2026). Average SAT 1347 / ACT 30 are from College Transitions' June 2025 list, which gives no test year. The school's achievements page mentions 25 National Merit Finalists in one recent class without a year; no semifinalist count or AP course count was found."
+      },
+      "math": {
+        "level": 4,
+        "courses": "12th-grade math options: AP Calculus AB, AP Calculus BC, Adv. Calculus II, Calculus II/III (dual enrollment with Georgia Tech), Multivariable Calculus, Differential Equations, 2nd-year dual-enrollment Georgia Tech math, Number Theory, AP Statistics",
+        "via": null,
+        "source": "https://gsmst.gcpsk12.org/curriculum/12th-grade-curriculum"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "Confirmed none: GSMST fields no interscholastic teams of its own. Its athletics page says students may join GHSA teams at the school they are zoned for, and the school's list of student groups has no volleyball club.",
+        "source": "https://gsmst.gcpsk12.org/students/student-activities-clubs/student-participation-in-ghsa-athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Orchestra, band and chorus (all rated straight Superior at GMEA Large Group Performance Evaluation, year not given), visual arts courses, National Art Honor Society and Tri-M Music Honor Society; no theater program was found on the school site",
+        "source": "https://gsmst.gcpsk12.org/general-information/about-gsmst/achievements"
+      },
+      "highlights": "Lottery-admission STEM school ranked No. 7 in the nation by U.S. News for 2026-27.",
+      "sources": [
+        {
+          "label": "U.S. News 2026-27 ranks as reported by East Cobb News (Aug 20, 2026)",
+          "url": "https://eastcobbnews.com/east-cobb-high-schools-stand-out-in-u-s-news-rankings/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Georgia via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/georgia/best-public-high-schools-georgia"
+        },
+        {
+          "label": "College Transitions: Best Public High Schools in Georgia, June 2025 (SAT/ACT, lottery)",
+          "url": "https://www.collegetransitions.com/blog/best-public-high-schools-in-georgia/"
+        },
+        {
+          "label": "Wikipedia (lottery admission, grades)",
+          "url": "https://en.wikipedia.org/wiki/Gwinnett_School_of_Mathematics,_Science,_and_Technology"
+        },
+        {
+          "label": "12th Grade Curriculum (school)",
+          "url": "https://gsmst.gcpsk12.org/curriculum/12th-grade-curriculum"
+        },
+        {
+          "label": "Student Participation in GHSA Athletics (school)",
+          "url": "https://gsmst.gcpsk12.org/students/student-activities-clubs/student-participation-in-ghsa-athletics"
+        },
+        {
+          "label": "Activities and Clubs (school)",
+          "url": "https://gsmst.gcpsk12.org/students/student-activities-clubs/activities-and-clubs"
+        },
+        {
+          "label": "Achievements and Recognition (school)",
+          "url": "https://gsmst.gcpsk12.org/general-information/about-gsmst/achievements"
+        },
+        {
+          "label": "Admissions and lottery (school)",
+          "url": "https://gsmst.gcpsk12.org/general-information/admissions"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "math: was null; set level 4 from the school's 12th-grade curriculum page (Multivariable Calculus and Differential Equations)",
+          "volleyball: was null; set 0 (school fields no teams of its own; students play for their zoned school)",
+          "arts: was null; set level 2 from the school's achievements and fine-arts pages",
+          "website: corrected to the school's working address gsmst.gcpsk12.org"
+        ],
+        "confirmed": [
+          "usNewsRank",
+          "nicheRank",
+          "satAvg",
+          "actAvg",
+          "enrollment",
+          "studentTeacherRatio",
+          "selective",
+          "grades",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "ga-pace-academy",
+      "name": "Pace Academy",
+      "state": "GA",
+      "city": "Atlanta",
+      "metro": "Atlanta",
+      "website": "https://www.paceacademy.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "K-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1150,
+      "enrollmentHS": 485,
+      "gradClassSize": 117,
+      "tuition": {
+        "day": 43020,
+        "boarding": null,
+        "lower": 37360,
+        "year": "2026-27",
+        "note": "School tuition page for 2026-2027: Middle and Upper School (grades 6-12) $43,020; Lower School (pre-first through grade 5) $37,360. Includes lunch."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 3,
+        "mit": 1,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Read directly from the school's Four-Year Matriculation List, headed 'The graduates of the Classes of 2023, 2024, 2025 and 2026 attend the following colleges and universities'. Harvard is not on it, so it is recorded as 0; MIT is listed without a number, meaning one student.",
+        "source": "https://www.paceacademy.org/fs/pages/4505"
+      },
+      "classSize": 13,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 11,
+          "year": null,
+          "source": "https://www.paceacademy.org/academics/upper-school"
+        },
+        "apCount": 26,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Private High School in Georgia (Niche 2027, via Stacker); #134 nationally in Niche 2026 (Patch)",
+        "usNewsRank": null,
+        "text": "Level 4 on Niche's national private list: No. 134 in the 2026 ranking (Patch, Sept 30, 2025); No. 3 in Georgia for 2027. The school publishes no test averages (its 2026-27 college profile has none), and third parties conflict (College Transitions SAT 1414 / ACT 29, undated), so none is recorded. The Upper School page shows 11 National Merit Semifinalists (year not given) against a class of about 117, under 10%. 26 AP, 20 honors and 12 post-AP courses per the 2026-27 profile."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus BC, AP Statistics, Discrete Math, Advanced Math: Multivariate Calculus (post-AP), Advanced Topics in Math (post-AP); no linear algebra course listed",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1790781718/paceacademyorg/mt7vuikal1omw3f63y9a/2026-2027_college_profile.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Middle School page says only that math 'offers regular and honors-level courses at each grade level'; the 8th-grade courses are not named",
+        "source": "https://www.paceacademy.org/academics/middle-school"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Confirmed none: the school's complete team list shows volleyball for girls only (varsity, JV and middle school); no boys' volleyball team in any season.",
+        "source": "https://www.paceacademy.org/athletics/teams"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Fine Arts Center with the 600-seat Zalik Theater (orchestra pit and fly system), studios for painting, ceramics, sculpture and photography; band, chorus, strings, acting and stagecraft; three Upper School theater productions a year; AP Art History and AP Music Theory",
+        "source": "https://www.paceacademy.org/arts/arts-facilities"
+      },
+      "highlights": "Atlanta day school (pre-first through 12) ranked #3 among Georgia private high schools by Niche for 2027; 12 post-AP courses.",
+      "sources": [
+        {
+          "label": "College Transitions count of the same list (agrees: Stanford 3, MIT 1)",
+          "url": "https://www.collegetransitions.com/blog/pace-academy-college-matriculation-2023-2026/"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Atlanta (9-12 enrollment, SAT/ACT, AP count)",
+          "url": "https://www.collegetransitions.com/blog/best-private-high-schools-atlanta/"
+        },
+        {
+          "label": "College Transitions: Atlanta's top high schools (AP and post-AP counts)",
+          "url": "https://www.collegetransitions.com/blog/atlantas-top-high-schools-how-they-really-compare-for-college-admissions/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Georgia via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/georgia/best-private-high-schools-georgia"
+        },
+        {
+          "label": "Private School Review profile (third-party SAT/ACT, not used)",
+          "url": "https://www.privateschoolreview.com/pace-academy-profile"
+        },
+        {
+          "label": "Tuition 2026-2027 (school)",
+          "url": "https://www.paceacademy.org/admissions/tuition-financial-aid"
+        },
+        {
+          "label": "Four-Year Matriculation List, classes of 2023-2026 (school)",
+          "url": "https://www.paceacademy.org/fs/pages/4505"
+        },
+        {
+          "label": "2026-2027 College Profile (school PDF: enrollment, class of 2027, course list)",
+          "url": "https://resources.finalsite.net/images/v1790781718/paceacademyorg/mt7vuikal1omw3f63y9a/2026-2027_college_profile.pdf"
+        },
+        {
+          "label": "Upper School page (485 students, class size 13, National Merit)",
+          "url": "https://www.paceacademy.org/academics/upper-school"
+        },
+        {
+          "label": "Teams (school)",
+          "url": "https://www.paceacademy.org/athletics/teams"
+        },
+        {
+          "label": "Arts facilities (school)",
+          "url": "https://www.paceacademy.org/arts/arts-facilities"
+        },
+        {
+          "label": "Niche 2026 national ranks as reported by Patch (Sept 30, 2025)",
+          "url": "https://patch.com/georgia/atlanta/top-10-private-high-schools-ga-revealed-new-ranking"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm: Harvard null -> 0 (the school's own four-year list is stated as the colleges its graduates attend and Harvard is absent); source moved from College Transitions to the school page; Stanford 3 and MIT 1 confirmed",
+          "tuition: confirmed on the school's own page (was Wikipedia / Private School Review)",
+          "academics: level 3 -> 4 on Niche 2026 national rank #134; apCount 25 -> 26 (2026-27 profile); added 11 National Merit semifinalists from the school page (year not stated)",
+          "enrollment 1154 -> 1150 and enrollmentHS 494 -> 485 (school profile and Upper School page)",
+          "math: was null; set level 3 from the school's 2026-27 profile (Multivariate Calculus, no linear algebra)",
+          "volleyball: was null; set 0 from the school's team list",
+          "arts: was null; set level 3 from the school's arts facilities page"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "classSize",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "nicheRank",
+          "grades"
+        ]
+      }
+    },
+    {
+      "id": "ga-paideia-school",
+      "name": "The Paideia School",
+      "state": "GA",
+      "city": "Atlanta",
+      "metro": "Atlanta",
+      "website": "https://www.paideiaschool.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1019,
+      "enrollmentHS": 467,
+      "gradClassSize": 113,
+      "tuition": {
+        "day": 35037,
+        "boarding": null,
+        "lower": 30780,
+        "year": "2026-27",
+        "note": "School tuition page, 2026-2027: grade 12 $35,037; grades 7-11 $34,563; elementary (ages 5-12) $30,780, used as the 'lower' figure; the half-day program for ages 3-5 is $13,995."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 0,
+        "window": "2024-26",
+        "years": 3,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Two school documents combined. The 2025-26 school profile lists where 'the graduates of the classes of 2024 and 2025 enrolled': Harvard appears once, Stanford and MIT do not. The Class of 2026 destinations sheet (113 students, 63 destinations, all listed) has Stanford once and neither Harvard nor MIT.",
+        "source": "https://resources.finalsite.net/images/v1782140112/paideia/th9w6rherizuwnrn2lfu/PaideiaCollegeCouncelingProfileFINAL.pdf"
+      },
+      "classSize": 16,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not found",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 12,
+          "year": 2026,
+          "source": "https://resources.finalsite.net/images/v1782140112/paideia/th9w6rherizuwnrn2lfu/PaideiaCollegeCouncelingProfileFINAL.pdf"
+        },
+        "apCount": 7,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Private High School in Georgia (Niche 2027, via Stacker); #214 nationally in Niche 2026 (Patch)",
+        "usNewsRank": null,
+        "text": "Level 4 on National Merit: 12 semifinalists among 113 seniors in the class of 2026 (school profile 2025-26), about 11%; also No. 214 nationally in Niche's 2026 private list (Patch). The school publishes only middle-50% scores for the class of 2025: SAT 620-740 and 600-740 by section, ACT 25-30, so no average is recorded. Paideia offers few APs by design: seven AP courses appear among its 2025-26 seminars (Calculus AB, Calculus BC, Statistics, Biology, Chemistry, Physics 1, Physics C)."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Seminar-level math for 2025-26: AP Calculus AB, AP Calculus BC, AP Statistics, Vector Calculus, Computer Science, Precalculus; no linear algebra listed",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1782140112/paideia/th9w6rherizuwnrn2lfu/PaideiaCollegeCouncelingProfileFINAL.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Leveled courses: Pre-Algebra and Algebra 1 in 7th grade, Algebra 1 and Advanced Topics in Algebra in 8th grade",
+        "source": "https://www.paideiaschool.org/academics/junior-high"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Confirmed none: the school's team pages list volleyball only in the fall (the girls' season) and nothing in spring; MaxPreps shows volleyball for Paideia under girls only.",
+        "source": "https://www.paideiaschool.org/student-experience/athletics/fall-teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Two orchestras (chamber and seminar), band, chorus, drama with a Black Box Theater and an annual student-run musical, visual arts with regular Scholastic Art and Writing awards; over 40% of high schoolers are in a music ensemble (school profile)",
+        "source": "https://www.paideiaschool.org/student-experience/arts"
+      },
+      "highlights": "Progressive PK-12 day school; 12 National Merit semifinalists in a class of 113 (2026); ranked #4 among Georgia private high schools by Niche for 2027.",
+      "sources": [
+        {
+          "label": "Niche 2027 Best Private High Schools in Georgia via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/georgia/best-private-high-schools-georgia"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Atlanta (older tuition $33,495, not used)",
+          "url": "https://www.collegetransitions.com/blog/best-private-high-schools-atlanta/"
+        },
+        {
+          "label": "College Transitions: Atlanta's top high schools (mid-50% SAT)",
+          "url": "https://www.collegetransitions.com/blog/atlantas-top-high-schools-how-they-really-compare-for-college-admissions/"
+        },
+        {
+          "label": "Private School Review profile (older tuition, not used)",
+          "url": "https://www.privateschoolreview.com/the-paideia-school-profile"
+        },
+        {
+          "label": "Wikipedia (HS average class size 16)",
+          "url": "https://en.wikipedia.org/wiki/Paideia_School"
+        },
+        {
+          "label": "MaxPreps school page (volleyball listed for girls only)",
+          "url": "https://www.maxpreps.com/ga/atlanta/paideia-pythons/"
+        },
+        {
+          "label": "Tuition 2026-2027 (school)",
+          "url": "https://www.paideiaschool.org/admissions/tuition-and-financial-aid"
+        },
+        {
+          "label": "School Profile 2025-2026 (school PDF: enrollment, scores, National Merit, seminars, classes of 2024-25 colleges)",
+          "url": "https://resources.finalsite.net/images/v1782140112/paideia/th9w6rherizuwnrn2lfu/PaideiaCollegeCouncelingProfileFINAL.pdf"
+        },
+        {
+          "label": "Class of 2026 destinations (school PDF)",
+          "url": "https://resources.finalsite.net/images/v1786983950/paideia/n8ntpzqazjyrqtirngoy/2026_matriculation.pdf"
+        },
+        {
+          "label": "College counseling page (links profile and matriculation list)",
+          "url": "https://www.paideiaschool.org/academics/college-counseling"
+        },
+        {
+          "label": "Junior High (school: math courses)",
+          "url": "https://www.paideiaschool.org/academics/junior-high"
+        },
+        {
+          "label": "Fall teams (school)",
+          "url": "https://www.paideiaschool.org/student-experience/athletics/fall-teams"
+        },
+        {
+          "label": "Athletics overview with spring teams (school)",
+          "url": "https://www.paideiaschool.org/student-experience/athletics"
+        },
+        {
+          "label": "Arts (school)",
+          "url": "https://www.paideiaschool.org/student-experience/arts"
+        },
+        {
+          "label": "Niche 2026 national ranks as reported by Patch (Sept 30, 2025)",
+          "url": "https://patch.com/georgia/atlanta/top-10-private-high-schools-ga-revealed-new-ranking"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "tuition: $33,495 (2025-26, third party) -> $35,037 for grade 12 in 2026-27 from the school's page; added lower $30,780",
+          "hsm: was null; added Harvard 1, Stanford 1, MIT 0 for the classes of 2024-2026 from the school profile and the Class of 2026 destinations sheet",
+          "academics: level 3 -> 4 (12 National Merit semifinalists of 113 seniors, class of 2026); added apCount 7 and Niche 2026 national rank #214",
+          "enrollment 1001 -> 1019, enrollmentHS null -> 467, gradClassSize 108 -> 113 (school profile 2025-26)",
+          "math: was null; set level 3 (Vector Calculus beyond AP Calculus BC)",
+          "math8: was null; set level 2 (Algebra 1 / Advanced Topics in Algebra in 8th grade)",
+          "volleyball: was null; set 0 (volleyball is girls only)",
+          "arts: was null; set level 2 from the school's arts page"
+        ],
+        "confirmed": [
+          "classSize",
+          "studentTeacherRatio",
+          "nicheRank",
+          "grades"
+        ]
+      }
+    },
+    {
+      "id": "ga-fulton-science-academy-private-school",
+      "name": "Fulton Science Academy Private School",
+      "state": "GA",
+      "city": "Alpharetta",
+      "metro": "Atlanta",
+      "website": "https://www.fultonscienceacademy.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 985,
+      "enrollmentHS": null,
+      "gradClassSize": 43,
+      "tuition": {
+        "day": 27250,
+        "boarding": null,
+        "lower": 20900,
+        "year": "2027-28",
+        "note": "The school's tuition page now lists only 2027-28: High School $27,250, Middle $25,000, Elementary $23,500, Pre-K $20,900 (the 'lower' figure), international students $33,000. Plus $160 activity fee and $56 Blackbaud fee; new students also pay enrollment and facility fees."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The school's profile and college counseling pages publish no college list",
+        "source": null
+      },
+      "classSize": 20,
+      "studentTeacherRatio": 9,
+      "admitRate": {
+        "pct": 20,
+        "note": "Private School Review listing; not confirmed on a school page",
+        "source": "https://www.privateschoolreview.com/fulton-science-academy-private-school-profile"
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 26,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Private High School in Georgia (Niche 2027, via Stacker); #139 nationally in Niche 2026 (Patch)",
+        "usNewsRank": null,
+        "text": "Level 4 on Niche's national private list: No. 139 in the 2026 ranking (Patch, Sept 30, 2025); No. 2 in Georgia for 2027. Test averages conflict between third parties and none is dated: Private School Review gives SAT 1436 / ACT 31, College Transitions gives SAT 1340 / ACT 29, so no average is recorded. College Transitions reports 5 National Merit finalists in the class of 2024 and a senior class of 43. 26 active AP courses counted in the school's 2026-27 course catalog (AP Seminar counted once)."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC and AP Statistics are the highest active courses; Multivariable Calculus A Honors and Discrete Math Honors appear in the 2026-27 catalog only under 'Inactive Courses'",
+        "via": null,
+        "source": "https://cdn.prod.website-files.com/65029a1fced1cb897f32b854/6a185576cc46399c43d61e14_HS%20Course%20Catalog%202026-2027.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Middle schoolers 'have access to high school math' for early high-school credit, but the school does not publish which courses 8th graders take",
+        "source": "https://www.fultonscienceacademy.org/academics/middle-school"
+      },
+      "volleyball": {
+        "level": 1,
+        "text": "School lists Varsity Boys Volleyball as a spring team; 8-5 overall and 4-1 in region in 2025-26 on MaxPreps, with no playoff or state-tournament result found. Not a GHSA sport in Georgia.",
+        "source": "https://www.fultonscienceacademy.org/athletics/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Orchestra (grades 1-12), band with jazz band, pep band and drumline, drama with Thespian Society and one-act competition, visual arts including AP Studio Art and AP Music Theory; no separate choir program described",
+        "source": "https://www.fultonscienceacademy.org/arts/performing-arts"
+      },
+      "highlights": "STEM-focused PK-12 school that Niche 2027 names the best high school for STEM in Georgia; one of the few schools here fielding a boys' varsity volleyball team.",
+      "sources": [
+        {
+          "label": "Tuition and fees 2027-28 (school)",
+          "url": "https://www.fultonscienceacademy.org/admissions/tuition-fees"
+        },
+        {
+          "label": "High School Course Catalog 2026-2027 (school PDF)",
+          "url": "https://cdn.prod.website-files.com/65029a1fced1cb897f32b854/6a185576cc46399c43d61e14_HS%20Course%20Catalog%202026-2027.pdf"
+        },
+        {
+          "label": "High school curriculum page (school)",
+          "url": "https://www.fultonscienceacademy.org/academics/high-school-curriculum"
+        },
+        {
+          "label": "Athletics teams (school)",
+          "url": "https://www.fultonscienceacademy.org/athletics/teams"
+        },
+        {
+          "label": "Athletics honors (school)",
+          "url": "https://www.fultonscienceacademy.org/athletics/honors"
+        },
+        {
+          "label": "Performing arts (school)",
+          "url": "https://www.fultonscienceacademy.org/arts/performing-arts"
+        },
+        {
+          "label": "Middle school (school)",
+          "url": "https://www.fultonscienceacademy.org/academics/middle-school"
+        },
+        {
+          "label": "School profile page (school; no statistics published)",
+          "url": "https://www.fultonscienceacademy.org/about/school-profile"
+        },
+        {
+          "label": "MaxPreps boys volleyball 2025-26",
+          "url": "https://www.maxpreps.com/ga/alpharetta/fulton-science-academy-mustangs/volleyball/boys/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Georgia via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/georgia/best-private-high-schools-georgia"
+        },
+        {
+          "label": "Private School Review profile (class size, acceptance rate, SAT/ACT)",
+          "url": "https://www.privateschoolreview.com/fulton-science-academy-private-school-profile"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Atlanta (senior class, SAT/ACT, National Merit)",
+          "url": "https://www.collegetransitions.com/blog/best-private-high-schools-atlanta/"
+        },
+        {
+          "label": "Boys volleyball status in Georgia (Prep Sports Report, May 8, 2026)",
+          "url": "https://prepsportsreport.com/p/from-club-sport-to-varsity-future-boys-volleyball-spiking-in-savannah"
+        },
+        {
+          "label": "Niche 2026 national ranks as reported by Patch (Sept 30, 2025)",
+          "url": "https://patch.com/georgia/atlanta/top-10-private-high-schools-ga-revealed-new-ranking"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics: level 3 -> 4 on Niche 2026 national rank #139 (rubric: national top 51-250)"
+        ],
+        "confirmed": [
+          "tuition",
+          "math",
+          "volleyball",
+          "arts",
+          "apCount",
+          "nicheRank",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "classSize",
+          "admitRate",
+          "hsm (none published)"
+        ]
+      }
+    },
+    {
+      "id": "ga-walton-high-school",
+      "name": "Walton High School",
+      "state": "GA",
+      "city": "Marietta",
+      "metro": "Atlanta",
+      "website": "https://www.cobbk12.org/walton",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Cobb County school (Georgia conversion charter); STEM Academy and International Spanish Academy by application",
+      "enrollment": 2653,
+      "enrollmentHS": 2653,
+      "gradClassSize": 636,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 profile links a full list of colleges attended by the class of 2026, but it sits behind a SharePoint login; the public class-of-2026 summary shows only the top 11 destinations, none of them Harvard, Stanford or MIT.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 19,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1251,
+        "actAvg": 27,
+        "nationalMerit": {
+          "semifinalists": 25,
+          "year": 2027,
+          "source": "https://eastcobbnews.com/national-merit-semifinalists-include-48-east-cobb-students/"
+        },
+        "apCount": 35,
+        "nicheGrade": "A+",
+        "nicheRank": "#9 Best Public High School in Georgia (Niche 2027, via Stacker)",
+        "usNewsRank": "#375 National, #11 Georgia (2026-27)",
+        "text": "Level 3 on Niche's Georgia public list (#9 for 2027); the class of 2026 mean SAT of 1251 and ACT of 27 (school profile, ACT marked preliminary) would be level 2. 25 National Merit semifinalists in the 2026-27 program, 24 in the class of 2026 and 41 in the class of 2025, about 4-6% of a class of roughly 640. The profile lists 35 AP course lines (Studio Art counted once); 3,652 AP exams with 96% scoring 3 or higher."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Multivariable Calculus (Honors, post-AP) after AP Calculus BC in 11th grade; AP Statistics",
+        "via": null,
+        "source": "https://media.cobbk12.org/media/WWWCobb/frf/26-27-math-flow-chart.8c749c124970.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Boys' varsity volleyball team on MaxPreps, 5-3 in 2025-26 with no playoff result listed. It is a club sport in Georgia, so it is absent from Walton's list of GHSA teams, which shows only women's volleyball.",
+        "source": "https://www.maxpreps.com/ga/marietta/walton-raiders/volleyball/boys/"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Marching band won the Sousa Foundation's Sudler Shield and is a perennial Bands of America regional finalist; orchestra of 400+ string players in seven classes performed at the Georgia state music conference for a record eleventh time in 2026; chorus, drama and visual arts programs",
+        "source": "https://media.cobbk12.org/media/WWWCobb/medialib/walton-hs-brag-sheet_092826.70b265138941.pdf"
+      },
+      "highlights": "Large zoned public school with 91 state championships, nine state Math Team titles and a multivariable calculus course on campus.",
+      "sources": [
+        {
+          "label": "School Profile 2026-27 (enrollment, class of 2026 SAT/ACT, AP list, sports)",
+          "url": "https://www.waltonhighcounseling.com/_files/ugd/52ce70_cf1026b454794e6796b2a00ebffec9e6.pdf"
+        },
+        {
+          "label": "Walton Points of Pride, Sept 2026 (rankings, National Merit, band and orchestra)",
+          "url": "https://media.cobbk12.org/media/WWWCobb/medialib/walton-hs-brag-sheet_092826.70b265138941.pdf"
+        },
+        {
+          "label": "2026-2027 Math Flowchart",
+          "url": "https://media.cobbk12.org/media/WWWCobb/frf/26-27-math-flow-chart.8c749c124970.pdf"
+        },
+        {
+          "label": "Class of 2026 statistics (top colleges attended)",
+          "url": "https://www.waltonhighcounseling.com/_files/ugd/52ce70_455f7b0ff626426f9ad92b063065eb12.pdf"
+        },
+        {
+          "label": "Complete list of GHSA teams at Walton",
+          "url": "https://www.cobbk12.org/walton/complete-list-of-ghsa-teams-at-walton"
+        },
+        {
+          "label": "Fine arts (school)",
+          "url": "https://www.cobbk12.org/walton/fine-arts"
+        },
+        {
+          "label": "MaxPreps boys volleyball 2025-26",
+          "url": "https://www.maxpreps.com/ga/marietta/walton-raiders/volleyball/boys/"
+        },
+        {
+          "label": "National Merit semifinalists, 2026-27 program (East Cobb News, Sept 9, 2026)",
+          "url": "https://eastcobbnews.com/national-merit-semifinalists-include-48-east-cobb-students/"
+        },
+        {
+          "label": "U.S. News 2026-27 ranks (East Cobb News, Aug 20, 2026)",
+          "url": "https://eastcobbnews.com/east-cobb-high-schools-stand-out-in-u-s-news-rankings/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Georgia via Stacker (rank, grade, ratio)",
+          "url": "https://stacker.com/stories/georgia/best-public-high-schools-georgia"
+        },
+        {
+          "label": "Boys volleyball status in Georgia (Prep Sports Report, May 8, 2026)",
+          "url": "https://prepsportsreport.com/p/from-club-sport-to-varsity-future-boys-volleyball-spiking-in-savannah"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (none published; full list is behind a login)",
+          "satAvg",
+          "actAvg",
+          "nationalMerit",
+          "apCount",
+          "usNewsRank",
+          "nicheRank",
+          "math",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "selective",
+          "grades"
+        ]
+      }
+    },
+    {
+      "id": "ga-lovett-school",
+      "name": "The Lovett School",
+      "state": "GA",
+      "city": "Atlanta",
+      "metro": "Atlanta",
+      "website": "https://www.lovett.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": "Episcopal",
+      "grades": "K-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1640,
+      "enrollmentHS": null,
+      "gradClassSize": 162,
+      "tuition": {
+        "day": 41110,
+        "boarding": null,
+        "lower": 34850,
+        "year": "2026-27",
+        "note": "School tuition page, 2026-27: grades 6-12 $41,110; kindergarten through grade 5 $34,850."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 0,
+        "mit": 2,
+        "window": "2026",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Read directly from the school's Class of 2026 Matriculation List (as of May 1, 2026). Its 162 enrollments equal the 162 seniors, so absent colleges are recorded as 0. One class only.",
+        "source": "https://resources.finalsite.net/images/v1785506581/lovettorg/zgvvqoc6l2fvpavhijl8/LVT-Matriculation-2026_1.pdf"
+      },
+      "classSize": 18,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": 25,
+        "note": "Private School Review listing; not confirmed on a school page",
+        "source": "https://www.privateschoolreview.com/the-lovett-school-profile"
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 24,
+        "nicheGrade": "A+",
+        "nicheRank": "#10 Best Private High School in Georgia (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche's Georgia private list (#10 for 2027); no national rank or school-published test average was found. College Transitions reports middle-50% SAT 1260-1440 and ACT 27-33 (no year). The school's college counseling profile for the class of 2026 lists 24 AP, 34 honors and 5 post-AP courses and a 92% AP pass rate; no National Merit count was found."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Post-AP Honors Multivariable Calculus and Post-AP Honors Linear Algebra (a semester each) after AP Calculus BC; AP Statistics, Mathematics of Finance",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1760622984/lovettorg/d712uk3xewiyuy3e9e04/Classof2026CCProfile_FINAL.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Honors Geometry 8 is a Middle School course (alongside Algebra I 8 and Advanced Algebra I 8); Accelerated Algebra I is offered in 7th grade",
+        "source": "https://www.lovett.org/academics/curriculum"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Confirmed none: the school's complete team list shows volleyball for girls only (varsity, JV and middle school); no boys' volleyball team in any season.",
+        "source": "https://www.lovett.org/athletics/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Chorus and Lovett Singers, Chamber Orchestra and Collegium Strings, Wind Symphony and Ellington Band, theater and acting company, dance, design and production, film, ceramics, photography, printmaking, AP Music Theory (school course list)",
+        "source": "https://resources.finalsite.net/images/v1760622984/lovettorg/d712uk3xewiyuy3e9e04/Classof2026CCProfile_FINAL.pdf"
+      },
+      "highlights": "K-12 day school in Buckhead with an Episcopal identity; class of 2026 sent 8 students to Ivy League colleges and 2 to MIT.",
+      "sources": [
+        {
+          "label": "Class of 2026 Matriculation List (school PDF)",
+          "url": "https://resources.finalsite.net/images/v1785506581/lovettorg/zgvvqoc6l2fvpavhijl8/LVT-Matriculation-2026_1.pdf"
+        },
+        {
+          "label": "College Transitions reading of the Class of 2026 list",
+          "url": "https://www.collegetransitions.com/blog/lovett-school-college-matriculation-2026/"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Atlanta (mid-50% SAT/ACT, AP count)",
+          "url": "https://www.collegetransitions.com/blog/best-private-high-schools-atlanta/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Georgia via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/georgia/best-private-high-schools-georgia"
+        },
+        {
+          "label": "Private School Review profile (class size, acceptance rate)",
+          "url": "https://www.privateschoolreview.com/the-lovett-school-profile"
+        },
+        {
+          "label": "Wikipedia (calls the school non-denominational; the school says otherwise)",
+          "url": "https://en.wikipedia.org/wiki/Lovett_School"
+        },
+        {
+          "label": "Tuition 2026-27 (school)",
+          "url": "https://www.lovett.org/admission/tuition-and-financial-aid"
+        },
+        {
+          "label": "College Counseling School Profile, class of 2026 (school PDF: enrollment, AP count, course list)",
+          "url": "https://resources.finalsite.net/images/v1760622984/lovettorg/d712uk3xewiyuy3e9e04/Classof2026CCProfile_FINAL.pdf"
+        },
+        {
+          "label": "Curriculum (school: Middle and Upper School course list)",
+          "url": "https://www.lovett.org/academics/curriculum"
+        },
+        {
+          "label": "Teams (school)",
+          "url": "https://www.lovett.org/athletics/teams"
+        },
+        {
+          "label": "Faith identity (school: member of the National Association of Episcopal Schools)",
+          "url": "https://www.lovett.org/about-lovett/faith-identity"
+        },
+        {
+          "label": "College counseling page (162 seniors, links matriculation list)",
+          "url": "https://www.lovett.org/academics/college-counseling"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "religion: null -> Episcopal (school's faith identity page: member of the National Association of Episcopal Schools, 'our Episcopal faith identity')",
+          "tuition: confirmed on the school's own page (was Private School Review)",
+          "academics: apCount 21 -> 24 (school profile); level unchanged",
+          "math: was null; set level 4 (Post-AP Multivariable Calculus and Post-AP Linear Algebra in the school profile)",
+          "math8: was null; set level 3 (Honors Geometry 8)",
+          "volleyball: was null; set 0 from the school's team list",
+          "arts: source moved from Private School Review to the school's own course list"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "admitRate",
+          "nicheRank",
+          "grades"
+        ]
+      }
+    },
+    {
+      "id": "ga-atlanta-international-school",
+      "name": "Atlanta International School",
+      "state": "GA",
+      "city": "Atlanta",
+      "metro": "Atlanta",
+      "website": "https://www.aischool.org",
+      "control": "private",
+      "kind": "International",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1350,
+      "enrollmentHS": null,
+      "gradClassSize": 105,
+      "tuition": {
+        "day": 36947,
+        "boarding": null,
+        "lower": 32364,
+        "year": "2026-27",
+        "note": "School tuition page (payments due from July 1, 2026): grades 9-12 $36,947; grades 5-8 $35,442; 3K through grade 4 $32,364. One-time $3,750 matriculation fee for new students. The school states it no longer offers boarding."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2026",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "One class only. The school's 'Class of 2026 College Matriculations' list has none of the three. Its multi-year list of colleges attended by earlier graduates does name Harvard, MIT and Stanford, but gives no counts or years.",
+        "source": "https://www.aischool.org/academics/college-counselling"
+      },
+      "classSize": 17,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": 72,
+        "note": "College Transitions profile, undated and written when the school still had boarding; not confirmed on a school page",
+        "source": "https://www.collegetransitions.com/blog/boarding-schools/atlanta-international-school/"
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1283,
+        "actAvg": 30,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#5 Best Private High School in Georgia (Niche 2027, via Stacker); #150 nationally in Niche 2026 (Patch)",
+        "usNewsRank": null,
+        "text": "Level 4 on Niche's national private list: No. 150 in the 2026 ranking (Patch, Sept 30, 2025); No. 5 in Georgia for 2027. IB continuum school (PYP, MYP, Diploma, Career-related) rather than AP; College Transitions says 91% of recent graduates earned the IB Diploma. Average SAT 1283 / ACT 30 are Private School Review figures with no year and would be level 2-3 on their own."
+      },
+      "math": {
+        "level": 2,
+        "courses": "IB Diploma mathematics: Math: Analysis & Approaches (Standard and Higher Level) and Math: Applications & Interpretations (Standard Level); no course beyond IB HL listed",
+        "via": null,
+        "source": "https://www.aischool.org/academics/coursecatalog"
+      },
+      "math8": {
+        "level": null,
+        "text": "MYP catalog lists 'Mathematics Standard' and 'Mathematics Extended' for grades 6-10 without naming algebra or geometry by grade",
+        "source": "https://www.aischool.org/academics/coursecatalog"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Confirmed none: the school's secondary-school team list has volleyball for girls only (varsity, JV and middle school); boys' varsity teams are basketball, soccer, tennis and ultimate frisbee.",
+        "source": "https://www.aischool.org/athletics/secondary-school-sports"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Upper School band, choir and orchestra, IB Music, Theatre, Visual Arts and Film; Wikipedia notes the Lademacher Performing Arts Center and the Adair Art, Science and Design Center",
+        "source": "https://www.aischool.org/academics/coursecatalog"
+      },
+      "highlights": "Full IB continuum day school (3K-12) with language immersion; the school states it no longer offers boarding.",
+      "sources": [
+        {
+          "label": "Niche 2027 Best Private High Schools in Georgia via Stacker (rank, grade, enrollment, ratio)",
+          "url": "https://stacker.com/stories/georgia/best-private-high-schools-georgia"
+        },
+        {
+          "label": "Private School Review profile (class size, SAT/ACT; its tuition and boarding details are out of date)",
+          "url": "https://www.privateschoolreview.com/atlanta-international-school-profile"
+        },
+        {
+          "label": "College Transitions: Best Private Schools in Atlanta (senior class, IB diploma rate)",
+          "url": "https://www.collegetransitions.com/blog/best-private-high-schools-atlanta/"
+        },
+        {
+          "label": "College Transitions boarding profile (acceptance rate; boarding details out of date)",
+          "url": "https://www.collegetransitions.com/blog/boarding-schools/atlanta-international-school/"
+        },
+        {
+          "label": "Wikipedia (arts facilities)",
+          "url": "https://en.wikipedia.org/wiki/Atlanta_International_School"
+        },
+        {
+          "label": "Tuition 2026-27 (school)",
+          "url": "https://www.aischool.org/admissions/tuition-financial-aid"
+        },
+        {
+          "label": "College counselling: Class of 2026 matriculations (school)",
+          "url": "https://www.aischool.org/academics/college-counselling"
+        },
+        {
+          "label": "Multi-year matriculation list (school; no counts)",
+          "url": "https://www.aischool.org/academics/multi-year-matriculation"
+        },
+        {
+          "label": "Course catalog (school: MYP and IB Diploma courses)",
+          "url": "https://www.aischool.org/academics/coursecatalog"
+        },
+        {
+          "label": "Secondary school sports (school)",
+          "url": "https://www.aischool.org/athletics/secondary-school-sports"
+        },
+        {
+          "label": "Sandy Springs campus (school: no longer offering boarding)",
+          "url": "https://www.aischool.org/our-school/sandysprings"
+        },
+        {
+          "label": "Our School (school: 1,350 students)",
+          "url": "https://www.aischool.org/our-school"
+        },
+        {
+          "label": "Niche 2026 national ranks as reported by Patch (Sept 30, 2025)",
+          "url": "https://patch.com/georgia/atlanta/top-10-private-high-schools-ga-revealed-new-ranking"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "boarding: day+boarding -> day (school's Sandy Springs page: 'no longer offering any Boarding School options')",
+          "tuition: $34,938 / $30,604 (Private School Review) -> $36,947 / $32,364 for 2026-27 from the school's tuition page",
+          "hsm: was null; added 0 / 0 / 0 for the class of 2026 from the school's matriculation list (one class only)",
+          "academics: level 3 -> 4 on Niche 2026 national rank #150",
+          "math: was null; set level 2 (IB Math AA HL is the ceiling in the school's catalog)",
+          "volleyball: was null; set 0 from the school's team list",
+          "arts: was null; set level 2 from the school's course catalog",
+          "highlights rewritten to drop the boarding claim"
+        ],
+        "confirmed": [
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "satAvg",
+          "actAvg",
+          "admitRate",
+          "nicheRank",
+          "grades"
+        ]
+      }
+    }
+  ]
+}

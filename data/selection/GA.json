@@ -1,0 +1,118 @@
+{
+  "state": "GA",
+  "target": 15,
+  "schools": [
+    {
+      "name": "The Westminster Schools",
+      "city": "Atlanta",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Georgia (A+, via Stacker). School matriculation list for classes of 2021-2025 shows 8 to Harvard and 20 to Stanford (College Transitions reading of the school's PDF; MIT not listed there). PolarisList 2015-17 ranked it #1 in Georgia and #23 nationally for Harvard/Princeton/MIT matriculants (26)."
+    },
+    {
+      "name": "Gwinnett School of Mathematics, Science and Technology",
+      "city": "Lawrenceville",
+      "control": "public",
+      "why": "#1 public high school in Georgia on both Niche 2027 and U.S. News (2025-26 and 2026-27 editions); No. 7 nationally in U.S. News 2026-27 per East Cobb News. STEM charter/magnet in Gwinnett County."
+    },
+    {
+      "name": "Pace Academy",
+      "city": "Atlanta",
+      "control": "private",
+      "why": "#3 on Niche's 2027 Best Private High Schools in Georgia (A+); search results for the 2026 Niche list (Patch, WSB-TV) report it as #1 that year."
+    },
+    {
+      "name": "The Paideia School",
+      "city": "Atlanta",
+      "control": "private",
+      "why": "#4 on Niche's 2027 Best Private High Schools in Georgia (A+). PolarisList 2015-17 listed it third in Georgia for Harvard/Princeton/MIT matriculants (9)."
+    },
+    {
+      "name": "Fulton Science Academy Private School",
+      "city": "Alpharetta",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Georgia (A+). STEM-focused PK-12 day school."
+    },
+    {
+      "name": "Walton High School",
+      "city": "Marietta",
+      "control": "public",
+      "why": "25 National Merit semifinalists in the 2027 program (East Cobb News, Sept 2026), the most of any Cobb school named. U.S. News #11 in Georgia for 2026-27 (#6 in 2025-26); Niche 2027 #9 public in Georgia. PolarisList 2015-17 listed it second in Georgia for Harvard/Princeton/MIT (10). Zoned Cobb County charter school."
+    },
+    {
+      "name": "The Lovett School",
+      "city": "Atlanta",
+      "control": "private",
+      "why": "#10 on Niche's 2027 Best Private High Schools in Georgia (A+). PolarisList 2015-17 listed it among Georgia's top feeders to Harvard/Princeton/MIT (6)."
+    },
+    {
+      "name": "Atlanta International School",
+      "city": "Atlanta",
+      "control": "private",
+      "why": "#5 on Niche's 2027 Best Private High Schools in Georgia (A+). International day school."
+    },
+    {
+      "name": "Northview High School",
+      "city": "Johns Creek",
+      "control": "public",
+      "why": "U.S. News #7 in Georgia (2025-26); Niche 2027 #13 public in Georgia (A+). PolarisList 2015-17 listed it among Georgia's top feeders to Harvard/Princeton/MIT (6). Zoned Fulton County school."
+    },
+    {
+      "name": "Alliance Academy for Innovation",
+      "city": "Cumming",
+      "control": "public",
+      "why": "U.S. News #3 in Georgia (2025-26) and Niche 2027 #3 public high school in Georgia (A+). Forsyth County choice/career-academy high school."
+    },
+    {
+      "name": "Columbus High School",
+      "city": "Columbus",
+      "control": "public",
+      "why": "U.S. News #2 in Georgia (2025-26) and Niche 2027 #4 public high school in Georgia (A+). Muscogee County liberal-arts magnet. PolarisList 2015-17 listed it among Georgia's top feeders to Harvard/Princeton/MIT (6)."
+    },
+    {
+      "name": "Lambert High School",
+      "city": "Suwanee",
+      "control": "public",
+      "why": "Niche 2027 #5 public high school in Georgia (A+) and U.S. News #9 in Georgia (2025-26). Zoned Forsyth County school."
+    },
+    {
+      "name": "Athens Academy",
+      "city": "Athens",
+      "control": "private",
+      "why": "#7 on Niche's 2027 Best Private High Schools in Georgia (A+). Athens CEO (Sept 2025) reports it #6 among Georgia private schools for National Merit semifinalists, tied with Marist and Wesleyan (the article's own count is inconsistent: 5 vs 12)."
+    },
+    {
+      "name": "Marist School",
+      "city": "Atlanta",
+      "control": "private",
+      "why": "#17 on Niche's 2027 Best Private High Schools in Georgia (A+). Tied for #6 among Georgia private schools for National Merit semifinalists per Athens CEO (Sept 2025). PolarisList 2015-17 listed it among Georgia's top feeders to Harvard/Princeton/MIT (5). Catholic (Marist) grades 7-12."
+    },
+    {
+      "name": "The Walker School",
+      "city": "Marietta",
+      "control": "private",
+      "why": "#6 on Niche's 2027 Best Private High Schools in Georgia (A+). A school news item titled '6 Walker School Seniors named National Merit Semifinalists' surfaced in search, but the page returned 403 so year and count are unverified."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Not sanctioned by the Georgia High School Association (GHSA); school club teams play under Boys Volleyball of Georgia",
+    "since": null,
+    "season": "Spring (2026 season ended with the Boys Volleyball of Georgia state tournament on May 9, 2026)",
+    "note": "Club/emerging only. Prep Sports Report (May 8, 2026) states boys volleyball is not yet a GHSA varsity sport; teams are school-based clubs under Boys Volleyball of Georgia, whose state tournament at A5 Sportsplex in Roswell has Open, A and B divisions. The article says its Coastal Region oversees 48 high school squads. A Change.org petition (created Oct 26, 2021) asking GHSA to sanction the sport says Boys Volleyball of Georgia was founded in 2019. A Cobb County School District page (May 11, 2023) on Allatoona's boys' 'state champions' likewise says the sport was not yet GHSA-sanctioned. No GHSA vote to sanction was found. Any 'state title' here is a club-league title, not a GHSA championship.",
+    "source": "https://prepsportsreport.com/p/from-club-sport-to-varsity-future-boys-volleyball-spiking-in-savannah"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Georgia (via Stacker, top 25)", "url": "https://stacker.com/stories/georgia/best-private-high-schools-georgia" },
+    { "label": "Niche 2027 Best Public High Schools in Georgia (via Stacker, top 25)", "url": "https://stacker.com/stories/georgia/best-public-high-schools-georgia" },
+    { "label": "U.S. News 2025-26 top 25 Georgia public high schools (Patch, Aug 19, 2025)", "url": "https://www.patch.com/georgia/atlanta/top-25-high-schools-ga-2025-26-u-s-news-world-report" },
+    { "label": "U.S. News 2026-27: GSMST No. 7 nationally, Walton #11 GA, Lassiter #12 GA (East Cobb News, Aug 20, 2026)", "url": "https://eastcobbnews.com/east-cobb-high-schools-stand-out-in-u-s-news-rankings/" },
+    { "label": "National Merit semifinalists 2027 program, East Cobb schools (East Cobb News, Sept 9, 2026)", "url": "https://eastcobbnews.com/national-merit-semifinalists-include-48-east-cobb-students/" },
+    { "label": "Westminster matriculation, classes of 2021-2025 (College Transitions reading of school PDF)", "url": "https://www.collegetransitions.com/blog/westminster-schools-atlanta-college-matriculation-2021-2025/" },
+    { "label": "PolarisList 2015-17 Harvard/Princeton/MIT feeders in Georgia (Patch, July 30, 2018; dated)", "url": "https://patch.com/georgia/atlanta/1-ga-school-top-25-sending-students-elite-universities" },
+    { "label": "Athens Academy National Merit students (Athens CEO, Sept 29, 2025)", "url": "https://athensceo.com/news/2025/09/athens-academy-national-merit-students" },
+    { "label": "Boys volleyball in Georgia: club sport under Boys Volleyball of Georgia (Prep Sports Report, May 8, 2026)", "url": "https://prepsportsreport.com/p/from-club-sport-to-varsity-future-boys-volleyball-spiking-in-savannah" },
+    { "label": "Petition asking GHSA to sanction boys volleyball (Change.org, created Oct 26, 2021)", "url": "https://www.change.org/SanctionGeorgiaBoysHighSchoolVolleyball" },
+    { "label": "Allatoona boys volleyball not yet GHSA-sanctioned (Cobb County School District, May 11, 2023)", "url": "https://www.cobbk12.org/allatoona/_ci/p/83417" }
+  ],
+  "selectionNotes": "Niche.com itself returned 403, so Niche ranks are taken from Stacker's republication of the 2027 lists. The full U.S. News 2026-27 Georgia top 10 was not found; state ranks other than GSMST, Walton and Lassiter are from the 2025-26 edition. School-by-school 2027 National Merit counts were found only for Cobb County; no statewide list was located. Harvard/Stanford/MIT evidence is thin: only Westminster has a recent published figure; PolarisList counts are 2015-17 and cover Harvard/Princeton/MIT, not Stanford. Considered and left out: FCS Innovation Academy (Niche 2027 #2 public, but absent from the U.S. News 2025-26 top 25 and no second source found), Alpharetta HS (Niche #6 public), Woodward Academy (Niche #13 private), Wheeler HS (16 semifinalists in the 2027 program, Niche #23 public), Davidson Fine Arts Magnet (U.S. News #4 in 2025-26), Pinecrest Academy and Notre Dame Academy (Niche #8 and #9 private, no corroborating source). Order below the top two is a judgement across these sources, not a single published ranking."
+}

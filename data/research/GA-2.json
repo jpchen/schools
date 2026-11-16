@@ -1,0 +1,1279 @@
+{
+ "state": "GA",
+ "part": 2,
+ "schools": [
+  {
+   "id": "ga-northview-high-school",
+   "name": "Northview High School",
+   "state": "GA",
+   "city": "Johns Creek",
+   "metro": "Atlanta",
+   "website": "https://northview.fultonschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1502,
+   "enrollmentHS": 1502,
+   "gradClassSize": 367,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school (Fulton County Schools)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts published. The school's 2026-27 profile lists Harvard and MIT among 'Colleges and universities attended by Northview graduates' (no counts, no years); Stanford is not on that list, which does not claim to be complete. PolarisList (via Patch, 2018) counted 6 graduates to Harvard, Princeton and MIT combined over 2015-17, not split by college, so nothing is recorded.",
+    "source": "https://resources.finalsite.net/images/v1789403005/fultonschoolsorg/thlz6gogacrkkkyzb0ow/NorthviewProfile2026-2027.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published. Public comprehensive high school; its 2026-27 profile also describes an optional four-year 3DE magnet program.",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1209,
+    "actAvg": 27.5,
+    "nationalMerit": {
+     "semifinalists": 23,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1789403005/fultonschoolsorg/thlz6gogacrkkkyzb0ow/NorthviewProfile2026-2027.pdf"
+    },
+    "apCount": 33,
+    "nicheGrade": "A+",
+    "nicheRank": "#13 Best Public High School in Georgia (Niche 2027, via Stacker)",
+    "usNewsRank": "#7 in Georgia (2025-26); national rank not found",
+    "text": "Level set by state-reported averages for the class of 2025 (GOSA highest-score files, 2024-25): SAT 1208.5 (266 test takers) and ACT 27.5 (75). The school's own 2026-27 profile reports 2025 scores of SAT 1248 and ACT 27, the same band. The profile lists 23 National Merit semifinalists and 23 finalists beside a 'Class of 2026 enrollment' of 367 (about 6%); the year is not labelled on that line, and the prior-year profile showed 39 semifinalists. 33 AP courses are on the profile's list of AP and college courses. Niche 2027 ranks it #13 among Georgia public high schools and U.S. News 2025-26 #7 in Georgia; no current national rank could be opened (the profile itself claims Niche 'Top 250 Public U.S. High Schools (2020-25)', which was not used for the level)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus, Calculus (2025-26 course catalog; no multivariable calculus or linear algebra course is listed in it). The 2026-27 school profile also lists 'College Calculus (via GA Tech)' without describing its content, so it is not counted as a post-BC course.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1736787189/fultonschoolsorg/iitjg1biyvxevzzpirjf/CourseCatalog25-26FINAL.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team. The school's 2026-27 profile lists its GHSA sports and marks which have boys' and girls' teams; volleyball is listed without that marking and its only volleyball titles are girls'. MaxPreps lists volleyball for girls only, and the school is not in Boys Volleyball of Georgia's 2026 team directory (the club league that runs the sport, which the GHSA does not sanction).",
+    "source": "https://resources.finalsite.net/images/v1789403005/fultonschoolsorg/thlz6gogacrkkkyzb0ow/NorthviewProfile2026-2027.pdf"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Orchestra invited to the Midwest Clinic in 2004, 2010, 2015 and 2022 and to the National Clinic in 2024; 20 All-State Orchestra, 18 All-State Band and 5 All-State Chorus students in 2025; chorus selected for the GMEA In-Service Conference in 2026; theatre (GHSA One-Act regional winner) and visual and performing arts pathways (school profile 2026-27).",
+    "source": "https://resources.finalsite.net/images/v1789403005/fultonschoolsorg/thlz6gogacrkkkyzb0ow/NorthviewProfile2026-2027.pdf"
+   },
+   "highlights": "Fulton County public high school in Johns Creek; U.S. News #7 in Georgia for 2025-26, with an orchestra repeatedly invited to the Midwest Clinic.",
+   "sources": [
+    {
+     "label": "Georgia state data index (GOSA downloadable data)",
+     "url": "https://goews.georgia.gov/dashboards-data-report-card/downloadable-data"
+    },
+    {
+     "label": "GOSA SAT 2024-25, highest score, by school",
+     "url": "https://download.gosa.ga.gov/2025/SAT_2024-25_Highest_2026-03-10_12_35_30.csv"
+    },
+    {
+     "label": "GOSA ACT 2024-25, highest score, by school",
+     "url": "https://download.gosa.ga.gov/2025/ACT_2024-25_Highest_2026-02-19_00_31_45.csv"
+    },
+    {
+     "label": "GOSA AP exams 2024-25 by school and subject",
+     "url": "https://download.gosa.ga.gov/2025/AP_2024-25_2026-02-19_00_27_20.csv"
+    },
+    {
+     "label": "GOSA enrollment by grade 2024-25",
+     "url": "https://download.gosa.ga.gov/2025/Enrollment_by_Grade_2024-25_2026-02-19_00_31_56.csv"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Georgia (Stacker republication)",
+     "url": "https://stacker.com/stories/georgia/best-public-high-schools-georgia"
+    },
+    {
+     "label": "U.S. News 2025-26 Georgia top 25 (Patch, Aug 19, 2025)",
+     "url": "https://www.patch.com/georgia/atlanta/top-25-high-schools-ga-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "PublicSchoolReview profile (enrollment by grade, 17:1)",
+     "url": "https://www.publicschoolreview.com/northview-high-school-profile/30097"
+    },
+    {
+     "label": "GreatSchools profile",
+     "url": "https://www.greatschools.org/georgia/duluth/2779-Northview-High-School/"
+    },
+    {
+     "label": "Wikipedia: Northview High School (Georgia)",
+     "url": "https://en.wikipedia.org/wiki/Northview_High_School_(Georgia)"
+    },
+    {
+     "label": "MaxPreps team list (girls volleyball only)",
+     "url": "https://www.maxpreps.com/ga/johns-creek/northview-titans/"
+    },
+    {
+     "label": "PolarisList 2015-17 Harvard/Princeton/MIT counts (Patch, 2018)",
+     "url": "https://patch.com/georgia/atlanta/1-ga-school-top-25-sending-students-elite-universities"
+    },
+    {
+     "label": "Boys Volleyball of Georgia: 2026 high school team directory",
+     "url": "https://boysvolleyballgeorgia.net/"
+    },
+    {
+     "label": "Boys Volleyball of Georgia 2026 overview PDF (50 participating schools by region)",
+     "url": "https://img1.wsimg.com/blobby/go/0f78fc34-2415-4de7-9611-bb18935f21e0/downloads/9f176cfc-1775-4f4a-ab38-50dba44ff5b4/BoysVolleyballGeorgia2026.pdf"
+    },
+    {
+     "label": "Northview High School Profile 2026-27 (enrollment, test scores, National Merit, AP list, athletics, arts, colleges)",
+     "url": "https://resources.finalsite.net/images/v1789403005/fultonschoolsorg/thlz6gogacrkkkyzb0ow/NorthviewProfile2026-2027.pdf"
+    },
+    {
+     "label": "Northview High School Profile 2025-26 (prior-year comparison)",
+     "url": "https://resources.finalsite.net/images/v1763756753/fultonschoolsorg/fixq590fyd57voipqvze/NorthviewProfile2025-2026.pdf"
+    },
+    {
+     "label": "Northview 2025-26 Course Catalog",
+     "url": "https://resources.finalsite.net/images/v1736787189/fultonschoolsorg/iitjg1biyvxevzzpirjf/CourseCatalog25-26FINAL.pdf"
+    },
+    {
+     "label": "Northview school profile page",
+     "url": "https://northview.fultonschools.org/our-school/counseling/about-counseling/school-profile"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "enrollment/enrollmentHS 1591 (2024-25 state file) -> 1502 (Fall 2026, school profile 2026-27); removed 'enrollment' from dated",
+     "gradClassSize 438 -> 367 (profile's class enrollment; 404 graduated in 2025)",
+     "added National Merit semifinalists 23 from the 2026-27 profile (was null)",
+     "added apCount 33 from the profile's course list (was null)",
+     "math level null -> 2 from the 2025-26 course catalog (AP Calculus BC ceiling); 'College Calculus (via GA Tech)' noted but not counted",
+     "arts level null -> 3 from the school profile (Midwest Clinic and National Clinic orchestra invitations, All-State counts); source changed from GreatSchools to the profile",
+     "volleyball source changed to the school's own sports list (profile); level 0 kept",
+     "hsm note and source updated: profile lists Harvard and MIT without counts",
+     "admitRate note rewritten (school site was reachable)"
+    ],
+    "confirmed": [
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "tuition",
+     "satAvg",
+     "actAvg",
+     "nicheRank",
+     "usNewsRank",
+     "studentTeacherRatio",
+     "volleyball",
+     "academics.level",
+     "hsm (no counts published)"
+    ]
+   }
+  },
+  {
+   "id": "ga-alliance-academy-for-innovation",
+   "name": "Alliance Academy for Innovation",
+   "state": "GA",
+   "city": "Cumming",
+   "metro": "Atlanta",
+   "website": "https://alliance.forsyth.k12.ga.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Lottery: open to Forsyth County residents enrolled in a county middle school; applicants in good standing (grades, attendance and behavior reviewed) are chosen by random lottery by career pathway each November",
+   "enrollment": 1145,
+   "enrollmentHS": 1145,
+   "gradClassSize": 279,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school (Forsyth County Schools)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts published. The school's 2026-27 profile lists Stanford among colleges its students 'have matriculated to' (no counts, no years; described on the profile page as 'including but not limited to'); Harvard and MIT are not on the list.",
+    "source": "https://resources.finalsite.net/images/v1791296698/forsythk12gaus/qksd1zvpgug1s4zjaapu/SchoolProfile2026-2027_Final.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Random lottery by pathway; acceptance rate not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1227,
+    "actAvg": 26.7,
+    "nationalMerit": null,
+    "apCount": 26,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Georgia (Niche 2027, via Stacker)",
+    "usNewsRank": "#3 in Georgia (2025-26); national rank not found",
+    "text": "Level set by Niche's 2027 list (#3 public high school in Georgia). State-reported averages for 2024-25 (GOSA highest-score files): SAT 1227.2 (130 test takers), ACT 26.7 (56). The school's own 2026-27 profile reports SAT 1281 and ACT 27.4, the same band. 26 AP courses on the school's course-offerings page; the profile reports 2,209 AP exams with 93% scored 3+. National Merit counts not found; U.S. News national rank not found."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics and 'DE Linear Algebra & Multivariable Calc' (listed under Math in the 2026-27 school profile's course offerings)",
+    "via": "dual enrollment (partner college not named in the school profile)",
+    "source": "https://resources.finalsite.net/images/v1791296698/forsythk12gaus/qksd1zvpgug1s4zjaapu/SchoolProfile2026-2027_Final.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No teams of its own: the school's athletics page says the only GHSA events offered on campus are Esports and Literary, and that students who want to play a GHSA sport do so at their districted high school. Not in Boys Volleyball of Georgia's 2026 team directory.",
+    "source": "https://alliance.forsyth.k12.ga.us/extracurricular/athletics"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Limited: the school's course-offerings page and 2026-27 profile list English, math, science, social studies, PE/health, world languages and career-pathway (CTAE) courses, with no band, orchestra, chorus or theatre courses; arts appear only as graphic design within a pathway and an Art Club.",
+    "source": "https://alliance.forsyth.k12.ga.us/academics/course-offerings"
+   },
+   "highlights": "Forsyth County lottery-admission career-pathway high school opened in 2018; ranked #3 in Georgia by both Niche (2027) and U.S. News (2025-26). Students play sports at their zoned high schools.",
+   "sources": [
+    {
+     "label": "Georgia state data index (GOSA downloadable data)",
+     "url": "https://goews.georgia.gov/dashboards-data-report-card/downloadable-data"
+    },
+    {
+     "label": "GOSA SAT 2024-25, highest score, by school",
+     "url": "https://download.gosa.ga.gov/2025/SAT_2024-25_Highest_2026-03-10_12_35_30.csv"
+    },
+    {
+     "label": "GOSA ACT 2024-25, highest score, by school",
+     "url": "https://download.gosa.ga.gov/2025/ACT_2024-25_Highest_2026-02-19_00_31_45.csv"
+    },
+    {
+     "label": "GOSA AP exams 2024-25 by school and subject",
+     "url": "https://download.gosa.ga.gov/2025/AP_2024-25_2026-02-19_00_27_20.csv"
+    },
+    {
+     "label": "GOSA enrollment by grade 2024-25",
+     "url": "https://download.gosa.ga.gov/2025/Enrollment_by_Grade_2024-25_2026-02-19_00_31_56.csv"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Georgia (Stacker republication)",
+     "url": "https://stacker.com/stories/georgia/best-public-high-schools-georgia"
+    },
+    {
+     "label": "U.S. News 2025-26 Georgia top 25 (Patch, Aug 19, 2025)",
+     "url": "https://www.patch.com/georgia/atlanta/top-25-high-schools-ga-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "PublicSchoolReview profile (founded 2018, 19:1)",
+     "url": "https://www.publicschoolreview.com/alliance-academy-for-innovation-profile"
+    },
+    {
+     "label": "GreatSchools profile",
+     "url": "https://www.greatschools.org/georgia/cumming/8833-Alliance-Academy-For-Innovation/"
+    },
+    {
+     "label": "Boys Volleyball of Georgia: 2026 high school team directory",
+     "url": "https://boysvolleyballgeorgia.net/"
+    },
+    {
+     "label": "Boys Volleyball of Georgia 2026 overview PDF (50 participating schools by region)",
+     "url": "https://img1.wsimg.com/blobby/go/0f78fc34-2415-4de7-9611-bb18935f21e0/downloads/9f176cfc-1775-4f4a-ab38-50dba44ff5b4/BoysVolleyballGeorgia2026.pdf"
+    },
+    {
+     "label": "Alliance Academy School Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1791296698/forsythk12gaus/qksd1zvpgug1s4zjaapu/SchoolProfile2026-2027_Final.pdf"
+    },
+    {
+     "label": "School profile page (class of 2026 statistics)",
+     "url": "https://alliance.forsyth.k12.ga.us/our-school/school-profile"
+    },
+    {
+     "label": "Athletics page (Esports and Literary only; sports at districted school)",
+     "url": "https://alliance.forsyth.k12.ga.us/extracurricular/athletics"
+    },
+    {
+     "label": "Course offerings",
+     "url": "https://alliance.forsyth.k12.ga.us/academics/course-offerings"
+    },
+    {
+     "label": "Lottery and registration",
+     "url": "https://alliance.forsyth.k12.ga.us/our-school/registration"
+    },
+    {
+     "label": "Clubs",
+     "url": "https://alliance.forsyth.k12.ga.us/extracurricular/clubs"
+    }
+   ],
+   "dated": [
+    "enrollment"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "selective null -> lottery admission (school registration page)",
+     "gradClassSize 251 -> 279 (class of 2026 graduates, school profile)",
+     "added apCount 26 from the school's course-offerings page (was null)",
+     "math level null -> 4 via dual enrollment (DE Linear Algebra & Multivariable Calc in the 2026-27 profile)",
+     "arts level null -> 1 from the school's course list (no band, orchestra, chorus or theatre courses)",
+     "volleyball source changed to the school's athletics page (no on-campus sports); level 0 kept",
+     "hsm note and source updated: profile lists Stanford without counts",
+     "admitRate note rewritten"
+    ],
+    "confirmed": [
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "tuition",
+     "enrollment",
+     "satAvg",
+     "actAvg",
+     "nicheRank",
+     "usNewsRank",
+     "studentTeacherRatio",
+     "volleyball",
+     "academics.level",
+     "hsm (no counts published)"
+    ]
+   }
+  },
+  {
+   "id": "ga-columbus-high-school",
+   "name": "Columbus High School",
+   "state": "GA",
+   "city": "Columbus",
+   "metro": "Columbus",
+   "website": "http://www.columbushighga.org/",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Liberal arts magnet for Muscogee County and Fort Moore residents: 8th graders need an 80+ average in all classes with no grade below 80, good attendance and behavior, and sit a 3-hour admissions test (math, English, essay); transfers need a 3.5+ unweighted GPA",
+   "enrollment": 1161,
+   "enrollmentHS": 1161,
+   "gradClassSize": 297,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public magnet school (Muscogee County School District)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts published. The school's 2023-24 profile lists Harvard, Stanford and MIT in 'College Acceptances & Matriculations 2022-2023' without counts and without separating acceptances from matriculations. PolarisList (via Patch, 2018) counted 6 graduates to Harvard, Princeton and MIT combined over 2015-17, not split by college, so nothing is recorded.",
+    "source": "http://www.columbushighga.org/wp-content/uploads/2023/09/23-24-CHS-School-Profile-5.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1194,
+    "actAvg": 25.3,
+    "nationalMerit": null,
+    "apCount": 33,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Georgia (Niche 2027, via Stacker)",
+    "usNewsRank": "#78 National, #2 in Georgia (2025-26)",
+    "text": "Level set by U.S. News 2025-26: #78 nationally and #2 in Georgia (WSB-TV, Aug 20, 2025). State-reported 2024-25 averages (GOSA highest-score files): SAT 1193.9 (200 test takers), ACT 25.3 (98). 33 AP courses per the 2026-27 course selection guide. National Merit semifinalist counts not found (the 2023-24 profile lists finalists only: 5 in 2022-23)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multivariable Calculus (a year-long course after AP Calculus BC); no linear algebra or differential equations course in the 2026-27 course selection guide",
+    "via": null,
+    "source": "http://www.columbushighga.org/wp-content/uploads/2026/01/2026-2027-CHS-Course-Selection-Guide-for-Registration-.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team: the school's activities page lists boys' athletics as baseball, basketball, football, golf, soccer and tennis, with volleyball under girls' athletics only. MaxPreps lists volleyball for girls only. Boys Volleyball of Georgia's 2026 overview lists a 'Muscogee County Hybrid' club, a county-wide team rather than a Columbus High team.",
+    "source": "http://www.columbushighga.org/activities/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, chorus, orchestra, drama and art electives plus AP Music Theory, AP Art History and three AP Studio Art courses (2026-27 course guide). The 2023-24 profile says the orchestra, concert bands, jazz ensemble and advanced choirs earn superior ratings and the theatre department stages three plays and a musical a year.",
+    "source": "http://www.columbushighga.org/wp-content/uploads/2026/01/2026-2027-CHS-Course-Selection-Guide-for-Registration-.pdf"
+   },
+   "highlights": "Muscogee County's liberal arts magnet; U.S. News #78 nationally and #2 in Georgia for 2025-26.",
+   "sources": [
+    {
+     "label": "Georgia state data index (GOSA downloadable data)",
+     "url": "https://goews.georgia.gov/dashboards-data-report-card/downloadable-data"
+    },
+    {
+     "label": "GOSA SAT 2024-25, highest score, by school",
+     "url": "https://download.gosa.ga.gov/2025/SAT_2024-25_Highest_2026-03-10_12_35_30.csv"
+    },
+    {
+     "label": "GOSA ACT 2024-25, highest score, by school",
+     "url": "https://download.gosa.ga.gov/2025/ACT_2024-25_Highest_2026-02-19_00_31_45.csv"
+    },
+    {
+     "label": "GOSA AP exams 2024-25 by school and subject",
+     "url": "https://download.gosa.ga.gov/2025/AP_2024-25_2026-02-19_00_27_20.csv"
+    },
+    {
+     "label": "GOSA enrollment by grade 2024-25",
+     "url": "https://download.gosa.ga.gov/2025/Enrollment_by_Grade_2024-25_2026-02-19_00_31_56.csv"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Georgia (Stacker republication)",
+     "url": "https://stacker.com/stories/georgia/best-public-high-schools-georgia"
+    },
+    {
+     "label": "U.S. News 2025-26: Columbus High #78 national, #2 Georgia (WSB-TV, Aug 20, 2025)",
+     "url": "https://www.wsbtv.com/news/local/gwinnett-county/metro-atlanta-high-school-named-among-best-us/JE2HEHYP4ZERHMVDLJ4LJNCTA4/"
+    },
+    {
+     "label": "U.S. News 2025-26 Georgia top 25 (Patch, Aug 19, 2025)",
+     "url": "https://www.patch.com/georgia/atlanta/top-25-high-schools-ga-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Wikipedia: Columbus High School (magnet admission, arts)",
+     "url": "https://en.wikipedia.org/wiki/Columbus_High_School_(Columbus,_Georgia)"
+    },
+    {
+     "label": "PublicSchoolReview profile (19:1)",
+     "url": "https://www.publicschoolreview.com/columbus-high-school-profile"
+    },
+    {
+     "label": "MaxPreps team list (girls volleyball only)",
+     "url": "https://www.maxpreps.com/ga/columbus/columbus-blue-devils/"
+    },
+    {
+     "label": "PolarisList 2015-17 Harvard/Princeton/MIT counts (Patch, 2018)",
+     "url": "https://patch.com/georgia/atlanta/1-ga-school-top-25-sending-students-elite-universities"
+    },
+    {
+     "label": "Boys Volleyball of Georgia: 2026 high school team directory",
+     "url": "https://boysvolleyballgeorgia.net/"
+    },
+    {
+     "label": "Boys Volleyball of Georgia 2026 overview PDF (50 participating schools by region)",
+     "url": "https://img1.wsimg.com/blobby/go/0f78fc34-2415-4de7-9611-bb18935f21e0/downloads/9f176cfc-1775-4f4a-ab38-50dba44ff5b4/BoysVolleyballGeorgia2026.pdf"
+    },
+    {
+     "label": "Columbus High School: magnet program and admission criteria",
+     "url": "http://www.columbushighga.org/magnet/"
+    },
+    {
+     "label": "Columbus High School: activities and athletics lists",
+     "url": "http://www.columbushighga.org/activities/"
+    },
+    {
+     "label": "2026-27 CHS Course Selection Guide",
+     "url": "http://www.columbushighga.org/wp-content/uploads/2026/01/2026-2027-CHS-Course-Selection-Guide-for-Registration-.pdf"
+    },
+    {
+     "label": "CHS School Profile 2023-24",
+     "url": "http://www.columbushighga.org/wp-content/uploads/2023/09/23-24-CHS-School-Profile-5.pdf"
+    },
+    {
+     "label": "Muscogee County School District: high school athletics",
+     "url": "https://www.muscogee.k12.ga.us/about-us-clone/families-students/athletics/high-school-athletics"
+    }
+   ],
+   "dated": [
+    "enrollment"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "selective rewritten from the school's own magnet page (was sourced to Wikipedia; teacher/counselor recommendations are not on the school's page)",
+     "added apCount 33 from the 2026-27 course selection guide (was null)",
+     "math level null -> 3 (Multivariable Calculus after AP Calculus BC, course guide)",
+     "volleyball source changed to the school's own boys'/girls' athletics lists; level 0 kept",
+     "arts text and source changed from Wikipedia to the school's course guide and profile; level 2 kept",
+     "hsm note and source updated: 2023-24 profile lists Harvard, Stanford and MIT without counts"
+    ],
+    "confirmed": [
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "satAvg",
+     "actAvg",
+     "nicheRank",
+     "usNewsRank",
+     "studentTeacherRatio",
+     "volleyball",
+     "arts",
+     "academics.level",
+     "hsm (no counts published)"
+    ]
+   }
+  },
+  {
+   "id": "ga-lambert-high-school",
+   "name": "Lambert High School",
+   "state": "GA",
+   "city": "Suwanee",
+   "metro": "Atlanta",
+   "website": "https://lhs.forsyth.k12.ga.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned by residence (Forsyth County attendance lines)",
+   "enrollment": 3250,
+   "enrollmentHS": 3250,
+   "gradClassSize": 777,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school (Forsyth County Schools)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts found. The school's 2026-27 profile says only that students are 'accepted at military academies and Ivy League schools'.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable: zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1204,
+    "actAvg": 25.5,
+    "nationalMerit": {
+     "semifinalists": 36,
+     "year": 2026,
+     "source": "https://lhs.forsyth.k12.ga.us/student-services/counseling/school-profile"
+    },
+    "apCount": 35,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Public High School in Georgia (Niche 2027, via Stacker)",
+    "usNewsRank": "#9 in Georgia (2025-26); #325 nationally per the school's 2026-27 profile",
+    "text": "Level set by Niche's 2027 list (#5 public high school in Georgia). State-reported 2024-25 averages (GOSA highest-score files): SAT 1204 (392 test takers), ACT 25.5 (232). The school's 2026-27 profile reports 36 National Merit semifinalists in fall 2025 (class of 2026; about 5% of that class, which had 789 students as juniors in the state's 2024-25 count), 35 AP courses, and a U.S. News rank of #9 in Georgia and #325 nationally."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC (including an application-only 'AP Calculus BC Accelerated'), AP Statistics, AP Precalculus; then Georgia Tech dual enrollment 'Math year 1' (Linear Algebra, Multivariable Calculus) and 'Math year 2' (Applied Combinatorics, Differential Equations). On-campus ceiling confirmed so far is AP Calculus BC; the district course digest could not be opened.",
+    "via": "dual enrollment at Georgia Tech (Distance Math)",
+    "source": "https://drive.google.com/file/d/1Rii_s224oW10-1h-MzCSXqza1uOcgXSg/view?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "School club team in Boys Volleyball of Georgia's North Metro Region (2026 directory); not GHSA-sanctioned, and the school's own athletics page lists only 'Volleyball' without a boys' team. MaxPreps lists a varsity boys team with a 1-2 record for spring 2026; no state tournament result found.",
+    "source": "https://boysvolleyballgeorgia.net/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (with a percussion director), chorus, orchestra, an acting troupe and visual arts (ceramics, photography, AP Art) per the school's Fine Arts department page; AP Music Theory and AP Art History offered.",
+    "source": "https://lhs.forsyth.k12.ga.us/academics/fine-arts"
+   },
+   "highlights": "Large Forsyth County public high school (about 3,250 students) with a boys' club volleyball team.",
+   "sources": [
+    {
+     "label": "Georgia state data index (GOSA downloadable data)",
+     "url": "https://goews.georgia.gov/dashboards-data-report-card/downloadable-data"
+    },
+    {
+     "label": "GOSA SAT 2024-25, highest score, by school",
+     "url": "https://download.gosa.ga.gov/2025/SAT_2024-25_Highest_2026-03-10_12_35_30.csv"
+    },
+    {
+     "label": "GOSA ACT 2024-25, highest score, by school",
+     "url": "https://download.gosa.ga.gov/2025/ACT_2024-25_Highest_2026-02-19_00_31_45.csv"
+    },
+    {
+     "label": "GOSA AP exams 2024-25 by school and subject",
+     "url": "https://download.gosa.ga.gov/2025/AP_2024-25_2026-02-19_00_27_20.csv"
+    },
+    {
+     "label": "GOSA enrollment by grade 2024-25",
+     "url": "https://download.gosa.ga.gov/2025/Enrollment_by_Grade_2024-25_2026-02-19_00_31_56.csv"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Georgia (Stacker republication)",
+     "url": "https://stacker.com/stories/georgia/best-public-high-schools-georgia"
+    },
+    {
+     "label": "U.S. News 2025-26 Georgia top 25 (Patch, Aug 19, 2025)",
+     "url": "https://www.patch.com/georgia/atlanta/top-25-high-schools-ga-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "PublicSchoolReview profile (19:1)",
+     "url": "https://www.publicschoolreview.com/lambert-high-school-profile"
+    },
+    {
+     "label": "Wikipedia: Lambert High School",
+     "url": "https://en.wikipedia.org/wiki/Lambert_High_School"
+    },
+    {
+     "label": "MaxPreps: Lambert boys volleyball",
+     "url": "https://www.maxpreps.com/ga/suwanee/lambert-longhorns/volleyball/boys/"
+    },
+    {
+     "label": "Forsyth County News: 100+ county National Merit semifinalists (Sept 2026)",
+     "url": "https://www.forsythnews.com/news/education/more-than-100-forsyth-county-high-schoolers-named-as-national-merit-scholarship-semifinalists/"
+    },
+    {
+     "label": "Boys Volleyball of Georgia: 2026 high school team directory",
+     "url": "https://boysvolleyballgeorgia.net/"
+    },
+    {
+     "label": "Boys Volleyball of Georgia 2026 overview PDF (50 participating schools by region)",
+     "url": "https://img1.wsimg.com/blobby/go/0f78fc34-2415-4de7-9611-bb18935f21e0/downloads/9f176cfc-1775-4f4a-ab38-50dba44ff5b4/BoysVolleyballGeorgia2026.pdf"
+    },
+    {
+     "label": "Lambert School Profile 2026-27 (web page)",
+     "url": "https://lhs.forsyth.k12.ga.us/student-services/counseling/school-profile"
+    },
+    {
+     "label": "Lambert School Profile 2026-27 (PDF)",
+     "url": "https://drive.google.com/file/d/1ec-BnqhJZJtKBwVcghOwetXu3KrUutVy/view?usp=sharing"
+    },
+    {
+     "label": "Lambert Fine Arts department",
+     "url": "https://lhs.forsyth.k12.ga.us/academics/fine-arts"
+    },
+    {
+     "label": "Lambert athletics (sports list)",
+     "url": "https://lhs.forsyth.k12.ga.us/extracurricular/athletics"
+    },
+    {
+     "label": "Lambert registration information",
+     "url": "https://lhs.forsyth.k12.ga.us/student-services/counseling/registration"
+    },
+    {
+     "label": "Forsyth County Schools: high school overview (attendance lines)",
+     "url": "https://www.forsyth.k12.ga.us/schools/high/hs-home"
+    },
+    {
+     "label": "Lambert dual enrollment admissions requirements (Georgia Tech Math year 1 and 2)",
+     "url": "https://drive.google.com/file/d/1Rii_s224oW10-1h-MzCSXqza1uOcgXSg/view?usp=sharing"
+    },
+    {
+     "label": "Lambert dual enrollment page",
+     "url": "https://lhs.forsyth.k12.ga.us/student-services/counseling/dual-enrollment"
+    },
+    {
+     "label": "Georgia Tech Distance Math: courses in Year One and Year Two",
+     "url": "https://admission.gatech.edu/dual-enrollment/distance-math"
+    }
+   ],
+   "dated": [
+    "enrollment"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "added National Merit semifinalists 36 (fall 2025) from the school's 2026-27 profile (was null)",
+     "added apCount 35 from the school profile (was null)",
+     "usNewsRank: added the national rank (#325) stated in the school profile",
+     "arts level null -> 2 from the school's Fine Arts department page",
+     "selective null -> zoned (district page); admitRate note rewritten",
+     "website corrected to https://lhs.forsyth.k12.ga.us",
+     "math stays null (no full catalog found) but text now cites the school's AP list",
+     "volleyball text: added that the school's own sports list has no boys' team; level 1 kept on the league directory and MaxPreps",
+     "2026-12-31: math level null -> 4 via Georgia Tech dual enrollment, from the school's own dual enrollment requirements sheet"
+    ],
+    "confirmed": [
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "satAvg",
+     "actAvg",
+     "nicheRank",
+     "usNewsRank",
+     "studentTeacherRatio",
+     "volleyball",
+     "academics.level",
+     "hsm (no counts published)"
+    ]
+   }
+  },
+  {
+   "id": "ga-athens-academy",
+   "name": "Athens Academy",
+   "state": "GA",
+   "city": "Athens",
+   "metro": "Athens",
+   "website": "https://www.athensacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 886,
+   "enrollmentHS": 328,
+   "gradClassSize": 78,
+   "tuition": {
+    "day": 24575,
+    "boarding": null,
+    "lower": 10995,
+    "year": "2026-27",
+    "note": "Grades 11-12 $24,575; grades 9-10 $24,475. Lower figure is K3/K4 (entry grade); Pre-First $15,995, Grade 1 $20,100. Upper School textbooks about $450 extra; one-time $1,000 enrollment fee for new students in grades 1-12."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": "2024-26",
+    "years": 3,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 college profile lists Harvard and Stanford among matriculations for the classes of 2024-2026 but gives no counts; MIT is not on the list, which does not claim to be complete.",
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/596/misc/misc_244898.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1247,
+    "actAvg": 31.5,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/596/misc/misc_244129.pdf"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Private High School in Georgia (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by the class of 2026 average ACT superscore of 31.5 in the school's 2026-27 college profile (SAT superscore average 1247; the fast-facts sheet rounds these to 32 and 1250). Five National Merit semifinalists in a class of 78 (6%)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multivariable Calculus with Linear Algebra (one year-long course covering both, taken after or alongside AP Calculus BC)",
+    "via": null,
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/596/misc/misc_244898.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Grade 8 offers Pre-Algebra 8, Algebra Advanced and Algebra Honors; geometry is threaded into Algebra Honors but is not a separate 8th-grade course.",
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/596/misc/misc_243300.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team: the school's team list labels boys' and girls' teams by sport and has no boys' volleyball (volleyball is listed without a gender and MaxPreps shows it as girls only); the school is not in Boys Volleyball of Georgia's 2026 directory.",
+    "source": "https://www.athensacademy.org/programs/athletics/teams-games--scores"
+   },
+   "arts": {
+    "level": 2,
+    "text": "String orchestra (every second grader starts violin or viola), band, jazz band and pep band; fall one-act and spring play; ceramics, drawing and painting, AP 2D and 3D Art, media production. No school choir listed.",
+    "source": "https://www.athensacademy.org/programs/arts/music"
+   },
+   "highlights": "K3-12 day school on a 152-acre campus; offers a combined Multivariable Calculus with Linear Algebra course and a senior Capstone project.",
+   "sources": [
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://www.athensacademy.org/admission/tuition--affordability"
+    },
+    {
+     "label": "College Profile 2026-27 (enrollment, test scores, courses, matriculation)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/596/misc/misc_244898.pdf"
+    },
+    {
+     "label": "Fast Facts sheet (class of 2026: 78 graduates, 5 National Merit semifinalists)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/596/misc/misc_244129.pdf"
+    },
+    {
+     "label": "Academic Results page",
+     "url": "https://www.athensacademy.org/about-us/academic-results"
+    },
+    {
+     "label": "Grade 8 curriculum guide",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/596/misc/misc_243300.pdf"
+    },
+    {
+     "label": "Teams, Games & Scores (team list)",
+     "url": "https://www.athensacademy.org/programs/athletics/teams-games--scores"
+    },
+    {
+     "label": "Athletics overview",
+     "url": "https://www.athensacademy.org/programs/athletics"
+    },
+    {
+     "label": "MaxPreps team list (girls volleyball only)",
+     "url": "https://www.maxpreps.com/ga/athens/athens-academy-spartans/"
+    },
+    {
+     "label": "Arts: music",
+     "url": "https://www.athensacademy.org/programs/arts/music"
+    },
+    {
+     "label": "Arts: drama",
+     "url": "https://www.athensacademy.org/programs/arts/drama"
+    },
+    {
+     "label": "Athens CEO: National Merit semifinalists, class of 2026 (Sept 2025)",
+     "url": "https://athensceo.com/news/2025/09/athens-academy-national-merit-students"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Georgia (Stacker republication)",
+     "url": "https://stacker.com/stories/georgia/best-private-high-schools-georgia"
+    },
+    {
+     "label": "Boys Volleyball of Georgia: 2026 high school team directory",
+     "url": "https://boysvolleyballgeorgia.net/"
+    },
+    {
+     "label": "Boys Volleyball of Georgia 2026 overview PDF (50 participating schools by region)",
+     "url": "https://img1.wsimg.com/blobby/go/0f78fc34-2415-4de7-9611-bb18935f21e0/downloads/9f176cfc-1775-4f4a-ab38-50dba44ff5b4/BoysVolleyballGeorgia2026.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (Harvard and Stanford listed without counts for classes of 2024-26; MIT absent)",
+     "tuition",
+     "satAvg",
+     "actAvg",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "ga-marist-school",
+   "name": "Marist School",
+   "state": "GA",
+   "city": "Atlanta",
+   "metro": "Atlanta",
+   "website": "https://www.marist.com",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Society of Mary / Marist)",
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1120,
+   "enrollmentHS": null,
+   "gradClassSize": 173,
+   "tuition": {
+    "day": 27461,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "$27,461 for 2026-27 per the school's tuition page, one rate for all grades. Extra: $550 registration fee, $650 technology fee, about $500 for books and supplies."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "The school's Academic Profile 2026-27 lists Stanford and MIT among 'College Matriculations 2022-2026' but gives no counts. Harvard appears on neither the matriculation list nor the longer 'College Acceptances & Matriculations 2022-2026' list; neither list states that it is complete, so Harvard is left null rather than 0.",
+    "source": "https://resources.finalsite.net/images/v1788360226/maristcom/uhslzzxctac1cfizkozk/MaristSchoolAcademicProfilecollegeaccept.pdf"
+   },
+   "classSize": 17,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1290,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1788360293/maristcom/hjmjhdo8qwv5eed5clls/MaristSchoolAcademicProfile2025-2026PRINT1.pdf"
+    },
+    "apCount": 29,
+    "nicheGrade": "A+",
+    "nicheRank": "#17 Best Private High School in Georgia (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by an average ACT of 30 (SAT 1290) as listed on the school-verified PrivateSchoolReview profile (testing year not stated). The school's own Academic Profile 2026-27 gives only middle-50% ranges for the class of 2026 (173 students): ACT 28-32, SAT 1190-1390. It lists 5 National Merit semifinalists ('2025 Semifinalists', about 3% of the class) and 29 AP courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, and 'Dual Enrollment: Linear Algebra & Multi-Variable Calculus' (MA904, grades 11-12) in the school's curriculum listing; the Academic Profile also lists Multivariable as an AP-equivalent course",
+    "via": "dual enrollment (partner college not named in the listing)",
+    "source": "https://www.marist.com/academics/curriculum"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Grade 8 courses are Algebra I (MA201) and Honors Algebra I (MA205); Geometry and Honors Geometry are listed for grades 9-10.",
+    "source": "https://www.marist.com/academics/curriculum"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' team: the school's team list labels boys' and girls' teams by sport (basketball, lacrosse, soccer, tennis, golf) and lists volleyball (varsity, JV, 7th/8th) without a boys' team; MaxPreps shows volleyball as girls only, and the school is not in Boys Volleyball of Georgia's 2026 directory.",
+    "source": "https://www.marist.com/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Marching band and symphonic band ensembles, multi-level choral groups, theater and dance, and visual arts (AP Studio Art 2D, 3D and Drawing, AP Art History, AP Music Theory) per the school's arts pages and Academic Profile.",
+    "source": "https://www.marist.com/arts/music"
+   },
+   "highlights": "Independent Catholic school of the Society of Mary, founded in 1901, on a 78-acre campus; about 1,120 students in grades 7-12.",
+   "sources": [
+    {
+     "label": "PrivateSchoolReview profile, school verified, quick facts 26-27",
+     "url": "https://www.privateschoolreview.com/marist-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Georgia (Stacker republication)",
+     "url": "https://stacker.com/stories/georgia/best-private-high-schools-georgia"
+    },
+    {
+     "label": "Wikipedia: Marist School (Georgia)",
+     "url": "https://en.wikipedia.org/wiki/Marist_School_(Georgia)"
+    },
+    {
+     "label": "MaxPreps team list (girls volleyball only)",
+     "url": "https://www.maxpreps.com/ga/atlanta/marist-war-eagles/"
+    },
+    {
+     "label": "PolarisList 2015-17 Harvard/Princeton/MIT counts (Patch, 2018)",
+     "url": "https://patch.com/georgia/atlanta/1-ga-school-top-25-sending-students-elite-universities"
+    },
+    {
+     "label": "Boys Volleyball of Georgia: 2026 high school team directory",
+     "url": "https://boysvolleyballgeorgia.net/"
+    },
+    {
+     "label": "Boys Volleyball of Georgia 2026 overview PDF (50 participating schools by region)",
+     "url": "https://img1.wsimg.com/blobby/go/0f78fc34-2415-4de7-9611-bb18935f21e0/downloads/9f176cfc-1775-4f4a-ab38-50dba44ff5b4/BoysVolleyballGeorgia2026.pdf"
+    },
+    {
+     "label": "Marist tuition and affordability 2026-27",
+     "url": "https://www.marist.com/admissions/tuition-affordability"
+    },
+    {
+     "label": "Marist Academic Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1788360293/maristcom/hjmjhdo8qwv5eed5clls/MaristSchoolAcademicProfile2025-2026PRINT1.pdf"
+    },
+    {
+     "label": "Marist College Acceptances & Matriculations 2022-2026 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1788360226/maristcom/uhslzzxctac1cfizkozk/MaristSchoolAcademicProfilecollegeaccept.pdf"
+    },
+    {
+     "label": "Marist curriculum listing",
+     "url": "https://www.marist.com/academics/curriculum"
+    },
+    {
+     "label": "Marist teams, schedules and scores",
+     "url": "https://www.marist.com/athletics/teams"
+    },
+    {
+     "label": "Marist band and choral music",
+     "url": "https://www.marist.com/arts/music"
+    },
+    {
+     "label": "Marist college counseling",
+     "url": "https://www.marist.com/academics/college-counseling"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "gradClassSize 200 -> 173 (class of 2026, school Academic Profile 2026-27)",
+     "hsm: added window 2022-26 / 5 classes / matriculation from the school's profile, which lists Stanford and MIT without counts and omits Harvard; counts stay null",
+     "added National Merit semifinalists 5 from the school profile (was null)",
+     "math level null -> 4 via dual enrollment (Linear Algebra & Multi-Variable Calculus in the school's curriculum listing)",
+     "math8 level null -> 2 (Algebra I / Honors Algebra I in grade 8)",
+     "volleyball and arts sources changed from third-party pages to the school's own team list and arts pages; levels kept",
+     "tuition note rewritten: figure confirmed on the school's own tuition page, fees added",
+     "confidence low -> medium"
+    ],
+    "confirmed": [
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "satAvg",
+     "actAvg",
+     "apCount",
+     "nicheRank",
+     "academics.level",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ga-walker-school",
+   "name": "The Walker School",
+   "state": "GA",
+   "city": "Marietta",
+   "metro": "Atlanta",
+   "website": "https://www.thewalkerschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 909,
+   "enrollmentHS": 362,
+   "gradClassSize": 87,
+   "tuition": {
+    "day": 33300,
+    "boarding": null,
+    "lower": 21570,
+    "year": "2026-27",
+    "note": "School's 2026-27 schedule: Early Learner $21,570 (entry grade), Pre-K $22,490, Kindergarten $27,370, Lower School $29,170, Middle and Upper School $33,300; New Avenues Dyslexia Program $38,810."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": 1,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList (third-party data source, not the school): 'Last 4 Years' shows Harvard 0, Princeton 1, MIT 1, the MIT student being in college class of 2026. Harvard is left null rather than 0 because the dataset is incomplete. PolarisList organizes data by college graduation year, so college classes 2023-2026 correspond to high school classes of roughly 2019-2022. It does not track Stanford and says its dataset is about 87% complete, so these may be undercounts. No counts published. The school's college counseling page lists Harvard and MIT under 'Where Walker grads go' (no counts, no years); Stanford is not on that list, which is a selection rather than a complete list.",
+    "source": "https://www.polarislist.com/schools/ga/the-walker-school-177449"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": 65,
+    "note": "As listed on PrivateSchoolReview's school-verified profile; year not stated",
+    "source": "https://www.privateschoolreview.com/the-walker-school-profile"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1310,
+    "actAvg": 30,
+    "nationalMerit": null,
+    "apCount": 26,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Georgia (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by Niche's 2027 list (#6 private high school in Georgia), consistent with the average SAT of 1310 and ACT of 30 on the school-verified PrivateSchoolReview profile (testing year not stated). The school's site confirms 26 AP courses, 8 honors courses and 7 post-AP Advanced Topics courses. National Merit count not found."
+   },
+   "math": {
+    "level": 4,
+    "courses": "The school's Upper School curriculum page says courses 'reach as far as AP Calculus, AP Statistics, Multivariable Calculus, Linear Algebra and beyond'; PrivateSchoolReview's course list adds AP Calculus AB, AP Calculus BC and 'Advanced Topics in Mathematics'. A full course catalog was not found.",
+    "via": null,
+    "source": "https://www.thewalkerschool.org/upper-school-curriculum"
+   },
+   "math8": {
+    "level": 4,
+    "text": "Middle School math is placed by teacher recommendation and placement tests; courses offered in Middle School include Algebra I, Geometry and Algebra II, which earn Upper School credit.",
+    "source": "https://www.thewalkerschool.org/math"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball team: the school's full team list has one volleyball program (varsity, JV, two middle school teams) with no boys' entry, and MaxPreps lists Walker volleyball as girls' only. The school is also absent from Boys Volleyball of Georgia's 2026 team directory. PrivateSchoolReview lists an ungendered 'Volleyball Club' among student clubs.",
+    "source": "https://www.thewalkerschool.org/teams-and-schedules"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Jazz Band, Pep Band and drumline, Pit Orchestra, string Orchestra and Show Choir; two or three Upper School theatre productions a year including a musical; dance (ballet, jazz, contemporary, choreography) and visual arts. The school reports invitational performances at Carnegie Hall and the Sydney Opera House.",
+    "source": "https://www.thewalkerschool.org/performing-arts"
+   },
+   "highlights": "PK-12 day school in Marietta with 26 AP courses and 7 post-AP Advanced Topics courses; Middle School students can take math through Algebra II.",
+   "sources": [
+    {
+     "label": "PrivateSchoolReview profile, school verified, quick facts 26-27",
+     "url": "https://www.privateschoolreview.com/the-walker-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Georgia (Stacker republication)",
+     "url": "https://stacker.com/stories/georgia/best-private-high-schools-georgia"
+    },
+    {
+     "label": "Wikipedia: The Walker School",
+     "url": "https://en.wikipedia.org/wiki/The_Walker_School"
+    },
+    {
+     "label": "MaxPreps team list (girls volleyball only)",
+     "url": "https://www.maxpreps.com/ga/marietta/walker-wolverines/"
+    },
+    {
+     "label": "Boys Volleyball of Georgia: 2026 high school team directory",
+     "url": "https://boysvolleyballgeorgia.net/"
+    },
+    {
+     "label": "Boys Volleyball of Georgia 2026 overview PDF (50 participating schools by region)",
+     "url": "https://img1.wsimg.com/blobby/go/0f78fc34-2415-4de7-9611-bb18935f21e0/downloads/9f176cfc-1775-4f4a-ab38-50dba44ff5b4/BoysVolleyballGeorgia2026.pdf"
+    },
+    {
+     "label": "Walker tuition and fees 2026-27",
+     "url": "https://www.thewalkerschool.org/tuition-and-financial-aid"
+    },
+    {
+     "label": "Walker Upper School curriculum",
+     "url": "https://www.thewalkerschool.org/upper-school-curriculum"
+    },
+    {
+     "label": "Walker math department",
+     "url": "https://www.thewalkerschool.org/math"
+    },
+    {
+     "label": "Walker performing arts",
+     "url": "https://www.thewalkerschool.org/performing-arts"
+    },
+    {
+     "label": "Walker college counseling",
+     "url": "https://www.thewalkerschool.org/college-counseling"
+    },
+    {
+     "label": "Walker teams and schedules",
+     "url": "https://www.thewalkerschool.org/teams-and-schedules"
+    },
+    {
+     "label": "Walker: what makes the Upper School unique (AP and honors counts)",
+     "url": "https://www.thewalkerschool.org/what-makes-the-upper-school-unique"
+    },
+    {
+     "label": "MaxPreps: Walker volleyball (girls)",
+     "url": "https://www.maxpreps.com/ga/marietta/walker-wolverines/volleyball/"
+    },
+    {
+     "label": "PolarisList: The Walker School Harvard/Princeton/MIT matriculation",
+     "url": "https://www.polarislist.com/schools/ga/the-walker-school-177449"
+    },
+    {
+     "label": "PolarisList methodology",
+     "url": "https://www.polarislist.com/methodology"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition.year null -> 2026-27; figures confirmed on the school's own tuition page and note rewritten",
+     "added enrollmentHS 362 and gradClassSize 87 from the by-grade counts on the PrivateSchoolReview profile (were null); the school's college page separately says 122 seniors graduated 'last year'",
+     "math level null -> 4 (Multivariable Calculus and Linear Algebra named on the school's curriculum page)",
+     "math8 level null -> 4 (Algebra I, Geometry and Algebra II offered in Middle School by placement)",
+     "arts level null -> 2 from the school's performing arts page (band, orchestra, show choir, theatre, dance)",
+     "hsm note and source updated: college counseling page lists Harvard and MIT without counts",
+     "volleyball stays null; text now cites the school's own team list",
+     "highlights rewritten from the school's pages; confidence low -> medium",
+     "2026-12-31: volleyball level null -> 0 (school team list has no boys' entry; MaxPreps volleyball is girls'); hsm: added MIT 1 from PolarisList (dated)"
+    ],
+    "confirmed": [
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "satAvg",
+     "actAvg",
+     "apCount",
+     "nicheRank",
+     "academics.level"
+    ]
+   }
+  }
+ ]
+}
