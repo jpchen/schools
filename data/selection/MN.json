@@ -1,0 +1,141 @@
+{
+  "state": "MN",
+  "target": 10,
+  "schools": [
+    {
+      "name": "The Blake School",
+      "city": "Minneapolis",
+      "control": "private",
+      "why": "Niche private high school rank in Minnesota: #4 (2026, Patch) and #3 (2027, Stacker), grade A+. 11 National Merit semifinalists in the 2027 program (Patch full state list, 'Blake School (Northrup Campus)'), tied for most among Minnesota privates, from a senior class of about 132 (College Transitions, Feb 2025). College Transitions' tally of Blake's own matriculation list for classes 2021-25: Harvard 3, Stanford 5, MIT 1, Yale 13, Princeton 3 out of 644 enrollments, the strongest published Harvard/Stanford/MIT record found in the state. Average SAT 1402, ACT 30.1, average class size 16 (College Transitions, Feb 2025). Niche lists the school under Hopkins; the upper school is the Northrop campus."
+    },
+    {
+      "name": "St. Paul Academy and Summit School",
+      "city": "St. Paul",
+      "control": "private",
+      "why": "Niche private high school rank in Minnesota: #3 (2026, Patch) and #4 (2027, Stacker), grade A+. 9 National Merit semifinalists in the 2027 program (Patch full state list) from a senior class of about 96; middle-50% SAT 1310-1500, ACT 26-34, average class size 13, Stanford on its matriculation list (College Transitions, Feb 2025). PolarisList 2015-17 (dated, via Patch): Harvard 1, Princeton 2, MIT 0."
+    },
+    {
+      "name": "Breck School",
+      "city": "Minneapolis",
+      "control": "private",
+      "why": "Niche private high school rank in Minnesota: #7 (2026, Patch) and #5 (2027, Stacker), grade A+. 11 National Merit semifinalists in the 2027 program (Patch full state list), tied with Blake for most among privates, from a senior class of about 98 (roughly 11%); middle-50% SAT 1290-1430, ACT 25-32 (College Transitions, Feb 2025). PolarisList 2015-17 (dated, via Patch): Harvard 1, MIT 1. No current Harvard/Stanford/MIT counts found in this pass."
+    },
+    {
+      "name": "Wayzata High School",
+      "city": "Plymouth",
+      "control": "public",
+      "why": "District public. Niche #1 public high school in Minnesota for 2026 (#234 nationally, Patch) and 2025 (CBS); US News 2025-26 #6 in Minnesota, #361 nationally. 20 National Merit semifinalists in the 2027 program (Patch; the district's own headline says 21) and 32 in the 2026 program (district release, read from search-result listing). Highest average SAT of any Minnesota public on Niche (1410; ACT 30) per Patch, June 2026. PolarisList 2015-17 (dated): Harvard 3, Princeton 3, MIT 3."
+    },
+    {
+      "name": "Minnetonka High School",
+      "city": "Minnetonka",
+      "control": "public",
+      "why": "District public. 32 National Merit semifinalists in the 2027 program, the most of any Minnesota school (Patch full state list), and 28 in the 2026 program (district release headline). Niche 2026 #3 public high school in Minnesota (#266 nationally); US News 2025-26 #4 in Minnesota, #254 nationally. Niche average SAT 1330, ACT 29 (Patch, June 2026). PolarisList 2015-17 (dated): MIT 2."
+    },
+    {
+      "name": "Edina High School",
+      "city": "Edina",
+      "control": "public",
+      "why": "District public. US News 2025-26 #3 in Minnesota and #235 nationally, the top-ranked traditional district high school in the state; Niche 2026 #4 public (#422 nationally). 13 National Merit semifinalists in the 2027 program (Patch full state list). Niche average SAT 1360, ACT 29 (Patch, June 2026). PolarisList 2015-17 (dated): Harvard 6, Princeton 8, MIT 2, the most of any Twin Cities school in that list."
+    },
+    {
+      "name": "Mounds Park Academy",
+      "city": "St. Paul",
+      "control": "private",
+      "why": "Niche #2 private high school in Minnesota in 2025, 2026 and 2027 lists (CBS, Patch, Stacker), grade A+. The only Minnesota private in College Transitions' Feb 2025 survey with Harvard, Stanford and MIT all on its matriculation list. Small school (about 53 seniors, 543 students PK-12); average SAT 1303, ACT 27.5, average class size 16 (College Transitions). 2 National Merit semifinalists in the 2027 program (Patch). Stacker/Patch list the city as St. Paul (campus is in the Maplewood/St. Paul area)."
+    },
+    {
+      "name": "The International School of Minnesota",
+      "city": "Eden Prairie",
+      "control": "private",
+      "why": "Niche #1 private high school in Minnesota in the 2025, 2026 and 2027 lists (CBS, Patch, Stacker), grade A+; day and boarding, PK-12, about 310 students. Harvard appears on its matriculation list (College Transitions, Feb 2025); PolarisList 2015-17 (dated): Harvard 1. No National Merit semifinalists in the 2027 Patch list and no published test averages found in this pass, so it is placed below schools with verified score and National Merit evidence."
+    },
+    {
+      "name": "Mounds View High School",
+      "city": "Arden Hills",
+      "control": "public",
+      "why": "District public. 11 National Merit semifinalists in the 2027 program (Patch full state list), fourth among publics alongside Rochester Mayo. US News 2025-26 #8 in Minnesota (#616 nationally); Niche 2026 #10 public. Niche average SAT 1360, ACT 29 (Patch, June 2026). PolarisList 2015-17 (dated): Harvard 2, Princeton 1, MIT 1."
+    },
+    {
+      "name": "Math and Science Academy",
+      "city": "Woodbury",
+      "control": "public",
+      "why": "Public charter, grades 6-12. Niche 2026 #2 public high school in Minnesota (#252 nationally, Patch); US News 2025-26 #5 in Minnesota (#299 nationally). Listed first in Niche's Minnesota college-prep ranking with average SAT 1370 and ACT 30, tied for the highest ACT of any Minnesota public (Patch, June 2026). Only 1 National Merit semifinalist in the 2027 program (Patch); senior class size not found in this pass. No Harvard/Stanford/MIT evidence found."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Minnesota State High School League (MSHSL)",
+    "since": "Spring 2025 (2024-25 school year); sanctioning voted in 2023",
+    "season": "Spring (first season opened March 17, 2025; state tournament in early-to-mid June)",
+    "note": "Boys' volleyball is a fully sanctioned MSHSL sport. The league voted to sanction it in 2023 and its board set a spring season in October 2023 (Star Tribune via Yahoo). The first sanctioned season started in March 2025 with more than 90 teams (Fox 9). Eden Prairie beat Rogers 3-2 at the University of St. Thomas to win the inaugural MSHSL state title in June 2025 (KSTP). Before 2025 it was a club sport with its own state tournament; Shakopee won the last club title in 2024 (CBS Minnesota). The number of classes and the 2026 champion were not confirmed in this pass (mshsl.org pages returned 403).",
+    "source": "https://fox9.com/news/boys-volleyball-sanctioned-high-school-sport-first-season-2025"
+  },
+  "listSources": [
+    {
+      "label": "Patch (Sep 30, 2025): Niche 2026 top 10 private high schools in Minnesota",
+      "url": "https://patch.com/minnesota/edenprairie/these-are-top-10-private-high-schools-minnesota-16k-42k-year"
+    },
+    {
+      "label": "Stacker (Sep 29, 2026): Niche 2027 best private high schools in Minnesota, top 25",
+      "url": "https://stacker.com/minnesota/best-private-high-schools-minnesota"
+    },
+    {
+      "label": "Patch (Oct 1, 2025): Niche 2026 best public high schools in Minnesota, top 50 with national ranks for top 5",
+      "url": "https://patch.com/minnesota/minnetonka/these-are-best-public-high-schools-mn-new-ranking-says"
+    },
+    {
+      "label": "CBS Minnesota (Aug 6, 2025): Niche 2025 top 10 public and private high schools in Minnesota",
+      "url": "https://www.cbsnews.com/minnesota/news/best-high-schools-minnesota-wisconsin-ranking"
+    },
+    {
+      "label": "Patch (Aug 2025): US News 2025-2026 top 30 Minnesota high schools with national ranks (newest US News list found; 2026-27 edition not located)",
+      "url": "https://new.patch.com/minnesota/minneapolis/top-25-high-schools-mn-2025-26-u-s-news-world-report"
+    },
+    {
+      "label": "Patch: full list of Minnesota semifinalists, 2027 National Merit program (counts by school)",
+      "url": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    {
+      "label": "Patch (Jun 5, 2026): Minnesota public high schools with highest average SAT/ACT (Niche 2026 college prep ranking)",
+      "url": "https://patch.com/minnesota/minneapolis/these-mn-public-high-schools-have-highest-average-sat-act-scores"
+    },
+    {
+      "label": "College Transitions (Feb 27, 2025): Best Private Schools in Minnesota (scores, class sizes, matriculation mentions)",
+      "url": "https://www.collegetransitions.com/blog/best-private-schools-in-minnesota/"
+    },
+    {
+      "label": "College Transitions (Dec 9, 2026): Blake School college matriculation 2021-2025",
+      "url": "https://www.collegetransitions.com/blog/blake-school-college-matriculation-2021-2025/"
+    },
+    {
+      "label": "Patch (Aug 1, 2018): Twin Cities schools sending students to Harvard/Princeton/MIT, PolarisList 2015-17 (dated)",
+      "url": "https://patch.com/minnesota/eagan/list-twin-cities-schools-sending-students-elite-universities"
+    },
+    {
+      "label": "Wayzata Public Schools: 32 WHS seniors named National Merit semifinalists, 2026 program (seen in search-result listing only)",
+      "url": "https://www.wayzataschools.org/district/news/news-details/~board/district-headlines/post/semifinalists"
+    },
+    {
+      "label": "Minnetonka Schools: 28 seniors named National Merit semifinalists, 2026 program (headline seen in search results; page 403 to fetch)",
+      "url": "https://bs.minnetonkaschools.org/news-details/~board/feature-news-stories/post/twenty-eight-minnetonka-seniors-named-national-merit-semifinalists"
+    },
+    {
+      "label": "Fox 9 (Mar 18, 2025): boys' volleyball begins first MSHSL-sanctioned season",
+      "url": "https://fox9.com/news/boys-volleyball-sanctioned-high-school-sport-first-season-2025"
+    },
+    {
+      "label": "Star Tribune via Yahoo Sports (Oct 2023): MSHSL board sets spring 2025 for first sanctioned boys' volleyball season",
+      "url": "https://sports.yahoo.com/boys-volleyball-played-sanctioned-sport-000100370.html"
+    },
+    {
+      "label": "KSTP: Eden Prairie beats Rogers to win inaugural MSHSL boys' volleyball state title (2025)",
+      "url": "https://kstp.com/minnesota-sports/high-school-boys-volleyball-eden-prairie-reverse-sweeps-rogers-to-win-inaugural-state-title/"
+    },
+    {
+      "label": "CBS Minnesota (May 3, 2025): boys' volleyball in its first year under the MSHSL",
+      "url": "https://www.cbsnews.com/minnesota/news/boys-volleyball-rise-sanctioned-high-school-league"
+    }
+  ],
+  "note": "Near misses, not selected: Eden Prairie High School (Niche 2026 #5 public, 10 NMSF in the 2027 program, 2025 inaugural MSHSL boys' volleyball state champion), Nova Classical Academy (US News 2025-26 #2 in MN / #134 national, 4 NMSF), St. Croix Preparatory Academy (US News #1 in MN / #117 national, 1 NMSF), Rochester Mayo High School (11 NMSF), Saint John's Preparatory School (Niche #5-6 private, day+boarding), Shattuck-St. Mary's School (boarding; Niche #8 in 2026, #15 in 2027), Minnehaha Academy, Trinity School at River Ridge (3 NMSF from a 152-student 6-12 school), East Ridge High School (8 NMSF). Caveats: niche.com pages were not fetched directly; Niche ranks come from Patch, CBS and Stacker reprints. Star Tribune National Merit pages returned 403/429. Cities for Blake (Minneapolis upper school; Niche says Hopkins), Breck (Minneapolis per Niche/Stacker; mailing address not checked), Wayzata High (Plymouth per US News list) and Minnetonka should be confirmed against school websites in the per-school research pass. Current Harvard/Stanford/MIT counts were found only for Blake."
+}

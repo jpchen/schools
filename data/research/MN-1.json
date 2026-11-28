@@ -1,0 +1,1525 @@
+{
+ "state": "MN",
+ "part": 1,
+ "schools": [
+  {
+   "id": "mn-blake-school",
+   "name": "The Blake School",
+   "state": "MN",
+   "city": "Minneapolis",
+   "metro": "Minneapolis-St. Paul",
+   "website": "https://www.blakeschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1330,
+   "enrollmentHS": 544,
+   "gradClassSize": 142,
+   "tuition": {
+    "day": 43393,
+    "boarding": null,
+    "lower": 38033,
+    "year": "2026-27",
+    "note": "Top of the published 2026-27 tuition range for grades 9-12; kindergarten $38,033, grades 1-5 $39,852, grades 6-7 $41,933, grade 8 $44,222 (includes Washington, DC trip), pre-kindergarten $36,172. Tuition includes lunch, technology and field trips."
+   },
+   "hsm": {
+    "harvard": 4,
+    "stanford": 2,
+    "mit": 2,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Blake's own 'College Matriculation - Classes 2022-2026' page. The 2025-26 college profile (classes 2021-25) listed Harvard 3, Stanford 5, MIT 1.",
+    "source": "https://www.blakeschool.org/student-life/student-support/college-counseling/college-matriculation"
+   },
+   "classSize": 16,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": 53,
+    "note": "Upper School admit rate as printed in the 2025-26 college profile. The same profile gives a 10:1 student-adult ratio (not a student-teacher ratio).",
+    "source": "https://resources.finalsite.net/images/v1772645775/blakeschool/ecsj4tdqbthrs4qahxyc/2025-26-Blake-College-Profile.pdf"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1416,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 11,
+     "year": 2027,
+     "source": "https://www.blakeschool.org/about/news/news-detail-page/~board/all-news/post/2027-national-merit-semifinalists-and-commended-students-announced"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Minnesota (Niche 2027, as reprinted by Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the class of 2026 mean SAT of 1416 (35 test takers) published on Blake's test-score page; the ACT figure is the class of 2026 median composite (31, 96 test takers). The same page shows the class of 2027 so far at SAT mean 1395 (39 takers) and ACT median 30. 11 National Merit semifinalists in the 2027 program; 13 semifinalists/finalists in a class of 142 for 2026. The total number of AP courses is not stated (the profile lists AP exams in 15 subjects and several post-AP courses). Niche.com itself returned a bot wall and was not opened; Niche figures come from the cited reprints."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus AB/BC, AP Calculus BC & Advanced Topics (second semester: combinatorics, number theory, set theory), AP Statistics; post-AP Advanced Topics offered on a yearly rotation: Linear Algebra (abstract vector spaces, spectral theorem; 2025-26), Interest Theory and Actuarial Mathematics (2026-27), Conjectures, Refutations & Proofs (named in the college profile). No multivariable calculus course is listed.",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1a2ceDUv3JtJwUf6TW1Msp6EE13GD1BYR5bGQzCl20ag/edit?usp=sharing"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Honors sequence: students complete algebra and, optionally, geometry by the end of eighth grade.",
+    "source": "https://www.blakeschool.org/academics/areas-of-study/mathematics"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Blake's published list of current athletic teams shows volleyball as a girls-only fall sport; no boys' volleyball team is listed, and Blake does not appear in the 2025 or 2026 MSHSL boys' volleyball section brackets.",
+    "source": "https://www.blakeschool.org/student-life/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, chamber orchestra, three choirs (one auditioned), auditioned Jazz Express, three stage productions a year, visual arts electives and student-curated gallery shows; lower-school strings program from pre-kindergarten.",
+    "source": "https://www.blakeschool.org/student-life/arts/music"
+   },
+   "highlights": "Two-campus PK-12 day school (PK-8 in Hopkins, grades 9-12 at the Northrop campus in Minneapolis) that publishes a full five-year matriculation list with counts.",
+   "sources": [
+    {
+     "label": "Tuition ranges 2026-27",
+     "url": "https://www.blakeschool.org/admissions/tuition-affordability"
+    },
+    {
+     "label": "College Matriculation, classes 2022-2026",
+     "url": "https://www.blakeschool.org/student-life/student-support/college-counseling/college-matriculation"
+    },
+    {
+     "label": "Standardized test scores, classes 2025-2027",
+     "url": "https://www.blakeschool.org/student-life/student-support/college-counseling/standardized-test-scores-and-national-merit-honors"
+    },
+    {
+     "label": "College profile 2025-26 (PDF: enrollment, class size, admit rate, matriculation 2021-25)",
+     "url": "https://resources.finalsite.net/images/v1772645775/blakeschool/ecsj4tdqbthrs4qahxyc/2025-26-Blake-College-Profile.pdf"
+    },
+    {
+     "label": "Upper School course catalog 2025-26",
+     "url": "https://docs.google.com/document/d/1a2ceDUv3JtJwUf6TW1Msp6EE13GD1BYR5bGQzCl20ag/edit?usp=sharing"
+    },
+    {
+     "label": "Mathematics (middle school sequences)",
+     "url": "https://www.blakeschool.org/academics/areas-of-study/mathematics"
+    },
+    {
+     "label": "Athletics (current teams list)",
+     "url": "https://www.blakeschool.org/student-life/athletics"
+    },
+    {
+     "label": "Arts overview",
+     "url": "https://www.blakeschool.org/student-life/arts"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.blakeschool.org/student-life/arts/music"
+    },
+    {
+     "label": "About Blake (1,330 students, two campuses)",
+     "url": "https://www.blakeschool.org/about"
+    },
+    {
+     "label": "2027 National Merit semifinalists (school news)",
+     "url": "https://www.blakeschool.org/about/news/news-detail-page/~board/all-news/post/2027-national-merit-semifinalists-and-commended-students-announced"
+    },
+    {
+     "label": "Stacker: Niche 2027 best private high schools in Minnesota",
+     "url": "https://stacker.com/minnesota/best-private-high-schools-minnesota"
+    },
+    {
+     "label": "College Transitions: Blake matriculation 2021-2025",
+     "url": "https://www.collegetransitions.com/blog/blake-school-college-matriculation-2021-2025/"
+    },
+    {
+     "label": "MSHSL 2026 Section 6A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2026-section-6a-volleyball-boys-tournament"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "classSize",
+     "admitRate",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "mn-st-paul-academy-and-summit-school",
+   "name": "St. Paul Academy and Summit School",
+   "state": "MN",
+   "city": "St. Paul",
+   "metro": "Minneapolis-St. Paul",
+   "website": "https://www.spa.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 911,
+   "enrollmentHS": 418,
+   "gradClassSize": 95,
+   "tuition": {
+    "day": 40940,
+    "boarding": null,
+    "lower": 37500,
+    "year": "2026-27",
+    "note": "Upper School $40,940; Middle School $39,470; Lower School $37,500; pre-kindergarten $25,960."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 5,
+    "mit": 0,
+    "window": "2022-25",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the 'Four Year College Enrollment 2022-2025' list in the 2025-26 school profile, which lists every college including single enrollments. Harvard and MIT do not appear on it; Stanford is listed with 5. Yale 5, Caltech 1, Princeton 1 for reference. Fact-check: the per-college counts on the list sum to about 395 enrollments over four classes of 95-98, so the list is complete and the zeros for Harvard and MIT are real.",
+    "source": "https://resources.finalsite.net/images/v1762371811/stpaulsummit/kixlmq0cpbwy6hi4fjlo/SchoolProfile2025_26DigitalFinal.pdf"
+   },
+   "classSize": 13,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Minnesota (Niche 2027, as reprinted by Stacker)",
+    "usNewsRank": null,
+    "text": "Level from its Niche top-10 placement among Minnesota private high schools (#4, 2027 list). SPA publishes only middle-50% ranges, not averages: class of 2025 SAT 1320-1480 (64% tested) and ACT 25-34 (60% tested). 9 National Merit semifinalists in the 2027 program from a class of about 95 (the 2025-26 profile reports 95 students in the class of 2025; 2026-27 Upper School enrollment is 418). The curriculum is independent with no AP-designated courses; students may sit AP exams after marked courses. Niche.com itself returned a bot wall and was not opened; Niche figures come from the cited reprints."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Calculus A/B/C (three-semester sequence preparing for AP Calculus AB or BC), Advanced Probability and Statistics I/II, Advanced Topics: Differentiable Multivariable Calculus, Advanced Topics: Linear Algebra (offered in alternate years; listed for 2026-27), Advanced Topics: Combinatorics and Graph Theory, Advanced Topics: Discrete Dynamical Systems.",
+    "via": null,
+    "source": "https://www.spa.edu/upper-school/academic-departments/mathematics"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement by grade was not found on the school site.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The 2026-27 athletic teams list shows volleyball for girls only (grades 6-8 and 9-12); boys' volleyball is not among the teams or the club sports.",
+    "source": "https://www.spa.edu/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Two orchestral/choral ensembles, jazz band, Honors Sinfonia, three theater productions a year in the Huss Center for the Performing Arts, visual arts in six media with the Drake Gallery; the profile reports 86% arts participation and a 2025 national gold medal in the Scholastic Art and Writing competitions.",
+    "source": "https://www.spa.edu/upper-school/arts"
+   },
+   "highlights": "Independent curriculum without AP-designated courses; average class size of 13 and a math sequence that runs through multivariable calculus and linear algebra.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.spa.edu/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "School profile 2025-26 (PDF: enrollment, test ranges, college enrollment 2022-2025)",
+     "url": "https://resources.finalsite.net/images/v1762371811/stpaulsummit/kixlmq0cpbwy6hi4fjlo/SchoolProfile2025_26DigitalFinal.pdf"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.spa.edu/upper-school/college-counseling"
+    },
+    {
+     "label": "Upper School mathematics courses",
+     "url": "https://www.spa.edu/upper-school/academic-departments/mathematics"
+    },
+    {
+     "label": "Athletics (2026-27 teams and club sports)",
+     "url": "https://www.spa.edu/athletics"
+    },
+    {
+     "label": "Upper School arts",
+     "url": "https://www.spa.edu/upper-school/arts"
+    },
+    {
+     "label": "School home page (class size 13, 7:1)",
+     "url": "https://www.spa.edu/"
+    },
+    {
+     "label": "Patch: Minnesota National Merit semifinalists, 2027 program",
+     "url": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    {
+     "label": "Stacker: Niche 2027 best private high schools in Minnesota",
+     "url": "https://stacker.com/minnesota/best-private-high-schools-minnesota"
+    },
+    {
+     "label": "SPA By the Numbers (2026-27 enrollment 911, Upper School 418, class size 13, 7:1)",
+     "url": "https://www.spa.edu/about/spa-by-the-numbers"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "enrollment 952 (2025-26 profile) -> 911, the 2026-27 figure on SPA's By the Numbers page",
+     "enrollmentHS null -> 418 (2026-27 Upper School enrollment, By the Numbers page)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "mn-breck-school",
+   "name": "Breck School",
+   "state": "MN",
+   "city": "Golden Valley",
+   "metro": "Minneapolis-St. Paul",
+   "website": "https://www.breckschool.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1250,
+   "enrollmentHS": null,
+   "gradClassSize": 108,
+   "tuition": {
+    "day": 41795,
+    "boarding": null,
+    "lower": 36375,
+    "year": "2026-27",
+    "note": "Grade 12 $41,795; grades 9-11 $41,740; grades 5-8 $41,160; grades 1-4 $39,640; full-day kindergarten $36,375. Amounts include lunch and bundled fees."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Breck's 'Applications by College (2024-2026)' list marks matriculations in bold; Harvard, Stanford and MIT do not appear on it at all, and none is on the class of 2026 matriculation list in the 2026-27 college profile (which includes Yale 2, Princeton 1, Penn 2, Brown 1, Dartmouth 1).",
+    "source": "https://resources.finalsite.net/images/v1797017254/breckschoolorg/lthpx7q1wzc5tyuqivrv/admitsandmatric2024-2026.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 11,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1797017329/breckschoolorg/nh9p2omhrqx4ycsnw2os/CollegeProfile2026-27_1.pdf"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in Minnesota (Niche 2027, as reprinted by Stacker)",
+    "usNewsRank": null,
+    "text": "Level from 11 National Merit semifinalists in a class of 2027 of 108 (10.2%), both from the 2026-27 college profile. Breck publishes middle-50% ranges only: class of 2026 SAT 1360-1530 and ACT 27-33. AP count is the number of AP courses in the profile curriculum table (AP Physics C counted once). Niche.com itself returned a bot wall and was not opened; Niche figures come from the cited reprints."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multivariable Calculus, Linear Algebra and Differential Equations (catalog: MAT751 Advanced Topics I - Linear Algebra, Differential Equations, Multivariable Calculus), Advanced Topics in Mathematics II (independent study), Advanced Math Seminar, Advanced Math Research.",
+    "via": null,
+    "source": "https://www.breckschool.org/academics/mathematics"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle school course list includes Algebra 8 and Geometry 8.",
+    "source": "https://www.breckschool.org/academics/mathematics"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Breck athletics site lists one volleyball program (fall) and its spring sports are baseball, softball, golf, lacrosse, tennis and track and field; no boys' volleyball. Breck is not in the 2025 or 2026 MSHSL boys' volleyball section brackets.",
+    "source": "https://www.breckathletics.org/spring"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Winds and jazz ensemble, string ensemble and string orchestra, three choirs, advanced chamber players, dance repertory, theater production, AP Music Theory and AP studio art courses.",
+    "source": "https://www.breckschool.org/academics/performing-arts"
+   },
+   "highlights": "Episcopal PK-12 day school on one campus with advanced research programs in English, history, math and science.",
+   "sources": [
+    {
+     "label": "Tuition, fees and financial aid (2026-27 rates)",
+     "url": "https://www.breckschool.org/admissions/financialaid"
+    },
+    {
+     "label": "Tuition and fees by grade 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1769703725/breckschoolorg/yahuwxeyc7pvlxu94im4/CostperGrade26-27.pdf"
+    },
+    {
+     "label": "College profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1797017329/breckschoolorg/nh9p2omhrqx4ycsnw2os/CollegeProfile2026-27_1.pdf"
+    },
+    {
+     "label": "Applications by college 2024-2026, matriculations in bold (PDF)",
+     "url": "https://resources.finalsite.net/images/v1797017254/breckschoolorg/lthpx7q1wzc5tyuqivrv/admitsandmatric2024-2026.pdf"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.breckschool.org/academics/college-counseling"
+    },
+    {
+     "label": "Mathematics (course list, grades 6-12)",
+     "url": "https://www.breckschool.org/academics/mathematics"
+    },
+    {
+     "label": "Academics (8:1 student to teacher ratio)",
+     "url": "https://www.breckschool.org/academics"
+    },
+    {
+     "label": "Breck athletics, spring sports",
+     "url": "https://www.breckathletics.org/spring"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://www.breckschool.org/academics/performing-arts"
+    },
+    {
+     "label": "Stacker: Niche 2027 best private high schools in Minnesota",
+     "url": "https://stacker.com/minnesota/best-private-high-schools-minnesota"
+    },
+    {
+     "label": "Patch: Minnesota National Merit semifinalists, 2027 program",
+     "url": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "mn-wayzata-high-school",
+   "name": "Wayzata High School",
+   "state": "MN",
+   "city": "Plymouth",
+   "metro": "Minneapolis-St. Paul",
+   "website": "https://whs.wayzataschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district high school (Wayzata Public Schools)",
+   "enrollment": 4100,
+   "enrollmentHS": 4100,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile and class data pages give no college-by-college matriculation list.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1387,
+    "actAvg": 25.8,
+    "nationalMerit": {
+     "semifinalists": 20,
+     "year": 2027,
+     "source": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    "apCount": 36,
+    "nicheGrade": null,
+    "nicheRank": "#1 Best Public High School in Minnesota, #234 nationally (Niche 2026, as reported by Patch)",
+    "usNewsRank": "#361 National, #6 Minnesota (2025-26)",
+    "text": "Level from its Niche national rank of #234 among public high schools (2026 list). The 2026-27 school profile gives class of 2026 means of SAT 677 reading/writing + 710 math (10% participation) and ACT 25.8 (92% participation), 36 AP courses and 32 National Merit semifinalists in that class; Patch counts 20 semifinalists in the 2027 program. Enrollment is the profile's approximate figure. Niche.com itself returned a bot wall and was not opened; Niche figures come from the cited reprints."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, MAT 344 Differential Equations & Linear Algebra (two terms). No separate multivariable calculus course is listed in the 2026-27 catalog.",
+    "via": null,
+    "source": "https://sites.google.com/wayzataschools.org/whs-course-catalog/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "2026 MSHSL Section 6A champion (beat Edina 3-0) and state semifinalist in the single-class state tournament: beat St. Paul Johnson 3-1, lost the semifinal to Eden Prairie 1-3, then lost the third-place match 0-3 to St. Michael-Albertville. 2025 Section 6A runner-up as the No. 1 seed (lost the final 2-3 to Hopkins).",
+    "source": "https://www.mshsl.org/tournaments/2026-state-class-volleyball-boys-tournament"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Six band placements including Wind Ensemble and marching band, several orchestras including Chamber Orchestra and String Orchestra, six choirs, and a theater sequence through directing and advanced performance.",
+    "source": "https://sites.google.com/wayzataschools.org/whs-course-catalog/music-theatre"
+   },
+   "highlights": "Largest of the Minnesota schools here, about 4,100 students, with 36 AP courses and a 2026 boys' volleyball state semifinal.",
+   "sources": [
+    {
+     "label": "WHS profile (web)",
+     "url": "https://whs.wayzataschools.org/our-school/whs-profile"
+    },
+    {
+     "label": "WHS profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1797878794/wayzatak12mnus/j05x3p0hdvdijjuwtrmy/2026-27WHSProfile.pdf"
+    },
+    {
+     "label": "Class of 2025 data",
+     "url": "https://whs.wayzataschools.org/our-school/whs-profile/class-of-2025-performance-data"
+    },
+    {
+     "label": "Course catalog 2026-27: mathematics",
+     "url": "https://sites.google.com/wayzataschools.org/whs-course-catalog/mathematics"
+    },
+    {
+     "label": "Course catalog 2026-27: music and theatre",
+     "url": "https://sites.google.com/wayzataschools.org/whs-course-catalog/music-theatre"
+    },
+    {
+     "label": "MSHSL 2026 state boys' volleyball tournament bracket",
+     "url": "https://www.mshsl.org/tournaments/2026-state-class-volleyball-boys-tournament"
+    },
+    {
+     "label": "MSHSL 2026 Section 6A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2026-section-6a-volleyball-boys-tournament"
+    },
+    {
+     "label": "MSHSL 2025 Section 6A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2025-section-6a-volleyball-boys-tournament"
+    },
+    {
+     "label": "Patch: Niche 2026 best public high schools in Minnesota",
+     "url": "https://patch.com/minnesota/minnetonka/these-are-best-public-high-schools-mn-new-ranking-says"
+    },
+    {
+     "label": "Patch: US News 2025-26 Minnesota high school rankings",
+     "url": "https://new.patch.com/minnesota/minneapolis/top-25-high-schools-mn-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Patch: Minnesota National Merit semifinalists, 2027 program",
+     "url": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball text: added the 2026 third-place match loss (0-3 to St. Michael-Albertville) from the MSHSL state bracket; level unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "enrollment",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "mn-minnetonka-high-school",
+   "name": "Minnetonka High School",
+   "state": "MN",
+   "city": "Minnetonka",
+   "metro": "Minneapolis-St. Paul",
+   "website": "https://www.minnetonkaschools.org/schools/high-school",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "District high school; the district also takes open-enrollment students",
+   "enrollment": 3648,
+   "enrollmentHS": 3648,
+   "gradClassSize": 882,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 school profile lists colleges where the class of 2026 enrolled, by name only with no counts; Stanford and MIT are on it, so each is recorded as at least 1. Harvard is not on the printed list, but the list is shorter than the 200 colleges the profile says the class enrolled in, so Harvard is left null rather than 0.",
+    "source": "https://resources.finalsite.net/images/v1792698682/minnetonka/qp0pw9rigrh4sm3amz3y/MHSProfile2026.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1301,
+    "actAvg": 25.4,
+    "nationalMerit": {
+     "semifinalists": 32,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1792698682/minnetonka/qp0pw9rigrh4sm3amz3y/MHSProfile2026.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": null,
+    "nicheRank": "#3 Best Public High School in Minnesota, #266 nationally (Niche 2026, as reported by Patch)",
+    "usNewsRank": "#254 National, #4 Minnesota (2025-26)",
+    "text": "Level from the class of 2026 SAT total of 1301 (186 tested) and its Niche top-10 state placement; its national ranks (Niche #266, US News #254) fall just outside the top 250. ACT composite 25.4 for the class of 2026 (583 tested); the profile prints both single figures under the heading 'mid-50 percentile scores'; the profile adds an ACT mean of 33.9 for the top 100 graduates. 32 National Merit semifinalists in the class of 2027, the most in Minnesota. Offers both AP and the IB Diploma Programme; the number of AP courses was not counted. Niche.com itself returned a bot wall and was not opened; Niche figures come from the cited reprints."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multivariable Calculus, Differential Equations and Linear Algebra; the profile also names UMTYMP (University of Minnesota Talented Youth Mathematics Program) as an option.",
+    "via": null,
+    "source": "https://www.minnetonkaschools.org/academics/mhs/skipper-log/all-courses"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "MSHSL Section 6A: in 2026 the No. 7 seed beat Hopkins 3-1 in the first round and lost 1-3 to Edina in the quarterfinal; in 2025 the No. 6 seed lost 2-3 to Edina.",
+    "source": "https://www.mshsl.org/tournaments/2026-section-6a-volleyball-boys-tournament"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Curricular band, choir and orchestra with marching band, pep band, jazz ensembles, Chamber Singers and other co-curricular ensembles.",
+    "source": "https://www.minnetonkaschools.org/academics/mhs/fine-arts"
+   },
+   "highlights": "Most National Merit semifinalists in Minnesota in the 2027 program (32), with both AP and IB Diploma tracks.",
+   "sources": [
+    {
+     "label": "About Minnetonka High School",
+     "url": "https://www.minnetonkaschools.org/schools/high-school/mhs/about"
+    },
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1792698682/minnetonka/qp0pw9rigrh4sm3amz3y/MHSProfile2026.pdf"
+    },
+    {
+     "label": "Skipper Log: all courses",
+     "url": "https://www.minnetonkaschools.org/academics/mhs/skipper-log/all-courses"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://www.minnetonkaschools.org/academics/mhs/fine-arts"
+    },
+    {
+     "label": "MSHSL 2026 Section 6A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2026-section-6a-volleyball-boys-tournament"
+    },
+    {
+     "label": "MSHSL 2025 Section 6A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2025-section-6a-volleyball-boys-tournament"
+    },
+    {
+     "label": "Patch: Niche 2026 best public high schools in Minnesota",
+     "url": "https://patch.com/minnesota/minnetonka/these-are-best-public-high-schools-mn-new-ranking-says"
+    },
+    {
+     "label": "Patch: US News 2025-26 Minnesota high school rankings",
+     "url": "https://new.patch.com/minnesota/minneapolis/top-25-high-schools-mn-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Patch: Minnesota National Merit semifinalists, 2027 program",
+     "url": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics text: noted that the profile labels its single SAT/ACT figures 'mid-50 percentile scores'; values unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "mn-edina-high-school",
+   "name": "Edina High School",
+   "state": "MN",
+   "city": "Edina",
+   "metro": "Minneapolis-St. Paul",
+   "website": "https://ehs.edinaschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district high school (Edina Public Schools)",
+   "enrollment": 2775,
+   "enrollmentHS": 2775,
+   "gradClassSize": 690,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": 6,
+    "stanford": 6,
+    "mit": 2,
+    "window": "2021-25",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the 'Classes of 2021-2025 Post-Secondary Plans' list with per-college counts in the 2025-26 school profile.",
+    "source": "https://resources.finalsite.net/images/v1765825584/edinaschoolsorg/edinaschoolsorg/m6fmuladzw9mihsethfv/edina_hs_profile_25_26.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1316,
+    "actAvg": 25.1,
+    "nationalMerit": {
+     "semifinalists": 13,
+     "year": 2027,
+     "source": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    "apCount": 26,
+    "nicheGrade": null,
+    "nicheRank": "#4 Best Public High School in Minnesota, #422 nationally (Niche 2026, as reported by Patch)",
+    "usNewsRank": "#235 National, #3 Minnesota (2025-26)",
+    "text": "Level from its US News national rank of #235 (2025-26 edition, the newest found). The 2025-26 school profile gives class of 2025 averages of ACT 25.1 (479 tested, 73.5% of the class) and SAT 1316 (73 tested, 11%), 26 AP courses, and 19 National Merit semifinalists in the class of 2026; Patch counts 13 in the 2027 program. Niche.com itself returned a bot wall and was not opened; Niche figures come from the cited reprints."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multivariable Calculus (full year, prerequisite AP Calculus BC). No linear algebra or differential equations course is listed in the 2026-27 catalog.",
+    "via": null,
+    "source": "https://sites.google.com/edinaschools.org/ehs-catalog-2026-2027/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "MSHSL Section 6A runner-up in 2026 as the No. 2 seed (beat Minnetonka and Benilde-St. Margaret's, lost the final 0-3 to Wayzata); section semifinalist in 2025 (beat Minnetonka 3-2, lost 1-3 to Hopkins).",
+    "source": "https://www.mshsl.org/tournaments/2026-section-6a-volleyball-boys-tournament"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert, symphonic, varsity, marching and pep bands; symphonic, chamber and philharmonic orchestras; four choirs; jazz ensembles; theater. The profile cites superior state contest ratings and a 2017 Meritorious Orchestra Program Award.",
+    "source": "https://ehs.edinaschools.org/our-school/profile-of-edina-high-school"
+   },
+   "highlights": "The only Minnesota public school here that publishes college-by-college counts: Harvard 6, Stanford 6, MIT 2 across the classes of 2021-2025.",
+   "sources": [
+    {
+     "label": "Profile of Edina High School (web)",
+     "url": "https://ehs.edinaschools.org/our-school/profile-of-edina-high-school"
+    },
+    {
+     "label": "Edina High School profile 2025-26 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1765825584/edinaschoolsorg/edinaschoolsorg/m6fmuladzw9mihsethfv/edina_hs_profile_25_26.pdf"
+    },
+    {
+     "label": "Course catalog 2026-27: mathematics",
+     "url": "https://sites.google.com/edinaschools.org/ehs-catalog-2026-2027/mathematics"
+    },
+    {
+     "label": "Edina Hornets athletics (Volleyball: Boys listed)",
+     "url": "https://hornets.edinaschools.org/athletics"
+    },
+    {
+     "label": "MSHSL 2026 Section 6A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2026-section-6a-volleyball-boys-tournament"
+    },
+    {
+     "label": "MSHSL 2025 Section 6A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2025-section-6a-volleyball-boys-tournament"
+    },
+    {
+     "label": "Patch: Niche 2026 best public high schools in Minnesota",
+     "url": "https://patch.com/minnesota/minnetonka/these-are-best-public-high-schools-mn-new-ranking-says"
+    },
+    {
+     "label": "Patch: US News 2025-26 Minnesota high school rankings",
+     "url": "https://new.patch.com/minnesota/minneapolis/top-25-high-schools-mn-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Patch: Minnesota National Merit semifinalists, 2027 program",
+     "url": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "mn-mounds-park-academy",
+   "name": "Mounds Park Academy",
+   "state": "MN",
+   "city": "St. Paul",
+   "metro": "Minneapolis-St. Paul",
+   "website": "https://www.moundsparkacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 548,
+   "enrollmentHS": 211,
+   "gradClassSize": 58,
+   "tuition": {
+    "day": 40450,
+    "boarding": null,
+    "lower": 35720,
+    "year": "2026-27",
+    "note": "Full tuition before any Indexed Tuition award: grades 9-12 $40,450; grades 5-8 $38,230; grades K-4 $35,720. Lunch and transportation are extra."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the '2022-2026 College Admission and Matriculation' list in the 2026-27 school profile, where bold marks matriculation and an asterisk marks more than one student. Stanford and MIT are bold without an asterisk (one student each). Harvard is not on the list of admitting colleges at all. Fact-check: bold was confirmed from the PDF's font data (Stanford and MIT are set in the medium weight used for matriculations, with no asterisk).",
+    "source": "https://www.moundsparkacademy.org/ams/MPA_School_Profile_202627-1976.pdf?version=639326085568770000"
+   },
+   "classSize": 16,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 27.4,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2027,
+     "source": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    "apCount": 8,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Minnesota (Niche 2027, as reprinted by Stacker)",
+    "usNewsRank": null,
+    "text": "Level from its Niche top-10 placement among Minnesota private high schools (#2, 2027 list); the class of 2026 ACT average of 27.4 (27 tested) would be level 2 on its own. The profile's SAT table has a mislabeled row (the newest row reads 638 EBRW / 603 math for 41 testers), so no SAT average is recorded. 2 National Merit semifinalists in each of the classes of 2026 and 2027. AP count is the number of AP courses named in the 2026-27 profile. Niche.com itself returned a bot wall and was not opened; Niche figures come from the cited reprints."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: AP Calculus AB, AP Calculus BC, AP Statistics, Mathematical Modeling, Statistics. Through the Malone Schools Online Network, whose page in MPA's Upper School course catalog lists Multivariable Calculus, Linear Algebra and Differential Equations among the for-credit courses open to juniors and seniors.",
+    "via": "online consortium (Malone Schools Online Network)",
+    "source": "https://www.moundsparkacademy.org/mson"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle school (grades 5-8) catalog lists Pre-Algebra, Advanced Pre-Algebra, Algebra I, Advanced Algebra 1 and Advanced Geometry.",
+    "source": "https://www.moundsparkacademy.org/mathematics-ms"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Upper School teams list and the 2026-27 profile show girls' volleyball only; no boys' volleyball team.",
+    "source": "https://www.moundsparkacademy.org/upper-school-athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra, chamber orchestra, concert band, jazz band, three choirs including auditioned Madrigals, theater courses and productions, and visual arts in six media; the profile reports about 67% of Upper School students in a music ensemble.",
+    "source": "https://www.moundsparkacademy.org/ams/MPA_School_Profile_202627-1976.pdf?version=639326085568770000"
+   },
+   "highlights": "Small PK-12 school (senior class of 58) in one building with a 7:1 student-teacher ratio.",
+   "sources": [
+    {
+     "label": "Affordability (2026-27 tuition)",
+     "url": "https://www.moundsparkacademy.org/affordability"
+    },
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://www.moundsparkacademy.org/ams/MPA_School_Profile_202627-1976.pdf?version=639326085568770000"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.moundsparkacademy.org/college-counseling"
+    },
+    {
+     "label": "Upper School mathematics catalog",
+     "url": "https://www.moundsparkacademy.org/mathematics-us"
+    },
+    {
+     "label": "Middle School mathematics catalog",
+     "url": "https://www.moundsparkacademy.org/mathematics-ms"
+    },
+    {
+     "label": "Upper School athletics (teams list)",
+     "url": "https://www.moundsparkacademy.org/upper-school-athletics"
+    },
+    {
+     "label": "Stacker: Niche 2027 best private high schools in Minnesota",
+     "url": "https://stacker.com/minnesota/best-private-high-schools-minnesota"
+    },
+    {
+     "label": "Patch: Minnesota National Merit semifinalists, 2027 program",
+     "url": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    {
+     "label": "Malone Schools Online Network page in the Upper School course catalog (sample course offerings)",
+     "url": "https://www.moundsparkacademy.org/mson"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.level 2 -> 4 with via set: MPA's own MSON catalog page lists Multivariable Calculus, Linear Algebra and Differential Equations for credit (the researcher could not read that list); the on-campus ceiling remains AP Calculus BC"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math8",
+     "volleyball",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "mn-international-school-of-minnesota",
+   "name": "The International School of Minnesota",
+   "state": "MN",
+   "city": "Eden Prairie",
+   "metro": "Minneapolis-St. Paul",
+   "website": "https://internationalschoolmn.com",
+   "control": "private",
+   "kind": "International",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 310,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 33095,
+    "boarding": 56095,
+    "lower": 29250,
+    "year": "2026-27",
+    "note": "Grades 9-12 tuition $33,095; boarding adds $23,000 (quad room) or $29,500 (single room, total $62,595) for 10 months with meals seven days a week; international students pay a further $2,000 fee. Kindergarten-grade 5 $29,250; grades 6-7 $31,250; grade 8 $32,250."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school's 'Our Results' page links only a SABIS Network-wide 2025 acceptances list (2,307 graduates across the network), which does not separate this school's results.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2027,
+     "source": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    "apCount": 21,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Minnesota (Niche 2027, as reprinted by Stacker)",
+    "usNewsRank": null,
+    "text": "Level from its Niche top-10 placement among Minnesota private high schools (#1, 2027 list); no test averages are published and the school has no National Merit semifinalists in the 2027 Minnesota list. The school reports 94 AP exams across 21 AP courses in 2025-26 and AP School Honor Roll Platinum status. Enrollment (310) and the 8:1 ratio are Niche figures as reprinted by Stacker, not school-published. Niche.com itself returned a bot wall and was not opened; Niche figures come from the cited reprints."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC is the highest course on the high school page's AP course list (also AP Precalculus, AP Calculus AB, AP Statistics); the page names nothing beyond calculus. No full course catalog is published.",
+    "via": null,
+    "source": "https://internationalschoolmn.com/academics/high-school"
+   },
+   "math8": {
+    "level": null,
+    "text": "The middle school page says students move on to algebra and geometry but gives no grade-level placement.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "The school's sports page lists 'Volleyball Boys'. ISM entered the 2025 MSHSL Section 6A tournament as the No. 10 seed and lost 2-3 to Minneapolis Washburn in the first round; it does not appear in the 2026 Section 6A bracket.",
+    "source": "https://internationalschoolmn.com/student-life/sports-and-activities"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Curricular music and theater from early childhood through grade 12 in the Leila C. Saad Performing Arts Center (built 2001), a fall play and spring musical, visual arts, and paid one-to-one band, orchestra and voice lessons through the International Music Conservatory.",
+    "source": "https://internationalschoolmn.com/student-life/performing-arts"
+   },
+   "highlights": "SABIS Network day and boarding school; the only school in this group with boarding.",
+   "sources": [
+    {
+     "label": "Tuition and affordability (2026-27 tuition and boarding rates)",
+     "url": "https://internationalschoolmn.com/admissions/tuition-and-affordability"
+    },
+    {
+     "label": "Our Results",
+     "url": "https://internationalschoolmn.com/academics/our-results"
+    },
+    {
+     "label": "SABIS Network 2025 college and university acceptances (PDF)",
+     "url": "https://internationalschoolmn.com/w/33/generic/ism-2025-university-acceptances-134351546770464179.pdf"
+    },
+    {
+     "label": "High School (grades 9-12)",
+     "url": "https://internationalschoolmn.com/academics/high-school"
+    },
+    {
+     "label": "AP results news, 2025-26",
+     "url": "https://internationalschoolmn.com/school-news/ism-students-deliver-exceptional-ap-results-continuing-"
+    },
+    {
+     "label": "Sports and activities",
+     "url": "https://internationalschoolmn.com/student-life/sports-and-activities"
+    },
+    {
+     "label": "Music and performing arts",
+     "url": "https://internationalschoolmn.com/student-life/performing-arts"
+    },
+    {
+     "label": "MSHSL 2025 Section 6A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2025-section-6a-volleyball-boys-tournament"
+    },
+    {
+     "label": "MSHSL 2026 Section 6A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2026-section-6a-volleyball-boys-tournament"
+    },
+    {
+     "label": "Stacker: Niche 2027 best private high schools in Minnesota",
+     "url": "https://stacker.com/minnesota/best-private-high-schools-minnesota"
+    },
+    {
+     "label": "Patch: Minnesota National Merit semifinalists, 2027 program",
+     "url": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: added math ceiling (AP Calculus BC) from the course list on the high school page"
+    ],
+    "confirmed": [
+     "hsm (confirmed no school-specific list)",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "volleyball",
+     "enrollment",
+     "studentTeacherRatio",
+     "boarding",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "mn-mounds-view-high-school",
+   "name": "Mounds View High School",
+   "state": "MN",
+   "city": "Arden Hills",
+   "metro": "Minneapolis-St. Paul",
+   "website": "https://moundsview.mvpschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned district high school (Mounds View Public Schools)",
+   "enrollment": null,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No matriculation list found; the school profile is a Flipsnack flipbook ('The Mounds View Experience') that could not be read.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1360,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 11,
+     "year": 2027,
+     "source": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    "apCount": null,
+    "nicheGrade": null,
+    "nicheRank": "#10 Best Public High School in Minnesota (Niche 2026, as reported by Patch)",
+    "usNewsRank": "#616 National, #8 Minnesota (2025-26)",
+    "text": "Level from its Niche top-10 placement among Minnesota public high schools (#10, 2026 list). The SAT 1360 and ACT 29 averages are Niche figures as reported by Patch (June 2026), not school-published; no school profile with test data or enrollment could be read. 11 National Merit semifinalists in the 2027 program. Niche.com itself returned a bot wall and was not opened; Niche figures come from the cited reprints."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, CIS Basic & Applied Statistics, Hybrid Multivariable Calculus and Hybrid Linear Algebra (one semester each, taken as a pair after AP Calculus BC; taught at the school in a hybrid in-class/online format).",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1793386509/moundsviewschoolsorg/moundsviewschoolsorg/moundsviewschoolsorg/moundsviewschoolsorg/moundsviewschoolsorg/btjjw7nqkv65bh02q7fk/RegistrationGuide2627103026.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "MSHSL Section 7A semifinalist in both seasons: in 2026 the No. 2 seed beat Centennial 3-0 and lost 2-3 to Spring Lake Park; in 2025 the No. 3 seed beat Forest Lake 3-0 and lost 1-3 to Andover.",
+    "source": "https://www.mshsl.org/tournaments/2026-section-7a-volleyball-boys-tournament"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Master course list includes five orchestras (Concert, Varsity, Symphony, Philharmonic, Chamber), concert and varsity bands, and Concert and Bel Canto choirs.",
+    "source": "https://resources.finalsite.net/images/v1770409894/moundsviewschoolsorg/moundsviewschoolsorg/moundsviewschoolsorg/m6oerlnosc9rwyk8phid/MasterCourseList2627.pdf"
+   },
+   "highlights": "District high school whose own catalog runs through multivariable calculus and linear algebra.",
+   "sources": [
+    {
+     "label": "Mounds View High School home",
+     "url": "https://moundsview.mvpschools.org/"
+    },
+    {
+     "label": "Course guide and registration",
+     "url": "https://moundsview.mvpschools.org/academics/course-guide-registration"
+    },
+    {
+     "label": "Course Registration Guide 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1793386509/moundsviewschoolsorg/moundsviewschoolsorg/moundsviewschoolsorg/moundsviewschoolsorg/moundsviewschoolsorg/btjjw7nqkv65bh02q7fk/RegistrationGuide2627103026.pdf"
+    },
+    {
+     "label": "Master course list 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1770409894/moundsviewschoolsorg/moundsviewschoolsorg/moundsviewschoolsorg/m6oerlnosc9rwyk8phid/MasterCourseList2627.pdf"
+    },
+    {
+     "label": "Spring sports (Volleyball, Boys listed)",
+     "url": "https://moundsview.mvpschools.org/athleticsandactivities/spring-sports"
+    },
+    {
+     "label": "MSHSL 2026 Section 7A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2026-section-7a-volleyball-boys-tournament"
+    },
+    {
+     "label": "MSHSL 2025 Section 7A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2025-section-7a-volleyball-boys-tournament"
+    },
+    {
+     "label": "Patch: Niche 2026 best public high schools in Minnesota",
+     "url": "https://patch.com/minnesota/minnetonka/these-are-best-public-high-schools-mn-new-ranking-says"
+    },
+    {
+     "label": "Patch: US News 2025-26 Minnesota high school rankings",
+     "url": "https://new.patch.com/minnesota/minneapolis/top-25-high-schools-mn-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Patch: Niche average SAT/ACT for Minnesota public high schools (June 2026)",
+     "url": "https://patch.com/minnesota/minneapolis/these-mn-public-high-schools-have-highest-average-sat-act-scores"
+    },
+    {
+     "label": "Patch: Minnesota National Merit semifinalists, 2027 program",
+     "url": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "mn-math-and-science-academy",
+   "name": "Math and Science Academy",
+   "state": "MN",
+   "city": "Woodbury",
+   "metro": "Minneapolis-St. Paul",
+   "website": "https://www.mnmsa.org",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Tuition-free charter; admission by lottery",
+   "enrollment": 783,
+   "enrollmentHS": null,
+   "gradClassSize": 82,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2025-26 school profile gives no college list.",
+    "source": null
+   },
+   "classSize": 21,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Lottery admission; no rate published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1370,
+    "actAvg": 24.3,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2027,
+     "source": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    "apCount": 15,
+    "nicheGrade": null,
+    "nicheRank": "#2 Best Public High School in Minnesota, #252 nationally (Niche 2026, as reported by Patch)",
+    "usNewsRank": "#299 National, #5 Minnesota (2025-26)",
+    "text": "Level from its Niche top-10 placement among Minnesota public high schools (#2, 2026 list); its national ranks (Niche #252, US News #299) fall just outside the top 250. The ACT average of 24.3 is the school's own figure from its 2025-26 profile; Niche, as reported by Patch, shows ACT 30 and SAT 1370, and the SAT figure recorded here is that Niche number. 15 AP courses in the 2026-27 course guide; 1 National Merit semifinalist in the 2027 program. Enrollment 783 and graduating class 82 are from the 2025-26 profile. Niche.com itself returned a bot wall and was not opened; Niche figures come from the cited reprints."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Integrated Math II and III, Precalculus, Calculus, AP Calculus AB, AP Calculus BC, AP Statistics, CIS Basic and Applied Statistics. Calculus or AP Calculus AB is a graduation requirement; nothing beyond AP Calculus BC is listed.",
+    "via": null,
+    "source": "https://sites.google.com/mnmsa.org/26-27-course-guide/26-27-courses/math"
+   },
+   "math8": {
+    "level": 4,
+    "text": "Placement by test and mastery rather than grade: the middle school guide lists Integrated Math II for grades 7-9 and Integrated Math III for grades 8-10.",
+    "source": "https://sites.google.com/mnmsa.org/msa-midde-school-course-guide/26-27-courses-by-department/math"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "The school's activities page lists Boys Volleyball as a spring sport with tryouts. The school does not appear in the 2025 or 2026 MSHSL boys' volleyball section brackets, so no postseason result was found.",
+    "source": "https://web.archive.org/web/2026/https://www.mnmsa.org/page/activities"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Intermediate and advanced band, intermediate and advanced orchestra, choir, and a visual arts department; no theater courses were seen in the course guide.",
+    "source": "https://sites.google.com/mnmsa.org/26-27-course-guide/26-27-courses/performing-arts"
+   },
+   "highlights": "Grades 6-12 charter where every graduate completes calculus; its Expansion page says an application to add elementary grades is under review with its authorizer.",
+   "sources": [
+    {
+     "label": "School home page (Wayback Machine copy; live site blocks automated readers)",
+     "url": "https://web.archive.org/web/2026/https://www.mnmsa.org/"
+    },
+    {
+     "label": "About us (Wayback Machine copy)",
+     "url": "https://web.archive.org/web/2026/https://www.mnmsa.org/page/about-us"
+    },
+    {
+     "label": "Activities (Wayback Machine copy)",
+     "url": "https://web.archive.org/web/2026/https://www.mnmsa.org/page/activities"
+    },
+    {
+     "label": "Math and Spanish progression (Wayback Machine copy)",
+     "url": "https://web.archive.org/web/2026/https://www.mnmsa.org/page/math-and-spanish-progression"
+    },
+    {
+     "label": "School profile 2025-26 (Canva)",
+     "url": "https://www.canva.com/design/DAG79RvRzDg/SMEKa3tkQiDOoBKavs-mhA/view"
+    },
+    {
+     "label": "High school course guide 2026-27: math",
+     "url": "https://sites.google.com/mnmsa.org/26-27-course-guide/26-27-courses/math"
+    },
+    {
+     "label": "High school course guide 2026-27: AP courses",
+     "url": "https://sites.google.com/mnmsa.org/26-27-course-guide/26-27-courses/electives/advanced-placement-ap"
+    },
+    {
+     "label": "High school course guide 2026-27: performing arts",
+     "url": "https://sites.google.com/mnmsa.org/26-27-course-guide/26-27-courses/performing-arts"
+    },
+    {
+     "label": "Middle school course guide 2026-27: math",
+     "url": "https://sites.google.com/mnmsa.org/msa-midde-school-course-guide/26-27-courses-by-department/math"
+    },
+    {
+     "label": "MSHSL school page",
+     "url": "https://www.mshsl.org/schools/math-and-science-academy"
+    },
+    {
+     "label": "MSHSL 2026 Section 4A boys' volleyball bracket",
+     "url": "https://www.mshsl.org/tournaments/2026-section-4a-volleyball-boys-tournament"
+    },
+    {
+     "label": "Patch: Niche 2026 best public high schools in Minnesota",
+     "url": "https://patch.com/minnesota/minnetonka/these-are-best-public-high-schools-mn-new-ranking-says"
+    },
+    {
+     "label": "Patch: US News 2025-26 Minnesota high school rankings",
+     "url": "https://new.patch.com/minnesota/minneapolis/top-25-high-schools-mn-2025-26-u-s-news-world-report"
+    },
+    {
+     "label": "Patch: Niche average SAT/ACT for Minnesota public high schools (June 2026)",
+     "url": "https://patch.com/minnesota/minneapolis/these-mn-public-high-schools-have-highest-average-sat-act-scores"
+    },
+    {
+     "label": "Patch: Minnesota National Merit semifinalists, 2027 program",
+     "url": "https://patch.com/minnesota/minneapolis/full-list-released-one-minnesota-high-school-topped-every-other-national-merit"
+    },
+    {
+     "label": "Expansion (Wayback Machine copy)",
+     "url": "https://web.archive.org/web/2026/https://www.mnmsa.org/page/expansion"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "highlights: removed 'plans to add grades K-5 in fall 2027' (grades and date not found on any page opened); replaced with what the Expansion page states"
+    ],
+    "confirmed": [
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "classSize",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "selective",
+     "arts"
+    ]
+   }
+  }
+ ]
+}
