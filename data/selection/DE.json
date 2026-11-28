@@ -1,0 +1,91 @@
+{
+  "state": "DE",
+  "target": 10,
+  "schools": [
+    {
+      "name": "The Charter School of Wilmington",
+      "city": "Wilmington",
+      "control": "public",
+      "why": "Math and science charter, grades 9-12. US News 2026-27 #56 nationally and the only Delaware school in the national top 100 (Fox 29); #1 in Delaware on US News with 91% AP participation and 100% graduation (College Transitions). Niche 2027 #1 public high school in Delaware, A+ (Stacker). National Merit semifinalist count and Harvard/Stanford/MIT placement not found in this pass."
+    },
+    {
+      "name": "St. Andrew's School",
+      "city": "Middletown",
+      "control": "private",
+      "why": "All-boarding Episcopal school. Niche 2027 #1 private high school in Delaware, A+, 4:1 student-teacher ratio (Stacker). Strongest verified Harvard/MIT placement in the state: 4 enrolled at Harvard and 5 at MIT across the classes of 2023-26, plus 17 Penn and 9 Princeton (College Transitions, from the school's counseling page; Stanford not on the 3-or-more list). Mean SAT 1324, about 87 seniors, average class size 10 (College Transitions, Feb 2025)."
+    },
+    {
+      "name": "Tower Hill School",
+      "city": "Wilmington",
+      "control": "private",
+      "why": "Coed independent day school, PK-12. Niche 2027 #2 private high school in Delaware, A+ (Stacker). Class of 2026 list of 71 enrollments includes 1 Harvard, 1 MIT, 1 Princeton, 1 Yale, 2 Penn; Stanford absent (College Transitions). Mean SAT 1313, average class size 15, 8:1 ratio (College Transitions). Two 2026 US Presidential Scholars semifinalists."
+    },
+    {
+      "name": "Archmere Academy",
+      "city": "Claymont",
+      "control": "private",
+      "why": "Catholic (Norbertine) coed day school, grades 9-12. Niche 2027 #4 private high school in Delaware, A+ (Stacker). Seven National Merit semifinalists in the class of 2026 (school news, Sept 2025), the highest recent count found for any Delaware school in this pass, from a senior class of about 129. Mean SAT 1230, ACT 29, average class size 15 (College Transitions, Feb 2025)."
+    },
+    {
+      "name": "Wilmington Friends School",
+      "city": "Wilmington",
+      "control": "private",
+      "why": "Quaker coed day school, PK-12. Niche 2027 #5 private high school in Delaware, A+ (Stacker). One National Merit semifinalist in the class of 2027 (school news, Sept 2026). Mean SAT 1241, about 62 seniors, average class size 12 (College Transitions)."
+    },
+    {
+      "name": "Sanford School",
+      "city": "Hockessin",
+      "control": "private",
+      "why": "Coed independent day school. Niche 2027 #3 private high school in Delaware, A+, 8:1 student-teacher ratio (Stacker). About 74 seniors (College Transitions, Feb 2025). Test scores and Harvard/Stanford/MIT placement not found in this pass, so placed below schools with verified numbers."
+    },
+    {
+      "name": "The Tatnall School",
+      "city": "Wilmington",
+      "control": "private",
+      "why": "Coed independent day school, age 2 through grade 12. Niche 2027 #6 private high school in Delaware, A+ (Stacker). About 69 seniors, 7:1 student-teacher ratio, average class size 12 (College Transitions). Test scores and Harvard/Stanford/MIT placement not found in this pass."
+    },
+    {
+      "name": "Salesianum School",
+      "city": "Wilmington",
+      "control": "private",
+      "why": "Catholic (Oblates of St. Francis de Sales) boys' day school, grades 9-12. Niche 2027 #7 private high school in Delaware, A+ (Stacker). Seven National Merit semifinalists in the class of 2025, which the school said was the most of any Delaware private school that year. Harvard and MIT appear on its five-year destination list (College Transitions, counts not given). The state's leading boys' volleyball program: school page lists state titles in 2024 and 2025 and runner-up in 2023; a DIAA release surfaced in search (page itself returned 403) reports a 2026 title as well."
+    },
+    {
+      "name": "Newark Charter School",
+      "city": "Newark",
+      "control": "public",
+      "why": "K-12 lottery charter. Niche 2027 #2 public high school in Delaware, A+ (Stacker). Had a 2026 US Presidential Scholars semifinalist. US News rank, National Merit count and test scores not found in this pass."
+    },
+    {
+      "name": "Cab Calloway School of the Arts",
+      "city": "Wilmington",
+      "control": "public",
+      "why": "Red Clay district arts magnet, grades 6-12. US News #3 in Delaware and #384 nationally, 81% AP participation, 97% graduation (College Transitions, May 2026, citing the most recent US News list). Niche 2027 #4 public high school in Delaware, A (Stacker). Chosen for the last slot over Appoquinimink High (Niche #3 public, no US News rank found) and Conrad Schools of Science (US News #5 in Delaware, #665 nationally; Niche #5 public)."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Delaware Interscholastic Athletic Association (DIAA)",
+    "since": "2023",
+    "season": "Spring",
+    "note": "The DIAA board approved a boys' volleyball state championship in April 2023; 30 schools fielded varsity teams that spring and a 16-team bracket was played (The Dialog, May 12, 2023). Before that a non-DIAA champion had been crowned for about 25 years. Cape Henlopen beat Salesianum 3-0 in the inaugural DIAA final on May 23, 2023 at Smyrna High School. Salesianum's program page lists state titles in 2024 and 2025. Search results for DIAA's own releases report Salesianum 3-0 over Appoquinimink in the 2025 final and 3-2 over Cape Henlopen in the 2026 final, but education.delaware.gov returned HTTP 403 to direct fetches, so those two scores were not read from the opened page.",
+    "source": "https://thedialog.org/?p=116149"
+  },
+  "listSources": [
+    { "label": "Stacker: Best private high schools in Delaware (Niche 2027 rankings, Sept 29, 2026)", "url": "https://stacker.com/stories/delaware/best-private-high-schools-delaware" },
+    { "label": "Stacker: Best public high schools in Delaware (Niche 2027 rankings, Oct 16, 2026)", "url": "https://stacker.com/stories/delaware/best-public-high-schools-delaware" },
+    { "label": "Fox 29: US News 2026-27 best public high schools in PA, NJ, DE (Aug 18, 2026)", "url": "https://www.fox29.com/news/best-public-high-schools-pa-nj-de-2026-us-news" },
+    { "label": "College Transitions: Top high schools in Wilmington, Delaware (US News state and national ranks, May 1, 2026)", "url": "https://www.collegetransitions.com/blog/top-high-schools-wilmington-delaware/" },
+    { "label": "College Transitions: Best private schools in Delaware (Feb 26, 2025)", "url": "https://www.collegetransitions.com/blog/best-private-schools-in-delaware/" },
+    { "label": "College Transitions: St. Andrew's School college matriculation, classes of 2023-26 (Dec 18, 2026)", "url": "https://www.collegetransitions.com/blog/st-andrews-school-college-matriculation-penn-and-davidson-lead/" },
+    { "label": "College Transitions: Tower Hill School college matriculation, class of 2026 (Dec 11, 2026)", "url": "https://www.collegetransitions.com/blog/tower-hill-school-college-matriculation-2026/" },
+    { "label": "Archmere Academy: seven seniors named National Merit semifinalists (Sept 12, 2025)", "url": "https://www.archmereacademy.com/news-detail?pk=1584557" },
+    { "label": "Salesianum School: seven National Merit semifinalists, class of 2025 (Sept 26, 2024)", "url": "https://salesianum.org/news-detail?pk=1527648" },
+    { "label": "Wilmington Friends School: National Merit semifinalist, class of 2027 (Sept 10, 2026)", "url": "https://www.wilmingtonfriends.org/quaker-news-detail?pk=1685281" },
+    { "label": "US Department of Education: 2026 Presidential Scholars semifinalists (search result only, PDF not opened)", "url": "https://www.ed.gov/media/document/2026-presidential-scholars-program-semifinalists-may-22-2026-114041.pdf" },
+    { "label": "The Dialog: DIAA boys volleyball tournament preview, sanctioning approved April 2023 (May 12, 2023)", "url": "https://thedialog.org/?p=116149" },
+    { "label": "The Dialog: Cape Henlopen wins first DIAA boys volleyball championship (May 24, 2023)", "url": "https://thedialog.org/?p=116725" },
+    { "label": "Salesianum School volleyball program page (state titles 2024, 2025; runner-up 2023)", "url": "https://www.salesianum.org/list-detail?pk=219537" },
+    { "label": "DIAA: 2026 boys volleyball state champions crowned (returned 403 to direct fetch; seen in search results only)", "url": "https://education.delaware.gov/diaa/2026/05/21/2026-boys-volleyball-state-champions-crowned-more-diaa-tournament-updates/" }
+  ]
+}

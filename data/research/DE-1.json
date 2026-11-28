@@ -1,0 +1,1522 @@
+{
+ "state": "DE",
+ "part": 1,
+ "schools": [
+  {
+   "id": "de-charter-school-of-wilmington",
+   "name": "The Charter School of Wilmington",
+   "state": "DE",
+   "city": "Wilmington",
+   "metro": "Philadelphia",
+   "website": "https://www.charterschool.org",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Competitive application open to Delaware residents (academic record, two recommendations, admissions assessment showing STEM interest); randomized lottery with preferences when oversubscribed",
+   "enrollment": 985,
+   "enrollmentHS": 985,
+   "gradClassSize": 245,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public charter school; no tuition"
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "admit",
+    "floor": false,
+    "note": "From the school's 'College Acceptances | Class of 2026' list (the PDF linked from the 2026-27 school profile), which names about 250 colleges without counts. Harvard, Stanford and MIT are not on it (Princeton, Brown, Cornell, Dartmouth, Penn and Johns Hopkins are). One class only; no matriculation list was found.",
+    "source": "https://drive.google.com/file/d/1L5DzEai2Zc3ni-lCQ9xWcbwtJMmUkW07/view"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1258,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 15,
+     "year": 2026,
+     "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4151/Wilmington_Charter/5672f6e7-af00-445a-a0f8-9ed1bb4eef45/2027-CSW-PROFILE-FINAL.pdf"
+    },
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Delaware (Niche 2027, via Stacker)",
+    "usNewsRank": "#56 National, #1 Delaware (2026-27)",
+    "text": "Level set by US News 2026-27 national rank #56 (school profile and Fox 29), which falls in the 51-250 band. Class of 2026: 245 students, mean SAT 1258, 15 National Merit semifinalists (about 6% of the class); 25 AP courses; 531 students took 1,375 AP exams with 93% scoring 3 or higher (2026-27 school profile)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC, then Calculus 3 (multivariable) and Linear Algebra, each a semester course with BC as prerequisite; Beyond AP Statistics; Differential Equations and Discrete Math run when student interest allows",
+    "via": null,
+    "source": "https://cdnm.heyzine.com/flip-book/pdf/8ed3d636813a44358f6352fd5cdfcf9e7e185c63-56.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "DIAA state runner-up in 2024 (#2 seed; beat Cape Henlopen 3-0 in the semifinal, lost the final 0-3 to Salesianum). State semifinalist in 2025 (#4 seed, lost 1-3 to Appoquinimink) and 2026 (#2 seed, lost 2-3 to Cape Henlopen). Delaware has a single state bracket.",
+    "source": "https://education.delaware.gov/diaa/sports/boys-volleyball/"
+   },
+   "arts": {
+    "level": 1,
+    "text": "The school's focus is math and science; its course guidebook points students to arts courses taught at Cab Calloway School of the Arts, which shares the building. Student clubs include an Arts & Creativity group. No school-run band, orchestra or choir course was found in the guidebook.",
+    "source": "https://cdnm.heyzine.com/flip-book/pdf/8ed3d636813a44358f6352fd5cdfcf9e7e185c63-56.pdf"
+   },
+   "highlights": "Math and science charter that requires a multi-year STEM research project; the only Delaware school in the US News 2026-27 national top 100.",
+   "sources": [
+    {
+     "label": "CSW 2026-27 school profile (PDF)",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4151/Wilmington_Charter/5672f6e7-af00-445a-a0f8-9ed1bb4eef45/2027-CSW-PROFILE-FINAL.pdf"
+    },
+    {
+     "label": "CSW Course Guidebook 2026-27 (PDF behind the Heyzine flip-book)",
+     "url": "https://cdnm.heyzine.com/flip-book/pdf/8ed3d636813a44358f6352fd5cdfcf9e7e185c63-56.pdf"
+    },
+    {
+     "label": "CSW Profile page (Wayback snapshot, 2026)",
+     "url": "https://web.archive.org/web/2026/https://www.charterschool.org/page/csw-profile"
+    },
+    {
+     "label": "CSW Athletics & Clubs page (Wayback snapshot, 2026)",
+     "url": "https://web.archive.org/web/2026/https://www.charterschool.org/page/athletics-clubs"
+    },
+    {
+     "label": "CSW Ninth Grade Admissions (Wayback snapshot, 2026)",
+     "url": "https://web.archive.org/web/2026/https://www.charterschool.org/page/ninth-grade-admissions"
+    },
+    {
+     "label": "Stacker: best public high schools in Delaware, Niche 2027",
+     "url": "https://stacker.com/stories/delaware/best-public-high-schools-delaware"
+    },
+    {
+     "label": "Fox 29: US News 2026-27, CSW #56 nationally",
+     "url": "https://www.fox29.com/news/best-public-high-schools-pa-nj-de-2026-us-news"
+    },
+    {
+     "label": "College Transitions: top high schools in Wilmington (US News state ranks)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-wilmington-delaware/"
+    },
+    {
+     "label": "DIAA boys volleyball page (2024-2026 results and brackets)",
+     "url": "https://education.delaware.gov/diaa/sports/boys-volleyball/"
+    },
+    {
+     "label": "DIAA 2026 boys volleyball final bracket",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2026/05/2026DIAABoysVolleyballStateTournamentFinalBracket.pdf"
+    },
+    {
+     "label": "DIAA 2025 boys volleyball bracket",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2025/05/DIAA-Boys-Volleyball-State-Tournament-Bracket-2.pdf"
+    },
+    {
+     "label": "DIAA 2024 boys volleyball bracket (as originally released, seeds only)",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2024/05/2024-Volleyball-Boys-Bracket.pdf"
+    },
+    {
+     "label": "CSW College Acceptances, Class of 2026 (PDF linked from the school profile)",
+     "url": "https://drive.google.com/file/d/1L5DzEai2Zc3ni-lCQ9xWcbwtJMmUkW07/view"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was all null; the class of 2026 acceptance list linked from the school profile was opened and lists none of Harvard, Stanford, MIT, so recorded 0/0/0 admits for 2026 (1 class)",
+     "volleyball: level 3 -> 4; DIAA's 2024 results show Charter beat Cape Henlopen in the semifinal and lost the state final to Salesianum, which the researcher missed"
+    ],
+    "confirmed": [
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "math",
+     "arts",
+     "selective",
+     "grades",
+     "volleyball 2025 and 2026 results"
+    ]
+   }
+  },
+  {
+   "id": "de-st-andrews-school",
+   "name": "St. Andrew's School",
+   "state": "DE",
+   "city": "Middletown",
+   "metro": null,
+   "website": "https://www.standrews-de.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "boarding",
+   "selective": null,
+   "enrollment": 320,
+   "enrollmentHS": 320,
+   "gradClassSize": 87,
+   "tuition": {
+    "day": null,
+    "boarding": 78500,
+    "lower": null,
+    "year": "2026-27",
+    "note": "All-boarding, single tuition figure; no day option. Families with household income under $150,000 attend free if admitted (school tuition page)."
+   },
+   "hsm": {
+    "harvard": 4,
+    "stanford": null,
+    "mit": 5,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's 'Most Attended Colleges (Since 2023)' list, which shows only colleges with 3 or more enrollees; Stanford is not on it, so its count is unknown (0 to 2). College Transitions describes the same list as covering the classes of 2023-26.",
+    "source": "https://www.standrews-de.org/academics/college-counseling"
+   },
+   "classSize": 10,
+   "studentTeacherRatio": 4,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published on the pages opened",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1324,
+    "actAvg": 28,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Delaware (Niche 2027, via Stacker); #4 Best Boarding High Schools in America (Niche, per the school's site)",
+    "usNewsRank": null,
+    "text": "Level set by mean SAT 1324 and mean ACT 28 as reported by College Transitions (Feb 2025, test year not stated). The school's own profile PDF is behind a Cloudflare challenge and could not be opened. Courses are labelled Advanced Study rather than AP. Niche's #4 ranking is on its boarding-school list, not the national private list the rubric uses."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Advanced Study Calculus BC, Advanced Study Multivariable Calculus, then Advanced Topics Tutorial in Mathematics (recent topics: cryptography, linear algebra, differential equations, discrete logic, Euclidean geometry from axioms; topics vary by year)",
+    "via": null,
+    "source": "https://www.standrews-de.org/academics/course-catalog-html/mathematics-course-offerings"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "School athletics site lists every team by season; volleyball is girls only (fall). No boys' volleyball.",
+    "source": "https://www.sas-saints.com/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra (about 50 students) and Jazz Ensemble, Andrean Ensemble choir (has toured abroad) and Noxontones a cappella; four theatre productions a year in Forbes Theater and Engelhard Hall; dance studios; private lessons available.",
+    "source": "https://www.standrews-de.org/arts-athletics/music"
+   },
+   "highlights": "100% boarding school on 2,200 acres; meets full demonstrated need and is free for admitted families earning under $150,000.",
+   "sources": [
+    {
+     "label": "Tuition & Financial Aid 2026-27",
+     "url": "https://www.standrews-de.org/admission/tuition-financial-aid"
+    },
+    {
+     "label": "College Counseling: most attended colleges since 2023",
+     "url": "https://www.standrews-de.org/academics/college-counseling"
+    },
+    {
+     "label": "About page facts (320 students, class size 10, 4:1)",
+     "url": "https://www.standrews-de.org/about"
+    },
+    {
+     "label": "Mathematics course offerings",
+     "url": "https://www.standrews-de.org/academics/course-catalog-html/mathematics-course-offerings"
+    },
+    {
+     "label": "Athletics site team list",
+     "url": "https://www.sas-saints.com/"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.standrews-de.org/arts-athletics/music"
+    },
+    {
+     "label": "Theatre & Dance",
+     "url": "https://www.standrews-de.org/arts-athletics/theatre-and-dance"
+    },
+    {
+     "label": "College Transitions: best private schools in Delaware (SAT, ACT, senior class)",
+     "url": "https://www.collegetransitions.com/blog/best-private-schools-in-delaware/"
+    },
+    {
+     "label": "Stacker: best private high schools in Delaware, Niche 2027",
+     "url": "https://stacker.com/stories/delaware/best-private-high-schools-delaware"
+    }
+   ],
+   "dated": [
+    "gradClassSize",
+    "academics.satAvg",
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "studentTeacherRatioNote": "About page says 4:1 (as does Niche via Stacker); the school's home page says 6:1 student-to-faculty and 315 students.",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "arts.text: removed 'more than a third of students take private instrumental lessons', which is not on the music page"
+    ],
+    "confirmed": [
+     "hsm (Harvard 4, MIT 5, Stanford not listed; 'Most Attended Colleges (Since 2023)')",
+     "tuition",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.satAvg and actAvg (College Transitions, Feb 2025)",
+     "gradClassSize",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "boarding",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "de-tower-hill-school",
+   "name": "Tower Hill School",
+   "state": "DE",
+   "city": "Wilmington",
+   "metro": "Philadelphia",
+   "website": "https://www.towerhill.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 874,
+   "enrollmentHS": 314,
+   "gradClassSize": 87,
+   "tuition": {
+    "day": 39600,
+    "boarding": null,
+    "lower": 28700,
+    "year": "2026-27",
+    "note": "2026-27 schedule from the Wayback Machine snapshot of the school's tuition page dated 2026-05-21 (grades 9-12 $39,600; kindergarten $28,700). The live page now shows 2027-28: grades 9-12 $41,200, kindergarten $29,800. Dining and comprehensive fees are extra."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 0,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's 'College Matriculation 2026' list for the class of 2026, which lists every destination including single enrollments; Stanford is not on it.",
+    "source": "https://www.towerhill.org/student-experience/upper-school/college-counseling"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1344,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2026,
+     "source": "https://www.towerhill.org/userfiles/towerhillsmvc/documents/College_Profile_2026-2027_v4.pdf"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Delaware (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by class of 2026 mean SAT 1344 (ACT composite 29) from the 2027 college profile. Six National Merit semifinalists in the class of 2026, about 7% of a senior class of 87. The school offers no AP courses; its 'Advanced' courses are taught at AP or post-AP level, and students still averaged 4.39 on AP exams."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Advanced Calculus I, Advanced Calculus II with Multivariable Calculus, Advanced Linear Algebra, Advanced Statistics",
+    "via": null,
+    "source": "https://www.towerhill.org/userfiles/towerhillsmvc/documents/College_Profile_2026-2027_v4.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement not described on the pages opened.",
+    "source": "https://www.towerhill.org/student-experience/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Athletics page lists boys' and girls' offerings separately; volleyball appears only under girls' sports. No boys' volleyball.",
+    "source": "https://www.towerhill.org/student-experience/upper-school/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert band, jazz band, string orchestra, chamber ensemble, concert choir and vocal ensemble; theater courses including directing and technical design; ceramics, photography with darkroom, woodworking; a dedicated music building and restored theaters.",
+    "source": "https://www.towerhill.org/userfiles/towerhillsmvc/documents/College_Profile_2026-2027_v4.pdf"
+   },
+   "highlights": "No-AP curriculum with post-AP 'Advanced' courses; the school cites a Wall Street Journal ranking among the top 50 private day schools nationally.",
+   "sources": [
+    {
+     "label": "Tower Hill at a Glance",
+     "url": "https://www.towerhill.org/about-us/tower-hill-at-a-glance"
+    },
+    {
+     "label": "Tuition and Affordability (live page, 2027-28 schedule)",
+     "url": "https://www.towerhill.org/admission/tuition-and-affordability"
+    },
+    {
+     "label": "2027 College Profile (PDF)",
+     "url": "https://www.towerhill.org/userfiles/towerhillsmvc/documents/College_Profile_2026-2027_v4.pdf"
+    },
+    {
+     "label": "College Counseling: College Matriculation 2026",
+     "url": "https://www.towerhill.org/student-experience/upper-school/college-counseling"
+    },
+    {
+     "label": "Mathematics curriculum pathways (PDF)",
+     "url": "https://www.towerhill.org/userfiles/towerhillsmvc/documents/PathwaysV4.pdf"
+    },
+    {
+     "label": "Upper School athletics",
+     "url": "https://www.towerhill.org/student-experience/upper-school/athletics"
+    },
+    {
+     "label": "Stacker: best private high schools in Delaware, Niche 2027",
+     "url": "https://stacker.com/stories/delaware/best-private-high-schools-delaware"
+    },
+    {
+     "label": "Tuition and Affordability, 2026-27 schedule (Wayback snapshot 2026-05-21)",
+     "url": "https://web.archive.org/web/20260521011748/https://www.towerhill.org/admission/tuition-and-affordability"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition: was the 2027-28 schedule ($41,200 / K $29,800); replaced with the current-year 2026-27 figures ($39,600 / K $28,700) from a May 2026 archive snapshot of the same page"
+    ],
+    "confirmed": [
+     "hsm (class of 2026 matriculation list: Harvard 1, MIT 1, Stanford absent)",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "gradClassSize",
+     "enrollment",
+     "enrollmentHS",
+     "classSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "de-archmere-academy",
+   "name": "Archmere Academy",
+   "state": "DE",
+   "city": "Claymont",
+   "metro": "Philadelphia",
+   "website": "https://www.archmereacademy.com",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Norbertine)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 470,
+   "enrollmentHS": 470,
+   "gradClassSize": 127,
+   "tuition": {
+    "day": 36950,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Plus a $550 technology fee; books estimated at $200-$300."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "'College Matriculations 2022-2026' in the 2026-27 college profile; colleges without a number in parentheses had one enrollee. MIT does not appear on the list, which includes single-enrollee colleges.",
+    "source": "https://www.archmereacademy.com/ftpimages/525/download/download_6683200.pdf"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1238,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://www.archmereacademy.com/ftpimages/525/download/download_6683200.pdf"
+    },
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Delaware (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on two criteria: class of 2026 mean ACT 29 (rubric band 28.5-31.4) and Niche 2027 rank #4 among Delaware private high schools. The class of 2026 mean SAT of 1238 alone would be level 2. National Merit semifinalists: 3 in the class of 2027 (127 students), 7 in the class of 2026. 99% of AP test takers scored 3 or higher, average 4.37. AP count is tallied from the profile's course list."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC; Advanced Linear Algebra (college-level, usually offered in alternating years, also touches game theory and graph theory); AP Statistics",
+    "via": null,
+    "source": "https://www.archmereacademy.com/ftpimages/525/download/download_6683200.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Boys' volleyball is a spring varsity sport. 2025 DIAA tournament #6 seed: beat Odyssey 3-0 in round one, lost the quarterfinal 0-3 to Caesar Rodney. Not in the 2024 or 2026 brackets.",
+    "source": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2025/05/DIAA-Boys-Volleyball-State-Tournament-Bracket-2.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert band, stage (jazz) band, rock ensemble, concert choir (Mastersingers), two drama productions a year, AP 2D, 3D and Drawing; 186 awards in the 2025 Scholastic Art & Writing competition; Performing Arts Center and Manor studios.",
+    "source": "https://www.archmereacademy.com/student-life/arts"
+   },
+   "highlights": "Norbertine Catholic school with a cancer-research course tied to Children's Hospital of Philadelphia and an Advanced Linear Algebra course.",
+   "sources": [
+    {
+     "label": "2026-2027 College Profile (PDF)",
+     "url": "https://www.archmereacademy.com/ftpimages/525/download/download_6683200.pdf"
+    },
+    {
+     "label": "College Profile page",
+     "url": "https://www.archmereacademy.com/academics/college-counseling/college-profile"
+    },
+    {
+     "label": "Affording Archmere (tuition 2026-27)",
+     "url": "https://www.archmereacademy.com/admissions/affording-archmere"
+    },
+    {
+     "label": "Athletics (sports offerings)",
+     "url": "https://www.archmereacademy.com/student-life/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.archmereacademy.com/student-life/arts"
+    },
+    {
+     "label": "Seven National Merit semifinalists, class of 2026",
+     "url": "https://www.archmereacademy.com/news-detail?pk=1584557"
+    },
+    {
+     "label": "College Transitions: best private schools in Delaware (class size, ratio)",
+     "url": "https://www.collegetransitions.com/blog/best-private-schools-in-delaware/"
+    },
+    {
+     "label": "Stacker: best private high schools in Delaware, Niche 2027",
+     "url": "https://stacker.com/stories/delaware/best-private-high-schools-delaware"
+    },
+    {
+     "label": "DIAA boys volleyball page (2024-2026 results and brackets)",
+     "url": "https://education.delaware.gov/diaa/sports/boys-volleyball/"
+    },
+    {
+     "label": "DIAA 2026 boys volleyball final bracket",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2026/05/2026DIAABoysVolleyballStateTournamentFinalBracket.pdf"
+    },
+    {
+     "label": "DIAA 2025 boys volleyball bracket",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2025/05/DIAA-Boys-Volleyball-State-Tournament-Bracket-2.pdf"
+    },
+    {
+     "label": "DIAA 2024 boys volleyball bracket (as originally released, seeds only)",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2024/05/2024-Volleyball-Boys-Bracket.pdf"
+    }
+   ],
+   "dated": [
+    "classSize",
+    "studentTeacherRatio"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.text: said the test averages alone would be level 2; the mean ACT of 29 is itself in the level 3 band, so the text now says so (level unchanged)"
+    ],
+    "confirmed": [
+     "hsm (2022-2026 matriculations: Harvard 1, Stanford 1, MIT absent)",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball (boys' team listed; 2025 bracket result)",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "de-wilmington-friends-school",
+   "name": "Wilmington Friends School",
+   "state": "DE",
+   "city": "Wilmington",
+   "metro": "Philadelphia",
+   "website": "https://www.wilmingtonfriends.org",
+   "control": "private",
+   "kind": "Quaker",
+   "religion": "Quaker",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 709,
+   "enrollmentHS": 256,
+   "gradClassSize": 52,
+   "tuition": {
+    "day": 38690,
+    "boarding": null,
+    "lower": 26750,
+    "year": "2026-27",
+    "note": "Grades 9-12 $38,690; kindergarten $26,750. Includes a school-issued device."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "admit",
+    "floor": false,
+    "note": "Acceptance lists: the 2026-27 school profile lists every college that accepted members of the classes of 2025 and 2026, and the school's website lists acceptances for 2023 and 2024; Harvard, Stanford and MIT are on neither. The older 'College Acceptances 2013-2022' list on the website shows Harvard (3), Stanford (2) and MIT (2).",
+    "source": "https://issuu.com/wilmingtonfriends/docs/26-27_school_profile"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1241,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2027,
+     "source": "https://www.wilmingtonfriends.org/quaker-news-detail?pk=1685281"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in Delaware (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by Niche 2027 rank #5 among Delaware private high schools. Mean SAT 1241 is the sum of the mean section scores (626 reading and writing, 615 math) for the classes of 2020-2026 in the 2026-27 school profile. IB Diploma school offering 47 IB, AP, advanced, honors and accelerated courses; the number of AP courses is not broken out."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: IB Mathematics Analysis and Approaches HL, Calculus, Discrete Mathematics, AP Statistics. Through the Malone Schools Online Network (2026-27 catalog): Multivariable Calculus (year), Linear Algebra (fall), Differential Equations (spring).",
+    "via": "Malone Schools Online Network (online consortium) for the courses beyond IB Math AA HL",
+    "source": "https://docs.google.com/document/d/1yj734UNOUgafkJSixoD-0XTtnX5w5ewWP2nr_gjU4vA/edit"
+   },
+   "math8": {
+    "level": null,
+    "text": "Singapore Math in grades K-8; 8th-grade course placement not found.",
+    "source": "https://www.wilmingtonfriends.org/about-friends/quick-facts"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Athletics page lists every upper and middle school team; volleyball is girls only. No boys' volleyball.",
+    "source": "https://www.wilmingtonfriends.org/our-programs/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band from fourth grade through several upper school ensembles, auditioned choirs, a fall musical and spring play, visual arts through IB level; music and visual arts majors.",
+    "source": "https://www.wilmingtonfriends.org/our-programs/arts-education"
+   },
+   "highlights": "Delaware's oldest school (1748) and the first in the state authorized for the IB Diploma; member of School Year Abroad and the Malone Schools Online Network.",
+   "sources": [
+    {
+     "label": "Rates of tuition 2026-27",
+     "url": "https://www.wilmingtonfriends.org/admissions/tuitionaffordability"
+    },
+    {
+     "label": "College Acceptances (2023 & 2024 and 2013-2022 lists)",
+     "url": "https://www.wilmingtonfriends.org/our-programs/college-guidance/college-acceptances"
+    },
+    {
+     "label": "School Profile 2024-25 (Issuu; shows IB Math AA HL in the course grade table)",
+     "url": "https://issuu.com/wilmingtonfriends/docs/24-25_school_profile"
+    },
+    {
+     "label": "Quick Facts",
+     "url": "https://www.wilmingtonfriends.org/about-friends/quick-facts"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.wilmingtonfriends.org/our-programs/athletics"
+    },
+    {
+     "label": "Arts Education",
+     "url": "https://www.wilmingtonfriends.org/our-programs/arts-education"
+    },
+    {
+     "label": "Upper school curriculum page",
+     "url": "https://www.wilmingtonfriends.org/our-programs/upper-school/curriculum"
+    },
+    {
+     "label": "National Merit semifinalist, class of 2027",
+     "url": "https://www.wilmingtonfriends.org/quaker-news-detail?pk=1685281"
+    },
+    {
+     "label": "Stacker: best private high schools in Delaware, Niche 2027 (enrollment, ratio)",
+     "url": "https://stacker.com/stories/delaware/best-private-high-schools-delaware"
+    },
+    {
+     "label": "School Profile 2026-27 (Issuu; enrollment, SAT, acceptances for classes of 2025 and 2026)",
+     "url": "https://issuu.com/wilmingtonfriends/docs/26-27_school_profile"
+    },
+    {
+     "label": "Malone Schools Online Network course catalog 2026-27",
+     "url": "https://docs.google.com/document/d/1yj734UNOUgafkJSixoD-0XTtnX5w5ewWP2nr_gjU4vA/edit"
+    },
+    {
+     "label": "College Guidance page (links the 2026-27 profile)",
+     "url": "https://www.wilmingtonfriends.org/our-programs/college-guidance"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was Harvard 3 / Stanford 2 / MIT 2 admits for 2013-22; replaced with the current window 2023-26 (0/0/0 admits) from the 2026-27 profile and the website's 2023 & 2024 list; older counts kept in the note",
+     "enrollmentHS: 232 (2024-25 profile) -> 256 (2026-27 profile)",
+     "gradClassSize: 62 (class of 2024) -> 52 (class of 2027)",
+     "academics.satAvg: value 1241 unchanged, but now sourced to the 2026-27 profile (classes of 2020-2026) and no longer flagged dated",
+     "math: was null; school profiles show IB Math AA HL on campus, and the MSON 2026-27 catalog (WFS is a member) lists Multivariable Calculus, Linear Algebra and Differential Equations, so level 4 with via set"
+    ],
+    "confirmed": [
+     "tuition",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "enrollment",
+     "studentTeacherRatio",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "de-sanford-school",
+   "name": "Sanford School",
+   "state": "DE",
+   "city": "Hockessin",
+   "metro": "Philadelphia",
+   "website": "https://www.sanfordschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 691,
+   "enrollmentHS": 283,
+   "gradClassSize": 73,
+   "tuition": {
+    "day": 34390,
+    "boarding": null,
+    "lower": 15630,
+    "year": "2026-27",
+    "note": "Grades 9-12 $34,390; kindergarten $15,630. Instructional, textbook and dining fees are extra."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "admit",
+    "floor": false,
+    "note": "The 2026-27 school profile lists 'Colleges to which Sanford students have been admitted, 2023-2026'; Harvard, Stanford and MIT are not on it. No matriculation counts are published.",
+    "source": "https://issuu.com/bella6900/docs/26-27_sanford_school_profile"
+   },
+   "classSize": 13,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 23,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Delaware (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by Niche 2027 rank #3 among Delaware private high schools; the 2026-27 school profile publishes no SAT, ACT or National Merit figures. The profile lists 23 AP courses (two not running in 2026-27) and 12 honors courses; the school's quick-facts page says 17 AP offerings. University of Delaware early-college courses are also available."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, then 'AP Calculus BC & Multivariable Topics' (the BC syllabus plus an introduction to functions and vectors in three dimensions) as the top course; AP Statistics; Statistics and Data Science",
+    "via": null,
+    "source": "https://issuu.com/bella6900/docs/sanford_upper_school_curriculum_guide_2026-2027"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Algebra I is offered in 7th or 8th grade depending on pathway, and Geometry, described as an upper-school-level course, is in the middle school curriculum guide.",
+    "source": "https://drive.google.com/file/d/1C_IVL_7XmT_HcDFiF6s04yIl7osVzEB3/view"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The upper school team list has volleyball only in the fall, which is the DIAA girls' season; no volleyball among spring sports, and Sanford is in none of the 2024-2026 DIAA boys' brackets.",
+    "source": "https://www.sanfordschool.org/programs/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choral and instrumental music and visual arts for every student, performance ensembles and theatrical productions; Geipel Center for Performing Arts and Hebb Hall art studios.",
+    "source": "https://www.sanfordschool.org/programs/the-arts"
+   },
+   "highlights": "Preschool-12 day school on a 100-acre Hockessin campus; average class size 13.",
+   "sources": [
+    {
+     "label": "Quick Facts",
+     "url": "https://www.sanfordschool.org/about/quick-facts"
+    },
+    {
+     "label": "Tuition 2026-2027",
+     "url": "https://www.sanfordschool.org/admission/affordability/tuition"
+    },
+    {
+     "label": "Athletics team list",
+     "url": "https://www.sanfordschool.org/programs/athletics"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.sanfordschool.org/academics/college-counseling"
+    },
+    {
+     "label": "The Arts",
+     "url": "https://www.sanfordschool.org/programs/the-arts"
+    },
+    {
+     "label": "Middle School Curriculum Guide (PDF)",
+     "url": "https://drive.google.com/file/d/1C_IVL_7XmT_HcDFiF6s04yIl7osVzEB3/view"
+    },
+    {
+     "label": "Upper School page (links the profile and curriculum guide on Issuu)",
+     "url": "https://www.sanfordschool.org/academics/upper-school"
+    },
+    {
+     "label": "College Transitions: best private schools in Delaware (senior class 74)",
+     "url": "https://www.collegetransitions.com/blog/best-private-schools-in-delaware/"
+    },
+    {
+     "label": "Stacker: best private high schools in Delaware, Niche 2027",
+     "url": "https://stacker.com/stories/delaware/best-private-high-schools-delaware"
+    },
+    {
+     "label": "DIAA boys volleyball page",
+     "url": "https://education.delaware.gov/diaa/sports/boys-volleyball/"
+    },
+    {
+     "label": "2026-2027 School Profile (Issuu)",
+     "url": "https://issuu.com/bella6900/docs/26-27_sanford_school_profile"
+    },
+    {
+     "label": "Upper School Curriculum Guide 2026-2027 (Issuu)",
+     "url": "https://issuu.com/bella6900/docs/sanford_upper_school_curriculum_guide_2026-2027"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: was all null; the 2026-27 profile's 2023-2026 admissions list was read and has none of Harvard, Stanford, MIT, so 0/0/0 admits over 4 classes",
+     "math: was null; the 2026-27 curriculum guide tops out at AP Calculus BC & Multivariable Topics, so level 2",
+     "academics.apCount: 17 -> 23 per the 2026-27 profile's course list",
+     "enrollment 680 -> 691, enrollmentHS null -> 283, gradClassSize 74 (College Transitions, 2025) -> 73, all from the 2026-27 profile"
+    ],
+    "confirmed": [
+     "tuition",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.nicheRank",
+     "volleyball",
+     "math8",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "de-tatnall-school",
+   "name": "The Tatnall School",
+   "state": "DE",
+   "city": "Wilmington",
+   "metro": "Philadelphia",
+   "website": "https://www.tatnall.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 490,
+   "enrollmentHS": 213,
+   "gradClassSize": 55,
+   "tuition": {
+    "day": 38500,
+    "boarding": null,
+    "lower": 28500,
+    "year": "2026-27",
+    "note": "2026-27 schedule from the Wayback Machine snapshot of the school's tuition page dated 2026-05-17 (grades 9-12 $38,500; kindergarten $28,500). The live page now shows 2027-28, where upper school tuition rises by grade from $39,000 (grade 9) to $42,000 (grade 12); kindergarten $28,500. Incidentals fee extra."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "admit",
+    "floor": false,
+    "note": "The school publishes its four-year college acceptances for 2023-2026 plus a list per class; Harvard, Stanford and MIT appear on none of them.",
+    "source": "https://www.tatnall.org/our-programs/college-counseling"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 18,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Delaware (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by Niche 2027 rank #6 among Delaware private high schools. The 2025-26 college profile reports no SAT, ACT or National Merit figures. 18 AP, 11 honors and 5 advanced courses."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC and AP Statistics; an Advanced 'Mathematical Topics' course is listed but its content is not described",
+    "via": null,
+    "source": "https://www.tatnall.org/userfiles/tsmvc/documents/25-26%20Final%20College%20Profile.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle school math sequence is 6th Grade Math, Pre-Algebra, Algebra and Geometry.",
+    "source": "https://www.tatnall.org/academic-divisions/middle-school-grades-6-8-"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Athletics page lists middle and upper school teams; the only volleyball listed is girls'. No boys' volleyball.",
+    "source": "https://www.tatnall.org/our-programs/athletics/hornet-athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, chorus and orchestra, jazz band, the Showcase mid-year drama production and the Playbill fall musical, AP Drawing, 2-D and 3-D Art & Design.",
+    "source": "https://www.tatnall.org/our-programs/arts/visual-performing-arts"
+   },
+   "highlights": "110-acre Greenville campus serving age 2 through grade 12, with a 7:1 student-faculty ratio.",
+   "sources": [
+    {
+     "label": "Tatnall at a Glance (490 students, 7:1)",
+     "url": "https://www.tatnall.org/discover-tatnall/tatnall-at-a-glance"
+    },
+    {
+     "label": "Tuition & Affordability (live page, 2027-28 schedule)",
+     "url": "https://www.tatnall.org/admissions/tuition-affordability"
+    },
+    {
+     "label": "2025-2026 College Profile (PDF)",
+     "url": "https://www.tatnall.org/userfiles/tsmvc/documents/25-26%20Final%20College%20Profile.pdf"
+    },
+    {
+     "label": "College Counseling: 2023-2026 acceptances and matriculations",
+     "url": "https://www.tatnall.org/our-programs/college-counseling"
+    },
+    {
+     "label": "Hornet Athletics",
+     "url": "https://www.tatnall.org/our-programs/athletics/hornet-athletics"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://www.tatnall.org/academic-divisions/middle-school-grades-6-8-"
+    },
+    {
+     "label": "Upper School",
+     "url": "https://www.tatnall.org/academic-divisions/upper-school-grades-9-12-"
+    },
+    {
+     "label": "Visual & Performing Arts",
+     "url": "https://www.tatnall.org/our-programs/arts/visual-performing-arts"
+    },
+    {
+     "label": "Stacker: best private high schools in Delaware, Niche 2027",
+     "url": "https://stacker.com/stories/delaware/best-private-high-schools-delaware"
+    },
+    {
+     "label": "Tuition & Affordability, 2026-27 schedule (Wayback snapshot 2026-05-17)",
+     "url": "https://web.archive.org/web/20260517002216/https://www.tatnall.org/admissions/tuition-affordability"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition: was the 2027-28 schedule ($42,000 grade 12); replaced with the current-year 2026-27 figure ($38,500 for grades 9-12, K $28,500) from a May 2026 archive snapshot of the same page"
+    ],
+    "confirmed": [
+     "hsm (2023-2026 acceptance lists; none of the three)",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math (AP Calculus BC confirmed; content of 'Mathematical Topics' still unknown)",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "de-salesianum-school",
+   "name": "Salesianum School",
+   "state": "DE",
+   "city": "Wilmington",
+   "metro": "Philadelphia",
+   "website": "https://www.salesianum.org",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Oblates of St. Francis de Sales)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1030,
+   "enrollmentHS": 1030,
+   "gradClassSize": 210,
+   "tuition": {
+    "day": 22200,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": null,
+    "window": "2021-26",
+    "years": 6,
+    "kind": "admit",
+    "floor": true,
+    "note": "Admit, not enrollment, and a floor only: the school's 'College Acceptances 2021-2026' list has no counts. Harvard is on it (at least 1). Stanford and MIT are not on it, but the list does not claim to be complete; MIT appears among college names on the school's home page.",
+    "source": "https://www.salesianum.org/college-matriculation"
+   },
+   "classSize": 18,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2025,
+     "source": "https://salesianum.org/news-detail?pk=1527648"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Private High School in Delaware (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by Niche 2027 rank #7 among Delaware private high schools; no SAT or ACT average is published. Seven National Merit semifinalists in the class of 2025 (all became finalists); the class of 2026 had two finalists among 210 graduates. 20 AP courses and the AP Capstone program."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics and Multivariable Calculus (listed among senior-year options in the school's Curriculum Overview)",
+    "via": null,
+    "source": "https://cdnc.heyzine.com/flip-book/pdf/f08ae32032f0549328a479c9ac5909637bb5a4c4.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "DIAA state champion in 2024, 2025 (3-0 over Appoquinimink) and 2026 (3-2 over Cape Henlopen); runner-up in the inaugural 2023 tournament.",
+    "source": "https://education.delaware.gov/diaa/2026/05/21/2026-boys-volleyball-state-champions-crowned-more-diaa-tournament-updates/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Marching band dating to the 1940s (with Padua and Ursuline students), music, visual arts including photography and graphic design, three mainstage theater productions a year, fine arts scholarships.",
+    "source": "https://www.salesianum.org/take-hold/involvement-and-activities/arts"
+   },
+   "highlights": "All-boys Catholic school and Delaware's dominant boys' volleyball program, with three straight state titles.",
+   "sources": [
+    {
+     "label": "Tuition, Scholarships & Financial Aid (2026-27)",
+     "url": "https://www.salesianum.org/admissions/tuition-scholarships-and-financial-aid"
+    },
+    {
+     "label": "College Matriculation: acceptances 2021-2026 and class of 2026 facts",
+     "url": "https://www.salesianum.org/college-matriculation"
+    },
+    {
+     "label": "Home page facts (average class size 18, 20 AP courses)",
+     "url": "https://www.salesianum.org/"
+    },
+    {
+     "label": "Volleyball program page (state titles 2024, 2025)",
+     "url": "https://www.salesianum.org/list-detail?pk=219537"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.salesianum.org/take-hold/involvement-and-activities/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.salesianum.org/take-hold/involvement-and-activities/arts"
+    },
+    {
+     "label": "Academic departments (course list could not be expanded)",
+     "url": "https://www.salesianum.org/take-hold/academics-and-learning/academic-departments"
+    },
+    {
+     "label": "Seven National Merit semifinalists, class of 2025",
+     "url": "https://salesianum.org/news-detail?pk=1527648"
+    },
+    {
+     "label": "DIAA: 2026 boys volleyball champions",
+     "url": "https://education.delaware.gov/diaa/2026/05/21/2026-boys-volleyball-state-champions-crowned-more-diaa-tournament-updates/"
+    },
+    {
+     "label": "College Transitions: best private schools in Delaware (12:1 ratio)",
+     "url": "https://www.collegetransitions.com/blog/best-private-schools-in-delaware/"
+    },
+    {
+     "label": "Stacker: best private high schools in Delaware, Niche 2027 (enrollment 1,030)",
+     "url": "https://stacker.com/stories/delaware/best-private-high-schools-delaware"
+    },
+    {
+     "label": "DIAA boys volleyball page (2024-2026 results and brackets)",
+     "url": "https://education.delaware.gov/diaa/sports/boys-volleyball/"
+    },
+    {
+     "label": "DIAA 2026 boys volleyball final bracket",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2026/05/2026DIAABoysVolleyballStateTournamentFinalBracket.pdf"
+    },
+    {
+     "label": "DIAA 2025 boys volleyball bracket",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2025/05/DIAA-Boys-Volleyball-State-Tournament-Bracket-2.pdf"
+    },
+    {
+     "label": "DIAA 2024 boys volleyball bracket (as originally released, seeds only)",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2024/05/2024-Volleyball-Boys-Bracket.pdf"
+    },
+    {
+     "label": "Salesianum Curriculum Overview (PDF, created September 2025)",
+     "url": "https://cdnc.heyzine.com/flip-book/pdf/f08ae32032f0549328a479c9ac5909637bb5a4c4.pdf"
+    }
+   ],
+   "dated": [
+    "studentTeacherRatio"
+   ],
+   "confidence": "medium",
+   "studentTeacherRatioNote": "12:1 student-to-faculty per College Transitions (Feb 2025); Niche via Stacker shows 16:1.",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math: was null; the school's Curriculum Overview PDF lists Multivariable Calculus after AP Calculus BC, so level 3",
+     "2026-12-31: hsm.harvard null -> 1 (admit floor), because the published 2021-2026 acceptance list names Harvard"
+    ],
+    "confirmed": [
+     "tuition",
+     "volleyball (state champion 2024, 2025, 2026; runner-up 2023)",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "arts",
+     "gender",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "de-newark-charter-school",
+   "name": "Newark Charter School",
+   "state": "DE",
+   "city": "Newark",
+   "metro": "Philadelphia",
+   "website": "https://www.newarkcharterschool.org",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Lottery, with preference for greater-Newark residents, siblings and children of staff; over 3,000 on the waiting list",
+   "enrollment": 3156,
+   "enrollmentHS": 948,
+   "gradClassSize": 221,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Public charter school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2025-26 school profile lists Harvard, Stanford and MIT among admissions for the classes of 2024 and 2025 but gives no counts.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Lottery; rate not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 29,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Delaware (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level set by Niche 2027 rank #2 among Delaware public high schools. The 2025-26 profile gives no SAT average or National Merit count; it reports 108 AP Scholars with Distinction and 32 AP Capstone diplomas in 2025. AP count is tallied from the profile's list, counting Micro and Macroeconomics separately. US News pages did not load."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC, then Accelerated Calculus III (post-AP); AP Statistics",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1tzdCGfNtMMwbVRB5a_aZehDA75ITaOSa/view"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The catalog's pathway chart shows the most advanced 8th graders completing Honors Integrated Math II (integrated algebra and geometry) and entering Honors Integrated Math III in 9th grade.",
+    "source": "https://drive.google.com/file/d/1tzdCGfNtMMwbVRB5a_aZehDA75ITaOSa/view"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Boys' volleyball is a spring varsity sport. DIAA tournament qualifier in 2024 (#9 seed: beat MOT Charter 3-1, lost the quarterfinal 0-3 to Salesianum) and 2026 (#7 seed: beat Concord 3-0, lost the quarterfinal 0-3 to Charter School of Wilmington).",
+    "source": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2026/05/2026DIAABoysVolleyballStateTournamentFinalBracket.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Wind ensemble, symphonic band, marching band, orchestra, concert choir, piano, AP Music Theory, visual arts through AP Art and Design, and a student theatre association.",
+    "source": "https://drive.google.com/file/d/1tzdCGfNtMMwbVRB5a_aZehDA75ITaOSa/view"
+   },
+   "highlights": "K-12 Core Knowledge charter with a required three-year high school pathway (biotechnology, computer science, engineering, business or global leadership).",
+   "sources": [
+    {
+     "label": "School Profile 2025-2026 (PDF)",
+     "url": "https://drive.google.com/file/d/1bOtngppZ_yWYR2QgtaacWeAIlFosqMLE/view"
+    },
+    {
+     "label": "Course Selection Catalog 2026-2027 (PDF)",
+     "url": "https://drive.google.com/file/d/1tzdCGfNtMMwbVRB5a_aZehDA75ITaOSa/view"
+    },
+    {
+     "label": "NCS Patriots Sports team list",
+     "url": "https://www.ncspatriotssports.com/"
+    },
+    {
+     "label": "Extracurriculars",
+     "url": "https://www.newarkcharterschool.org/extracurriculars"
+    },
+    {
+     "label": "K-8 curriculum",
+     "url": "https://www.newarkcharterschool.org/k-8-curriculum"
+    },
+    {
+     "label": "Stacker: best public high schools in Delaware, Niche 2027",
+     "url": "https://stacker.com/stories/delaware/best-public-high-schools-delaware"
+    },
+    {
+     "label": "DIAA boys volleyball page (2024-2026 results and brackets)",
+     "url": "https://education.delaware.gov/diaa/sports/boys-volleyball/"
+    },
+    {
+     "label": "DIAA 2026 boys volleyball final bracket",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2026/05/2026DIAABoysVolleyballStateTournamentFinalBracket.pdf"
+    },
+    {
+     "label": "DIAA 2025 boys volleyball bracket",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2025/05/DIAA-Boys-Volleyball-State-Tournament-Bracket-2.pdf"
+    },
+    {
+     "label": "DIAA 2024 boys volleyball bracket (as originally released, seeds only)",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2024/05/2024-Volleyball-Boys-Bracket.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: added the 2024 results from DIAA (first-round win over MOT Charter, quarterfinal loss to Salesianum); level unchanged"
+    ],
+    "confirmed": [
+     "hsm (profile names the three without counts; null is correct)",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "selective",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "de-cab-calloway-school-of-the-arts",
+   "name": "Cab Calloway School of the Arts",
+   "state": "DE",
+   "city": "Wilmington",
+   "metro": "Philadelphia",
+   "website": "https://www.cabcallowayschool.org",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Red Clay district arts magnet entered through school choice with an arts assessment (audition or portfolio) in the chosen area",
+   "enrollment": 941,
+   "enrollmentHS": 491,
+   "gradClassSize": 116,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Public magnet school; no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The class of 2024 profile lists Harvard among colleges the classes of 2021-2024 attend, without counts; Stanford and MIT are not on that list.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 20,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1076,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 23,
+    "nicheGrade": "A",
+    "nicheRank": "#4 Best Public High School in Delaware (Niche 2027, via Stacker)",
+    "usNewsRank": "#384 National, #3 Delaware (most recent US News list as of May 2026, via College Transitions)",
+    "text": "Level set by Niche 2027 rank #4 among Delaware public high schools; the mean SAT of 1076 for the class of 2024 (all 116 graduates tested) would alone be level 1. The same profile reports 2 National Merit finalists and 23 AP courses, five of them taken at the Charter School of Wilmington."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB at Cab; AP Calculus BC is taken at the Charter School of Wilmington, which shares the building",
+    "via": "AP Calculus BC taught at the Charter School of Wilmington (same building)",
+    "source": "https://cabcallowayschool.org/wp-content/uploads/2024/11/Profile-Class-of-2024-FINAL.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement not found.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Cab fields no teams of its own; its sports page says students play on the Charter School of Wilmington's teams. That boys' volleyball team was DIAA runner-up in 2024 and a semifinalist in 2025 and 2026, but the results belong to Charter, so Cab is recorded only as having access to a team.",
+    "source": "https://cabcallowayschool.org/students/activities/sports/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Public arts magnet where every student has an arts major: dance, vocal, instrumental, theatre, technical theatre, visual arts, or communication/digital media arts, with admission by arts assessment. Graduates of 2021-2024 attend Eastman, Manhattan School of Music, New England Conservatory, Peabody, Oberlin Conservatory and Berklee. 2022 National Blue Ribbon School.",
+    "source": "https://cabcallowayschool.org/wp-content/uploads/2024/11/Profile-Class-of-2024-FINAL.pdf"
+   },
+   "highlights": "Grades 6-12 arts magnet named for the jazz bandleader, sharing a building and some AP courses and sports teams with the Charter School of Wilmington.",
+   "sources": [
+    {
+     "label": "School profile, class of 2024 (PDF)",
+     "url": "https://cabcallowayschool.org/wp-content/uploads/2024/11/Profile-Class-of-2024-FINAL.pdf"
+    },
+    {
+     "label": "Profile page",
+     "url": "https://cabcallowayschool.org/about-us/profile/"
+    },
+    {
+     "label": "Sports (students play for Charter School of Wilmington)",
+     "url": "https://cabcallowayschool.org/students/activities/sports/"
+    },
+    {
+     "label": "Course Selection Handbook 2023-2024",
+     "url": "https://docs.google.com/document/d/1WDo8cTD1i_IoCBKQ3UaRaxrwd-bYOfY5mO9NvEqmyVk/edit"
+    },
+    {
+     "label": "Course selection information",
+     "url": "https://cabcallowayschool.org/academics/course-selection-guides/"
+    },
+    {
+     "label": "Home page (assessment areas, Blue Ribbon)",
+     "url": "https://www.cabcallowayschool.org/"
+    },
+    {
+     "label": "Stacker: best public high schools in Delaware, Niche 2027 (enrollment 941, 20:1)",
+     "url": "https://stacker.com/stories/delaware/best-public-high-schools-delaware"
+    },
+    {
+     "label": "College Transitions: top high schools in Wilmington (US News #3 Delaware, #384 national)",
+     "url": "https://www.collegetransitions.com/blog/top-high-schools-wilmington-delaware/"
+    },
+    {
+     "label": "DIAA 2026 boys volleyball final bracket",
+     "url": "https://education.delaware.gov/diaa/wp-content/uploads/sites/2/2026/05/2026DIAABoysVolleyballStateTournamentFinalBracket.pdf"
+    },
+    {
+     "label": "DIAA boys volleyball page (2024 results)",
+     "url": "https://education.delaware.gov/diaa/sports/boys-volleyball/"
+    }
+   ],
+   "dated": [
+    "enrollmentHS",
+    "gradClassSize",
+    "academics.satAvg",
+    "academics.apCount",
+    "math",
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: corrected the description of the Charter team's record (2024 runner-up); level unchanged"
+    ],
+    "confirmed": [
+     "hsm (profile names Harvard without counts; null is correct)",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.satAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball (no own team; plays with Charter)",
+     "arts",
+     "grades"
+    ]
+   }
+  }
+ ]
+}
