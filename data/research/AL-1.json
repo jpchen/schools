@@ -1,0 +1,1478 @@
+{
+ "state": "AL",
+ "part": 1,
+ "schools": [
+  {
+   "id": "al-indian-springs-school",
+   "name": "Indian Springs School",
+   "state": "AL",
+   "city": "Indian Springs",
+   "metro": "Birmingham",
+   "website": "https://www.indiansprings.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "8-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 337,
+   "enrollmentHS": null,
+   "gradClassSize": 73,
+   "tuition": {
+    "day": 31800,
+    "boarding": 65925,
+    "lower": 31800,
+    "year": "2026-27",
+    "note": "One day rate for grades 8-12. Boarding: $58,750 Alabama residents, $65,925 domestic (recorded), $73,600 international."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 3,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "No exact counts published. The 2026-27 school profile lists \"College Matriculations 2022-2026\" with bold meaning three or more attending: MIT is bold (3+), Stanford is listed but not bold (1 or 2), Harvard is not on the matriculation list. The website's acceptances-and-matriculations page for the same classes shows Harvard as an acceptance only (not bold).",
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/335/misc/misc_243697.pdf"
+   },
+   "classSize": 13,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1358,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2027,
+     "source": "https://www.indiansprings.org/news-detail?pk=1635943"
+    },
+    "apCount": 18,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Alabama (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Ten National Merit semifinalists in the 2027 program against a Class of 2027 of 73 (about 14%), which sets the level. The school's About page gives five-year averages for the classes of 2021-2025: SAT 1358, ACT 29. Middle-50% scores for the Class of 2027: ACT 26-32, SAT 1265-1435. 18 AP classes; in 2026, 196 students took 462 AP exams with 93% scoring 3+."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB/BC, Multivariable Calculus, Linear Algebra, Differential Equations, Discrete & Combinatorial Math (includes number theory, group theory, graph theory), AP Statistics",
+    "via": null,
+    "source": "https://www.indiansprings.org/ftpimages/335/misc/misc_243831.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "The 2026-27 Academics Guide says 8th graders enroll in \"a mathematics course\" without stating which courses are open to them.",
+    "source": "https://www.indiansprings.org/ftpimages/335/misc/misc_243831.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's athletics team list has Girls Volleyball Varsity and JV only. AHSAA sanctions volleyball for girls only.",
+    "source": "https://www.indiansprings.org/student-life/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choir (100+ singers, about a third of the school, plus a 40-member Chamber Choir that tours abroad), instrumental and contemporary music, theatre (about ten plays a year), visual arts, photography and pottery studios; on-campus concert hall and theater.",
+    "source": "https://www.indiansprings.org/student-life/visual-and-performing-arts"
+   },
+   "highlights": "Day and boarding school for grades 8-12 on 350 acres south of Birmingham; 114 of 337 students board, from 22 countries.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.indiansprings.org/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "School Profile 2026-27 (enrollment, class size, test ranges, AP results, matriculations 2022-26)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/335/misc/misc_243697.pdf"
+    },
+    {
+     "label": "Acceptances & matriculations, classes of 2022-2026",
+     "url": "https://www.indiansprings.org/matriculations"
+    },
+    {
+     "label": "Academics Guide 2026-27 (course catalog)",
+     "url": "https://www.indiansprings.org/ftpimages/335/misc/misc_243831.pdf"
+    },
+    {
+     "label": "Curriculum page (120+ courses, 18 AP)",
+     "url": "https://www.indiansprings.org/academics/curriculum"
+    },
+    {
+     "label": "Ten National Merit semifinalists, 2027 program",
+     "url": "https://www.indiansprings.org/news-detail?pk=1635943"
+    },
+    {
+     "label": "Six National Merit semifinalists, 2026 program",
+     "url": "https://www.indiansprings.org/news-detail?pk=1583869"
+    },
+    {
+     "label": "Athletics (team list)",
+     "url": "https://www.indiansprings.org/student-life/athletics"
+    },
+    {
+     "label": "Visual & performing arts",
+     "url": "https://www.indiansprings.org/student-life/visual-and-performing-arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Alabama (Stacker republication, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/alabama/best-private-high-schools-alabama"
+    },
+    {
+     "label": "AHSAA 2026-27 Handbook (volleyball sanctioned for girls only; from the selection step)",
+     "url": "https://www.ahsaa.com/Portals/0/Publications/2026-2027/J011687%20Handbookweb.pdf"
+    },
+    {
+     "label": "About / facts at a glance (average class size 13, ratio 8:1, SAT and ACT averages for classes of 2021-2025)",
+     "url": "https://www.indiansprings.org/about"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "classSize: null -> 13 (school About page)",
+     "academics.satAvg: null -> 1358 and actAvg: null -> 29 (averages for classes of 2021-2025, school About page); level unchanged at 4",
+     "studentTeacherRatio 8 now sourced to the school rather than Niche"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "tuition",
+     "hsm",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "math",
+     "math8 (not published)",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "al-altamont-school",
+   "name": "The Altamont School",
+   "state": "AL",
+   "city": "Birmingham",
+   "metro": "Birmingham",
+   "website": "https://www.altamontschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "5-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 361,
+   "enrollmentHS": null,
+   "gradClassSize": 51,
+   "tuition": {
+    "day": 32164,
+    "boarding": null,
+    "lower": 26027,
+    "year": "2026-27",
+    "note": "Grades 9-12 $32,164; grades 7-8 $29,177; grades 5-6 $26,027. Fall Project Week and fees add $564-$3,540 by grade (12th grade total $35,704)."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 2,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "admit",
+    "floor": true,
+    "note": "From the 2026-27 Academic Profile's \"College and University Acceptances, Classes of 2022-2026\". Harvard and Stanford are listed with no number; MIT is listed as \"(2)\". The profile does not explain the numbers in parentheses, so all three are recorded as minimum acceptances; matriculations are not stated.",
+    "source": "https://resources.finalsite.net/images/v1790276273/altamont/j41xxkd8u7kq1b6b9nzf/2026AltamontSchoolProfile.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1321,
+    "actAvg": 28,
+    "nationalMerit": null,
+    "apCount": 16,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Alabama (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Class of 2026 (51 graduates): SAT average 1321 (middle 50% 1240-1460), ACT composite average 28 (24-31), per the school's 2026-27 profile; the SAT average and the Niche #2-in-state rank set the level. 16 AP courses plus Global Online Academy courses from 2026. No recent National Merit count found. Student-teacher ratio is Niche's figure via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC with lab, Multivariable Calculus, Linear Algebra, Differential Equations, Complex Calculus, Discrete Math, Statistics (profile notes not all courses are offered each year)",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1790276273/altamont/j41xxkd8u7kq1b6b9nzf/2026AltamontSchoolProfile.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The school's mathematics page gives Honors Geometry as the standard ninth-grade course, so the standard path completes Algebra I by the end of 8th grade (derived from that sequence, not stated outright); no published 8th-grade acceleration beyond that was found.",
+    "source": "https://www.altamontschool.org/academics/upper-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball on the school's teams list: volleyball is a fall program (Varsity, JV, Middle School Girls, plus 5/6 coed), while sports offered to both sexes are listed separately as boys and girls. AHSAA sanctions volleyball for girls only.",
+    "source": "https://www.altamontschool.org/athletics/teams-schedules"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra, jazz band, choir, theatre (three mainstage productions a year; fourth consecutive state \"Best in Show\" per school news), visual arts and photography; 500-seat Cabaniss-Kaul Center for the Arts, Pharo Art Studio, Livingston Gallery.",
+    "source": "https://www.altamontschool.org/academics/arts"
+   },
+   "highlights": "Grades 5-12 day school on Red Mountain in Birmingham; every 11th grader takes a week-long college tour during Fall Project Week.",
+   "sources": [
+    {
+     "label": "Affording Altamont: tuition and fees 2026-27",
+     "url": "https://www.altamontschool.org/admissions/affording-altamont"
+    },
+    {
+     "label": "2026-27 Schedule of Tuition (PDF)",
+     "url": "https://resources.finalsite.net/images/v1776284379/altamont/kugpgkbpyo4frggufjih/2026-27ScheduleofTuition.pdf"
+    },
+    {
+     "label": "Academic Profile 2026-27 (enrollment, scores, courses, acceptances 2022-26)",
+     "url": "https://resources.finalsite.net/images/v1790276273/altamont/j41xxkd8u7kq1b6b9nzf/2026AltamontSchoolProfile.pdf"
+    },
+    {
+     "label": "College counseling (Class of 2026: 51 graduates)",
+     "url": "https://www.altamontschool.org/academics/college-counseling"
+    },
+    {
+     "label": "Upper School curriculum",
+     "url": "https://www.altamontschool.org/academics/upper-school"
+    },
+    {
+     "label": "Athletics: teams and schedules",
+     "url": "https://www.altamontschool.org/athletics/teams-schedules"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.altamontschool.org/academics/arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Alabama (Stacker republication, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/alabama/best-private-high-schools-alabama"
+    },
+    {
+     "label": "AHSAA 2026-27 Handbook (volleyball sanctioned for girls only; from the selection step)",
+     "url": "https://www.ahsaa.com/Portals/0/Publications/2026-2027/J011687%20Handbookweb.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math8 text: marked as derived from the published 9th-grade Honors Geometry sequence; level unchanged"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "tuition",
+     "hsm",
+     "studentTeacherRatio",
+     "academics",
+     "math",
+     "math8",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "al-alabama-school-of-mathematics-and-science",
+   "name": "Alabama School of Mathematics and Science",
+   "state": "AL",
+   "city": "Mobile",
+   "metro": "Mobile",
+   "website": "https://www.asms.net",
+   "control": "public",
+   "kind": "State residential",
+   "religion": null,
+   "grades": "10-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "boarding",
+   "selective": "Statewide application for rising 10th and 11th graders; nearly 600 applications a year, about the top 17% selected (ACT, GPA, activities, motivation, maturity). A first 9th-grade class is announced for fall 2027.",
+   "enrollment": 285,
+   "enrollmentHS": 285,
+   "gradClassSize": 105,
+   "tuition": {
+    "day": 0,
+    "boarding": 0,
+    "lower": null,
+    "year": "2026-27",
+    "note": "State-funded: no tuition, and room, board and meals are paid by the state. Annual student activity fee of about $1,575."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 2,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "No counts published. The 2026-27 school profile's \"Five Year Matriculation\" list includes Harvard, Stanford and MIT (the five classes are taken to be 2022-2026; the profile does not name them). The school's Class of 2026 page lists each graduate's college: two at MIT, none at Harvard or Stanford.",
+    "source": "https://www.calameo.com/read/0079644110f2681a65bef"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": 17,
+    "note": "School profile 2026-27: nearly 600 applications a year, approximately the top 17% selected.",
+    "source": "https://www.calameo.com/read/0079644110f2681a65bef"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1263,
+    "actAvg": 29,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#21 Best Public High School in America and #1 in Alabama (Niche 2027, via FOX10 and Stacker)",
+    "usNewsRank": null,
+    "text": "Level rests on Niche 2027: #21 public high school in the nation (FOX10, Sept 30, 2026) and #1 in Alabama for the third straight year; the school's own announcement says top 25 in America. Class of 2026 (105 graduates): ACT average 29, SAT mean 1263, six National Merit Finalists (semifinalist count not published). 2026 AP: 181 students, 397 exams, 86% scoring 3+. Student-teacher ratio 16:1 per the school profile (Niche lists 8:1)."
+   },
+   "math": {
+    "level": 5,
+    "courses": "BC Calculus, Multivariable Calculus I & II, Linear Algebra, Differential Equations, Introductory Real Analysis I & II, Complex Analysis, Group Theory, Number Theory, Topology, Discrete Mathematics, Game Theory",
+    "via": null,
+    "source": "https://www.asms.net/courses/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school lists boys' varsity teams as basketball, cross country, tennis and soccer; volleyball is a girls' varsity sport and a co-ed intramural.",
+    "source": "https://www.asms.net/student-life/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Art, music, creative writing and theater for credit; Concert Choir, Lamda Singers, Concert Band, Jazz Band, Garage Band, string and woodwind ensembles.",
+    "source": "https://www.asms.net/student-life/fine-arts"
+   },
+   "highlights": "Tuition-free, fully residential public STEM school drawing students from across Alabama; math catalog runs through real analysis, complex analysis and group theory.",
+   "sources": [
+    {
+     "label": "ASMS School Profile 2026-27 (Calameo; enrollment, admissions, Class of 2026 stats, five-year matriculation)",
+     "url": "https://www.calameo.com/read/0079644110f2681a65bef"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://www.asms.net/academics/school-profile"
+    },
+    {
+     "label": "Class of 2026 (graduates and colleges)",
+     "url": "https://www.asms.net/news/presenting-the-asms-class-of-2026"
+    },
+    {
+     "label": "ASMS 2027 Niche rankings announcement",
+     "url": "https://www.asms.net/news/asms-ranked-among-top-25-in-america"
+    },
+    {
+     "label": "Mathematics course catalog",
+     "url": "https://www.asms.net/courses/mathematics"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.asms.net/student-life/athletics"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://www.asms.net/student-life/fine-arts"
+    },
+    {
+     "label": "Admissions FAQ (no tuition; activity fee)",
+     "url": "https://www.asms.net/admissions/faqs"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Alabama (Stacker republication, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/alabama/best-public-high-schools-alabama"
+    },
+    {
+     "label": "ASMS ranked No. 21 in the nation by Niche (FOX10, Sept 30, 2026)",
+     "url": "https://www.fox10tv.com/2026/10/01/asms-earns-national-honor/"
+    },
+    {
+     "label": "9th grade expansion beginning fall 2027",
+     "url": "https://www.asms.net/admissions/9th-grade"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.nicheRank: exact national rank filled, #21 (was only 'top 25')",
+     "academics.text: dropped the 'Not ranked by U.S. News' statement, not confirmed on a page opened",
+     "selective: added announced 9th grade from fall 2027 (grades stay 10-12 for 2026-27)"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "tuition",
+     "hsm",
+     "studentTeacherRatio",
+     "admitRate",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "al-loveless-academic-magnet-program-high-school",
+   "name": "Loveless Academic Magnet Program High School",
+   "state": "AL",
+   "city": "Montgomery",
+   "metro": "Montgomery",
+   "website": "https://www.mps.k12.al.us/o/loveless",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Selective academic magnet of Montgomery Public Schools: open to district residents who meet academic requirements (grades, test scores, discipline record); applications go through the district magnet application window.",
+   "enrollment": 390,
+   "enrollmentHS": 390,
+   "gradClassSize": 81,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Harvard, Stanford and MIT all appear on the school's \"College and University Admissions\" list (2025-26 profile and website), but the list gives no counts and no class years, so nothing is recorded.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": 27,
+    "nationalMerit": {
+     "semifinalists": 15,
+     "year": 2027,
+     "source": "https://www.mps.k12.al.us/o/loveless/page/why-lamp"
+    },
+    "apCount": 22,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Alabama (Niche 2027, via Stacker); the school cites Niche 2026: #51 Best Public High School in America, #24 Best Magnet High School",
+    "usNewsRank": "Unranked 2026-27 (U.S. News did not receive its ACT data, per Alabama Daily News); the school's website cites #1 in Alabama and #30 national for 2025-26",
+    "text": "Fifteen National Merit semifinalists, from a captioned group photo on the school's Why LAMP page; the caption gives no year, and the 2027 program is read from the photo's September 23, 2026 upload date. The 2026 program had eleven (district news, Sept 11, 2025). The profile's only class-size figure is 81 graduates anticipated for 2025, so either count is above 10% of a class that size, which with Niche's 2026 #51 national public rank (cited by the school) sets the level; the Class of 2027 size is not published, so the 20% mark for level 5 cannot be confirmed. ACT composite average 27 for the Class of 2025 (29 for 2024), from the 2025-26 profile, the newest found. U.S. News left the school unranked in 2026-27 for missing ACT data; for earlier editions the school cites #30 national (website, 2025-26) and #21 (2025-26 profile). AP count is tallied from the courses named in the profile. Student-teacher ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3852/loveless/6131491/School_Profile_25-25.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's sports page lists one volleyball program and links it to the MaxPreps page for LAMP's girls' team; MaxPreps has no boys' volleyball page for the school, and AHSAA sanctions volleyball for girls only.",
+    "source": "https://www.mps.k12.al.us/o/loveless/page/athletics"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Visual arts program (Art 1 through AP Art) and a student jazz band; step team and dance clubs. No choir, orchestra, concert band or theatre program was found on the school's site.",
+    "source": "https://www.mps.k12.al.us/o/loveless/page/arts"
+   },
+   "highlights": "Small academic magnet with an all-honors/AP required sequence (AP World History in 9th grade through AP Calculus in 12th).",
+   "sources": [
+    {
+     "label": "School Profile 2025-26 (enrollment, ACT averages, AP profile, curriculum, admissions list)",
+     "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3852/loveless/6131491/School_Profile_25-25.pdf"
+    },
+    {
+     "label": "Why LAMP? (courses, rankings cited, 11 National Merit Finalists Class of 2026)",
+     "url": "https://www.mps.k12.al.us/o/loveless/page/why-lamp"
+    },
+    {
+     "label": "MPS National Merit semifinalists, Sept 11, 2025 (11 from LAMP)",
+     "url": "https://www.mps.k12.al.us/article/2410701"
+    },
+    {
+     "label": "Guidance office (profile link)",
+     "url": "https://www.mps.k12.al.us/o/loveless/page/guidance"
+    },
+    {
+     "label": "Sports and athletics",
+     "url": "https://www.mps.k12.al.us/o/loveless/page/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.mps.k12.al.us/o/loveless/page/arts"
+    },
+    {
+     "label": "Why LAMP is unranked by U.S. News in 2026-27 (Alabama Daily News, Aug 31, 2026)",
+     "url": "https://aldailynews.com/?p=191997"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Alabama (Stacker republication, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/alabama/best-public-high-schools-alabama"
+    },
+    {
+     "label": "AHSAA 2026-27 Handbook (volleyball sanctioned for girls only; from the selection step)",
+     "url": "https://www.ahsaa.com/Portals/0/Publications/2026-2027/J011687%20Handbookweb.pdf"
+    },
+    {
+     "label": "MaxPreps: LAMP volleyball (girls), linked from the school's sports page",
+     "url": "https://www.maxpreps.com/al/montgomery/lamp-golden-tigers/volleyball/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.nationalMerit: 11 (2026 program) -> 15 (2027 program; year inferred from photo upload date); level unchanged at 4",
+     "academics.text: noted the school's conflicting U.S. News figures (#30 website, #21 profile)",
+     "volleyball.level: null -> 0 (school's volleyball link is the girls' team; no boys' page on MaxPreps)"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize (Class of 2025, anticipated)",
+     "tuition",
+     "hsm (listed without counts or years)",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "al-randolph-school",
+   "name": "Randolph School",
+   "state": "AL",
+   "city": "Huntsville",
+   "metro": "Huntsville",
+   "website": "https://www.randolphschool.net",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1057,
+   "enrollmentHS": 316,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 27055,
+    "boarding": null,
+    "lower": 21340,
+    "year": "2026-27",
+    "note": "Grades 9-12 $27,055; grades 5-8 $23,950; K-4 $21,340 (recorded as lower); Pre-K $17,410. Annual contract fees are extra and vary by grade."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "The 2026-27 college profile lists the Class of 2026's matriculations (43 institutions, matching its \"43 unique institutions for enrollment\"); Harvard, Stanford and MIT are not among them. No multi-year list is published.",
+    "source": "https://randolphschool.static.amais.com/Randolph_College_Profile_2026-568.pdf?version=639203480243530000"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1320,
+    "actAvg": 26,
+    "nationalMerit": {
+     "semifinalists": 12,
+     "year": 2026,
+     "source": "https://www.randolphschool.net/national-merit-honorees"
+    },
+    "apCount": 21,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Alabama (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Twelve National Merit semifinalists in the Class of 2026, which sets the level: the senior class size is not published, but 12 is at least 10% of any class of 120 or fewer, and the upper school has 316 students across four grades (about 79 a grade). Average scores for the Class of 2027 as of summer 2026: SAT 1320, ACT 26. 21 AP courses; average class size 12 and 11:1 ratio are upper-school figures from the college profile. Total enrollment is Niche's figure via Stacker."
+   },
+   "math": {
+    "level": 3,
+    "courses": "On campus through AP Calculus BC and AP Statistics; Linear Algebra and Number Theory are listed under Global Online Academy offerings",
+    "via": "online consortium (Global Online Academy) for Linear Algebra and Number Theory",
+    "source": "https://drive.google.com/file/d/1gvh43uM7wANJJj1z9_aw4dXc9IOwcLuY/view"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: the middle school page does not describe math placement.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the Randolph Raiders athletics site lists volleyball for girls only.",
+    "source": "https://www.randolphraiders.net/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, choir, theatre and visual arts from middle school; 21 upper-school arts courses including advanced and AP courses in visual and performing arts.",
+    "source": "https://www.randolphschool.net/arts"
+   },
+   "highlights": "Huntsville's PK-12 independent school; 12 National Merit semifinalists and 3 perfect ACT scores in the Class of 2026.",
+   "sources": [
+    {
+     "label": "Tuition & affordability 2026-27",
+     "url": "https://www.randolphschool.net/tuition-and-financial-aid"
+    },
+    {
+     "label": "Upper School college profile 2026-27 (enrollment, class size, scores, Class of 2026 matriculation)",
+     "url": "https://randolphschool.static.amais.com/Randolph_College_Profile_2026-568.pdf?version=639203480243530000"
+    },
+    {
+     "label": "Course offerings listing linked from the profile",
+     "url": "https://drive.google.com/file/d/1gvh43uM7wANJJj1z9_aw4dXc9IOwcLuY/view"
+    },
+    {
+     "label": "National Merit honorees (12 semifinalists, 2026 program)",
+     "url": "https://www.randolphschool.net/national-merit-honorees"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.randolphschool.net/college-counseling"
+    },
+    {
+     "label": "Randolph Raiders athletics (sports list)",
+     "url": "https://www.randolphraiders.net/"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.randolphschool.net/arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Alabama (Stacker republication, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/alabama/best-private-high-schools-alabama"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.text: corrected the class-size reasoning behind level 4 (threshold is a class of 120 or fewer); level unchanged"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "tuition",
+     "hsm",
+     "classSize",
+     "studentTeacherRatio",
+     "academics",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "al-vestavia-hills-high-school",
+   "name": "Vestavia Hills High School",
+   "state": "AL",
+   "city": "Vestavia Hills",
+   "metro": "Birmingham",
+   "website": "https://vhhs.vhcs.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "10-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "District high school (the only high school in Vestavia Hills City Schools); 9th grade is at a separate Freshman Campus.",
+   "enrollment": 1600,
+   "enrollmentHS": 1600,
+   "gradClassSize": 580,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "No counts published. The school profile's \"College and University Matriculations for Classes 2023-2026\" lists Harvard, Stanford and MIT, none in bold (bold means three or more attending), so each had one or two matriculants over the four classes.",
+    "source": "https://drive.google.com/file/d/16wGVOymN4k7dFUVgIu6OXeiYRkSlaIKt/view?usp=sharing"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 24,
+    "nationalMerit": {
+     "semifinalists": 24,
+     "year": 2026,
+     "source": "https://vestaviavoice.com/schools/vhhs/vhhs-leads-state-in-merit-honors/"
+    },
+    "apCount": 27,
+    "nicheGrade": "A+",
+    "nicheRank": "#9 Best Public High School in Alabama (Niche 2027, via Stacker)",
+    "usNewsRank": "#533 National, #4 in Alabama (2026-27)",
+    "text": "Level set by Niche's 2027 top-10 placement in Alabama (#9); U.S. News 2026-27 has it #533 nationally. ACT composite mean 24 per the school profile. 24 National Merit semifinalists in the 2026 program, the most of any Alabama school that year, from a class of 580 (about 4%). 27 AP courses named in the profile; 680 students took 1,574 AP exams with 84% scoring 3+."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Honors Calculus; dual-enrollment MTH 120 Calculus and Its Applications",
+    "via": null,
+    "source": "https://vhhs.vhcs.us/336778_2"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the 2026-27 course guide's list of all organized sports has a single volleyball program, and the school's athletics site has that program as Girls Volleyball only. AHSAA sanctions volleyball for girls only.",
+    "source": "https://www.1rebelathletics.com/sport/girls-volleyball/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphonic and marching band, honors wind ensemble, jazz band, competitive show choirs, theatre, dance and visual arts (AP 2-D Art and Drawing); an Arts Achievement Seal with concentrations.",
+    "source": "https://vhhs.vhcs.us/336778_2"
+   },
+   "highlights": "Large suburban Birmingham high school with 664 National Merit Finalists since 1974 and the state's largest semifinalist group in the 2026 program.",
+   "sources": [
+    {
+     "label": "VHHS school profile (enrollment, ACT, AP, National Merit, matriculations 2023-26)",
+     "url": "https://drive.google.com/file/d/16wGVOymN4k7dFUVgIu6OXeiYRkSlaIKt/view?usp=sharing"
+    },
+    {
+     "label": "Counseling department (profile link)",
+     "url": "https://vhhs.vhcs.us/counseling"
+    },
+    {
+     "label": "Course Selection Guide 2026-27",
+     "url": "https://vhhs.vhcs.us/336778_2"
+    },
+    {
+     "label": "Course Selection Guide 2026-27 (Google Doc embedded on that page)",
+     "url": "https://docs.google.com/document/d/1chUlVEaSlLNdw-xo-JZYGg-NvAmAeuxXCfu0keq0CR8/preview"
+    },
+    {
+     "label": "U.S. News 2026-27 profile",
+     "url": "https://www.usnews.com/education/best-high-schools/alabama/districts/vestavia-hills-city/vestavia-hills-high-school-358"
+    },
+    {
+     "label": "24 National Merit semifinalists (Vestavia Voice, Nov 16, 2025)",
+     "url": "https://vestaviavoice.com/schools/vhhs/vhhs-leads-state-in-merit-honors/"
+    },
+    {
+     "label": "Rebels athletics site",
+     "url": "https://www.1rebelathletics.com/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Alabama (Stacker republication, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/alabama/best-public-high-schools-alabama"
+    },
+    {
+     "label": "U.S. News 2026-27 top 10 Alabama public high schools with national ranks (Bham Now, Aug 18, 2026)",
+     "url": "https://bhamnow.com/2026/08/18/birmingham-metro-dominates-alabamas-new-high-school-rankings-by-u-s-news/"
+    },
+    {
+     "label": "AHSAA 2026-27 Handbook (volleyball sanctioned for girls only; from the selection step)",
+     "url": "https://www.ahsaa.com/Portals/0/Publications/2026-2027/J011687%20Handbookweb.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "volleyball.level: null -> 0 (course guide gives the full sports list; the one volleyball program is the girls' team)"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "tuition",
+     "hsm",
+     "studentTeacherRatio",
+     "academics",
+     "math",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "al-mountain-brook-high-school",
+   "name": "Mountain Brook High School",
+   "state": "AL",
+   "city": "Mountain Brook",
+   "metro": "Birmingham",
+   "website": "https://mbhs.mtnbrook.k12.al.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "10-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "District high school (the only high school in Mountain Brook City Schools); 9th grade is housed at Mountain Brook Junior High.",
+   "enrollment": 980,
+   "enrollmentHS": 980,
+   "gradClassSize": 329,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "From the \"Class of 2026 College Choices\" list in the 2026 school profile: MIT is listed (no count given), Harvard and Stanford are not. The profile's 2022-2026 matriculation table shows only colleges with five or more graduates and includes none of the three.",
+    "source": "https://files.smartsites.parentsquare.com/3654/2026_profile.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": 25.4,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2026,
+     "source": "https://files.smartsites.parentsquare.com/3654/2026_profile.pdf"
+    },
+    "apCount": 32,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Public High School in Alabama (Niche 2027, via Stacker)",
+    "usNewsRank": "#215 National, #3 in Alabama (2026-27)",
+    "text": "Level set by U.S. News 2026-27 (#215 nationally). Class of 2026 (329 students): ACT average composite 25.4 (322 tested, middle 50% 22-29), 10 National Merit semifinalists and 9 finalists. 32 AP courses; in 2026, 466 students took 1,214 AP exams with 92% scoring 3+."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; Calculus III (MATH 227) and Linear Algebra (MATH 260) taken together in 12th grade as dual enrollment",
+    "via": "dual enrollment (Calculus III / MATH 227 and Linear Algebra / MATH 260)",
+    "source": "https://files.smartsites.parentsquare.com/3654/1__mbhs_course_selection_2026-2027_digital.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the Spartans athletics site lists women's volleyball (varsity, JV, freshman, 7th and 8th grade) and no men's team.",
+    "source": "https://www.mbhsspartans.com/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Fine Arts Department covers art, music and theatre: symphonic/marching band, jazz band, choirs including a chamber choir, acting and stagecraft, AP studio art and AP Music Theory; a Fine Arts Center on campus.",
+    "source": "https://mbhs.mtnbrook.k12.al.us/12188_1"
+   },
+   "highlights": "Three-year high school with 781 National Merit Finalists since 1968 and 208 state athletic championships.",
+   "sources": [
+    {
+     "label": "MBHS 2026 school profile (enrollment, Class of 2026, National Merit, ACT, college lists)",
+     "url": "https://files.smartsites.parentsquare.com/3654/2026_profile.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://mbhs.mtnbrook.k12.al.us/30664_3"
+    },
+    {
+     "label": "Course Selection Guide 2026-27",
+     "url": "https://files.smartsites.parentsquare.com/3654/1__mbhs_course_selection_2026-2027_digital.pdf"
+    },
+    {
+     "label": "U.S. News 2026-27 profile",
+     "url": "https://www.usnews.com/education/best-high-schools/alabama/districts/mountain-brook-city/mountain-brook-high-school-289"
+    },
+    {
+     "label": "Spartans athletics site (sports list)",
+     "url": "https://www.mbhsspartans.com/"
+    },
+    {
+     "label": "Fine arts department",
+     "url": "https://mbhs.mtnbrook.k12.al.us/12188_1"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Alabama (Stacker republication, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/alabama/best-public-high-schools-alabama"
+    },
+    {
+     "label": "U.S. News 2026-27 top 10 Alabama public high schools with national ranks (Bham Now, Aug 18, 2026)",
+     "url": "https://bhamnow.com/2026/08/18/birmingham-metro-dominates-alabamas-new-high-school-rankings-by-u-s-news/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "tuition",
+     "hsm",
+     "studentTeacherRatio",
+     "academics",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "al-homewood-high-school",
+   "name": "Homewood High School",
+   "state": "AL",
+   "city": "Homewood",
+   "metro": "Birmingham",
+   "website": "https://hhs.homewood.k12.al.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "District high school (the only high school in Homewood City Schools).",
+   "enrollment": 1300,
+   "enrollmentHS": 1300,
+   "gradClassSize": 350,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "admit",
+    "floor": false,
+    "note": "The 2026-27 school profile lists the Class of 2026's acceptances; Harvard, Stanford and MIT are not on it. Its 2022-2026 matriculation list shows only colleges with three or more graduates and includes none of the three.",
+    "source": "https://drive.google.com/file/d/1raJN9v3_JjuW1ReuTY2CoI5rup9AHGQR/view?usp=sharing"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": 23.4,
+    "nationalMerit": null,
+    "apCount": 32,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Alabama (Niche 2027, via Stacker)",
+    "usNewsRank": "#212 National, #2 in Alabama (2026-27)",
+    "text": "Level set by U.S. News 2026-27 (#212 nationally). ACT average 23.4 per the 2026-27 profile. The profile reports National Merit recognition as \"8 Finalists, 2 Semi-Finalists, 5 Commended\" for the Class of 2026 (350 students) without a total semifinalist count, so none is recorded. 32 AP courses; 567 students took 1,430 AP exams, average score 3.6."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus; dual-enrollment MTH 110 Finite Mathematics",
+    "via": null,
+    "source": "https://files.smartsites.parentsquare.com/6242/9rl1mcmgukok1ofkbpb.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: Homewood Athletics lists a single volleyball program (varsity, JV, 9th) whose varsity roster is the girls' team, while sports offered to both sexes are listed separately as boys and girls.",
+    "source": "https://homewoodathletics.com/teams/13476"
+   },
+   "arts": {
+    "level": 3,
+    "text": "The Patriot Marching Band is described by the school as the largest in Alabama, with nine Macy's Thanksgiving Day Parade appearances and the 2026 Rose Parade; also symphonic band, a cappella and show choirs, theatre and technical theatre, dance and visual arts.",
+    "source": "https://drive.google.com/file/d/1raJN9v3_JjuW1ReuTY2CoI5rup9AHGQR/view?usp=sharing"
+   },
+   "highlights": "Marching band that has played the Macy's Thanksgiving Day Parade nine times and the 2026 Rose Parade; selected to pilot AP Cybersecurity.",
+   "sources": [
+    {
+     "label": "HHS 2026-27 school profile (enrollment, ACT, AP, National Merit, college lists)",
+     "url": "https://drive.google.com/file/d/1raJN9v3_JjuW1ReuTY2CoI5rup9AHGQR/view?usp=sharing"
+    },
+    {
+     "label": "College counseling (profile link)",
+     "url": "https://hhs.homewood.k12.al.us/collegeprep"
+    },
+    {
+     "label": "HHS Curriculum Guide 2026-27",
+     "url": "https://files.smartsites.parentsquare.com/6242/9rl1mcmgukok1ofkbpb.pdf"
+    },
+    {
+     "label": "U.S. News 2026-27 profile",
+     "url": "https://www.usnews.com/education/best-high-schools/alabama/districts/homewood-city/homewood-high-school-173"
+    },
+    {
+     "label": "Homewood Athletics: teams",
+     "url": "https://hhs.homewood.k12.al.us/167278_2"
+    },
+    {
+     "label": "Homewood Athletics: varsity volleyball roster",
+     "url": "https://homewoodathletics.com/teams/13476"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Alabama (Stacker republication, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/alabama/best-public-high-schools-alabama"
+    },
+    {
+     "label": "U.S. News 2026-27 top 10 Alabama public high schools with national ranks (Bham Now, Aug 18, 2026)",
+     "url": "https://bhamnow.com/2026/08/18/birmingham-metro-dominates-alabamas-new-high-school-rankings-by-u-s-news/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "tuition",
+     "hsm",
+     "studentTeacherRatio",
+     "academics",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "al-new-century-technology-high-school",
+   "name": "New Century Technology High School",
+   "state": "AL",
+   "city": "Huntsville",
+   "metro": "Huntsville",
+   "website": "https://www.huntsvillecityschools.org/o/ncths",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Huntsville City Schools STEM magnet: application with an average of 80 or above in the four core classes and a writing exercise; a weighted lottery applies if eligible applicants exceed seats.",
+   "enrollment": 366,
+   "enrollmentHS": 366,
+   "gradClassSize": 99,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published: no school profile or matriculation list was found on the school or district site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2027,
+     "source": "https://www.huntsvillecityschools.org/o/ncths/article/3126371"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Public High School in Alabama (Niche 2027, via Stacker)",
+    "usNewsRank": "#131 National, #1 in Alabama (2026-27; listed as New Century Tech Demo High School)",
+    "text": "Level set by U.S. News 2026-27 (#131 nationally, #1 in Alabama). U.S. News reports 95% AP participation, 65% passing at least one AP exam, enrollment 366 and 99 seniors. Four National Merit semifinalists in the 2027 program. No ACT/SAT average or school profile was found."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus (Huntsville City Schools high school catalog; no post-BC math course listed)",
+    "via": null,
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4113/Hcs/9866f865-5b14-43e7-ad60-d5cd89fdb6b2/2026-2027-HCS-High-School-Course-Catalog.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No teams of its own: the district catalog states New Century does not offer an athletic program and its students may play at their zoned home schools.",
+    "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4113/Hcs/9866f865-5b14-43e7-ad60-d5cd89fdb6b2/2026-2027-HCS-High-School-Course-Catalog.pdf"
+   },
+   "arts": {
+    "level": null,
+    "text": "Not found: the school site lists an art club and poetry club but no arts program page, and the catalog does not say which arts courses are taught at New Century.",
+    "source": null
+   },
+   "highlights": "Huntsville's only STEM magnet high school, with strands in biomedical science, computer science and engineering; U.S. News's top-ranked Alabama public high school for 2026-27.",
+   "sources": [
+    {
+     "label": "New Century magnet program (strands, application criteria)",
+     "url": "https://www.huntsvillecityschools.org/o/ncths/page/new-century-magnet-program"
+    },
+    {
+     "label": "Ten HCS seniors named 2027 National Merit semifinalists (four from New Century), Sept 11, 2026",
+     "url": "https://www.huntsvillecityschools.org/o/ncths/article/3126371"
+    },
+    {
+     "label": "2026-27 HCS High School Course Catalog",
+     "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4113/Hcs/9866f865-5b14-43e7-ad60-d5cd89fdb6b2/2026-2027-HCS-High-School-Course-Catalog.pdf"
+    },
+    {
+     "label": "HCS middle and high school course information",
+     "url": "https://www.huntsvillecityschools.org/o/hcs/page/middle-and-high-school-course-information"
+    },
+    {
+     "label": "U.S. News 2026-27 profile",
+     "url": "https://www.usnews.com/education/best-high-schools/alabama/districts/huntsville-city/new-century-tech-demo-high-school-185"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Alabama (Stacker republication, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/alabama/best-public-high-schools-alabama"
+    },
+    {
+     "label": "U.S. News 2026-27 top 10 Alabama public high schools with national ranks (Bham Now, Aug 18, 2026)",
+     "url": "https://bhamnow.com/2026/08/18/birmingham-metro-dominates-alabamas-new-high-school-rankings-by-u-s-news/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "selective: added the lottery step from the school's magnet page"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "tuition",
+     "studentTeacherRatio",
+     "academics",
+     "math",
+     "volleyball"
+    ]
+   }
+  },
+  {
+   "id": "al-james-clemens-high-school",
+   "name": "James Clemens High School",
+   "state": "AL",
+   "city": "Madison",
+   "metro": "Huntsville",
+   "website": "https://jchs.madisoncity.k12.al.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "District high school (one of two high schools in Madison City Schools).",
+   "enrollment": 2159,
+   "enrollmentHS": 2159,
+   "gradClassSize": 552,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published: no school profile or matriculation list was found on the school site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "source": "https://www.themadisonrecord.com/2025/09/24/17-students-madison-qualify-national-merit-scholarship-semifinalists/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Public High School in Alabama (Niche 2027, via Stacker)",
+    "usNewsRank": "#942 National, #9 in Alabama (2026-27)",
+    "text": "Level set by Niche's 2027 top-10 placement in Alabama (#8); U.S. News 2026-27 has it #942 nationally, with 55% AP participation. National Merit semifinalists: 5 in the 2026 program, 20 in the 2025 program and 14 in the 2024 program (Madison Record); the 2027 count was not found. No ACT/SAT average was found. Enrollment, senior class size and ratio are from U.S. News."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus (including a Math Team section)",
+    "via": null,
+    "source": "https://drive.google.com/file/d/15RzCK09gIRsJ0EppjLK7DD1FtZqgaqhq/view"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's athletics site lists volleyball for girls only.",
+    "source": "https://jchs.madisoncity.k12.al.us/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Marching, competition and concert band with color guard, choirs, a four-level theatre program with technical theatre, and visual arts through studio seminar.",
+    "source": "https://drive.google.com/file/d/15RzCK09gIRsJ0EppjLK7DD1FtZqgaqhq/view"
+   },
+   "highlights": "Large Madison City high school whose National Merit semifinalist count has swung from 20 (2025 program) to 5 (2026 program).",
+   "sources": [
+    {
+     "label": "2026-27 curriculum catalog",
+     "url": "https://drive.google.com/file/d/15RzCK09gIRsJ0EppjLK7DD1FtZqgaqhq/view"
+    },
+    {
+     "label": "Counselors page (catalog link)",
+     "url": "https://jchs.madisoncity.k12.al.us/counselors"
+    },
+    {
+     "label": "Athletics (sports list)",
+     "url": "https://jchs.madisoncity.k12.al.us/athletics"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://jchs.madisoncity.k12.al.us/401800_2"
+    },
+    {
+     "label": "U.S. News 2026-27 profile",
+     "url": "https://www.usnews.com/education/best-high-schools/alabama/districts/madison-city/james-clemens-high-school-139188"
+    },
+    {
+     "label": "National Merit semifinalists 2026 program: 5 (Madison Record, Sept 24, 2025)",
+     "url": "https://www.themadisonrecord.com/2025/09/24/17-students-madison-qualify-national-merit-scholarship-semifinalists/"
+    },
+    {
+     "label": "National Merit semifinalists 2025 program: 20 (Madison Record, Sept 18, 2024)",
+     "url": "https://www.themadisonrecord.com/2024/09/18/madison-ranks-top-district-in-state-for-national-merit-semifinalists"
+    },
+    {
+     "label": "National Merit semifinalists 2024 program: 14 (Madison Record, Sept 15, 2023)",
+     "url": "https://themadisonrecord.com/2023/09/15/31-madison-students-qualify-as-national-merit-semifinalists"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Alabama (Stacker republication, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/alabama/best-public-high-schools-alabama"
+    },
+    {
+     "label": "U.S. News 2026-27 top 10 Alabama public high schools with national ranks (Bham Now, Aug 18, 2026)",
+     "url": "https://bhamnow.com/2026/08/18/birmingham-metro-dominates-alabamas-new-high-school-rankings-by-u-s-news/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "gradClassSize",
+     "tuition",
+     "studentTeacherRatio",
+     "academics",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  }
+ ]
+}

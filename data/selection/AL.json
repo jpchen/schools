@@ -1,0 +1,93 @@
+{
+  "state": "AL",
+  "target": 10,
+  "schools": [
+    {
+      "name": "Indian Springs School",
+      "city": "Indian Springs",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Alabama (A+, via Stacker; grades 8-12, 340 students, 8:1). The school's own acceptances-and-matriculations list for the classes of 2022-2026 shows Stanford and MIT in bold (matriculations) and Harvard unbolded (acceptance only); no counts are published. Six National Merit semifinalists in the 2026 program (school news, Sept 10, 2025). Day and boarding."
+    },
+    {
+      "name": "The Altamont School",
+      "city": "Birmingham",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Alabama (A+, via Stacker; grades 5-12, 371 students, 8:1). The school's matriculation page returned 403, so no Harvard/Stanford/MIT figures were verified."
+    },
+    {
+      "name": "Alabama School of Mathematics and Science",
+      "city": "Mobile",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Alabama (A+, via Stacker). State residential STEM school. The school's Class of 2026 page reports 105 graduates, a class average ACT of 29, six National Merit Finalists and two graduates attending MIT (Harvard and Stanford not mentioned). Not ranked by U.S. News 2026-27 (Alabama Daily News search result)."
+    },
+    {
+      "name": "Loveless Academic Magnet Program High School",
+      "city": "Montgomery",
+      "control": "public",
+      "why": "#2 on Niche's 2027 Best Public High Schools in Alabama (A+, via Stacker). Selective Montgomery Public Schools academic magnet. Unranked in U.S. News 2026-27 only because U.S. News said it did not receive the school's ACT data (Alabama Daily News, Aug 31, 2026, which calls it one of Montgomery County's highest-performing publics); search results describe it as U.S. News #1 in Alabama in earlier years, but that prior rank was not confirmed on an opened page."
+    },
+    {
+      "name": "Randolph School",
+      "city": "Huntsville",
+      "control": "private",
+      "why": "#3 on Niche's 2027 Best Private High Schools in Alabama (A+, via Stacker; PK-12, 1,057 students, 9:1). The school's National Merit page (Sept 25, 2025) is reported in search results as naming twelve semifinalists in the 2026 program, but the page itself returned 403 so the count is unverified; a Huntsville chamber list from Sept 2021 showed 8, the most of any Huntsville-city school that year."
+    },
+    {
+      "name": "Vestavia Hills High School",
+      "city": "Vestavia Hills",
+      "control": "public",
+      "why": "24 National Merit semifinalists in the 2026 program, the most of any Alabama school that year (Vestavia Voice, Nov 16, 2025). U.S. News 2026-27 #4 in Alabama (#533 national); Niche 2027 #9 public in Alabama (A+). Zoned district school."
+    },
+    {
+      "name": "Mountain Brook High School",
+      "city": "Mountain Brook",
+      "control": "public",
+      "why": "U.S. News 2026-27 #3 in Alabama (#215 national); Niche 2027 #7 public in Alabama (A+). Zoned district school. No National Merit count for the 2026 or 2027 program was found (older reports: 16 in the 2021 program)."
+    },
+    {
+      "name": "Homewood High School",
+      "city": "Homewood",
+      "control": "public",
+      "why": "U.S. News 2026-27 #2 in Alabama (#212 national); Niche 2027 #4 public in Alabama (A+), the highest-placed zoned district school on the Niche list."
+    },
+    {
+      "name": "New Century Technology High School",
+      "city": "Huntsville",
+      "control": "public",
+      "why": "U.S. News 2026-27 #1 in Alabama (#131 national; listed by U.S. News as 'New Century Tech Demo High School'); Niche 2027 #6 public in Alabama (A+). Huntsville City Schools technology magnet. 6 National Merit semifinalists on a Sept 2021 Huntsville chamber list (dated)."
+    },
+    {
+      "name": "James Clemens High School",
+      "city": "Madison",
+      "control": "public",
+      "why": "Niche 2027 #8 public in Alabama (A+); U.S. News 2026-27 #9 in Alabama (#942 national). 20 National Merit semifinalists in the 2025 program (Madison Record, Sept 18, 2024) but 5 in the 2026 program (Madison Record, Sept 24, 2025). Zoned Madison City school."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Not sanctioned by the Alabama High School Athletic Association (AHSAA); AHSAA volleyball is a girls-only fall championship sport",
+    "since": null,
+    "season": null,
+    "note": "Club/emerging only at best. The AHSAA 2026-27 Handbook's 'Sanctioned Sports' table marks Volleyball under Girls only (no Boys X) and describes 'the volleyball championship program for girls'. The same handbook says 10 percent of member high schools must field teams before a new championship sport can be sanctioned, and that schools may field non-championship teams under its 'Sports Under Jurisdiction' (emerging sports) plan; the handbook does not name boys volleyball as one. A Change.org petition created Sept 17, 2024 asks the AHSAA to sanction boys high school volleyball. No AHSAA vote, boys state tournament or organised school club league was found. MaxPreps and SI list a handful of Alabama boys volleyball players/games (e.g. one game on Oct 9, 2025), which were not investigated further; any boys' team at a listed school must be confirmed school by school.",
+    "source": "https://www.ahsaa.com/Portals/0/Publications/2026-2027/J011687%20Handbookweb.pdf"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Alabama (via Stacker, top 25, Sept 29, 2026)", "url": "https://stacker.com/stories/alabama/best-private-high-schools-alabama" },
+    { "label": "Niche 2027 Best Public High Schools in Alabama (via Stacker, top 25, Oct 16, 2026)", "url": "https://stacker.com/stories/alabama/best-public-high-schools-alabama" },
+    { "label": "U.S. News 2026-27 top 10 Alabama public high schools (Bham Now, Aug 18, 2026)", "url": "https://bhamnow.com/2026/08/18/birmingham-metro-dominates-alabamas-new-high-school-rankings-by-u-s-news/" },
+    { "label": "Why LAMP is unranked in U.S. News 2026-27 (Alabama Daily News, Aug 31, 2026)", "url": "https://aldailynews.com/?p=191997" },
+    { "label": "Indian Springs acceptances and matriculations, classes of 2022-2026", "url": "https://www.indiansprings.org/matriculations" },
+    { "label": "Indian Springs: six National Merit semifinalists, 2026 program (Sept 10, 2025)", "url": "https://www.indiansprings.org/news-detail?pk=1583869" },
+    { "label": "ASMS Class of 2026 profile (105 graduates, ACT 29, 6 NM Finalists, 2 to MIT)", "url": "https://www.asms.net/news/presenting-the-asms-class-of-2026" },
+    { "label": "ASMS: three National Merit semifinalists, 2025 program", "url": "https://asms.net/news/three-asms-seniors-named-national-merit-semifinalist" },
+    { "label": "Vestavia Hills HS: 24 National Merit semifinalists, most in Alabama (Vestavia Voice, Nov 16, 2025)", "url": "https://vestaviavoice.com/schools/vhhs/vhhs-leads-state-in-merit-honors/" },
+    { "label": "Madison City: James Clemens 20, Bob Jones 18 National Merit semifinalists (Madison Record, Sept 18, 2024)", "url": "https://www.themadisonrecord.com/2024/09/18/madison-ranks-top-district-in-state-for-national-merit-semifinalists" },
+    { "label": "Madison City: Bob Jones 11, James Clemens 5 National Merit semifinalists (Madison Record, Sept 24, 2025)", "url": "https://www.themadisonrecord.com/2025/09/24/17-students-madison-qualify-national-merit-scholarship-semifinalists/" },
+    { "label": "Huntsville-area National Merit semifinalists by school (Huntsville/Madison County Chamber, Sept 20, 2021; dated)", "url": "https://hsvchamber.org/?p=2588" },
+    { "label": "Randolph School National Merit honorees (page returned 403; count seen only in search results)", "url": "https://www.randolphschool.net/national-merit-honorees" },
+    { "label": "AHSAA 2026-27 Handbook: Sanctioned Sports table (volleyball girls only) and Sports Under Jurisdiction plan", "url": "https://www.ahsaa.com/Portals/0/Publications/2026-2027/J011687%20Handbookweb.pdf" },
+    { "label": "AHSAA volleyball page (fall season, 2026 dates)", "url": "https://www.ahsaa.com/sports/volleyball" },
+    { "label": "Petition asking AHSAA to sanction boys high school volleyball (Change.org, created Sept 17, 2024)", "url": "https://www.change.org/p/breaking-barriers-for-boys-by-sanctioning-boys-high-school-volleyball" }
+  ],
+  "selectionNotes": "Niche.com returned 403, so Niche ranks are from Stacker's republication of the 2027 lists. No statewide school-by-school National Merit list for the 2027 program (announced Sept 2026) was found; counts used are for the 2026 program or older and are labelled. Harvard/Stanford/MIT evidence is thin: only Indian Springs (Stanford and MIT matriculations, Harvard acceptance, classes of 2022-26, no counts) and ASMS (2 to MIT, class of 2026) were verified; Altamont's and Randolph's own pages returned 403. Considered and left out: The Montgomery Academy (Niche 2027 #4 private, A+, no second source opened), Alabama School of Fine Arts (Niche #5 public, A+), Alabama School of Cyber Technology and Engineering (Niche #3 public, A+), Bob Jones HS (18 and 11 National Merit semifinalists in the 2025 and 2026 programs, but Niche #15 public and outside the U.S. News top 10), Saint James School (Niche #5 private), Spain Park HS (Niche #10, U.S. News #7), Hewitt-Trussville HS (U.S. News #5). The tenth slot (James Clemens) is a close call against these. Order is a judgement across the sources, not a single published ranking."
+}
