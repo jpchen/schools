@@ -1,0 +1,1508 @@
+{
+ "state": "HI",
+ "part": 1,
+ "schools": [
+  {
+   "id": "hi-iolani-school",
+   "name": "'Iolani School",
+   "state": "HI",
+   "city": "Honolulu",
+   "metro": "Honolulu",
+   "website": "https://www.iolani.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal (historically related)",
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 2300,
+   "enrollmentHS": null,
+   "gradClassSize": 288,
+   "tuition": {
+    "day": 32890,
+    "boarding": 74000,
+    "lower": 32890,
+    "year": "2026-27",
+    "note": "One day tuition for kindergarten through grade 12. Boarding figure is the school's combined \"Tuition and Boarding\" cost; books and fees are extra."
+   },
+   "hsm": {
+    "harvard": 4,
+    "stanford": 2,
+    "mit": 2,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Published as bands, not counts: the 2026-27 Report to Colleges lists colleges with two or more matriculants from the classes of 2023-2026 and prints those with four or more in red bold. Harvard is bold (4 or more); Stanford and MIT are listed but not bold (2 or 3 each). In the previous report (classes of 2022-2025) Harvard and MIT were both bold and Stanford was not.",
+    "source": "https://www.iolani.org/uploaded/ACADEMICS/CCO/2026-27_Report_to_Colleges_digital.pdf"
+   },
+   "classSize": 16,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 23,
+     "year": 2027,
+     "source": "https://www.iolani.org/uploaded/ACADEMICS/CCO/2026-27_Report_to_Colleges_digital.pdf"
+    },
+    "apCount": 28,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Hawaii (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#2 private high school in Hawaii, 2027 list); Niche's national rank could not be opened (niche.com blocked), so a higher level could not be verified. 23 of 288 seniors in the class of 2027 are National Merit semifinalists (8%), the most in Hawaii (63 statewide). The school publishes no overall SAT average, only medians by GPA band (top band of 68 students: EBRW 720 / Math 740). In 2026, 1,464 AP exams were written with 45% scoring 5 and 35% scoring 4. AP count is of the distinct AP subjects in the report's 2026-27 enrollment table."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, Multivariable Calculus, Ordinary Differential Equations, AP Statistics",
+    "via": null,
+    "source": "https://www.iolani.org/uploaded/ACADEMICS/CCO/2026-27_Report_to_Colleges_digital.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The 2026-27 course catalogue math sequence puts grade 8 in Algebra 1 or Algebra 1 Honors (grade 7 is Pre-Algebra); geometry begins in grade 9.",
+    "source": "https://www.iolani.org/uploaded/PDF/2026-27_Course_Catalogue.pdf"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Fields boys' varsity, JV and two intermediate teams in the ILH. Not in the HHSAA state tournament field in 2024, 2025 or 2026; last state titles were 2003 and 2008.",
+    "source": "https://www.iolani.org/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: orchestra (five levels), concert/symphonic/marching bands and wind ensemble, stage band, chorus, dance (jazz/ballet and hula), theater and musical theatre, plus ceramics, drawing, painting, photography and AP Studio Art. The school reports 46% of students take part in performing arts.",
+    "source": "https://www.iolani.org/uploaded/ACADEMICS/CCO/2026-27_Report_to_Colleges_digital.pdf"
+   },
+   "highlights": "Hawaii's largest group of National Merit semifinalists (23 of the state's 63 for the class of 2027), with multivariable calculus and differential equations taught on campus.",
+   "sources": [
+    {
+     "label": "'Iolani 2026-27 Report to Colleges (class of 2027 profile, National Merit, AP, course offerings, matriculation 2023-2026)",
+     "url": "https://www.iolani.org/uploaded/ACADEMICS/CCO/2026-27_Report_to_Colleges_digital.pdf"
+    },
+    {
+     "label": "'Iolani 2025-26 Report to Colleges (matriculation 2022-2025)",
+     "url": "https://www.iolani.org/uploaded/ACADEMICS/CCO/2024-25/2025-26_Report_to_Colleges.pdf"
+    },
+    {
+     "label": "Report to Colleges landing page",
+     "url": "https://www.iolani.org/academics/college-counseling/iolani-school-profile"
+    },
+    {
+     "label": "Day student tuition 2026-27",
+     "url": "https://www.iolani.org/admission/day/day-student-tuition"
+    },
+    {
+     "label": "Boarding student costs 2026-27",
+     "url": "https://www.iolani.org/admission/boarding/tuition-financial-aid"
+    },
+    {
+     "label": "2026-27 Course Catalogue (math sequence by grade)",
+     "url": "https://www.iolani.org/uploaded/PDF/2026-27_Course_Catalogue.pdf"
+    },
+    {
+     "label": "Athletics team list (boys volleyball varsity, JV, intermediate)",
+     "url": "https://www.iolani.org/athletics/teams"
+    },
+    {
+     "label": "HHSAA boys volleyball tournament record book (champions by year, both divisions)",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/record_book"
+    },
+    {
+     "label": "HHSAA 2026 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-I"
+    },
+    {
+     "label": "HHSAA 2025 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-I"
+    },
+    {
+     "label": "HHSAA 2024 Division I boys volleyball results",
+     "url": "https://hhsaa.org/sports/volleyball_boys/schedule_results/2023-2024/HHSAA-d1"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Hawaii via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/hawaii/best-private-high-schools-hawaii"
+    },
+    {
+     "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island)",
+     "url": "https://www.thegardenisland.com/?p=425654"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "classSize",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "hi-punahou-school",
+   "name": "Punahou School",
+   "state": "HI",
+   "city": "Honolulu",
+   "metro": "Honolulu",
+   "website": "https://www.punahou.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 3744,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 34230,
+    "boarding": null,
+    "lower": 34230,
+    "year": "2026-27",
+    "note": "The school publishes a single tuition figure for the 2026-2027 school year."
+   },
+   "hsm": {
+    "harvard": 13,
+    "stanford": 10,
+    "mit": 4,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From Punahou's Advanced Schooling page: institutions attended by two or more graduates over the classes of 2023, 2024, 2025 and 2026, with counts in parentheses.",
+    "source": "https://www.punahou.edu/life-at-punahou/student-services/counseling/college-counseling/advanced-schooling"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 19,
+     "year": 2027,
+     "source": "https://www.thegardenisland.com/?p=425654"
+    },
+    "apCount": 19,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Hawaii (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#3 private high school in Hawaii, 2027 list); Niche's national rank could not be opened, and the school's Academic Profile page publishes no SAT/ACT averages or class size (it is an image carousel). 19 National Merit semifinalists in the class of 2027, second in the state. AP count is the 19 AP courses taught on campus in the Academy grade 12 course listing for 2026-27 (15 named AP courses plus AP-level French, Japanese, Mandarin and Spanish); five more AP courses are offered through Global Online Academy, and AP courses taken only before grade 12 are not in that listing, so it may undercount."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: AP Calculus AB, AP Calculus BC, AP Statistics. Through Global Online Academy: Multivariable Calculus I and II, Linear Algebra, Number Theory",
+    "via": "online consortium (Global Online Academy) for everything beyond AP Calculus BC",
+    "source": "https://www.punahou.edu/ftpimages/1406/download/download_11539337.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Grade 8 math placement not found on the pages opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 4,
+    "text": "HHSAA Division I state champion in 2025 and runner-up in 2024 (to Kamehameha-Kapalama) and 2026 (to Moanalua in five sets). Also champion in 2019, 2022 and 2023. Fields two varsity, two JV and three intermediate boys' teams.",
+    "source": "https://hhsaa.org/sports/volleyball_boys/tournament/record_book"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full K-12 program: Academy bands, choirs and orchestras, guitar, Hawaiian music, theatre productions, visual and fine arts with an on-campus gallery, plus a co-curricular Music School and a Dance School the school describes as one of Hawaii's largest dance academies.",
+    "source": "https://www.punahou.edu/the-arts"
+   },
+   "highlights": "One of the country's largest independent schools (3,700+ students) and the dominant boys' volleyball program in Hawaii; 13 Harvard, 10 Stanford and 4 MIT enrollments from the classes of 2023-2026.",
+   "sources": [
+    {
+     "label": "Advanced Schooling: colleges attended by classes of 2023-2026, with counts",
+     "url": "https://www.punahou.edu/life-at-punahou/student-services/counseling/college-counseling/advanced-schooling"
+    },
+    {
+     "label": "Tuition and Financial Aid 2026-27",
+     "url": "https://www.punahou.edu/admissions/tuition-and-financial-aid"
+    },
+    {
+     "label": "Academy Course Listing at a glance, grade 12, 2026-27 (math, AP, Global Online Academy courses)",
+     "url": "https://www.punahou.edu/ftpimages/1406/download/download_11539337.pdf"
+    },
+    {
+     "label": "Academy course listings and department descriptions",
+     "url": "https://www.punahou.edu/page/curriculum-detail?fromId=265426"
+    },
+    {
+     "label": "Volleyball program page (boys teams; HHSAA tournament since 1969)",
+     "url": "https://www.punahou.edu/athletics/sports-programs/volleyball"
+    },
+    {
+     "label": "The Arts",
+     "url": "https://www.punahou.edu/the-arts"
+    },
+    {
+     "label": "About Punahou (enrollment exceeds 3,700)",
+     "url": "https://www.punahou.edu/about"
+    },
+    {
+     "label": "Academic Profile page (no statistics published)",
+     "url": "https://www.punahou.edu/about/academic-profile"
+    },
+    {
+     "label": "HHSAA boys volleyball tournament record book (champions by year, both divisions)",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/record_book"
+    },
+    {
+     "label": "HHSAA 2026 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-I"
+    },
+    {
+     "label": "HHSAA 2025 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-I"
+    },
+    {
+     "label": "HHSAA 2024 Division I boys volleyball results",
+     "url": "https://hhsaa.org/sports/volleyball_boys/schedule_results/2023-2024/HHSAA-d1"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Hawaii via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/hawaii/best-private-high-schools-hawaii"
+    },
+    {
+     "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island)",
+     "url": "https://www.thegardenisland.com/?p=425654"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.apCount corrected 16 -> 19: the grade 12 course listing names 15 on-campus AP courses plus four AP languages (five further AP courses are via Global Online Academy)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "grades",
+     "gender",
+     "boarding",
+     "arts",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "hi-seabury-hall",
+   "name": "Seabury Hall",
+   "state": "HI",
+   "city": "Makawao",
+   "metro": null,
+   "website": "https://www.seaburyhall.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal (member, National Association of Episcopal Schools)",
+   "grades": "5-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 541,
+   "enrollmentHS": 301,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 28376,
+    "boarding": null,
+    "lower": 28376,
+    "year": "2026-27",
+    "note": "One tuition for grades 5-12; includes lunch and the 1:1 iPad program fee."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT counts published. The college counseling page for colleges lists the School Profile as 'Coming soon'.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2027,
+     "source": "https://www.thegardenisland.com/?p=425654"
+    },
+    "apCount": 22,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Hawaii (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#6 private high school in Hawaii, 2027 list). 4 National Merit semifinalists in the class of 2027, third in the state, from an upper school of 301. No SAT/ACT averages found: the school profile is not posted. 22 AP courses in the 2026-27 catalog, including AP Seminar and AP Research."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, Introductory Calculus, AP Calculus AB, AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://www.seaburyhall.org/ftpimages/1028/download/download_11384800.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The 2026-27 catalog lists General Math, Pre-Algebra, Integrated Math and Algebra 1 (1 credit) as middle school (grades 6-8) math courses; no middle school geometry course is listed. The catalog does not tie Algebra 1 to a specific grade.",
+    "source": "https://www.seaburyhall.org/ftpimages/1028/download/download_11384800.pdf"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "HHSAA Division II state tournament qualifier in 2025 as the #3 seed: won its quarterfinal, lost the semifinal and finished 4th. Not in the 2024 or 2026 field. Division II state champion in 2010.",
+    "source": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-II"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: band, chorus, dance through advanced training levels, music theater, theater tech, photography and design, AP Art and AP Music Theory. The school lists 'Outstanding Arts Education School, Hawaii Alliance for Arts Education' among its recognitions.",
+    "source": "https://www.seaburyhall.org/ftpimages/1028/download/download_11384800.pdf"
+   },
+   "highlights": "Grades 5-12 day school on Maui with the most National Merit semifinalists outside Honolulu (4 in the class of 2027).",
+   "sources": [
+    {
+     "label": "Quick Facts (enrollment 2025-26, ratio, memberships, recognitions)",
+     "url": "https://www.seaburyhall.org/about/quick-facts"
+    },
+    {
+     "label": "Tuition & Costs 2026-2027",
+     "url": "https://www.seaburyhall.org/admissions/tuition--costs"
+    },
+    {
+     "label": "Course Catalog 2026-2027 (math, AP, arts, middle school)",
+     "url": "https://www.seaburyhall.org/ftpimages/1028/download/download_11384800.pdf"
+    },
+    {
+     "label": "College counseling page for colleges (School Profile coming soon)",
+     "url": "https://www.seaburyhall.org/academics/college-counseling/for-our-college-and-university-ohana"
+    },
+    {
+     "label": "Athletic team pages",
+     "url": "https://www.seaburyhall.org/athletics/athletic-team-pages"
+    },
+    {
+     "label": "HHSAA 2025 Division II boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-II"
+    },
+    {
+     "label": "HHSAA boys volleyball tournament record book (champions by year, both divisions)",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/record_book"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Hawaii via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/hawaii/best-private-high-schools-hawaii"
+    },
+    {
+     "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island)",
+     "url": "https://www.thegardenisland.com/?p=425654"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math8 corrected level 1 -> 2: the catalog's grades 6-8 section lists Integrated Math and a for-credit middle school Algebra 1, not only General Math and Pre-Algebra"
+    ],
+    "confirmed": [
+     "hsm (none published; profile 'Coming soon')",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "enrollmentHS",
+     "studentTeacherRatio",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "hi-le-jardin-academy",
+   "name": "Le Jardin Academy",
+   "state": "HI",
+   "city": "Kailua",
+   "metro": "Honolulu",
+   "website": "https://www.lejardinacademy.org",
+   "control": "private",
+   "kind": "International",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 924,
+   "enrollmentHS": 296,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 29870,
+    "boarding": null,
+    "lower": 29440,
+    "year": "2026-27",
+    "note": "Grades 6-12 $29,870; grades K-5 $29,440; junior kindergarten $21,500; pre-kindergarten $19,710."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": null,
+    "window": "2021-23",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's '2021-2023 LJA Student Matriculation' list, which gives a count in parentheses for colleges with more than one student: Harvard College appears without a count (one student). Stanford and MIT do not appear on it, but the list does not state that it is complete, so they are recorded as unknown rather than 0. This is the newest counted list found. The 2026 School Profile's undated 'College Attendance - A History' list is alphabetical without counts.",
+    "source": "https://www.lejardinacademy.org/uploaded/College_Corner/2021-2023_Student_Matriculation.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2027,
+     "source": "https://www.thegardenisland.com/?p=425654"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Hawaii (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#4 private high school in Hawaii, 2027 list). No AP courses: every student is in the IB programme for their grade (PYP, MYP, then the Diploma Programme in grades 11-12), and the 2026 profile reports 100% of the class enrolled in the IB Diploma Programme. The profile publishes no SAT/ACT or IB score averages. No student on the class of 2027 National Merit semifinalist list."
+   },
+   "math": {
+    "level": null,
+    "courses": "IB DP Mathematics: Analysis and Approaches, or Applications and Interpretation (the school profile does not say whether Analysis and Approaches is offered at Higher Level)",
+    "via": null,
+    "source": null
+   },
+   "math8": {
+    "level": null,
+    "text": "Grade 8 is MYP mathematics; the pages opened do not say which course 8th graders take.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 3,
+    "text": "HHSAA Division II state champion in 2026 (beat Pearl City 3-0 in the final as the #1 seed), Division II runner-up in 2024 (lost to University 3-2) and 3rd place in 2025. Plays in the ILH.",
+    "source": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-II"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, chorus, theater and visual art in grades 9-10 and IB DP Music, Theater and Visual Arts in grades 11-12; a new Arts & Innovation Center houses art and design space.",
+    "source": "https://drive.google.com/file/d/1wQFQwwQ6n43Nk-Z4_1qvU8gU5HEg5eHc/view"
+   },
+   "highlights": "Hawaii's only full-continuum IB World School (PYP, MYP, DP) and the 2026 Division II state champion in boys' volleyball.",
+   "sources": [
+    {
+     "label": "School Profile 2026 (enrollment, IB curriculum, athletics, college attendance history)",
+     "url": "https://drive.google.com/file/d/1wQFQwwQ6n43Nk-Z4_1qvU8gU5HEg5eHc/view"
+    },
+    {
+     "label": "2021-2023 LJA Student Matriculation list",
+     "url": "https://www.lejardinacademy.org/uploaded/College_Corner/2021-2023_Student_Matriculation.pdf"
+    },
+    {
+     "label": "College Corner page (links to profile and matriculation list)",
+     "url": "https://www.lejardinacademy.org/fs/pages/149"
+    },
+    {
+     "label": "Tuition for 2026-2027",
+     "url": "https://www.lejardinacademy.org/admissions/tuition"
+    },
+    {
+     "label": "Diploma Programme page",
+     "url": "https://www.lejardinacademy.org/academics/dp"
+    },
+    {
+     "label": "Athletics page (83 teams across 14 ILH sports)",
+     "url": "https://www.lejardinacademy.org/athletics"
+    },
+    {
+     "label": "HHSAA 2026 Division II boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-II"
+    },
+    {
+     "label": "HHSAA 2025 Division II boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-II"
+    },
+    {
+     "label": "HHSAA 2024 Division II boys volleyball results",
+     "url": "https://hhsaa.org/sports/volleyball_boys/schedule_results/2023-2024/HHSAA-d2"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Hawaii via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/hawaii/best-private-high-schools-hawaii"
+    },
+    {
+     "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island)",
+     "url": "https://www.thegardenisland.com/?p=425654"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.stanford 0 -> null and hsm.mit 0 -> null: absent from the 2021-2023 matriculation list, but the list makes no claim to be complete (brief requires that for a 0)"
+    ],
+    "confirmed": [
+     "hsm.harvard",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "grades",
+     "math (level not determinable)",
+     "arts",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "hi-hawaii-preparatory-academy",
+   "name": "Hawai'i Preparatory Academy",
+   "state": "HI",
+   "city": "Kamuela",
+   "metro": null,
+   "website": "https://www.hpa.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 614,
+   "enrollmentHS": 381,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 37500,
+    "boarding": 74800,
+    "lower": 29000,
+    "year": "2026-27",
+    "note": "Day: K-5 $29,000, grades 6-8 $32,500, grades 9-12 $37,500. Seven-day boarding (grades 9-12 and postgraduate): $74,800 domestic, $68,300 for Hawaii residents, $87,900 international."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 2,
+    "mit": null,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Class of 2026 only, from HPA's own 'College Placement List for the Class of 2026' on its Celebrating Our Graduates page: Stanford University (2). Harvard and MIT are not on the list, but the page says it is 'as of May 8, 2026' and 'will continue to be updated as decisions are finalized', so it is not a complete list and they are recorded as unknown rather than 0. HPA's School Profile 2025-26 names Harvard College, MIT and Stanford on a 'representative' five-year matriculation list without counts.",
+    "source": "https://www.hpa.edu/?p=79138"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 22.1,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2027,
+     "source": "https://www.thegardenisland.com/?p=425654"
+    },
+    "apCount": 17,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Private High School in Hawaii (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 rests only on Niche (#7 private high school in Hawaii, 2027 list). The school's own test scores are much lower: the School Profile 2025-26 gives class of 2025 SAT section averages of 542 reading/writing and 518 math and a total-score middle 50% of 1066-1204, but no composite average (the section averages sum to 1060, below the published 25th percentile, so no composite is recorded), and an ACT composite of 22.1, which alone would be level 1. 17 AP courses with 313 exams in 2023-24, 82% scoring 3 or higher. 2 National Merit semifinalists in the class of 2027."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus, Calculus, AP Calculus AB, AP Calculus BC, Multivariable Calculus, AP Statistics",
+    "via": null,
+    "source": "https://www.hpa.edu/assets/2026/06/School-Profile-2025-26.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement not found on the pages opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "HHSAA Division II state tournament qualifier in 2025 as the #5 seed: lost the quarterfinal to eventual champion Radford and won the consolation bracket for 5th place. Not in the 2024 or 2026 field.",
+    "source": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-II"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Ensemble orchestra and band, musicianship and songwriting, theatre and technical theater, drawing, painting, printmaking, digital media and cinema; the school also runs the Isaacs Art Center gallery.",
+    "source": "https://www.hpa.edu/assets/2026/06/School-Profile-2025-26.pdf"
+   },
+   "highlights": "Big Island day and boarding school (43% of the upper school boards; students from 23 countries) with multivariable calculus on campus.",
+   "sources": [
+    {
+     "label": "Celebrating Our Graduates: College Placement List for the Class of 2026 (as of May 8, 2026)",
+     "url": "https://www.hpa.edu/?p=79138"
+    },
+    {
+     "label": "School Profile 2025-26 (enrollment, test scores, courses, AP, matriculation list)",
+     "url": "https://www.hpa.edu/assets/2026/06/School-Profile-2025-26.pdf"
+    },
+    {
+     "label": "Tuition 2026-2027",
+     "url": "https://www.hpa.edu/admissions/affording-hpa/tuition/"
+    },
+    {
+     "label": "At a Glance",
+     "url": "https://www.hpa.edu/about/at-a-glance/"
+    },
+    {
+     "label": "Upper School teams (Volleyball/Boys listed)",
+     "url": "https://www.hpa.edu/athletics/upper-school-teams/"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.hpa.edu/arts/music/"
+    },
+    {
+     "label": "HPA class of 2026 college placement, tabulated by College Transitions from the school's list",
+     "url": "https://www.collegetransitions.com/blog/hawaii-preparatory-academy-college-matriculation-2026/"
+    },
+    {
+     "label": "HHSAA 2025 Division II boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-II"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Hawaii via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/hawaii/best-private-high-schools-hawaii"
+    },
+    {
+     "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island)",
+     "url": "https://www.thegardenisland.com/?p=425654"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.harvard 0 -> null and hsm.mit 0 -> null: the school's class of 2026 placement list says it is still being updated, so absence is not a confirmed zero",
+     "hsm.source changed from the College Transitions tabulation to HPA's own placement list page, which shows Stanford University (2)",
+     "academics.satAvg 1060 -> null: the profile publishes section averages and a total mid-50% range (1066-1204) but no composite average; the summed figure is inconsistent with the published range"
+    ],
+    "confirmed": [
+     "hsm.stanford",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "enrollmentHS",
+     "grades",
+     "boarding",
+     "arts",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "hi-mid-pacific-institute",
+   "name": "Mid-Pacific Institute",
+   "state": "HI",
+   "city": "Honolulu",
+   "metro": "Honolulu",
+   "website": "https://www.midpac.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1412,
+   "enrollmentHS": 706,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 33315,
+    "boarding": null,
+    "lower": 33315,
+    "year": "2026-27",
+    "note": "One tuition for preschool through grade 12."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Class of 2026 only. The school's 'Class of 2026 Admits and Matriculations' sheet (marked 'Accurate as of 5/24') lists the colleges that admitted graduates, with matriculations in bold; Harvard, Stanford and MIT are not on it, as admits or matriculations. No multi-year list is published.",
+    "source": "https://resources.finalsite.net/images/v1780684993/midpacedu/wbprcdobpeqhxnh66nhx/ClassOf2026_CollegeMatriculations.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2027,
+     "source": "https://www.thegardenisland.com/?p=425654"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#9 Best Private High School in Hawaii (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 rests only on Niche (#9 private high school in Hawaii, 2027 list). The school's 2026-27 Report to Colleges gives an SAT middle 50% of 1030-1225 (no average), which is level 1-2 territory. No AP courses: advanced work is the IB Diploma Programme (67 junior and senior diploma candidates; about 80% of seniors take at least one IB course; 72% five-year average diploma pass rate). No student on the class of 2027 National Merit semifinalist list."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Mathematics: Analysis and Approaches HL and SL, IB Mathematics: Applications and Interpretation SL, Calculus, Advanced Math Analysis: Calculus with Probability, Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1792533994/midpacedu/ivrghj7r5eco9jcebvsq/2026-2027_ReportToColleges.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement not found on the pages opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 3,
+    "text": "HHSAA Division I state semifinalist in 2026: won a first-round match, upset #3 seed Maui in the quarterfinal, lost to eventual champion Moanalua and finished 4th. Not in the 2024 or 2025 field. Fields varsity, JV and intermediate boys' teams.",
+    "source": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-I"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Mid-Pacific School of the Arts (MPSA) certificate program: intensive pre-professional training in dance, hula, instrumental music, theatre and film, musical theatre, media and visual arts; the 2026-27 report counts grade 9-12 certificate students by discipline (dance 53, theatre/film 28, music 16, hula 16). IB Dance, Theatre, Visual Arts and Film are also offered.",
+    "source": "https://resources.finalsite.net/images/v1792533994/midpacedu/ivrghj7r5eco9jcebvsq/2026-2027_ReportToColleges.pdf"
+   },
+   "highlights": "IB Diploma school whose School of the Arts runs certificate programs in dance, hula, music, theatre and film.",
+   "sources": [
+    {
+     "label": "Report to Colleges 2026-2027, class of 2027 (enrollment, SAT range, IB data, course offerings, MPSA)",
+     "url": "https://resources.finalsite.net/images/v1792533994/midpacedu/ivrghj7r5eco9jcebvsq/2026-2027_ReportToColleges.pdf"
+    },
+    {
+     "label": "Class of 2026 Admits and Matriculations",
+     "url": "https://resources.finalsite.net/images/v1780684993/midpacedu/wbprcdobpeqhxnh66nhx/ClassOf2026_CollegeMatriculations.pdf"
+    },
+    {
+     "label": "College Counseling page (links to both documents)",
+     "url": "https://www.midpac.edu/academics/high-school/college-counseling"
+    },
+    {
+     "label": "Tuition and Financial Aid 2026-2027",
+     "url": "https://www.midpac.edu/admissions/tuition-and-financial-aid"
+    },
+    {
+     "label": "International Baccalaureate page (IB course list)",
+     "url": "https://www.midpac.edu/academics/international-baccalaureate"
+    },
+    {
+     "label": "Athletics (Volleyball Boys Varsity, JV, Intermediate)",
+     "url": "https://www.midpac.edu/athletics"
+    },
+    {
+     "label": "HHSAA 2026 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-I"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Hawaii via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/hawaii/best-private-high-schools-hawaii"
+    },
+    {
+     "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island)",
+     "url": "https://www.thegardenisland.com/?p=425654"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics (SAT mid-50% 1030-1225, IB figures)",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "enrollmentHS",
+     "grades",
+     "arts",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "hi-kalani-high-school",
+   "name": "Kalani High School",
+   "state": "HI",
+   "city": "Honolulu",
+   "metro": "Honolulu",
+   "website": "https://www.kalanihighschool.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Hawaii DOE zoned high school; the school profile says about 25% of students live outside the district boundaries and attend on a Geographic Exception",
+   "enrollment": 1435,
+   "enrollmentHS": 1435,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts published. The school profile's 'Class of 2025 Colleges/Universities List of Acceptances' does not include Harvard, Stanford or MIT, but the list does not claim to be complete.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public district school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1167,
+    "actAvg": 19.2,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2027,
+     "source": "https://www.thegardenisland.com/?p=425654"
+    },
+    "apCount": 17,
+    "nicheGrade": "A",
+    "nicheRank": "#7 Best Public High School in Hawaii (Niche 2027, via Stacker)",
+    "usNewsRank": "#364 National, #1 Hawaii (2026-27)",
+    "text": "Level 3 on Niche (#7 public high school in Hawaii, 2027 list); US News ranks it #1 in Hawaii and #364 nationally for 2026-27, outside the top 250. The school's 2025-26 profile reports SAT means of 599 reading/writing and 568 math for the 132 students tested in 2024-25 (1167 combined) and an ACT composite of 19.2 for the whole junior class (329 tested). 17 AP courses counted in the 2025-26 catalog. 2 National Merit semifinalists in the class of 2027."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Calculus, AP Calculus (the 2025-26 school profile lists 'Calculus AB/BC' among AP courses; the 2025-26 course catalog describes a single 'Calculus-Advanced Placement' course without saying AB or BC); further math only through University of Hawaii dual credit",
+    "via": null,
+    "source": "https://drive.google.com/file/d/15jqz6bBGut-B29KwoY66UeGCWfRVryw5/view"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Fields boys' varsity and JV teams in the OIA. Not in the HHSAA state tournament field in 2024, 2025 or 2026; OIA playoff results were not checked.",
+    "source": "https://www.kalaniathletics.org/spring-sports/boys-volleyball/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert band, symphonic band and an audition-only wind ensemble, orchestra (four levels), chorus, ukulele, ceramics, drawing and painting, and AP Art 2D Design (2025-26 catalog).",
+    "source": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/80/2025/02/06065912/2025-26-Registration-Guide-and-Course-Catalog.pdf"
+   },
+   "highlights": "Ranked #1 in Hawaii by US News for 2026-27.",
+   "sources": [
+    {
+     "label": "US News 2026-2027 Best High Schools in Hawaii (Wayback snapshot Dec 7 2026; usnews.com itself would not load): state and national rank, grades 9-12 enrollment",
+     "url": "https://web.archive.org/web/20261207063427/https://www.usnews.com/education/best-high-schools/hawaii/rankings"
+    },
+    {
+     "label": "Kalani School Profile 2025-2026 (enrollment, SAT/ACT, AP list, dual credit, class of 2025 acceptances)",
+     "url": "https://drive.google.com/file/d/15jqz6bBGut-B29KwoY66UeGCWfRVryw5/view"
+    },
+    {
+     "label": "School Profile page",
+     "url": "https://www.kalanihighschool.org/about-kalani/school-profile/"
+    },
+    {
+     "label": "Registration Guide and Course Catalog 2025-26 (math, AP, music, art)",
+     "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/80/2025/02/06065912/2025-26-Registration-Guide-and-Course-Catalog.pdf"
+    },
+    {
+     "label": "Kalani Athletics: boys varsity volleyball",
+     "url": "https://www.kalaniathletics.org/spring-sports/boys-volleyball/"
+    },
+    {
+     "label": "HHSAA 2026 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-I"
+    },
+    {
+     "label": "HHSAA 2025 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-I"
+    },
+    {
+     "label": "HHSAA 2024 Division I boys volleyball results",
+     "url": "https://hhsaa.org/sports/volleyball_boys/schedule_results/2023-2024/HHSAA-d1"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Hawaii via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/hawaii/best-public-high-schools-hawaii"
+    },
+    {
+     "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island)",
+     "url": "https://www.thegardenisland.com/?p=425654"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.courses note added: level 2 rests on the school profile's 'Calculus AB/BC'; the course catalog itself lists one AP Calculus course without naming BC"
+    ],
+    "confirmed": [
+     "hsm (none published)",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "volleyball (program exists; no HHSAA appearance 2024-26)",
+     "enrollment",
+     "grades",
+     "arts",
+     "studentTeacherRatio",
+     "selective"
+    ]
+   }
+  },
+  {
+   "id": "hi-henry-j-kaiser-high-school",
+   "name": "Henry J. Kaiser High School",
+   "state": "HI",
+   "city": "Honolulu",
+   "metro": "Honolulu",
+   "website": "https://www.kaiserhighschoolhawaii.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Hawaii DOE zoned high school for the Kaiser Complex (Hawaii Kai); out-of-boundary students attend by Geographic Exception",
+   "enrollment": 1061,
+   "enrollmentHS": 1061,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT counts published; no school profile with a college list was found on the school site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public zoned school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://www.thegardenisland.com/?p=425654"
+    },
+    "apCount": 14,
+    "nicheGrade": "A-",
+    "nicheRank": "#8 Best Public High School in Hawaii (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,590 National, #4 Hawaii (2026-27)",
+    "text": "Level 3 on Niche (#8 public high school in Hawaii, 2027 list); US News ranks it #4 in Hawaii and #1,590 nationally for 2026-27. 3 National Merit semifinalists in the class of 2027, the most of any Hawaii public school. The school says it is Hawaii's only public high school authorized for all three IB programmes (Middle Years, Diploma, Career-related); the 2026-27 course guide lists 14 AP courses plus IB DP courses in at least nine subjects. No SAT/ACT averages found."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Precalculus, AP Calculus AB, IB Math Analysis & Approaches SL (two-year course)",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1MubE3f6q-QO7yg2zG4D1JESzMp4f-j_P/edit"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Boys' volleyball is on the school's spring sports list (OIA). Not in the HHSAA state tournament field in 2024, 2025 or 2026; OIA playoff results were not checked.",
+    "source": "https://www.kaiserhighschoolhawaii.org/apps/pages/index.jsp?uREC_ID=1057576&type=d"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band and orchestra at several levels, guitar and ukulele (three levels each), visual arts, AP 2D Design, and IB Film HL and IB Visual Arts HL (2026-27 course guide).",
+    "source": "https://docs.google.com/document/d/1DEllMJfpYZSh_u0WsyDk2-11UFTvb4Yy/edit"
+   },
+   "highlights": "Hawaii's only public high school authorized for the IB Middle Years, Diploma and Career-related programmes.",
+   "sources": [
+    {
+     "label": "US News 2026-2027 Best High Schools in Hawaii (Wayback snapshot Dec 7 2026; usnews.com itself would not load): state and national rank, grades 9-12 enrollment",
+     "url": "https://web.archive.org/web/20261207063427/https://www.usnews.com/education/best-high-schools/hawaii/rankings"
+    },
+    {
+     "label": "School Profile & History",
+     "url": "https://www.kaiserhighschoolhawaii.org/apps/pages/index.jsp?uREC_ID=992898&type=d&pREC_ID=1308558"
+    },
+    {
+     "label": "Course Guide SY 2026-2027 (hub document)",
+     "url": "https://docs.google.com/document/d/1XzlLyTMQjUOr4qn0mVxRXPUy5XCYHVQO/edit"
+    },
+    {
+     "label": "Course Guide 2026-27: Mathematics",
+     "url": "https://docs.google.com/document/d/1MubE3f6q-QO7yg2zG4D1JESzMp4f-j_P/edit"
+    },
+    {
+     "label": "Course Guide 2026-27: Advanced Courses (AP & IB)",
+     "url": "https://docs.google.com/document/d/11qbfTNdGdJpbXkhdgaoNGSOuF7uGNXJV/edit"
+    },
+    {
+     "label": "Course Guide 2026-27: Fine Arts - Performing Arts",
+     "url": "https://docs.google.com/document/d/1DEllMJfpYZSh_u0WsyDk2-11UFTvb4Yy/edit"
+    },
+    {
+     "label": "Advanced Courses page (AP, IB, Running Start)",
+     "url": "https://www.kaiserhighschoolhawaii.org/apps/pages/index.jsp?uREC_ID=1086652&type=d&pREC_ID=1372782"
+    },
+    {
+     "label": "Spring sports (Volleyball Boys listed)",
+     "url": "https://www.kaiserhighschoolhawaii.org/apps/pages/index.jsp?uREC_ID=1057576&type=d"
+    },
+    {
+     "label": "For College Admissions Officers page (no profile document found)",
+     "url": "https://www.kaiserhighschoolhawaii.org/apps/pages/index.jsp?uREC_ID=992944&type=d&pREC_ID=1363318"
+    },
+    {
+     "label": "HHSAA 2026 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-I"
+    },
+    {
+     "label": "HHSAA 2025 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-I"
+    },
+    {
+     "label": "HHSAA 2024 Division I boys volleyball results",
+     "url": "https://hhsaa.org/sports/volleyball_boys/schedule_results/2023-2024/HHSAA-d1"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Hawaii via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/hawaii/best-public-high-schools-hawaii"
+    },
+    {
+     "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island)",
+     "url": "https://www.thegardenisland.com/?p=425654"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (none published)",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "volleyball (program exists; no HHSAA appearance 2024-26)",
+     "math",
+     "enrollment",
+     "grades",
+     "arts",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "hi-island-school",
+   "name": "Island School",
+   "state": "HI",
+   "city": "Lihue",
+   "metro": null,
+   "website": "https://ischool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 430,
+   "enrollmentHS": 153,
+   "gradClassSize": 42,
+   "tuition": {
+    "day": 21918,
+    "boarding": null,
+    "lower": 21918,
+    "year": "2026-27",
+    "note": "One tuition for kindergarten through grade 12; pre-kindergarten is $14,910."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts published. The college counseling page names a sample of colleges that have accepted graduates (UC Berkeley, UCLA, Cornell, Vanderbilt, Notre Dame and others); Harvard, Stanford and MIT are not among those named.",
+    "source": null
+   },
+   "classSize": 17,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 1,
+    "satAvg": 1193,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2027,
+     "source": "https://www.thegardenisland.com/?p=425654"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#12 Best Private High School in Hawaii (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 1 on the school-published SAT average: 1193 for the class of 2024 (592 math, 601 reading/writing), just under the 1200 line for level 2 and the newest figure the school posts. Niche ranks it #12 among Hawaii private high schools (2027), outside the state top 10. 2 National Merit semifinalists in the class of 2027 from a senior class of about 42. AP exam averages for 2025-26 are above the national average in six of the seven subjects listed. The number of AP courses is not published; the school lists 'recent AP offerings' only."
+   },
+   "math": {
+    "level": null,
+    "courses": "AP Calculus AB, AP Statistics (from the school's 'Recent AP offerings' list and 2025-26 AP results table; no course catalog was found, so the ceiling is not confirmed)",
+    "via": null,
+    "source": "https://ischool.org/programs/high-school/"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement not found on the pages opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "HHSAA Division II state tournament qualifier in 2024 as the #3 seed: lost the quarterfinal to Le Jardin 3-2 and won the consolation bracket for 5th place. Not in the 2025 or 2026 field. Boys' volleyball is on the school's spring sports list (Kauai Interscholastic Federation).",
+    "source": "https://hhsaa.org/sports/volleyball_boys/schedule_results/2023-2024/HHSAA-d2"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Theater arts, music and visual arts are offered, mostly as elementary classes and middle and high school elective rotations; no band, orchestra or choir program is described on the arts page.",
+    "source": "https://ischool.org/programs/arts/"
+   },
+   "highlights": "Kauai's PK-12 independent school: about 430 students, a senior class of 42 and the island's only National Merit semifinalists in the class of 2027.",
+   "sources": [
+    {
+     "label": "By The Numbers (enrollment by division, class of 2026, class sizes, class of 2024 SAT, AP results 2025-26)",
+     "url": "https://ischool.org/about/by-the-numbers/"
+    },
+    {
+     "label": "High School program page (recent AP offerings)",
+     "url": "https://ischool.org/programs/high-school/"
+    },
+    {
+     "label": "Tuition 2026-2027",
+     "url": "https://ischool.org/admissions/tuition/"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://ischool.org/programs/college-counseling/"
+    },
+    {
+     "label": "Athletics (sports by season)",
+     "url": "https://ischool.org/programs/athletics/"
+    },
+    {
+     "label": "Arts",
+     "url": "https://ischool.org/programs/arts/"
+    },
+    {
+     "label": "HHSAA 2024 Division II boys volleyball results",
+     "url": "https://hhsaa.org/sports/volleyball_boys/schedule_results/2023-2024/HHSAA-d2"
+    },
+    {
+     "label": "HHSAA 2025 Division II boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-II"
+    },
+    {
+     "label": "HHSAA 2026 Division II boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-II"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Hawaii via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/hawaii/best-private-high-schools-hawaii"
+    },
+    {
+     "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island)",
+     "url": "https://www.thegardenisland.com/?p=425654"
+    }
+   ],
+   "dated": [
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math.level 1 -> null: no course catalog found; the only evidence is a 'Recent AP offerings' list, which the rubric does not accept as a catalog"
+    ],
+    "confirmed": [
+     "hsm (none published)",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "grades",
+     "arts",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "hi-mililani-high-school",
+   "name": "Mililani High School",
+   "state": "HI",
+   "city": "Mililani",
+   "metro": "Honolulu",
+   "website": "https://www.mililanihs.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Hawaii DOE district high school serving Mililani in Central Oahu",
+   "enrollment": 2367,
+   "enrollmentHS": 2367,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT counts published; no school profile with a college list was found on the school site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (public district school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2027,
+     "source": "https://www.thegardenisland.com/?p=425654"
+    },
+    "apCount": 28,
+    "nicheGrade": "A",
+    "nicheRank": "#1 Best Public High School in Hawaii (Niche 2027, via Stacker)",
+    "usNewsRank": "#824 National, #2 Hawaii (2026-27)",
+    "text": "Level 3 on Niche (#1 public high school in Hawaii, 2027 list); US News ranks it #2 in Hawaii and #824 nationally for 2026-27. 28 AP courses on the 'AP Courses' list in the Registration Guide 2026-2028, including AP Seminar and AP Research (AP Capstone), Physics C and Cybersecurity. No SAT/ACT averages found, and no student on the class of 2027 National Merit semifinalist list."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, Calculus 3 (continues from AP Calculus BC into vector algebra and vector-valued functions), AP Statistics",
+    "via": null,
+    "source": "https://4.files.edl.io/9f7f/10/31/25/210049-b1bf32bb-8624-461b-86b0-8c91adddcae2.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "HHSAA Division I state semifinalist and 3rd place in both 2024 and 2026; also qualified in 2025 (lost in the first round to Kamehameha-Kapalama in five sets). Fields JV and varsity boys' teams in the OIA.",
+    "source": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-I"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Marching band with color guard, symphony orchestra and string ensemble, chorus, guitar and piano, play production, ceramics, drawing and painting, AP Drawing and AP Music Theory (Registration Guide 2026-2028).",
+    "source": "https://4.files.edl.io/9f7f/10/31/25/210049-b1bf32bb-8624-461b-86b0-8c91adddcae2.pdf"
+   },
+   "highlights": "Niche's #1 public high school in Hawaii, with a post-BC Calculus 3 course and a boys' volleyball team that reached the Division I state semifinals in 2024 and 2026.",
+   "sources": [
+    {
+     "label": "US News 2026-2027 Best High Schools in Hawaii (Wayback snapshot Dec 7 2026; usnews.com itself would not load): state and national rank, grades 9-12 enrollment",
+     "url": "https://web.archive.org/web/20261207063427/https://www.usnews.com/education/best-high-schools/hawaii/rankings"
+    },
+    {
+     "label": "Registration Guide 2026-2028 (math sequence, AP courses, music and art electives)",
+     "url": "https://4.files.edl.io/9f7f/10/31/25/210049-b1bf32bb-8624-461b-86b0-8c91adddcae2.pdf"
+    },
+    {
+     "label": "Course Registration Information page",
+     "url": "https://www.mililanihs.org/apps/pages/index.jsp?uREC_ID=423055&type=d&pREC_ID=1078631"
+    },
+    {
+     "label": "Athletics page (Volleyball JV/Varsity Boys)",
+     "url": "https://www.mililanihs.org/apps/pages/index.jsp?uREC_ID=2127231&type=d"
+    },
+    {
+     "label": "HHSAA 2026 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2026/division-I"
+    },
+    {
+     "label": "HHSAA 2025 Division I boys volleyball bracket",
+     "url": "https://hhsaa.org/sports/volleyball_boys/tournament/2025/division-I"
+    },
+    {
+     "label": "HHSAA 2024 Division I boys volleyball results",
+     "url": "https://hhsaa.org/sports/volleyball_boys/schedule_results/2023-2024/HHSAA-d1"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Hawaii via Stacker (rank, grade, enrollment, ratio)",
+     "url": "https://stacker.com/stories/hawaii/best-public-high-schools-hawaii"
+    },
+    {
+     "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island)",
+     "url": "https://www.thegardenisland.com/?p=425654"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.apCount corrected 27 -> 28: the guide's AP Courses list has 28 entries"
+    ],
+    "confirmed": [
+     "hsm (none published)",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "volleyball",
+     "math",
+     "enrollment",
+     "grades",
+     "arts",
+     "studentTeacherRatio"
+    ]
+   }
+  }
+ ]
+}

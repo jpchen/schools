@@ -1,0 +1,124 @@
+{
+  "state": "HI",
+  "target": 10,
+  "schools": [
+    {
+      "name": "'Iolani School",
+      "city": "Honolulu",
+      "control": "private",
+      "why": "Most National Merit semifinalists in Hawaii: 23 of the state's 63 for the class of 2027 (Star-Advertiser list via The Garden Island) and 22 of 60 for the class of 2026 (school's 2025-26 Report to Colleges, senior class 287). Niche 2027 #2 private high school in HI, A+, and #1 on the combined Niche list published Aug 2026. Report to Colleges lists Harvard and MIT in bold (4 or more matriculants each, classes of 2022-2025) and Stanford (2 or more); on-campus Multivariable Calculus and Ordinary Differential Equations; average class size 16. K-12, day and boarding."
+    },
+    {
+      "name": "Punahou School",
+      "city": "Honolulu",
+      "control": "private",
+      "why": "19 National Merit semifinalists in the class of 2027, second in the state. Niche 2027 #3 private high school in HI, A+ (#2 on the combined Aug 2026 list). Punahou's Advanced Schooling list for classes of 2023-2026, as tabulated by College Transitions (read Dec 17 2026): 13 Harvard, 10 Stanford, 4 MIT enrollments. Boys' volleyball: HHSAA Division I runner-up in 2024 and 2026, 40 state titles per Hawaii News Now. K-12 day."
+    },
+    {
+      "name": "Seabury Hall",
+      "city": "Makawao",
+      "control": "private",
+      "why": "4 National Merit semifinalists in the class of 2027, third in the state and the most outside Honolulu. Niche 2027 #6 private high school in HI, A+ (#5 on the combined Aug 2026 list). Grades 5-12 day school on Maui, Episcopal-affiliated. No school-published Harvard/Stanford/MIT counts found in this pass."
+    },
+    {
+      "name": "Le Jardin Academy",
+      "city": "Kailua",
+      "control": "private",
+      "why": "Niche 2027 #4 private high school in HI, A+ (#4 on the combined Aug 2026 list), 6:1 student-teacher ratio per Niche. IB World School (search results: full IB continuum, Diploma Programme authorized 2011; not yet confirmed on a page opened here). HHSAA Division II boys' volleyball runner-up in 2024 (hhsaa.org). No National Merit semifinalists in the class of 2027 list; no matriculation list found in this pass."
+    },
+    {
+      "name": "Hawai'i Preparatory Academy",
+      "city": "Kamuela",
+      "control": "private",
+      "why": "Niche 2027 #7 private high school in HI, A+; 2 National Merit semifinalists in the class of 2027. School Profile 2025-26: K-12 enrollment 614, upper school 381 with 164 boarders (43%); Multivariable Calculus on campus; Harvard, MIT and Stanford on its representative five-year matriculation list (no counts); 2 Stanford enrollments in the class of 2026 per College Transitions. Caveat from the same profile: class of 2025 SAT mid-50% 1066-1204 and ACT 22.1, so the academic level is modest by national standards. The state's largest boarding program on this list."
+    },
+    {
+      "name": "Mid-Pacific Institute",
+      "city": "Honolulu",
+      "control": "private",
+      "why": "Niche 2027 #9 private high school in HI, A+ (#6 on the combined Aug 2026 list); about 1,400 students PK-12, 9:1 student-teacher ratio per Niche. Offers the IB Diploma (search results cite the IBO directory, IB school since 1986; not yet confirmed on a page opened here). No National Merit semifinalists in the class of 2027 list and no school-published matriculation counts found in this pass."
+    },
+    {
+      "name": "Kalani High School",
+      "city": "Honolulu",
+      "control": "public",
+      "why": "Reported as #1 in Hawaii and #364 nationally in the US News 2026-2027 edition (from the US News search listing; usnews.com timed out on every fetch, so this needs confirming on the page). 2 National Merit semifinalists in the class of 2027. Niche 2027 #7 public high school in HI, grade A. Hawaii DOE zoned public."
+    },
+    {
+      "name": "Henry J. Kaiser High School",
+      "city": "Honolulu",
+      "control": "public",
+      "why": "3 National Merit semifinalists in the class of 2027, the most of any public school in Hawaii. Listed #4 in Hawaii in the US News 2026-2027 search listing (page itself timed out). Niche 2027 #8 public high school in HI, A-. Hawaii DOE zoned public."
+    },
+    {
+      "name": "Island School",
+      "city": "Lihue",
+      "control": "private",
+      "why": "2 National Merit semifinalists in the class of 2027 from a PK-12 school of 456 students (Niche figure), the only Kauai school on the semifinalist list. Niche 2027 #12 private high school in HI, A+ (#9 on the combined Aug 2026 list); 8:1 student-teacher ratio per Niche."
+    },
+    {
+      "name": "Mililani High School",
+      "city": "Mililani",
+      "control": "public",
+      "why": "Niche 2027 #1 public high school in Hawaii, and the only public school graded A+ on Niche's combined list published Aug 2026 (#14 overall). Listed #2 in Hawaii in the US News 2026-2027 search listing (page itself timed out). No National Merit semifinalists in the class of 2027 list. Near misses for this slot: Parker School, Kamuela (Niche 2027 #10 private, A+, 1 semifinalist), Kamehameha Schools Kapalama (1 semifinalist, Niche #22 private) and Asia Pacific International School, Hauula (Niche 2027 #1 private but 73 students and no school-published outcomes found)."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Hawaii High School Athletic Association (HHSAA)",
+    "since": "1969 (Punahou's athletics page says the HHSAA began hosting the state tournament in 1969; an HHSAA 2009 document seen only in search results calls that year's event the 40th annual, which would imply 1970)",
+    "season": "Spring",
+    "note": "hhsaa.org lists Boys Volleyball as a spring sport with Division I and Division II state tournaments and league play in the ILH, OIA, BIIF, KIF and MIL. Division I finals: 2024 Kamehameha-Kapalama beat Punahou (hhsaa.org); 2026 Moanalua beat Punahou in five sets, the first OIA champion since Roosevelt in 1979, with Punahou having won 11 of the previous 12 titles (Hawaii News Now, May 2026). Division II: 2024 University Laboratory School beat Le Jardin (hhsaa.org); a 2026 Le Jardin Division II title appears in an Aloha State Daily headline that was not opened. The 2025 champions and the first Division II year (a search snippet says 2005) were not confirmed on an opened page.",
+    "source": "https://hhsaa.org/sports/volleyball_boys"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Hawaii, top 25 (via Stacker, Sept 29 2026)",
+      "url": "https://stacker.com/stories/hawaii/best-private-high-schools-hawaii"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Hawaii, top 25 (via Stacker, Oct 16 2026)",
+      "url": "https://stacker.com/stories/hawaii/best-public-high-schools-hawaii"
+    },
+    {
+      "label": "Niche best high schools in Hawaii, public and private combined, top 25 (Stacker via The Garden Island, Aug 31 2026; Niche year not stated)",
+      "url": "https://www.thegardenisland.com/syndicated/best-high-schools-in-hawaii"
+    },
+    {
+      "label": "National Merit semifinalists by school, class of 2027, 63 statewide (Star-Advertiser list as carried by The Garden Island; staradvertiser.com returned 403)",
+      "url": "https://www.thegardenisland.com/?p=425654"
+    },
+    {
+      "label": "'Iolani School 2025-26 Report to Colleges (PDF): class of 2026 profile, National Merit, courses, 2022-2025 matriculation list",
+      "url": "https://www.iolani.org/uploaded/ACADEMICS/CCO/2024-25/2025-26_Report_to_Colleges.pdf"
+    },
+    {
+      "label": "Punahou matriculation, classes of 2023-2026 (College Transitions, from Punahou's Advanced Schooling page)",
+      "url": "https://www.collegetransitions.com/blog/punahou-school-college-matriculation-2023-2026/"
+    },
+    {
+      "label": "Hawai'i Preparatory Academy School Profile 2025-26 (PDF)",
+      "url": "https://www.hpa.edu/assets/2026/06/School-Profile-2025-26.pdf"
+    },
+    {
+      "label": "HPA class of 2026 college placement (College Transitions)",
+      "url": "https://www.collegetransitions.com/blog/hawaii-preparatory-academy-college-matriculation-2026/"
+    },
+    {
+      "label": "US News 2026-2027 Best High Schools in Hawaii (page timed out on every fetch; state order and Kalani's national rank taken from the search listing only - unverified)",
+      "url": "https://www.usnews.com/education/best-high-schools/hawaii/rankings"
+    },
+    {
+      "label": "HHSAA boys volleyball: spring season, D-I and D-II tournaments, 2024 finals",
+      "url": "https://hhsaa.org/sports/volleyball_boys"
+    },
+    {
+      "label": "Punahou athletics, volleyball: HHSAA state tournament began 1969; boys play in spring",
+      "url": "https://www.punahou.edu/athletics/sports-programs/volleyball"
+    },
+    {
+      "label": "2026 HHSAA Division I boys volleyball final: Moanalua over Punahou (Hawaii News Now)",
+      "url": "https://www.hawaiinewsnow.com/2026/05/18/moanalua-downs-volleyball-power-punahou-capture-first-di-state-championship/"
+    }
+  ]
+}
