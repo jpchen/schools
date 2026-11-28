@@ -1,0 +1,1492 @@
+{
+  "state": "MI",
+  "part": 1,
+  "schools": [
+    {
+      "id": "mi-cranbrook-schools",
+      "name": "Cranbrook Schools",
+      "state": "MI",
+      "city": "Bloomfield Hills",
+      "metro": "Detroit",
+      "website": "https://schools.cranbrook.edu",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 1650,
+      "enrollmentHS": 810,
+      "gradClassSize": 209,
+      "tuition": {
+        "day": 45800,
+        "boarding": 63000,
+        "lower": 29600,
+        "year": "2026-27",
+        "note": "Upper School (9-12) day $45,800, boarding $63,000. Senior Kindergarten $29,600; Lower School grades 1-5 $35,300; Middle School grades 6-8 $38,600."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2021-25",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Floors only, no counts. The college counseling page lists Harvard, Stanford and MIT among the \"Colleges Most Frequently Attended\" under \"Cranbrook Student College Attendance 2021-2025\", so each is at least 1 over the five classes; the true numbers are not published.",
+        "source": "https://schools.cranbrook.edu/academics/college-counseling"
+      },
+      "classSize": 16,
+      "studentTeacherRatio": 9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#57 Best Private High Schools in America (Niche 2027, rankings page via Wayback snapshot Oct 17, 2026); #1 Best Private High School in Michigan (2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level rests on Niche's national rank of #57 of 4,672 among Best Private High Schools in America (Niche rankings page, Wayback snapshot Oct 17, 2026; the same page shows #22 Best Private K-12 Schools in America). The 2025-26 school profile publishes no SAT/ACT averages or National Merit semifinalist counts; class of 2026 middle-50% GPA is 3.34-4.1. Six National Merit Scholarship winners in 2026 (Patch). The profile lists 22 AT/AP/Honors courses in math and science and 15 in humanities; the AP-only count is not stated."
+      },
+      "math": {
+        "level": 5,
+        "courses": "AP Calculus BC, Advanced Topics: Calculus II/III, Advanced Topics: Multivariable Calculus, Advanced Topics: Linear Algebra, Advanced Topics: Differential Equations, Advanced Topics: Group Theory, Advanced Topics: Analysis",
+        "via": null,
+        "source": "https://schools.cranbrook.edu/ftpimages/209/download/download_11662838.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Two middle school pathways; the accelerated one (Pre-Algebra, Algebra I, Geometry) reaches Geometry in 8th grade. Algebra II in 8th is not mentioned.",
+        "source": "https://schools.cranbrook.edu/academics/middle--grades-6-8"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's Upper School team list has girls' volleyball (varsity, JV, freshman) only; no boys' volleyball. MHSAA lists no approved boys' volleyball team for Cranbrook Kingswood in 2025-26.",
+        "source": "https://schools.cranbrook.edu/student-life/athletics/athletic-teams-and-programs"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Fine arts studios in ceramics, metalsmithing/jewelry, weaving and fiber arts (dedicated weaving studio), fashion design, sculpture, painting, photography; Symphony Band, Concert Band, Orchestra, Chamber Orchestra, Concert Choir, Madrigals, MasterSingers, dance and theatre. Students have access to the collections and staff of the Cranbrook Art Museum on the 319-acre campus.",
+        "source": "https://schools.cranbrook.edu/academics/upper--grades-9-12"
+      },
+      "highlights": "PK-12 day and boarding school on the 319-acre Cranbrook campus (33% of upper school students are residential); middle school is taught in single-gender boys' and girls' settings, the other divisions are coed.",
+      "sources": [
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://schools.cranbrook.edu/admissions/affording-cranbrook/affording-cranbrook"
+        },
+        {
+          "label": "Upper School profile 2025-26 (PDF)",
+          "url": "https://schools.cranbrook.edu/ftpimages/209/download/download_11662838.pdf"
+        },
+        {
+          "label": "College counseling (class of 2025, colleges most frequently attended 2021-2025)",
+          "url": "https://schools.cranbrook.edu/academics/college-counseling"
+        },
+        {
+          "label": "Admissions FAQ (enrollment, class size)",
+          "url": "https://schools.cranbrook.edu/admissions/frequently-asked-questions"
+        },
+        {
+          "label": "Upper School academics and arts",
+          "url": "https://schools.cranbrook.edu/academics/upper--grades-9-12"
+        },
+        {
+          "label": "Middle School (math pathways, single-gender)",
+          "url": "https://schools.cranbrook.edu/academics/middle--grades-6-8"
+        },
+        {
+          "label": "Athletic teams and programs",
+          "url": "https://schools.cranbrook.edu/student-life/athletics/athletic-teams-and-programs"
+        },
+        {
+          "label": "MHSAA: Cranbrook Kingswood boys volleyball 2025-26 (no approved team)",
+          "url": "https://www.mhsaa.com/schools/cranbrook/boys/varsity/volleyball/2025"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Michigan (via Stacker)",
+          "url": "https://www.stacker.com/michigan/best-private-high-schools-michigan"
+        },
+        {
+          "label": "2026 National Merit Scholarship winners by Michigan school (Patch)",
+          "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list"
+        },
+        {
+          "label": "Niche rankings page for Cranbrook Schools (Wayback snapshot Oct 17, 2026)",
+          "url": "https://web.archive.org/web/20261017010141/https://www.niche.com/k12/cranbrook-schools-bloomfield-hills-mi/rankings/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.level 3 -> 4: found Niche national rank #57 Best Private High Schools in America (2027) on an archived Niche rankings page; nicheRank and text updated, source added",
+          "hsm.note corrected: the college counseling list names Harvard, Stanford and MIT (not Yale as third); still no counts, so hsm stays null",
+          "arts.text: removed the unverified statement that a new Bailey Center for the Performing Arts 'has been announced' (the site only links it under Giving)",
+          "2026-12-31: added hsm floors (1+ each) from the 2021-2025 college attendance list"
+        ],
+        "confirmed": [
+          "tuition",
+          "volleyball",
+          "math",
+          "math8",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "mi-international-academy",
+      "name": "International Academy",
+      "state": "MI",
+      "city": "Bloomfield Hills",
+      "metro": "Detroit",
+      "website": "https://www.iatoday.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Application for residents of participating Oakland County districts; requires Algebra I before entry and passing the IA math and essay placement tests",
+      "enrollment": 1370,
+      "enrollmentHS": 1370,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Tuition-free public school."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No college matriculation list or school profile was found on the school website. The IA East student guidebook says only that students 'matriculate to the world's most selective universities'.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 33,
+          "year": 2018,
+          "source": "https://patch.com/michigan/novi/novi-high-scores-most-national-merit-semifinalists"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Public High School in Michigan (2027, via Stacker)",
+        "usNewsRank": "#12 National, #1 Michigan (2026-27)",
+        "text": "Level rests on the U.S. News 2026-27 national rank of #12 (#1 in Michigan; rankings page read via Wayback snapshot of Dec 7, 2026). Earlier editions: #8 nationally in the list reported April 30, 2024 (Fox 2 Detroit). All-IB school: every student takes the IB Middle Years and Diploma Programmes, so there are no AP courses. 33 National Merit semifinalists in the 2018 program (dated; no newer count found). SAT/ACT averages not found. Enrollment 1,370 is the figure shown by both U.S. News and Niche (via Stacker) and covers the three campuses (Okma in Bloomfield Hills, East in Troy, West in White Lake)."
+      },
+      "math": {
+        "level": 2,
+        "courses": "DP Mathematics Applications and Interpretation SL, DP Mathematics Analysis and Approaches SL, DP Mathematics Analysis and Approaches HL (after MYP Honors Integrated Mathematics 2 and 3)",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1xSqCt4MZib20aDHsTTpqL9OO7nBHEBg2/export?format=pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school runs no interscholastic athletics. The IA East 2025-26 student guidebook says athletics consist of informal campus-created club teams that play tournaments in activities such as basketball, volleyball and badminton (no boys' volleyball team is named), and that students compete in formal athletics at their sending high schools (IA East students at Troy High or Athens High).",
+        "source": "https://docs.google.com/document/d/1xSqCt4MZib20aDHsTTpqL9OO7nBHEBg2/export?format=pdf"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Per the IA East 2025-26 student guidebook: MYP Concert Band, MYP Strings or MYP Singers is required in grades 9-10 (or MYP Visual Arts I and II); Jazz Band and Full Orchestra meet after school; DP Music HL/SL and DP Visual Arts; students produce theatrical performances during the year. The tri-campus curriculum web page lists only the visual arts courses.",
+        "source": "https://docs.google.com/document/d/1xSqCt4MZib20aDHsTTpqL9OO7nBHEBg2/export?format=pdf"
+      },
+      "highlights": "Founded in 1996 as the first all-IB Diploma Programme public high school in North America; a tuition-free consortium magnet with three Oakland County campuses.",
+      "sources": [
+        {
+          "label": "About the IA",
+          "url": "https://www.iatoday.org/about-us/about-the-ia"
+        },
+        {
+          "label": "Why choose IA / admission criteria",
+          "url": "https://www.iatoday.org/about-us/why-choose-ia"
+        },
+        {
+          "label": "Prospective students",
+          "url": "https://www.iatoday.org/about-us/prospective-students"
+        },
+        {
+          "label": "IB Programme curriculum and course descriptions",
+          "url": "https://www.iatoday.org/tri-campus/curriculum"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Michigan (via Stacker)",
+          "url": "https://stacker.com/stories/michigan/best-public-high-schools-michigan"
+        },
+        {
+          "label": "U.S. News 2025-26 Michigan top 25 (Patch)",
+          "url": "https://patch.com/michigan/across-mi/top-25-high-schools-michigan-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "U.S. News Michigan top 10 with national ranks (Fox 2 Detroit, Apr 30, 2024)",
+          "url": "https://www.fox2detroit.com/news/the-top-10-high-schools-in-michigan-according-to-us-news"
+        },
+        {
+          "label": "National Merit semifinalists, 2018 program (Patch, Sept 13, 2017)",
+          "url": "https://patch.com/michigan/novi/novi-high-scores-most-national-merit-semifinalists"
+        },
+        {
+          "label": "2026 National Merit Scholarship winners by Michigan school (Patch)",
+          "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Michigan High Schools (Wayback snapshot Dec 7, 2026)",
+          "url": "https://web.archive.org/web/20261207110619/https://www.usnews.com/education/best-high-schools/michigan/rankings"
+        },
+        {
+          "label": "International Academy East Student Guidebook 2025-2026 (Google Doc, PDF export)",
+          "url": "https://docs.google.com/document/d/1xSqCt4MZib20aDHsTTpqL9OO7nBHEBg2/export?format=pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.usNewsRank updated to the 2026-27 edition (#12 National, #1 Michigan) found on an archived U.S. News page; level 5 now rests on a current rank and 'academics' removed from dated",
+          "volleyball null -> 0: the IA East 2025-26 guidebook states athletics are informal campus club teams and formal competition happens at students' sending high schools",
+          "arts 1 -> 2: guidebook lists concert band, strings, singers, jazz band, full orchestra, DP Music and student theatrical productions in addition to visual arts",
+          "math.courses updated to the current IB course names from the 2025-26 guidebook (level unchanged at 2)"
+        ],
+        "confirmed": [
+          "academics.usNewsRank (2025-26 and 2024 editions)",
+          "academics.nicheRank",
+          "academics.nationalMerit (2018)",
+          "math",
+          "tuition",
+          "enrollment",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "selective"
+        ]
+      }
+    },
+    {
+      "id": "mi-detroit-country-day-school",
+      "name": "Detroit Country Day School",
+      "state": "MI",
+      "city": "Beverly Hills",
+      "metro": "Detroit",
+      "website": "https://www.dcds.edu",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1524,
+      "enrollmentHS": 587,
+      "gradClassSize": 140,
+      "tuition": {
+        "day": 42310,
+        "boarding": null,
+        "lower": 34110,
+        "year": "2026-27",
+        "note": "Grades 9-12 $42,310; grades 6-8 $37,780; grades 4-5 $34,790; K-3 $34,110; preschool and junior kindergarten $29,430. Lunch included; uniforms, books, field trips and optional bus service ($2,250-$6,900) are extra."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": 1,
+        "mit": 2,
+        "window": "2024-26",
+        "years": 3,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The class-of-2027 school profile lists \"College Matriculation 2024-2026\" without counts; bold marks colleges with 2 or more alumni attending. Harvard and MIT are bold (2 or more each, recorded as the floor of 2); Stanford is listed in regular type (1).",
+        "source": "https://resources.finalsite.net/images/v1791298296/detroit/z6phr1t1owqs1huuk0er/2027DCDSSchoolProfile.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1269,
+        "actAvg": 27,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2027,
+          "source": "https://resources.finalsite.net/images/v1791298296/detroit/z6phr1t1owqs1huuk0er/2027DCDSSchoolProfile.pdf"
+        },
+        "apCount": 27,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Private High School in Michigan (2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level rests on Niche 2027 #3 private high school in Michigan (via Stacker). The school profile printed 9/10/26 reports average SAT 1269 (93 tested) and average ACT 27 (105 tested), which alone would be level 2, plus 5 National Merit semifinalists and 140 graduates. In 2026, 288 students took 699 AP exams in 27 subject areas (apCount is that figure), 86% scoring 3 or higher."
+      },
+      "math": {
+        "level": 5,
+        "courses": "AP Calculus BC, Discrete Mathematics (ADV), Linear Algebra (ADV), Number Theory (ADV, with formal proof), Advanced Topics in Mathematics (ADV), Multivariable Calculus (ADV), Advanced Linear Algebra and Its Application to Multivariable Calculus and Differential Equations, Differential Equations (ADV)",
+        "via": null,
+        "source": "https://www.dcds.edu/uploaded//brochures/Curriculum-Guide-Interactive.pdf"
+      },
+      "math8": {
+        "level": 4,
+        "text": "Grade 8 options are Algebra I, Advanced Algebra I and Advanced Geometry; students who finish the middle school sequence early can take Advanced Geometry and Advanced Algebra II or be enrolled in higher-level high school math courses as needed.",
+        "source": "https://www.dcds.edu/uploaded//brochures/Curriculum-Guide-Interactive.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's sports list by season has women's volleyball only; no men's volleyball. MHSAA lists no approved boys' volleyball team for Detroit Country Day in 2025-26.",
+        "source": "https://www.dcds.edu/athletics"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Upper school Conservatory program (visual arts, theatre, music, film, communications) for students aiming at arts schools and conservatories; 700-seat Seligman Family Performing Arts Center with orchestra pit and scene shop, a 180-seat studio theatre, six art studios and two film studios. Wind Symphony, Symphonic Strings, Concert Choir, jazz big band, AP Music Theory, AP Art and Design.",
+        "source": "https://www.dcds.edu/arts"
+      },
+      "highlights": "PK-12 day school with an athletic participation requirement for graduation and a pre-professional arts Conservatory track.",
+      "sources": [
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.dcds.edu/admissions/tuition-affordability"
+        },
+        {
+          "label": "School profile, class of 2027 (PDF, printed 9/10/26)",
+          "url": "https://resources.finalsite.net/images/v1791298296/detroit/z6phr1t1owqs1huuk0er/2027DCDSSchoolProfile.pdf"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://www.dcds.edu/academics/college-counseling"
+        },
+        {
+          "label": "Curriculum guide (PDF)",
+          "url": "https://www.dcds.edu/uploaded//brochures/Curriculum-Guide-Interactive.pdf"
+        },
+        {
+          "label": "Athletics (sports list)",
+          "url": "https://www.dcds.edu/athletics"
+        },
+        {
+          "label": "MHSAA: Detroit Country Day boys volleyball 2025-26 (no approved team)",
+          "url": "https://www.mhsaa.com/schools/dcds/boys/varsity/volleyball/2025"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.dcds.edu/arts"
+        },
+        {
+          "label": "Conservatory program",
+          "url": "https://www.dcds.edu/arts/conservatory-program"
+        },
+        {
+          "label": "About (8:1 student-teacher ratio)",
+          "url": "https://www.dcds.edu/about"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Michigan (via Stacker; total enrollment 1,524)",
+          "url": "https://www.stacker.com/michigan/best-private-high-schools-michigan"
+        },
+        {
+          "label": "2026 National Merit Scholarship winners by Michigan school (Patch)",
+          "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "highlights: removed 'on three campuses', which was not confirmed on a page opened in this check"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "tuition",
+          "volleyball",
+          "math",
+          "math8",
+          "studentTeacherRatio",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "mi-greenhills-school",
+      "name": "Greenhills School",
+      "state": "MI",
+      "city": "Ann Arbor",
+      "metro": "Ann Arbor",
+      "website": "https://www.greenhillsschool.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "JK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 815,
+      "enrollmentHS": null,
+      "gradClassSize": 102,
+      "tuition": {
+        "day": 36700,
+        "boarding": null,
+        "lower": 25000,
+        "year": "2026-27",
+        "note": "Grades 9-12 $36,700; 6-8 $35,500; 3-5 $29,000; 1-2 $27,000; JK-K $25,000. Class trips and materials up to $1,000 a year in upper school; families buy books."
+      },
+      "hsm": {
+        "harvard": 3,
+        "stanford": 0,
+        "mit": 1,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The 2026-27 college profile lists 2023-2026 matriculations with bold for two or more students: Harvard is bold, MIT is in regular type (1), Stanford is not on the list (0). The class of 2026 list shows Harvard (3) and MIT (1) attending, and Stanford among acceptances only; the class of 2024 list shows none of the three. Harvard is therefore at least 3; the class of 2025 link on the school site opens the 2026 document, so 2025 could not be read separately.",
+        "source": "https://greenhillsschool.static.amais.com/Greenhills_College_Profile_20262027_2026_08_27-1651.pdf"
+      },
+      "classSize": 17,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1350,
+        "actAvg": 29,
+        "nationalMerit": null,
+        "apCount": 16,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Private High School in Michigan (2027, via Stacker); school site cites Niche #87 Best Private High School in the United States (year not stated)",
+        "usNewsRank": null,
+        "text": "Level rests on the Niche national rank of #87 among private high schools that the school quotes on its About page (year not stated; Niche itself returned 403). The 2026-27 college profile gives mean SAT 1350 (middle 50% 1270-1460) and mean ACT 29 for 2024-2026, which alone would be level 3. The profile lists 16 AP course entries (AP Art counted once). National Merit semifinalist count not published; four National Merit Scholarship winners in 2026 (Patch). Average class size is 17 on the profile and 15 on the About page."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus BC, AP Statistics, Multivariable Calculus I, Multivariable Calculus II",
+        "via": null,
+        "source": "https://greenhillsschool.static.amais.com/Greenhills_College_Profile_20262027_2026_08_27-1651.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Algebra Mb (a full first-year algebra course) is open to 6th and 7th graders as well as 8th graders, and Geometry M follows it in the middle school.",
+        "source": "https://greenhillsschool.static.amais.com/Course_Guide_20252026__3_-710.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's team list has girls' volleyball (varsity, JV, freshman) and middle school volleyball; no boys' volleyball team.",
+        "source": "https://www.greenhillsschool.org/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Two arts credits required. Orchestra, Chorus, three jazz ensembles (Jazz Lab, Jazz One, Studio Jazz), plays and musicals, improv comedy troupe, tech theatre; ceramics, photography, painting, sculpture, textiles, graphic design and AP Art.",
+        "source": "https://www.greenhillsschool.org/upper-school"
+      },
+      "highlights": "Opened in 1968; added a JK-5 lower school on a second Ann Arbor campus in 2026.",
+      "sources": [
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.greenhillsschool.org/affording-greenhills"
+        },
+        {
+          "label": "College profile 2026-27 (PDF)",
+          "url": "https://greenhillsschool.static.amais.com/Greenhills_College_Profile_20262027_2026_08_27-1651.pdf"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://www.greenhillsschool.org/college-counseling"
+        },
+        {
+          "label": "Class of 2026 acceptances and matriculations",
+          "url": "https://docs.google.com/document/d/17fSLxgGlyZjHYoeWtqmgINDm-LM2IJaupqrsZZAW2mA/edit?usp=sharing"
+        },
+        {
+          "label": "Class of 2024 acceptances and matriculations",
+          "url": "https://docs.google.com/document/d/1JbPFFL26-_LB4dvE42RK5piVfIwnbdY_iy0Lc3DvRuE/edit?tab=t.0"
+        },
+        {
+          "label": "Course guide 2025-26 (PDF)",
+          "url": "https://greenhillsschool.static.amais.com/Course_Guide_20252026__3_-710.pdf"
+        },
+        {
+          "label": "About (facts, Niche ranks, history)",
+          "url": "https://www.greenhillsschool.org/about"
+        },
+        {
+          "label": "Athletics (team list)",
+          "url": "https://www.greenhillsschool.org/athletics"
+        },
+        {
+          "label": "Upper school (arts)",
+          "url": "https://www.greenhillsschool.org/upper-school"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Michigan (via Stacker)",
+          "url": "https://www.stacker.com/michigan/best-private-high-schools-michigan"
+        },
+        {
+          "label": "2026 National Merit Scholarship winners by Michigan school (Patch)",
+          "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.apCount",
+          "academics.nicheRank",
+          "tuition",
+          "volleyball",
+          "math",
+          "math8",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "mi-troy-high-school",
+      "name": "Troy High School",
+      "state": "MI",
+      "city": "Troy",
+      "metro": "Detroit",
+      "website": "https://www.troycolts.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district school (Troy School District)",
+      "enrollment": 2004,
+      "enrollmentHS": 2004,
+      "gradClassSize": 495,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Tuition-free public school."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 school profile gives only the share of graduates attending four-year and two-year colleges; no per-college list.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 17,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1200,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 45,
+          "year": null,
+          "source": "https://resources.finalsite.net/images/v1789741330/troyk12mius/troyk12mius/nesekvuzxgfqaet8i2jd/TroyHighSchoolProfile.pdf"
+        },
+        "apCount": 29,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Public High School in Michigan (2027, via Stacker)",
+        "usNewsRank": "#9 Michigan, #401 National (2026-27)",
+        "text": "Level rests on Niche 2027 #3 public high school in Michigan (via Stacker). The 2026-27 profile reports SAT composite 1200 for 2026 (518 assessed on the state-mandated test), 45 National Merit semifinalists (the profile does not say which class), 29 AP courses, and 2,732 AP exams in 2025-26 with 89% scoring 3 or higher. U.S. News 2026-27 ranks it #9 in Michigan and #401 nationally (Wayback snapshot of Dec 7, 2026); it was #13 in Michigan in 2025-26."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus BC, AP Statistics, Calculus 3 (dual enrollment), Linear Algebra (dual enrollment), Data Structures and Algorithms",
+        "via": "dual enrollment with Lawrence Technological University, listed in the district course description book",
+        "source": "https://troy-school-district.paperturn-view.com/2026-2027-tsd-course-description-book?pid=ODk8932084&v=1.2"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "MHSAA varsity team in the first sanctioned season (2026), 6-7 record: won two Division 1 Regional 6 matches (Stoney Creek 3-1, Troy Athens 3-1) and lost the regional final to eventual state runner-up Lake Orion 1-3. Every eligible team enters the MHSAA tournament.",
+        "source": "https://www.mhsaa.com/schools/troy/boys/varsity/volleyball/2025"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Four orchestras (Freshman, Concert, Philharmonic, Symphony), four bands (Campus, Concert, Cadet, Symphonic), choirs (Treble Choir, Concert Choir, Mixed Chorus, Madrigal Singers), theatre arts courses through Advanced Theatre, and visual arts.",
+        "source": "https://troy-school-district.paperturn-view.com/2026-2027-tsd-course-description-book?pid=ODk8932084&v=1.2"
+      },
+      "highlights": "Large zoned public high school with 29 AP courses and post-AP math through dual enrollment.",
+      "sources": [
+        {
+          "label": "School profile 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1789741330/troyk12mius/troyk12mius/nesekvuzxgfqaet8i2jd/TroyHighSchoolProfile.pdf"
+        },
+        {
+          "label": "School profile page",
+          "url": "https://www.troycolts.org/academics/school-profile"
+        },
+        {
+          "label": "Troy School District course description book 2026-27",
+          "url": "https://troy-school-district.paperturn-view.com/2026-2027-tsd-course-description-book?pid=ODk8932084&v=1.2"
+        },
+        {
+          "label": "MHSAA: Troy boys volleyball 2025-26 schedule and results",
+          "url": "https://www.mhsaa.com/schools/troy/boys/varsity/volleyball/2025"
+        },
+        {
+          "label": "MHSAA boys volleyball (2026 finals and semifinals)",
+          "url": "https://www.mhsaa.com/sports/boys-volleyball"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Michigan (via Stacker)",
+          "url": "https://stacker.com/stories/michigan/best-public-high-schools-michigan"
+        },
+        {
+          "label": "U.S. News 2025-26 Michigan top 25 (Patch)",
+          "url": "https://patch.com/michigan/across-mi/top-25-high-schools-michigan-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "2026 National Merit Scholarship winners by Michigan school (Patch)",
+          "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Michigan High Schools (Wayback snapshot Dec 7, 2026)",
+          "url": "https://web.archive.org/web/20261207110619/https://www.usnews.com/education/best-high-schools/michigan/rankings"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.usNewsRank updated from the 2025-26 Michigan rank (#13) to the 2026-27 edition (#9 Michigan, #401 National) found on an archived U.S. News page; level unchanged"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "volleyball",
+          "math",
+          "tuition",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "mi-northville-high-school",
+      "name": "Northville High School",
+      "state": "MI",
+      "city": "Northville",
+      "metro": "Detroit",
+      "website": "https://nhs.northvilleschools.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district school (Northville Public Schools)",
+      "enrollment": 2389,
+      "enrollmentHS": 2389,
+      "gradClassSize": 648,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Tuition-free public school."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 school profile has no college matriculation list.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 22,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1162,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 29,
+          "year": 2026,
+          "source": "https://resources.finalsite.net/images/v1790689793/northvilleschoolsorg/jfcuepqt1h18vapbn0bg/NHSSchoolProfile2026-27.pdf"
+        },
+        "apCount": 22,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Public High School in Michigan (2027, via Stacker)",
+        "usNewsRank": "#13 Michigan, #507 National (2026-27)",
+        "text": "Level rests on Niche 2027 #4 public high school in Michigan (via Stacker). The 2026-27 profile reports SAT composite 1162 for the class of 2026 (state-mandated junior-year test), 28 National Merit finalists plus 1 further semifinalist and 45 commended in the class of 2026 (648 graduates), 22 AP courses listed, the IB Diploma Programme, and 2,095 AP exams with 93% of AP students scoring 3 or higher. Student-teacher ratio 22:1 is Niche's figure via Stacker. U.S. News 2026-27 ranks it #13 in Michigan and #507 nationally (Wayback snapshot of Dec 7, 2026); it was #7 in Michigan in 2025-26."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus / IB Math Analysis HL Year 1, Honors Calculus 2 / IB Math Analysis HL Year 2 (prepares for AP Calculus BC), AP Statistics",
+        "via": null,
+        "source": "https://docs.google.com/document/d/13Sy7suZJlLZC6kn4DpIezJ8Uxh0Hih9zO8lUA6-_pHs/edit?tab=t.0"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 3,
+        "text": "MHSAA Division 1 state semifinalist in the first sanctioned season (2026): 32-8-1, won Regional 4 (Adrian, Canton, Saline, all 3-0), beat Hartland 3-0 in the quarterfinal, lost the semifinal to Lake Orion 2-3 on June 5, 2026.",
+        "source": "https://www.mhsaa.com/schools/northville/boys/varsity/volleyball/2025"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert and Symphony Orchestras, Marching/Symphonic Bands, two Jazz Ensembles, four choirs (Varsity, Girls' Ensemble, Concert, Chamber), Drama 1 and 2, AP Music Theory, AP Studio Art, IB Visual Arts and IB Film.",
+        "source": "https://docs.google.com/document/d/13Sy7suZJlLZC6kn4DpIezJ8Uxh0Hih9zO8lUA6-_pHs/edit?tab=t.0"
+      },
+      "highlights": "IB World School offering both AP and the IB Diploma Programme; boys' volleyball reached the Division 1 state semifinals in the sport's first MHSAA season.",
+      "sources": [
+        {
+          "label": "School profile 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1790689793/northvilleschoolsorg/jfcuepqt1h18vapbn0bg/NHSSchoolProfile2026-27.pdf"
+        },
+        {
+          "label": "School profile page",
+          "url": "https://nhs.northvilleschools.org/our-school/school-profile"
+        },
+        {
+          "label": "Course catalog 2026-27",
+          "url": "https://docs.google.com/document/d/13Sy7suZJlLZC6kn4DpIezJ8Uxh0Hih9zO8lUA6-_pHs/edit?tab=t.0"
+        },
+        {
+          "label": "Course catalog page",
+          "url": "https://nhs.northvilleschools.org/academics/course-catalog"
+        },
+        {
+          "label": "MHSAA: Northville boys volleyball 2025-26 schedule and results",
+          "url": "https://www.mhsaa.com/schools/northville/boys/varsity/volleyball/2025"
+        },
+        {
+          "label": "MHSAA boys volleyball (2026 finals and semifinals)",
+          "url": "https://www.mhsaa.com/sports/boys-volleyball"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Michigan (via Stacker)",
+          "url": "https://stacker.com/stories/michigan/best-public-high-schools-michigan"
+        },
+        {
+          "label": "U.S. News 2025-26 Michigan top 25 (Patch)",
+          "url": "https://patch.com/michigan/across-mi/top-25-high-schools-michigan-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "2026 National Merit Scholarship winners by Michigan school (Patch)",
+          "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Michigan High Schools (Wayback snapshot Dec 7, 2026)",
+          "url": "https://web.archive.org/web/20261207110619/https://www.usnews.com/education/best-high-schools/michigan/rankings"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.usNewsRank updated from the 2025-26 Michigan rank (#7) to the 2026-27 edition (#13 Michigan, #507 National) found on an archived U.S. News page; level unchanged"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "volleyball",
+          "math",
+          "tuition",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "mi-novi-high-school",
+      "name": "Novi High School",
+      "state": "MI",
+      "city": "Novi",
+      "metro": "Detroit",
+      "website": "https://hs.novi.k12.mi.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district school (Novi Community School District)",
+      "enrollment": 2125,
+      "enrollmentHS": 2125,
+      "gradClassSize": 500,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Tuition-free public school."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": 1,
+        "window": "2026",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The 2026-27 profile lists \"Colleges/Universities/Trade Schools Attended by 2026 Novi Graduates\" without counts. MIT is on the list (at least 1); Harvard and Stanford are not, but the list does not claim to be complete, so they are left null.",
+        "source": "https://resources.finalsite.net/images/v1789478011/novik12mius/snmzjhvr5zcrpufcnu0q/NoviSchoolProfile26-27_1.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 19,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1183,
+        "actAvg": 26.4,
+        "nationalMerit": null,
+        "apCount": 22,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Public High School in Michigan (2027, via Stacker)",
+        "usNewsRank": "#12 Michigan, #472 National (2026-27)",
+        "text": "Level rests on Niche 2027 #2 public high school in Michigan (via Stacker). The 2026-27 profile reports 2025-26 averages of SAT Math 595 and EBRW 588 (satAvg is their sum, 1183; no composite is printed) and ACT 26.4, 19 National Merit finalists in the class of 2026 (500 graduates; the semifinalist count is not given), 22 AP courses and 15 IB Diploma Programme courses. Student-teacher ratio 19:1 is Niche's figure via Stacker. U.S. News 2026-27 ranks it #12 in Michigan and #472 nationally (Wayback snapshot of Dec 7, 2026); it was #11 in Michigan in 2025-26."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, IB Math Analysis and Approaches SL",
+        "via": null,
+        "source": "https://hs.novi.k12.mi.us/counseling/course-descriptions"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Boys Volleyball is on the school's spring sports list. MHSAA varsity team in the first sanctioned season (2026), 14-11-2; lost its Division 1 Regional 4 opener to Detroit Catholic Central 1-3.",
+        "source": "https://www.mhsaa.com/schools/novi/boys/varsity/volleyball/2025"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Band, Symphony Band, Wind Ensemble, Jazz Ensemble; five choirs including A Cappella Choir and Novi Singers; three orchestras; dance; Theater Arts; IB Visual Art HL.",
+        "source": "https://hs.novi.k12.mi.us/counseling/course-descriptions"
+      },
+      "highlights": "Offers AP, AP Capstone and the IB Diploma and Career-related Programmes; 73 languages and dialects are spoken in students' homes.",
+      "sources": [
+        {
+          "label": "School profile 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1789478011/novik12mius/snmzjhvr5zcrpufcnu0q/NoviSchoolProfile26-27_1.pdf"
+        },
+        {
+          "label": "High school profile page",
+          "url": "https://hs.novi.k12.mi.us/counseling/high-school-profile"
+        },
+        {
+          "label": "Course descriptions 2026-27",
+          "url": "https://hs.novi.k12.mi.us/counseling/course-descriptions"
+        },
+        {
+          "label": "MHSAA: Novi boys volleyball 2025-26 schedule and results",
+          "url": "https://www.mhsaa.com/schools/novi/boys/varsity/volleyball/2025"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Michigan (via Stacker)",
+          "url": "https://stacker.com/stories/michigan/best-public-high-schools-michigan"
+        },
+        {
+          "label": "U.S. News 2025-26 Michigan top 25 (Patch)",
+          "url": "https://patch.com/michigan/across-mi/top-25-high-schools-michigan-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "2026 National Merit Scholarship winners by Michigan school (Patch)",
+          "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Michigan High Schools (Wayback snapshot Dec 7, 2026)",
+          "url": "https://web.archive.org/web/20261207110619/https://www.usnews.com/education/best-high-schools/michigan/rankings"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.usNewsRank updated from the 2025-26 Michigan rank (#11) to the 2026-27 edition (#12 Michigan, #472 National) found on an archived U.S. News page; level unchanged",
+          "arts.text: removed the One Act state-competition result, which was not confirmed on a page opened in this check (home page source dropped)"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.apCount",
+          "academics.nicheRank",
+          "volleyball",
+          "math",
+          "tuition",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "mi-international-academy-of-macomb",
+      "name": "International Academy of Macomb",
+      "state": "MI",
+      "city": "Clinton Township",
+      "metro": "Detroit",
+      "website": "https://www.iamacomb.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Application for residents of 19 participating Macomb County districts; math and writing entrance assessments, holistic review, and a district lottery when qualified applicants exceed seats",
+      "enrollment": 461,
+      "enrollmentHS": 461,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Tuition-free public school."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2012-26",
+        "years": 15,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The school's \"Matriculation & Acceptances - Classes of 2012-2026\" list marks with an asterisk every college where one or more students enrolled. Stanford and MIT carry the asterisk (at least 1 each over 15 classes); Harvard is listed without it (accepted, none enrolled). No counts are published.",
+        "source": "https://www.iamacomb.org/academics/iam-matriculation-and-acceptances-2012-2022/"
+      },
+      "classSize": null,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#11 Best Public High School in Michigan (2027, via Stacker)",
+        "usNewsRank": "#21 National, #2 Michigan (2026-27)",
+        "text": "Level rests on the U.S. News 2026-27 national rank of #21 (#2 in Michigan; rankings page read via Wayback snapshot of Dec 7, 2026). Earlier editions: #1 in Michigan in 2025-26, #13 nationally in the list reported April 30, 2024 (Fox 2 Detroit). All-IB school (Middle Years and Diploma Programmes), so there are no AP courses. SAT/ACT averages and National Merit semifinalist counts were not found; one National Merit Scholarship winner in 2026 (Patch). Enrollment 461 is the figure shown by both U.S. News and Niche (via Stacker)."
+      },
+      "math": {
+        "level": 2,
+        "courses": "IB Mathematics: Applications and Interpretation SL, IB Mathematics: Analysis and Approaches SL, IB Mathematics: Analysis and Approaches HL",
+        "via": null,
+        "source": "https://www.iamacomb.org/iam-life/iam-student-policies/"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The student handbook states the IAM is a consortium program and does not provide MHSAA sports; students may try out at the high school of their home district.",
+        "source": "https://www.iamacomb.org/iam-life/iam-student-policies/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Symphonic Band and Wind Ensemble, MYP Drama, MYP and IB Visual Arts, Intro to Film and IB Film, IB Music. No choir or orchestra is listed in the curriculum guide.",
+        "source": "https://www.iamacomb.org/iam-life/iam-student-policies/"
+      },
+      "highlights": "County-wide all-IB magnet for 19 Macomb County districts; students who want MHSAA sports play for their home district's high school.",
+      "sources": [
+        {
+          "label": "Home page",
+          "url": "https://www.iamacomb.org/"
+        },
+        {
+          "label": "Admission process",
+          "url": "https://www.iamacomb.org/admissions/admission-process/"
+        },
+        {
+          "label": "Matriculation and acceptances, classes of 2012-2026",
+          "url": "https://www.iamacomb.org/academics/iam-matriculation-and-acceptances-2012-2022/"
+        },
+        {
+          "label": "Student Handbook and Curriculum Guide (revised Feb 3, 2026)",
+          "url": "https://www.iamacomb.org/iam-life/iam-student-policies/"
+        },
+        {
+          "label": "Program overview",
+          "url": "https://www.iamacomb.org/about-us/program-overview/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Michigan (via Stacker)",
+          "url": "https://stacker.com/stories/michigan/best-public-high-schools-michigan"
+        },
+        {
+          "label": "U.S. News 2025-26 Michigan top 25 (Patch)",
+          "url": "https://patch.com/michigan/across-mi/top-25-high-schools-michigan-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "U.S. News Michigan top 10 with national ranks (Fox 2 Detroit, Apr 30, 2024)",
+          "url": "https://www.fox2detroit.com/news/the-top-10-high-schools-in-michigan-according-to-us-news"
+        },
+        {
+          "label": "2026 National Merit Scholarship winners by Michigan school (Patch)",
+          "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Michigan High Schools (Wayback snapshot Dec 7, 2026)",
+          "url": "https://web.archive.org/web/20261207110619/https://www.usnews.com/education/best-high-schools/michigan/rankings"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.usNewsRank updated to the 2026-27 edition (#21 National, #2 Michigan) found on an archived U.S. News page; level 5 now rests on a current rank and 'academics' removed from dated",
+          "highlights: removed 'opened in 2008', which was not confirmed on a page opened in this check"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.nicheRank",
+          "volleyball",
+          "math",
+          "arts",
+          "tuition",
+          "enrollment",
+          "selective",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "mi-pioneer-high-school",
+      "name": "Pioneer High School",
+      "state": "MI",
+      "city": "Ann Arbor",
+      "metro": "Ann Arbor",
+      "website": "https://pioneer.a2schools.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district school (Ann Arbor Public Schools)",
+      "enrollment": 1671,
+      "enrollmentHS": 1671,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Tuition-free public school."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school profile or college matriculation list was found on the school or counseling websites.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 19,
+          "year": 2026,
+          "source": "https://news.a2schools.org/?p=60220"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#6 Best Public High School in Michigan (2027, via Stacker)",
+        "usNewsRank": "#18 Michigan, #582 National (2026-27)",
+        "text": "Level rests on Niche 2027 #6 public high school in Michigan (via Stacker). 19 National Merit semifinalists in the 2026 program (Ann Arbor Public Schools, Oct 16, 2025); three National Merit Scholarship winners in 2026. U.S. News 2026-27 ranks it #18 in Michigan and #582 nationally (Wayback snapshot of Dec 7, 2026); it was #16 in Michigan in 2025-26. No school profile was found, so SAT/ACT averages, AP count and senior class size are null. Enrollment 1,671 and the 18:1 ratio are Niche's figures via Stacker (MHSAA lists 1,957)."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC is the highest math course the district course guide lists for Pioneer",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1769791912/a2schoolsorg/ppx0hrpwgkgwnvqgfj6v/AAPSHSCourseSelectionGuide26-27FinalforBOEapproval.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The athletics site's team list has girls' volleyball (varsity, JV, freshman) only, and MHSAA lists no approved boys' volleyball team for Pioneer in 2025-26.",
+        "source": "https://pioneerathletics.net/teams/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Bands, orchestras, choirs (with their own booster sites), the Pioneer Theatre Guild and an art department. The choir site references a 2015 GRAMMY Signature concert; no current national recognition was verified.",
+        "source": "https://pioneer.a2schools.org/our-school/departments"
+      },
+      "highlights": "Tied with Huron for the most National Merit semifinalists in Ann Arbor Public Schools in the 2026 program (19 each).",
+      "sources": [
+        {
+          "label": "School home page",
+          "url": "https://www.a2schools.org/pioneer"
+        },
+        {
+          "label": "Departments",
+          "url": "https://pioneer.a2schools.org/our-school/departments"
+        },
+        {
+          "label": "AAPS High School Course Selection Guide 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1769791912/a2schoolsorg/ppx0hrpwgkgwnvqgfj6v/AAPSHSCourseSelectionGuide26-27FinalforBOEapproval.pdf"
+        },
+        {
+          "label": "Pioneer athletics team list",
+          "url": "https://pioneerathletics.net/teams/"
+        },
+        {
+          "label": "MHSAA: Pioneer boys volleyball 2025-26 (no approved team)",
+          "url": "https://www.mhsaa.com/schools/pioneer/boys/varsity/volleyball/2025"
+        },
+        {
+          "label": "Pioneer Bands",
+          "url": "http://www.aapioneerbands.org/"
+        },
+        {
+          "label": "Pioneer Choirs",
+          "url": "https://sites.google.com/a/aaps.k12.mi.us/pioneerchoirs/"
+        },
+        {
+          "label": "Pioneer counseling department",
+          "url": "http://aapihicounseling.weebly.com/"
+        },
+        {
+          "label": "AAPS National Merit semifinalists, 2026 program (Oct 16, 2025)",
+          "url": "https://news.a2schools.org/?p=60220"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Michigan (via Stacker)",
+          "url": "https://stacker.com/stories/michigan/best-public-high-schools-michigan"
+        },
+        {
+          "label": "U.S. News 2025-26 Michigan top 25 (Patch)",
+          "url": "https://patch.com/michigan/across-mi/top-25-high-schools-michigan-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "2026 National Merit Scholarship winners by Michigan school (Patch)",
+          "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Michigan High Schools (Wayback snapshot Dec 7, 2026)",
+          "url": "https://web.archive.org/web/20261207110619/https://www.usnews.com/education/best-high-schools/michigan/rankings"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.usNewsRank updated from the 2025-26 Michigan rank (#16) to the 2026-27 edition (#18 Michigan, #582 National) found on an archived U.S. News page; level unchanged"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "volleyball",
+          "math",
+          "tuition",
+          "studentTeacherRatio",
+          "enrollment",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "mi-huron-high-school",
+      "name": "Huron High School",
+      "state": "MI",
+      "city": "Ann Arbor",
+      "metro": "Ann Arbor",
+      "website": "https://huron.a2schools.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district school (Ann Arbor Public Schools)",
+      "enrollment": 1696,
+      "enrollmentHS": 1696,
+      "gradClassSize": 392,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Tuition-free public school."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2025-26 school profile has no college list; it points to the school website for colleges attended, and none was found there.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 17,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 19,
+          "year": 2026,
+          "source": "https://news.a2schools.org/?p=60220"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#8 Best Public High School in Michigan (2027, via Stacker)",
+        "usNewsRank": "Not in the Michigan top 20 (2026-27); not in the Michigan top 25 (2025-26)",
+        "text": "Level rests on Niche 2027 #8 public high school in Michigan (via Stacker). 19 National Merit semifinalists in the 2026 program (Ann Arbor Public Schools, Oct 16, 2025); three National Merit Scholarship winners in 2026. It is not among the 20 Michigan schools on the first page of the U.S. News 2026-27 list (Wayback snapshot of Dec 7, 2026). The 2025-26 profile's text reports 392 graduates in the class of 2025 (its senior-distribution table lists 434 seniors for 2025 and 392 for 2023, so the sentence may be carried over from an earlier year) and a 68% IB Diploma award rate in May 2025; its readable text has no SAT/ACT averages or AP count. Enrollment 1,696 and the 17:1 ratio are Niche's figures via Stacker (MHSAA lists 1,940)."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, IB Math Analysis and Approaches HL, IB Math Applications and Interpretation HL",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1769791912/a2schoolsorg/ppx0hrpwgkgwnvqgfj6v/AAPSHSCourseSelectionGuide26-27FinalforBOEapproval.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The athletics site lists volleyball under girls' sports only; the boys' sports list has no volleyball, and MHSAA lists no approved boys' volleyball team for Huron in 2025-26.",
+        "source": "https://gorats.org"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Music department with band, choir and orchestra programs, an art department, and IB Visual Arts and IB Film.",
+        "source": "https://huron.a2schools.org/academics/music"
+      },
+      "highlights": "The only school in Michigan offering the IB Middle Years, Diploma and Career-related Programmes, per its profile; all 9th and 10th graders are in the MYP.",
+      "sources": [
+        {
+          "label": "School profile 2025-26 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1762186152/a2schoolsorg/e81yyofvgjvjw5t5mwtw/HuronHSPROFILE2025-2026Final.pdf"
+        },
+        {
+          "label": "School profile page",
+          "url": "https://huron.a2schools.org/our-school/school-profile"
+        },
+        {
+          "label": "AAPS High School Course Selection Guide 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1769791912/a2schoolsorg/ppx0hrpwgkgwnvqgfj6v/AAPSHSCourseSelectionGuide26-27FinalforBOEapproval.pdf"
+        },
+        {
+          "label": "Music department",
+          "url": "https://huron.a2schools.org/academics/music"
+        },
+        {
+          "label": "Huron athletics (sports by gender)",
+          "url": "https://gorats.org"
+        },
+        {
+          "label": "MHSAA: Ann Arbor Huron boys volleyball 2025-26 (no approved team)",
+          "url": "https://www.mhsaa.com/schools/annarborhuron/boys/varsity/volleyball/2025"
+        },
+        {
+          "label": "AAPS National Merit semifinalists, 2026 program (Oct 16, 2025)",
+          "url": "https://news.a2schools.org/?p=60220"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Michigan (via Stacker)",
+          "url": "https://stacker.com/stories/michigan/best-public-high-schools-michigan"
+        },
+        {
+          "label": "U.S. News 2025-26 Michigan top 25 (Patch)",
+          "url": "https://patch.com/michigan/across-mi/top-25-high-schools-michigan-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "2026 National Merit Scholarship winners by Michigan school (Patch)",
+          "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Michigan High Schools (Wayback snapshot Dec 7, 2026)",
+          "url": "https://web.archive.org/web/20261207110619/https://www.usnews.com/education/best-high-schools/michigan/rankings"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.usNewsRank: added the 2026-27 edition (not among the 20 Michigan schools on the archived first page)",
+          "academics.text: flagged that the profile's '392 graduated in the class of 2025' conflicts with its own table (434 seniors in 2025, 392 in 2023); gradClassSize left at the published 392"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "volleyball",
+          "math",
+          "tuition",
+          "studentTeacherRatio",
+          "enrollment",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "arts"
+        ]
+      }
+    }
+  ]
+}

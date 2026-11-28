@@ -1,0 +1,91 @@
+{
+  "state": "MI",
+  "target": 10,
+  "schools": [
+    {
+      "name": "Cranbrook Schools",
+      "city": "Bloomfield Hills",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Michigan (A+, via Stacker). Six National Merit Scholarship winners in 2026, the most of any Michigan school on Patch's May 2026 list. The school's college counseling page lists Harvard, Stanford and MIT among 'Colleges Most Frequently Attended' for 2021-2025 (no counts published there). PK-12 day and boarding school; 217 graduates in the class of 2025."
+    },
+    {
+      "name": "International Academy",
+      "city": "Bloomfield Hills",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Michigan (A+, via Stacker). U.S. News #2 in Michigan for 2025-26 (Patch) and #1 in Michigan / #8 nationally in the edition Fox 2 Detroit reported on April 30, 2024. 33 National Merit semifinalists in the 2018 program (Patch, dated); 2 National Merit Scholarship winners in 2026. All-IB public magnet run by Oakland Schools."
+    },
+    {
+      "name": "Detroit Country Day School",
+      "city": "Beverly Hills",
+      "control": "private",
+      "why": "#3 on Niche's 2027 Best Private High Schools in Michigan (A+). Three National Merit Scholarship winners in 2026 (Patch). 30 semifinalists and 16 commended students in the 2019 program, 25 percent of that class (Patch, Sept 2018; dated). PK-12 day school."
+    },
+    {
+      "name": "Greenhills School",
+      "city": "Ann Arbor",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Michigan (A+). Four National Merit Scholarship winners in 2026 (Patch), tied for second most in the state. Two 2026 U.S. Presidential Scholars semifinalists per a search result for the Michigan Department of Education release (page not opened). The school's profile and news pages returned 403, so no test-score or matriculation figure was verified."
+    },
+    {
+      "name": "Troy High School",
+      "city": "Troy",
+      "control": "public",
+      "why": "#3 on Niche's 2027 Best Public High Schools in Michigan (A+); U.S. News #13 in Michigan for 2025-26 and #6 in the edition reported April 2024. 54 National Merit semifinalists in the 2022 program (Patch, Sept 2021; dated) and 34 in the 2018 program. Four National Merit Scholarship winners in 2026. Zoned district school."
+    },
+    {
+      "name": "Northville High School",
+      "city": "Northville",
+      "control": "public",
+      "why": "#4 on Niche's 2027 Best Public High Schools in Michigan (A+); U.S. News #7 in Michigan for 2025-26. 29 National Merit semifinalists and 45 commended in the 2026 program per the district's release (read from a search result; the page itself returned 403). Four National Merit Scholarship winners in 2026. Its boys' volleyball team reached the Division 1 semifinals of the first MHSAA tournament in June 2026 (MHSAA preview). Zoned district school."
+    },
+    {
+      "name": "Novi High School",
+      "city": "Novi",
+      "control": "public",
+      "why": "#2 on Niche's 2027 Best Public High Schools in Michigan (A+); U.S. News #11 in Michigan for 2025-26. Led Michigan with 39 National Merit semifinalists in the 2018 program (Patch, Sept 2017; dated). Two National Merit Scholarship winners in 2026. Zoned district school."
+    },
+    {
+      "name": "International Academy of Macomb",
+      "city": "Clinton Township",
+      "control": "public",
+      "why": "U.S. News #1 in Michigan for 2025-26 (Patch) and #2 in Michigan / #13 nationally in the edition reported April 2024 (Fox 2 Detroit). #11 on Niche's 2027 Best Public High Schools in Michigan (A+). One National Merit Scholarship winner in 2026. All-IB public magnet in Macomb County."
+    },
+    {
+      "name": "Pioneer High School",
+      "city": "Ann Arbor",
+      "control": "public",
+      "why": "19 National Merit semifinalists in the 2026 program (Ann Arbor Public Schools, Oct 2025). #6 on Niche's 2027 Best Public High Schools in Michigan (A+); U.S. News #16 in Michigan for 2025-26. Three National Merit Scholarship winners in 2026. Zoned district school."
+    },
+    {
+      "name": "Huron High School",
+      "city": "Ann Arbor",
+      "control": "public",
+      "why": "19 National Merit semifinalists in the 2026 program (Ann Arbor Public Schools, Oct 2025) and 28 in the 2018 program (Patch; dated). #8 on Niche's 2027 Best Public High Schools in Michigan (A+). Three National Merit Scholarship winners in 2026. Not in the U.S. News 2025-26 Michigan top 25. Zoned district school."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Michigan High School Athletic Association (MHSAA)",
+    "since": "2025-26 school year (first MHSAA season and tournament: spring 2026)",
+    "season": "Spring",
+    "note": "The MHSAA Representative Council voted at its May 5-6, 2024 meeting to begin sponsoring boys volleyball in 2025-26, with 2024-25 as a development period (MHSAA, May 9, 2024). The first MHSAA tournament ran in spring 2026: 119 tournament-eligible teams, two divisions, semifinals and finals June 5-6, 2026 at Kellogg Arena in Battle Creek. Division 1 semifinalists were Grand Haven, Macomb Dakota, Lake Orion and Northville; Division 2 semifinalists were Grand Rapids South Christian, Walled Lake Central, Lowell and Auburn Hills Oakland Christian. Lowell beat Grand Rapids South Christian 3-1 for the first Division 2 title; the Division 1 champion was not on the pages opened. Before 2026, state titles were awarded by the coaches association, so pre-2026 'state titles' are not MHSAA championships.",
+    "source": "https://www.mhsaa.com/topics/mhsaa-news/rep-council-approves-sponsorship-new-sports-adjusts-winter-schedule-spring"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Michigan (via Stacker, top 25)", "url": "https://www.stacker.com/michigan/best-private-high-schools-michigan" },
+    { "label": "Niche 2027 Best Public High Schools in Michigan (via Stacker, top 25)", "url": "https://stacker.com/stories/michigan/best-public-high-schools-michigan" },
+    { "label": "U.S. News 2025-26 top 25 Michigan public high schools (Patch, Aug 19, 2025)", "url": "https://patch.com/michigan/across-mi/top-25-high-schools-michigan-2025-26-u-s-news-world-report" },
+    { "label": "U.S. News top 10 Michigan high schools with national ranks (Fox 2 Detroit, Apr 30, 2024; dated)", "url": "https://www.fox2detroit.com/news/the-top-10-high-schools-in-michigan-according-to-us-news" },
+    { "label": "2026 National Merit Scholarship winners by Michigan school (Patch, May 13, 2026)", "url": "https://patch.com/michigan/across-mi/amp/34109363/70-mi-students-win-national-merit-scholarships-see-new-list" },
+    { "label": "Ann Arbor Public Schools: 52 National Merit semifinalists, 2026 program (Oct 16, 2025)", "url": "https://news.a2schools.org/?p=60220" },
+    { "label": "Northville High School: 74 National Merit scholars, 2026 program (district release; page returned 403, figures from search result)", "url": "https://www.northvilleschools.org/apps/news/article/2112644" },
+    { "label": "Top five Michigan schools by National Merit semifinalists, 2018 program (Patch, Sept 13, 2017; dated)", "url": "https://patch.com/michigan/novi/novi-high-scores-most-national-merit-semifinalists" },
+    { "label": "Troy High 54 and Athens 10 National Merit semifinalists, 2022 program (Patch, Sept 15, 2021; dated)", "url": "https://patch.com/michigan/troy/64-troy-high-students-named-national-merit-semifinalists" },
+    { "label": "Detroit Country Day: 30 semifinalists, 16 commended, 2019 program (Patch, Sept 28, 2018; dated)", "url": "https://patch.com/michigan/troy/46-dcds-seniors-honored-national-merit-recognition" },
+    { "label": "Cranbrook college counseling: college attendance 2021-2025, class of 2025 figures", "url": "https://schools.cranbrook.edu/academics/college-counseling" },
+    { "label": "MHSAA Representative Council approves boys volleyball sponsorship from 2025-26 (May 9, 2024)", "url": "https://www.mhsaa.com/topics/mhsaa-news/rep-council-approves-sponsorship-new-sports-adjusts-winter-schedule-spring" },
+    { "label": "MHSAA preview of the inaugural Boys Volleyball Finals (June 2026)", "url": "https://www.mhsaa.com/sports/boys-volleyball/stories/preview-119-8-set-compete-inaugural-mhsaa-boys-volleyball-finals" },
+    { "label": "MHSAA: Lowell wins inaugural Division 2 boys volleyball championship (June 6, 2026)", "url": "https://www.mhsaa.com/sports/boys-volleyball/stories/lowell-follows-lone-senior-inaugural-mhsaa-boys-volleyball" }
+  ],
+  "selectionNotes": "Niche.com was not opened directly; Niche ranks come from Stacker's republication of the 2027 lists. The U.S. News 2026-27 Michigan list was not found (usnews.com timed out); state ranks are from the 2025-26 edition, and national ranks only from an April 2024 report. A search result for a Huron Valley Schools release (Aug 18, 2026) says International Academy West in White Lake is #1 in Michigan and #12 nationally in the 2026-27 edition, but the page text did not load, so this is unverified and it is unclear whether U.S. News ranks the International Academy campuses separately. No statewide per-school list of 2027-program National Merit semifinalists was found (MLive's list returned 403); recent semifinalist counts were verified only for Ann Arbor (2026 program) and, via a search result, Northville. Counts for International Academy, Troy, Novi and Detroit Country Day are from 2017-2021 and are marked dated. Harvard/Stanford/MIT evidence is thin: no Michigan school's per-college counts were found; Cranbrook lists all three among its most frequently attended colleges without numbers, and findingschool.com pages for Cranbrook and Detroit Country Day returned 403. Greenhills' own profile page returned 403; a search snippet attributed a mean SAT of 1345 and mean ACT of 30 to its 2024-25 profile, which is unverified. Considered and left out: The Roeper School (Niche 2027 #5 private, 1 National Merit winner in 2026), Interlochen Arts Academy (Niche #4 private, arts boarding school), City High Middle School in Grand Rapids (U.S. News #3 in 2025-26, Niche #12 public), Washtenaw International High School (U.S. News #5, Niche #9 public, 2 winners in 2026), Rochester Adams (U.S. News #6, Niche #5 public), Skyline High School (12 semifinalists in the 2026 program), University of Detroit Jesuit (Niche #9 private, 2 winners in 2026), Detroit Catholic Central (Niche #8 private, five semifinalists in the class of 2026 per a search result), Academy of the Sacred Heart and Michigan Islamic Academy (Niche #6 and #7 private, no second source), University Liggett School (Niche #14 private), Saginaw Arts and Sciences Academy (U.S. News #4). The order is a judgement across these sources, not a single published ranking; the choice of Pioneer and Huron for the last two places over Roeper, City High Middle and Washtenaw International rests on their verified 2026 semifinalist counts and is a close call."
+}
