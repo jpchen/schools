@@ -1,0 +1,104 @@
+{
+  "state": "ID",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Boise High School",
+      "city": "Boise",
+      "control": "public",
+      "why": "Most National Merit semifinalists of any Idaho school in the class of 2027: 17 of the state's 86 (Idaho EdNews, 9 Sep 2026). #6 on Niche's 2027 Best Public High Schools in Idaho (A, via Stacker) and #9 in Idaho in U.S. News 2025-26 (via Spokesman-Review). College Transitions reports about 1,530 students in grades 10-12, 1,750+ AP exams a year with 80%+ scoring 3 or higher. Boise School District zoned public. No school-published Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Riverstone International School",
+      "city": "Boise",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Idaho, one of only two A+ privates (via Stacker; 420 students PK-12, 7:1 ratio). 2 National Merit semifinalists in the class of 2027 from a very small senior class (Idaho EdNews). College Transitions describes it as Idaho's only IB boarding and day school, full IB Diploma, about 8:1 ratio. The school's college placement pages returned 404 in this session, so no Harvard/Stanford/MIT counts were verified."
+    },
+    {
+      "name": "Sun Valley Community School",
+      "city": "Sun Valley",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Idaho (A+, via Stacker; 400 students PK-12, 6:1 ratio). Boarding School Review lists 405 students, day PK-12 with boarding in grades 9-12 (about 15% board), average class size 15, average SAT 1280 and ACT 28. No National Merit semifinalists in the class of 2027 list. The school's own matriculation pages returned 403 in this session, so Harvard/Stanford/MIT counts are unverified."
+    },
+    {
+      "name": "Timberline High School",
+      "city": "Boise",
+      "control": "public",
+      "why": "14 National Merit semifinalists in the class of 2027, second most in Idaho (Idaho EdNews). #7 in Idaho in U.S. News 2025-26 (via Spokesman-Review) and #8 on Niche's 2027 Best Public High Schools in Idaho (A-, via Stacker). College Transitions reports about 1,250 students in grades 10-12 and about 80% of AP scores at 3 or higher. Boise School District zoned public."
+    },
+    {
+      "name": "Bishop Kelly High School",
+      "city": "Boise",
+      "control": "private",
+      "why": "7 National Merit semifinalists in the class of 2027, the most of any Idaho private school (Idaho EdNews). #5 on Niche's 2027 Best Private High Schools in Idaho (A, via Stacker; 916 students, 14:1). College Transitions: Idaho's largest Catholic high school, 20+ AP courses, 95% of graduates enroll in four-year colleges. Catholic coed 9-12."
+    },
+    {
+      "name": "Coeur d'Alene Charter Academy",
+      "city": "Coeur d'Alene",
+      "control": "public",
+      "why": "#1 public high school in Idaho in U.S. News 2025-26 (Spokesman-Review, Apr 2026); College Transitions (Dec 2025) cites #160 nationally, average SAT 1275 (2023), 11 AP courses, 84% AP pass rate (2023), about 600 students in grades 6-12. 2 National Merit semifinalists in the class of 2027 (Idaho EdNews). Not in the Niche 2027 public top 25 as listed by Stacker. Public charter."
+    },
+    {
+      "name": "Renaissance High School",
+      "city": "Meridian",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Idaho (A+, via Stacker) and #3 in Idaho in U.S. News 2025-26 (via Spokesman-Review). 4 National Merit semifinalists in the class of 2027 (Idaho EdNews). The school's 2024-25 profile (as surfaced in search, not opened in full) lists a class of 2025 mean SAT of 1226 and an IB Diploma programme. West Ada School District magnet/choice school."
+    },
+    {
+      "name": "The Ambrose School",
+      "city": "Meridian",
+      "control": "private",
+      "why": "#7 on Niche's 2027 Best Private High Schools in Idaho (A-, via Stacker; 625 students PK-12, 14:1). 2 National Merit semifinalists in the class of 2027 (Idaho EdNews); College Transitions reports graduating classes often under 50 and an average SAT of about 1360, the highest school average found for Idaho in this session. Classical Christian K-12 day school. Chosen over North Star Charter (U.S. News #2 in Idaho, Niche #4 public, no 2027 semifinalists) on test-score evidence."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Idaho High School Activities Association (IHSAA)",
+    "since": null,
+    "season": null,
+    "note": "Boys' volleyball is not an IHSAA sport. The IHSAA 2026-27 Rules and Regulations list a single 'Volleyball' among recognized sports (the fall girls' season, state tournament Oct 29-31, 2026) and no boys' volleyball; the IHSAA site navigation likewise lists volleyball only as a fall sport. East Idaho News (24 Aug 2025) states Idaho is not among the 36 states sanctioning boys' volleyball and that play is limited to a handful of clubs outside the schools (Idaho One and Idaho Strike, both Boise-based). No 2026 IHSAA board action adding it was found. Expect volleyball level 0 or null for Idaho schools unless a school shows its own boys' team.",
+    "source": "https://idhsaa.org/asset/Rules%20&%20Regs/Rules%20and%20Regs%2026-27.pdf"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Idaho (via Stacker / Local News 8, 29 Sep 2026)",
+      "url": "https://localnews8.com/stacker-idaho/2026/09/29/best-private-high-schools-in-idaho-3/"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Idaho (via Stacker, 16 Oct 2026)",
+      "url": "https://stacker.com/stories/idaho/best-public-high-schools-idaho"
+    },
+    {
+      "label": "U.S. News 2025-26 Idaho top 10 (Spokesman-Review / Idaho Statesman, 27 Apr 2026)",
+      "url": "https://www.spokesman.com/stories/2026/apr/27/coeur-dalene-charter-school-ranks-as-top-public-sc/"
+    },
+    {
+      "label": "National Merit semifinalists, class of 2027, by school (Idaho EdNews, 9 Sep 2026)",
+      "url": "https://www.idahoednews.org/?p=125472"
+    },
+    {
+      "label": "College Transitions: top high schools in the Boise area",
+      "url": "https://www.collegetransitions.com/blog/top-high-schools-in-the-boise-idaho-area-how-they-compare-for-college-admissions/"
+    },
+    {
+      "label": "College Transitions: top high schools in Coeur d'Alene (3 Dec 2025)",
+      "url": "https://www.collegetransitions.com/blog/top-high-schools-coeur-dalene/"
+    },
+    {
+      "label": "Boarding School Review: Sun Valley Community School",
+      "url": "https://boardingschoolreview.com/sun-valley-community-school-profile"
+    },
+    {
+      "label": "IHSAA Rules and Regulations 2026-27 (recognized sports list)",
+      "url": "https://idhsaa.org/asset/Rules%20&%20Regs/Rules%20and%20Regs%2026-27.pdf"
+    },
+    {
+      "label": "IHSAA home page (sports navigation)",
+      "url": "https://idhsaa.org/"
+    },
+    {
+      "label": "East Idaho News: boys volleyball could be an addition to Idaho high school sports (24 Aug 2025)",
+      "url": "https://www.eastidahonews.com/2025/08/boys-volleyball-could-be-an-interesting-addition-to-idaho-high-school-sports"
+    }
+  ]
+}

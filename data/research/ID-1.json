@@ -1,0 +1,1252 @@
+{
+  "state": "ID",
+  "part": 1,
+  "schools": [
+    {
+      "id": "id-boise-high-school",
+      "name": "Boise High School",
+      "state": "ID",
+      "city": "Boise",
+      "metro": "Boise",
+      "website": "https://boise.boiseschools.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "10-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Boise School District high school (grades 10-12)",
+      "enrollment": 1512,
+      "enrollmentHS": 1512,
+      "gradClassSize": 484,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The school publishes no school profile or matriculation list that could be found; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 17,
+          "year": 2027,
+          "source": "https://www.idahoednews.org/?p=125472"
+        },
+        "apCount": 29,
+        "nicheGrade": "A",
+        "nicheRank": "#6 Best Public High School in Idaho (Niche 2027, via Stacker)",
+        "usNewsRank": "#14 in Idaho, #3,048 National (2026-2027)",
+        "text": "Level 3 on Niche (#6 public high school in Idaho, 2027 list). 17 National Merit semifinalists in the class of 2027, the most of any Idaho school (Idaho EdNews), in a senior class of about 484. U.S. News 2026-2027: #14 in Idaho, 74% AP participation, 90% graduation rate. The school's AP page lists 29 AP courses and says the list may be incomplete. No school-published SAT or ACT average was found."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus AB, AP Calculus ABC, AP Statistics and Discrete Mathematics on campus; Multivariable/Vector Calculus and Differential Equations at the Treasure Valley Math & Science Center",
+        "via": "Multivariable/Vector Calculus and Differential Equations are taught at the district's Treasure Valley Math & Science Center (half-day program, admission by application), not at Boise High itself",
+        "source": "https://docs.google.com/document/d/1HKhFGrJUdZcGiBSudDBj-utDNBjL5w7XARST73Kgyd0/edit"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's sports list shows only a fall Volleyball team (the IHSAA girls' season) plus club lacrosse, mountain biking, rugby and ski/snowboard; no boys' volleyball. Boys' volleyball is not sanctioned in Idaho.",
+        "source": "https://boise.boiseschools.org/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Choir, orchestra, band, guitar and theatre programs each with a dedicated teacher; AP Music Theory, AP Art History, AP 2D and 3D Art & Design.",
+        "source": "https://boise.boiseschools.org/performingartsactivities"
+      },
+      "highlights": "Idaho's leader in National Merit semifinalists (17 in the class of 2027), with access to post-calculus math through the district's Treasure Valley Math & Science Center.",
+      "sources": [
+        {
+          "label": "Boise High athletics (sports list)",
+          "url": "https://boise.boiseschools.org/athletics"
+        },
+        {
+          "label": "Boise High performing arts",
+          "url": "https://boise.boiseschools.org/performingartsactivities"
+        },
+        {
+          "label": "Boise High AP classes list",
+          "url": "https://sites.google.com/boiseschools.org/student-services-boise-high/ap-classes"
+        },
+        {
+          "label": "Boise School District course descriptions, grades 9-12 (updated 1/9/25)",
+          "url": "https://docs.google.com/document/d/1HKhFGrJUdZcGiBSudDBj-utDNBjL5w7XARST73Kgyd0/edit"
+        },
+        {
+          "label": "Treasure Valley Math & Science Center: about and eligibility",
+          "url": "https://tvmsc.boiseschools.org/aboutus"
+        },
+        {
+          "label": "U.S. News school page (enrollment, ratio, AP participation)",
+          "url": "https://www.usnews.com/education/best-high-schools/idaho/districts/boise-independent-district/boise-senior-high-school-6235"
+        },
+        {
+          "label": "College Transitions: Boise-area high schools (grades 10-12; Dec 2025)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-in-the-boise-idaho-area-how-they-compare-for-college-admissions/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Idaho (via Stacker, Oct 2026)",
+          "url": "https://stacker.com/stories/idaho/best-public-high-schools-idaho"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Idaho",
+          "url": "https://www.usnews.com/education/best-high-schools/idaho/rankings"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2027, by school (Idaho EdNews, 9 Sep 2026)",
+          "url": "https://www.idahoednews.org/?p=125472"
+        },
+        {
+          "label": "IHSAA Rules and Regulations 2026-27 (no boys' volleyball among sanctioned sports)",
+          "url": "https://idhsaa.org/asset/Rules%20&%20Regs/Rules%20and%20Regs%2026-27.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (no published counts found)",
+          "academics.nationalMerit",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.apCount",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "id-riverstone-international-school",
+      "name": "Riverstone International School",
+      "state": "ID",
+      "city": "Boise",
+      "metro": "Boise",
+      "website": "https://www.riverstoneschool.org",
+      "control": "private",
+      "kind": "International",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 319,
+      "enrollmentHS": 87,
+      "gradClassSize": 41,
+      "tuition": {
+        "day": 27700,
+        "boarding": 52200,
+        "lower": 19400,
+        "year": "2026-27",
+        "note": "Grades 11-12 day tuition; grades 9-10 are $25,500, grades 6-8 $23,200, K-2 $19,400. 7-day boarding (grades 8-12) $52,200 including tuition, 5-day $39,900. New-student enrollment fee $1,500-$1,750; new boarding enrollment fee $7,000."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2005-20",
+        "years": 16,
+        "kind": "admit",
+        "floor": true,
+        "note": "Floors only, and old. Harvard, Stanford and MIT each appear once, as acceptances with no counts, in the school's combined 'Class of 2005-2020' placement list. None of the three appears in the per-class acceptance lists for the classes of 2021 through 2027, or in the 2025-26 profile's three-year matriculation list; those lists are not stated to be complete, so no zero is recorded.",
+        "source": "https://www.riverstoneschool.org/academics/high-school/college-placements/"
+      },
+      "classSize": 10,
+      "studentTeacherRatio": 4,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1217,
+        "actAvg": 25,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2027,
+          "source": "https://www.idahoednews.org/?p=125472"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Private High School in Idaho (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (#2 private high school in Idaho, 2027 list). Class of 2025 means from the 2025-26 profile: SAT 616 EBRW + 601 math (1217, 31 testers), ACT 25 (5 testers); IB Diploma pass rate 83% (25 of 30) in 2025. All grade 11-12 students are IB Diploma candidates; no AP. The profile gives 87 high school students and a class of 2025 of 41. 2 National Merit semifinalists in the class of 2027."
+      },
+      "math": {
+        "level": 3,
+        "courses": "IB Mathematics: Analysis & Approaches SL/HL; Calculus 3 (college-level third calculus volume) for students who place into AA in grade 10",
+        "via": null,
+        "source": "https://www.riverstoneschool.org/wp-content/uploads/2026/02/High-School-Course-Catalog-2026-27.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "IB MYP integrated math; the school says students enroll in math courses by individual readiness rather than grade level, but does not say how far 8th graders can go.",
+        "source": "https://www.riverstoneschool.org/academics/middle-school/curriculum/"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The athletics page lists high school teams in basketball, volleyball (IHSAA 2A, the girls' fall sport), ultimate frisbee and orienteering; no boys' volleyball team is shown. Boys' volleyball is not sanctioned in Idaho.",
+        "source": "https://www.riverstoneschool.org/student-life/athletics/"
+      },
+      "arts": {
+        "level": 1,
+        "text": "IB Visual Arts and IB Music SL/HL, music ensembles, drama and dance electives; the course catalog says band and choir are taken at a local public high school rather than on campus.",
+        "source": "https://www.riverstoneschool.org/wp-content/uploads/2026/02/High-School-Course-Catalog-2026-27.pdf"
+      },
+      "highlights": "One of about 20 US schools with the full IB continuum (PYP, MYP, DP); small downtown-Boise boarding program for grades 8-12.",
+      "sources": [
+        {
+          "label": "Affording Riverstone: 2026-2027 tuition and fees",
+          "url": "https://www.riverstoneschool.org/admissions/affording-riverstone/"
+        },
+        {
+          "label": "School Profile 2025-2026 (enrollment, class size, SAT/ACT, IB results, matriculation)",
+          "url": "https://www.riverstoneschool.org/wp-content/uploads/2026/01/RIS-School-Profile-1.pdf"
+        },
+        {
+          "label": "High School Course Catalog 2026-27",
+          "url": "https://www.riverstoneschool.org/wp-content/uploads/2026/02/High-School-Course-Catalog-2026-27.pdf"
+        },
+        {
+          "label": "College placements by class",
+          "url": "https://www.riverstoneschool.org/academics/high-school/college-placements/"
+        },
+        {
+          "label": "High school curriculum page",
+          "url": "https://www.riverstoneschool.org/academics/high-school/curriculum/"
+        },
+        {
+          "label": "Middle school curriculum",
+          "url": "https://www.riverstoneschool.org/academics/middle-school/curriculum/"
+        },
+        {
+          "label": "Athletics",
+          "url": "https://www.riverstoneschool.org/student-life/athletics/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Idaho (via Stacker / Local News 8, Sep 2026)",
+          "url": "https://localnews8.com/stacker-idaho/2026/09/29/best-private-high-schools-in-idaho-3/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2027, by school (Idaho EdNews, 9 Sep 2026)",
+          "url": "https://www.idahoednews.org/?p=125472"
+        },
+        {
+          "label": "IHSAA Rules and Regulations 2026-27 (no boys' volleyball among sanctioned sports)",
+          "url": "https://idhsaa.org/asset/Rules%20&%20Regs/Rules%20and%20Regs%2026-27.pdf"
+        }
+      ],
+      "dated": [
+        "hsm"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "highlights: removed 'Idaho's first IB Diploma school' (not found on any school page opened)"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "math8",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "id-sun-valley-community-school",
+      "name": "Sun Valley Community School",
+      "state": "ID",
+      "city": "Sun Valley",
+      "metro": null,
+      "website": "https://www.communityschool.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 400,
+      "enrollmentHS": 175,
+      "gradClassSize": 44,
+      "tuition": {
+        "day": 43000,
+        "boarding": 73750,
+        "lower": 20900,
+        "year": "2026-27",
+        "note": "Grades 9-12 day tuition; Upper School boarding tuition and fees $73,750. Kindergarten $20,900, grades 6-8 $38,700. Mandatory tuition insurance of 0.95% of net tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 school profile lists the colleges where graduates of 2025 and 2026 matriculated; Harvard, Stanford and MIT are not on it (Princeton, Dartmouth, Cornell and Northwestern are). The list is not stated to be complete, so no zero is recorded.",
+        "source": "https://resources.finalsite.net/images/v1787678655/communityschoolorg/kj9v2m23k6eplcldpua2/SVCSSchoolProfile20262027.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1203,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 0,
+          "year": 2027,
+          "source": "https://www.idahoednews.org/?p=125472"
+        },
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Private High School in Idaho (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (#1 private high school in Idaho, 2027 list). SAT mean 1203 for the class of 2026 (1248 in 2025, 1205 in 2024) per the 2026-27 profile. The school offers no AP courses; rigor is added through Honors work. Class of 2027 has 44 students; no school appears for it in Idaho's class of 2027 National Merit semifinalist list."
+      },
+      "math": {
+        "level": 2,
+        "courses": "Senior options: College Algebra, Statistics, Trigonometry, Pre-Calculus, Calculus AB or BC (not labelled AP; students may sit the AP exams)",
+        "via": null,
+        "source": "https://www.communityschool.org/academics/upper-school/upper-school-curriculum"
+      },
+      "math8": {
+        "level": null,
+        "text": "Middle School math is taught in heterogeneous classrooms; the 8th grade course is not named.",
+        "source": "https://www.communityschool.org/academics/middle-school/middle-school-curriculum"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Upper School team sports list shows Volleyball (Girls) only; the 2025-26 at-a-glance page lists 'girls' volleyball'. Boys' volleyball is not sanctioned in Idaho.",
+        "source": "https://www.communityschool.org/school-life/athletics/upper-school-athletics"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Creative Arts Academy: a signature Upper School program the school describes as pre-professional training in drama, visual arts or music with a portfolio; two Upper School theatre productions a year (a drama and a musical); K-12 visual arts and music.",
+        "source": "https://www.communityschool.org/creative-arts-academy"
+      },
+      "highlights": "Day and boarding school at a ski resort with three signature academies (Sun Valley Ski Academy, Outdoor Leadership, Creative Arts) and a term system built around winter athletes.",
+      "sources": [
+        {
+          "label": "Tuition 2026-2027",
+          "url": "https://www.communityschool.org/admissions/tuition-assistance"
+        },
+        {
+          "label": "School Profile 2026-2027 (enrollment, SAT, matriculation, no AP)",
+          "url": "https://resources.finalsite.net/images/v1787678655/communityschoolorg/kj9v2m23k6eplcldpua2/SVCSSchoolProfile20262027.pdf"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://www.communityschool.org/academics/college-counseling"
+        },
+        {
+          "label": "At a glance",
+          "url": "https://www.communityschool.org/about/cs-at-a-glance"
+        },
+        {
+          "label": "Upper School curriculum",
+          "url": "https://www.communityschool.org/academics/upper-school/upper-school-curriculum"
+        },
+        {
+          "label": "Middle School curriculum",
+          "url": "https://www.communityschool.org/academics/middle-school/middle-school-curriculum"
+        },
+        {
+          "label": "Upper School athletics",
+          "url": "https://www.communityschool.org/school-life/athletics/upper-school-athletics"
+        },
+        {
+          "label": "Arts disciplines",
+          "url": "https://www.communityschool.org/school-life/arts/arts-disciplines"
+        },
+        {
+          "label": "Creative Arts Academy",
+          "url": "https://www.communityschool.org/creative-arts-academy"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Idaho (via Stacker / Local News 8, Sep 2026)",
+          "url": "https://localnews8.com/stacker-idaho/2026/09/29/best-private-high-schools-in-idaho-3/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2027, by school (Idaho EdNews, 9 Sep 2026)",
+          "url": "https://www.idahoednews.org/?p=125472"
+        },
+        {
+          "label": "IHSAA Rules and Regulations 2026-27 (no boys' volleyball among sanctioned sports)",
+          "url": "https://idhsaa.org/asset/Rules%20&%20Regs/Rules%20and%20Regs%2026-27.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (colleges absent from the 2025+2026 matriculation list; no counts)",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "math8",
+          "studentTeacherRatio",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "id-timberline-high-school",
+      "name": "Timberline High School",
+      "state": "ID",
+      "city": "Boise",
+      "metro": "Boise",
+      "website": "https://timberline.boiseschools.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "10-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Boise School District high school (grades 10-12)",
+      "enrollment": 1307,
+      "enrollmentHS": 1307,
+      "gradClassSize": 427,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The school publishes no school profile or matriculation list that could be found; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 14,
+          "year": 2027,
+          "source": "https://www.idahoednews.org/?p=125472"
+        },
+        "apCount": null,
+        "nicheGrade": "A-",
+        "nicheRank": "#8 Best Public High School in Idaho (Niche 2027, via Stacker)",
+        "usNewsRank": "#6 in Idaho, #1,526 National (2026-2027)",
+        "text": "Level 3 on Niche (#8 public high school in Idaho, 2027 list). 14 National Merit semifinalists in the class of 2027, second most in Idaho, in a senior class of about 427. U.S. News 2026-2027: #6 in Idaho, 64% AP participation, 92% graduation rate. AP offerings include Physics C (Mechanics and E&M), Computer Science A and the AP Capstone diploma. No school-published SAT or ACT average was found."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus AB, AP Calculus ABC, AP Statistics, Discrete Math, Multivariable/Vector Calculus (district catalog: 'TVMSC, Timberline only'); Differential Equations at the Treasure Valley Math & Science Center",
+        "via": "Differential Equations is taught only at the district's Treasure Valley Math & Science Center (half-day program, admission by application). Timberline's own math description sheet stops at Discrete Math; Multivariable is listed for Timberline in the district catalog (updated 1/9/25).",
+        "source": "https://docs.google.com/document/d/1HKhFGrJUdZcGiBSudDBj-utDNBjL5w7XARST73Kgyd0/edit"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics list shows a single Volleyball team (the IHSAA girls' fall sport) while other sports are split into boys and girls; no boys' volleyball. Boys' volleyball is not sanctioned in Idaho.",
+        "source": "https://timberline.boiseschools.org/ths-wolves-athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Marching/concert band, two jazz ensembles and an auditioned wind symphony; choir and orchestra; AP Music Theory, AP Art History, AP 2D and 3D Art & Design, ceramics.",
+        "source": "https://timberline.boiseschools.org/207700_3"
+      },
+      "highlights": "Second in Idaho for National Merit semifinalists (14 in the class of 2027); the district catalog lists Multivariable/Vector Calculus at Timberline.",
+      "sources": [
+        {
+          "label": "Timberline courses page (course lists, AP, music)",
+          "url": "https://timberline.boiseschools.org/207700_3"
+        },
+        {
+          "label": "Timberline math class descriptions",
+          "url": "https://docs.google.com/document/d/1vK84-Skrbx0l0l_4spazbPgqj3MHAZwrp2JAxn4a_D0/edit?usp=sharing"
+        },
+        {
+          "label": "Boise School District course descriptions, grades 9-12 (updated 1/9/25)",
+          "url": "https://docs.google.com/document/d/1HKhFGrJUdZcGiBSudDBj-utDNBjL5w7XARST73Kgyd0/edit"
+        },
+        {
+          "label": "Treasure Valley Math & Science Center: about and eligibility",
+          "url": "https://tvmsc.boiseschools.org/aboutus"
+        },
+        {
+          "label": "Timberline athletics (sports list)",
+          "url": "https://timberline.boiseschools.org/ths-wolves-athletics"
+        },
+        {
+          "label": "Timberline performing arts",
+          "url": "https://timberline.boiseschools.org/performingarts"
+        },
+        {
+          "label": "U.S. News school page (enrollment, ratio, AP participation)",
+          "url": "https://www.usnews.com/education/best-high-schools/idaho/districts/boise-independent-district/timberline-high-school-6244"
+        },
+        {
+          "label": "College Transitions: Boise-area high schools (grades 10-12; Dec 2025)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-in-the-boise-idaho-area-how-they-compare-for-college-admissions/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Idaho (via Stacker, Oct 2026)",
+          "url": "https://stacker.com/stories/idaho/best-public-high-schools-idaho"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Idaho",
+          "url": "https://www.usnews.com/education/best-high-schools/idaho/rankings"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2027, by school (Idaho EdNews, 9 Sep 2026)",
+          "url": "https://www.idahoednews.org/?p=125472"
+        },
+        {
+          "label": "IHSAA Rules and Regulations 2026-27 (no boys' volleyball among sanctioned sports)",
+          "url": "https://idhsaa.org/asset/Rules%20&%20Regs/Rules%20and%20Regs%2026-27.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (no published counts found)",
+          "academics.nationalMerit",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "id-bishop-kelly-high-school",
+      "name": "Bishop Kelly High School",
+      "state": "ID",
+      "city": "Boise",
+      "metro": "Boise",
+      "website": "https://www.bk.org",
+      "control": "private",
+      "kind": "Catholic",
+      "religion": "Catholic",
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 870,
+      "enrollmentHS": 870,
+      "gradClassSize": 226,
+      "tuition": {
+        "day": 10720,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "2026-27 regular tuition $10,720; $9,920 with parish support; the school states the actual cost of education is $14,980, which is also the rate for foreign exchange and international students (school tuition page as archived 17 Jul 2026). As of 30 Dec 2026 the live page and its linked fee sheet show the 2027-28 rates instead: $11,020 regular, $10,220 with parish support, $15,880 actual cost."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-2027 school profile reports graduates attending 86 colleges in 32 states but publishes no college list; no Harvard, Stanford or MIT counts.",
+        "source": null
+      },
+      "classSize": 22,
+      "studentTeacherRatio": 14,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1134,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 7,
+          "year": 2027,
+          "source": "https://www.idahoednews.org/?p=125472"
+        },
+        "apCount": 22,
+        "nicheGrade": "A",
+        "nicheRank": "#5 Best Private High School in Idaho (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (#5 private high school in Idaho, 2027 list). The SAT figure is the school-day SAT taken by the whole class (573 ERW + 561 math = 1134, versus a state 1003), from the 2026-27 profile. 9 National Merit finalists in the class of 2026 (225 students) and 7 semifinalists in the class of 2027; in 2026, 375 students took 843 AP exams with 87% scoring 3 or higher. 22 AP courses and the AP Capstone diploma. Student-teacher ratio is Niche's figure."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Precalculus, AP Statistics, AP Calculus AB, AP Calculus BC; dual-credit Introductory Statistics and College Algebra/Trigonometry",
+        "via": null,
+        "source": "https://bk.org/academics/academic-catalog/mathematics/"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The athletics teams page lists 22 teams with a single fall Volleyball team (the IHSAA girls' season); boys' offerings are separately named for golf, soccer, basketball and lacrosse, and there is no boys' volleyball. Boys' volleyball is not sanctioned in Idaho.",
+        "source": "https://www.bkathletics.org/page/show/2371203-teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, concert choir, string orchestra and guitar; theatre arts and acting; AP Drawing, AP 2-D and AP 3-D Art and Design, ceramics, painting, sculpture, printmaking, digital photography.",
+        "source": "https://bk.org/academics/academic-catalog/fine-visual-performing-arts/"
+      },
+      "highlights": "Idaho's largest Catholic high school; most National Merit semifinalists of any Idaho private school in the class of 2027.",
+      "sources": [
+        {
+          "label": "Tuition 2026-2027 (tuition page, Wayback snapshot 17 Jul 2026)",
+          "url": "https://web.archive.org/web/20260717074021/https://www.bk.org/admissions/tuition-tuition-assistance/tuition/"
+        },
+        {
+          "label": "Tuition page, live (shows 2027-28 rates as of 30 Dec 2026)",
+          "url": "https://www.bk.org/admissions/tuition-tuition-assistance/tuition/"
+        },
+        {
+          "label": "2027-2028 Tuition, Fees, and Tuition Assistance Information (linked from the tuition page)",
+          "url": "https://docs.google.com/document/d/1rVoL70h4SK4ZPftU6pi-rUIjjb-odWUnCpzyqFbokwY/edit?usp=sharing"
+        },
+        {
+          "label": "School Profile 2026-2027 (PDF)",
+          "url": "https://www.bk.org/wp-content/uploads/2020/12/Bishop-Kelly-School-Profile-2026-2027-1.pdf"
+        },
+        {
+          "label": "Academics / school profile page",
+          "url": "https://www.bk.org/academics"
+        },
+        {
+          "label": "Academic catalog: mathematics",
+          "url": "https://bk.org/academics/academic-catalog/mathematics/"
+        },
+        {
+          "label": "Academic catalog: fine, visual and performing arts",
+          "url": "https://bk.org/academics/academic-catalog/fine-visual-performing-arts/"
+        },
+        {
+          "label": "Athletics teams list",
+          "url": "https://www.bkathletics.org/page/show/2371203-teams"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Idaho (via Stacker / Local News 8, Sep 2026)",
+          "url": "https://localnews8.com/stacker-idaho/2026/09/29/best-private-high-schools-in-idaho-3/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2027, by school (Idaho EdNews, 9 Sep 2026)",
+          "url": "https://www.idahoednews.org/?p=125472"
+        },
+        {
+          "label": "IHSAA Rules and Regulations 2026-27 (no boys' volleyball among sanctioned sports)",
+          "url": "https://idhsaa.org/asset/Rules%20&%20Regs/Rules%20and%20Regs%2026-27.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "tuition.day: 11020 -> 10720. $11,020 is the 2027-28 rate (the linked fee sheet is titled 2027-2028); the 2026-27 rate of $10,720 comes from the 17 Jul 2026 archive of the same page. Note and sources updated (parish rate $9,920, actual cost $14,980)."
+        ],
+        "confirmed": [
+          "hsm (profile publishes no college list)",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "math",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "id-coeur-d-alene-charter-academy",
+      "name": "Coeur d'Alene Charter Academy",
+      "state": "ID",
+      "city": "Coeur d'Alene",
+      "metro": "Coeur d'Alene",
+      "website": "https://www.cdacharter.org",
+      "control": "public",
+      "kind": "Charter",
+      "religion": null,
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Public charter; admission by lottery (applications due the second Friday in March)",
+      "enrollment": null,
+      "enrollmentHS": 234,
+      "gradClassSize": 58,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2025-2026 school profile has no college list; it says about 60% of alumni attend 4-year colleges and 30% attend 2-year colleges. No Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Lottery; rate not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1263,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2027,
+          "source": "https://www.idahoednews.org/?p=125472"
+        },
+        "apCount": null,
+        "nicheGrade": null,
+        "nicheRank": null,
+        "usNewsRank": "#1 in Idaho, #67 National (2026-2027)",
+        "text": "Level 4 on U.S. News (#67 nationally and #1 in Idaho, 2026-2027; 100% AP participation, 98% graduation rate). School-wide SAT composite 1263 in 2025 (637 EBRW + 625 math; state 1007) per the 2025-26 profile. 3 National Merit semifinalists in the class of 2026 (58 seniors) and 2 in the class of 2027. In 2025, 88 students took 162 AP exams with 95% scoring 3 or higher. AP courses include Calculus AB/BC, Physics C, Chemistry, Biology, Computer Science, Literature, Language, US History, European History, Government, Spanish, French and Latin. Total grades 6-12 enrollment was not found in a dated source."
+      },
+      "math": {
+        "level": 2,
+        "courses": "Honors Pre-Calculus, AP Calculus AB, AP Calculus BC, Honors Finite Mathematics, AP Computer Science",
+        "via": null,
+        "source": "https://www.cdacharter.org/families/course-descriptions"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Algebra I is open to grades 7-9 and CP/Honors Geometry to grades 8-10, so Geometry is available in 8th grade.",
+        "source": "https://www.cdacharter.org/families/course-descriptions"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The 2026-27 athletic packet lists high school sports as girls' soccer, boys' soccer, cross country, tennis and track & field; volleyball is offered only as middle school girls' volleyball. Boys' volleyball is not sanctioned in Idaho.",
+        "source": "https://resources.finalsite.net/images/v1788899208/cdacharterorg/qqhkomvsvflt6sncshzn/CDCA_Athletic_Packet_2026-20271.pdf"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Wind Ensemble, Concert Band, Chamber Orchestra, Symphonic Strings, auditioned Jazz Ensemble, choir, drama and advanced art. The school profile reports a first-place group finish at the Lionel Hampton Jazz Festival, 21 All-State ensemble qualifiers and six consecutive Idaho 3A state drama championships.",
+        "source": "https://www.cdacharter.org/families/course-descriptions"
+      },
+      "highlights": "Tuition-free grade 6-12 charter with a prescribed classical college-prep sequence; ranked #1 in Idaho and #67 nationally by U.S. News (2026-2027).",
+      "sources": [
+        {
+          "label": "School Profile 2025-2026 (enrollment by class, SAT, AP results, National Merit)",
+          "url": "https://resources.finalsite.net/images/v1758144593/cdacharterorg/pcnv5mcrvrf2be8yuwuo/SchoolProfile2025-2026.pdf"
+        },
+        {
+          "label": "Course descriptions",
+          "url": "https://www.cdacharter.org/families/course-descriptions"
+        },
+        {
+          "label": "Athletic packet 2026-27 (sports offered)",
+          "url": "https://resources.finalsite.net/images/v1788899208/cdacharterorg/qqhkomvsvflt6sncshzn/CDCA_Athletic_Packet_2026-20271.pdf"
+        },
+        {
+          "label": "Athletics page",
+          "url": "https://www.cdacharter.org/activities/athletics"
+        },
+        {
+          "label": "Enrollment / lottery policy",
+          "url": "https://www.cdacharter.org/admission/enrollment"
+        },
+        {
+          "label": "About us",
+          "url": "https://www.cdacharter.org/about-us"
+        },
+        {
+          "label": "U.S. News school page",
+          "url": "https://www.usnews.com/education/best-high-schools/idaho/districts/coeur-dalene-charter-academy-inc/coeur-d-alene-charter-academy-school-154054"
+        },
+        {
+          "label": "College Transitions: Coeur d'Alene high schools (Dec 2025)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-coeur-dalene/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Idaho (via Stacker, Oct 2026)",
+          "url": "https://stacker.com/stories/idaho/best-public-high-schools-idaho"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Idaho",
+          "url": "https://www.usnews.com/education/best-high-schools/idaho/rankings"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2027, by school (Idaho EdNews, 9 Sep 2026)",
+          "url": "https://www.idahoednews.org/?p=125472"
+        },
+        {
+          "label": "IHSAA Rules and Regulations 2026-27 (no boys' volleyball among sanctioned sports)",
+          "url": "https://idhsaa.org/asset/Rules%20&%20Regs/Rules%20and%20Regs%2026-27.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (profile publishes no college list)",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "math8",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding",
+          "selective",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "id-renaissance-high-school",
+      "name": "Renaissance High School",
+      "state": "ID",
+      "city": "Meridian",
+      "metro": "Boise",
+      "website": "https://www.westada.org/o/rhs",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "West Ada School District school of choice: lottery for 210 spots per grade; applicants must be proficient on the ISAT in English language arts and math",
+      "enrollment": 650,
+      "enrollmentHS": 650,
+      "gradClassSize": 155,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 school profile gives only destination percentages (81% of the class of 2026 enrolled at a 4-year college); no college list and no Harvard, Stanford or MIT counts.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 15,
+      "admitRate": {
+        "pct": null,
+        "note": "Lottery; rate not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1192,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 4,
+          "year": 2027,
+          "source": "https://www.idahoednews.org/?p=125472"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Public High School in Idaho (Niche 2027, via Stacker)",
+        "usNewsRank": "#2 in Idaho, #326 National (2026-2027)",
+        "text": "Level 3 on Niche (#1 public high school in Idaho, 2027 list); U.S. News 2026-2027 ranks it #2 in Idaho and #326 nationally, outside the top 250. Class of 2027 mean SAT 1192 (610 ERW + 582 math) per the 2026-27 profile. 5 National Merit finalists in 2025-26 and 4 semifinalists in the class of 2027. No AP: juniors and seniors choose the IB Diploma, IB Career Programme or an Associate of Arts track; the class of 2026 (151 graduates) earned 12 full IB diplomas and 68 AA degrees. Student-teacher ratio is Niche's figure."
+      },
+      "math": {
+        "level": 2,
+        "courses": "IB Math Analysis SL; concurrent-credit MATH 143, 147, 170, 175 and 254 (in the College of Western Idaho catalog these numbers are Precalculus, Calculus I, Calculus II and Statistical Methods)",
+        "via": "concurrent college credit; the profile lists course numbers only, and the titles are taken from the College of Western Idaho catalog, which the profile does not name as the partner",
+        "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2699/Rhs/74045a59-4d53-416e-9606-8c8b709141cf/RHS-2026-27-School-Profile.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": null,
+        "text": "The school's athletics page could not be opened (the West Ada site blocks automated access and has no archived copy). Renaissance is an IHSAA member; boys' volleyball is not sanctioned in Idaho.",
+        "source": "https://idhsaa.org/directory"
+      },
+      "arts": {
+        "level": null,
+        "text": "Arts pages could not be opened. The profile shows a 2-credit music or art graduation requirement and IB Visual Arts HL.",
+        "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2699/Rhs/74045a59-4d53-416e-9606-8c8b709141cf/RHS-2026-27-School-Profile.pdf"
+      },
+      "highlights": "Lottery-admission West Ada school where juniors and seniors choose between the IB Diploma, IB Career Programme and an Associate of Arts degree earned in high school.",
+      "sources": [
+        {
+          "label": "School Profile 2026-27 (enrollment, SAT, IB/AA data, National Merit, entrance)",
+          "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2699/Rhs/74045a59-4d53-416e-9606-8c8b709141cf/RHS-2026-27-School-Profile.pdf"
+        },
+        {
+          "label": "School home page, Wayback snapshot 14 Oct 2026 (navigation, profile link)",
+          "url": "https://web.archive.org/web/20261014230936/https://www.westada.org/o/RHS"
+        },
+        {
+          "label": "Student handbook 2026-27",
+          "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2699/Rhs/28b61c90-77be-425d-a3c0-ff9c3e549406/26-27-HS-Handbook-Final.pdf"
+        },
+        {
+          "label": "College of Western Idaho catalog: MATH course titles",
+          "url": "https://catalog.cwi.edu/course-descriptions/math/"
+        },
+        {
+          "label": "IHSAA member directory",
+          "url": "https://idhsaa.org/directory"
+        },
+        {
+          "label": "U.S. News school page",
+          "url": "https://www.usnews.com/education/best-high-schools/idaho/districts/meridian-school-district/renaissance-high-school-6352"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Idaho (via Stacker, Oct 2026)",
+          "url": "https://stacker.com/stories/idaho/best-public-high-schools-idaho"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Idaho",
+          "url": "https://www.usnews.com/education/best-high-schools/idaho/rankings"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2027, by school (Idaho EdNews, 9 Sep 2026)",
+          "url": "https://www.idahoednews.org/?p=125472"
+        },
+        {
+          "label": "IHSAA Rules and Regulations 2026-27 (no boys' volleyball among sanctioned sports)",
+          "url": "https://idhsaa.org/asset/Rules%20&%20Regs/Rules%20and%20Regs%2026-27.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (profile publishes no college list)",
+          "academics.satAvg",
+          "academics.nationalMerit",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "tuition",
+          "math (course numbers from the profile; titles from the College of Western Idaho catalog, as the record already discloses)",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "selective",
+          "volleyball (null stands: school athletics pages still unreachable, no archive copy)",
+          "arts (null stands)"
+        ]
+      }
+    },
+    {
+      "id": "id-the-ambrose-school",
+      "name": "The Ambrose School",
+      "state": "ID",
+      "city": "Meridian",
+      "metro": "Boise",
+      "website": "https://theambroseschool.org",
+      "control": "private",
+      "kind": "Christian",
+      "religion": "Christian (non-denominational, classical)",
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 900,
+      "enrollmentHS": 252,
+      "gradClassSize": 65,
+      "tuition": {
+        "day": 12350,
+        "boarding": null,
+        "lower": 9050,
+        "year": "2026-27",
+        "note": "Locust Grove (Meridian, 5-day) campus: grades 10-12 $12,350, grades 7-9 $11,900, all-day K-1st $9,050 (half-day K $4,525). The 3-day Bridge campus is $7,510 for grades 10-12. Sibling discounts; fees of about $700-$900 for new families plus $75-$225 for books."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": 1,
+        "window": "2006-26",
+        "years": 21,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Floor only. The 2026-27 profile lists colleges that Ambrose alumni 'have been accepted to' over the school's history (first graduating class 2006), with no counts or years, and prints in bold the colleges 'where graduates are currently attending or have attended'. MIT is on the list in bold, so at least one graduate has enrolled there; Harvard and Stanford are not on the list. The list is not stated to be complete.",
+        "source": "https://drive.google.com/file/d/1-vu9Ur3QaSaiVdVAnh3J91jGJotAKZh_/view"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 14,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1257,
+        "actAvg": 27,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2027,
+          "source": "https://www.idahoednews.org/?p=125472"
+        },
+        "apCount": 0,
+        "nicheGrade": "A-",
+        "nicheRank": "#7 Best Private High School in Idaho (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (#7 private high school in Idaho, 2027 list). Class of 2026 (44 students across two campuses): average SAT 1257 (23 tested), average ACT 27 (10 tested), per the 2026-27 profile. No AP; dual credit through Northwest Nazarene, Colorado Christian and George Fox universities. 2 National Merit semifinalists in the class of 2027; 4 semifinalists and 11 National Merit Scholars since 2012. Enrollment figures cover both campuses (560 at Locust Grove in Meridian, 340 at the Bridge campus); the class of 2027 has 65 students, 49 of them at Locust Grove. Student-teacher ratio is Niche's figure."
+      },
+      "math": {
+        "level": 1,
+        "courses": "Geometry, Algebra II, Pre-calculus or Trigonometry, then one Calculus course (honors / dual credit, elective) in 12th grade",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1PHJp6p98GdPY8cN_YHIwT6DdSlRJPddI/view"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Scope and sequence: Pre-Algebra in 7th grade, Algebra in 8th, Geometry in 9th.",
+        "source": "https://drive.google.com/file/d/1PHJp6p98GdPY8cN_YHIwT6DdSlRJPddI/view"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The athletics page lists volleyball for girls only (grades 7-12); boys' sports are soccer, cross country, basketball and golf. Boys' volleyball is not sanctioned in Idaho.",
+        "source": "https://theambroseschool.org/athletics/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "High school orchestra and honors choir, an annual fall play, art courses in acrylic, pastels, pottery and watercolor, yearbook and graphic design; no band is mentioned.",
+        "source": "https://theambroseschool.org/fine-arts/"
+      },
+      "highlights": "Classical Christian school whose students read more than 115 great works, defend a senior thesis and take a two-week senior trip to Europe.",
+      "sources": [
+        {
+          "label": "Tuition and fees 2026-27",
+          "url": "https://theambroseschool.org/tuition-and-fees/"
+        },
+        {
+          "label": "School Profile 2026-2027 (enrollment, SAT/ACT, National Merit, acceptances)",
+          "url": "https://drive.google.com/file/d/1-vu9Ur3QaSaiVdVAnh3J91jGJotAKZh_/view"
+        },
+        {
+          "label": "Locust Grove scope and sequence (math by grade)",
+          "url": "https://drive.google.com/file/d/1PHJp6p98GdPY8cN_YHIwT6DdSlRJPddI/view"
+        },
+        {
+          "label": "College advising",
+          "url": "https://theambroseschool.org/college-advising/"
+        },
+        {
+          "label": "Academics",
+          "url": "https://theambroseschool.org/academics/"
+        },
+        {
+          "label": "Athletics",
+          "url": "https://theambroseschool.org/athletics/"
+        },
+        {
+          "label": "Fine arts",
+          "url": "https://theambroseschool.org/fine-arts/"
+        },
+        {
+          "label": "Who we are",
+          "url": "https://theambroseschool.org/who-we-are/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Idaho (via Stacker / Local News 8, Sep 2026)",
+          "url": "https://localnews8.com/stacker-idaho/2026/09/29/best-private-high-schools-in-idaho-3/"
+        },
+        {
+          "label": "National Merit semifinalists, class of 2027, by school (Idaho EdNews, 9 Sep 2026)",
+          "url": "https://www.idahoednews.org/?p=125472"
+        },
+        {
+          "label": "IHSAA Rules and Regulations 2026-27 (no boys' volleyball among sanctioned sports)",
+          "url": "https://idhsaa.org/asset/Rules%20&%20Regs/Rules%20and%20Regs%2026-27.pdf"
+        }
+      ],
+      "dated": [
+        "hsm"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "hsm.kind: admit -> matriculation (MIT is printed in bold in the profile, which the profile defines as colleges graduates are attending or have attended); note rewritten",
+          "arts.text: 'fall and spring plays' -> 'an annual fall play', which is what the fine arts page says"
+        ],
+        "confirmed": [
+          "hsm.mit",
+          "hsm.window",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "math8",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "gender",
+          "boarding",
+          "arts.level"
+        ]
+      }
+    }
+  ]
+}
