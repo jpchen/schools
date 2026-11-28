@@ -1,0 +1,132 @@
+{
+  "state": "IN",
+  "target": 10,
+  "schools": [
+    {
+      "name": "Park Tudor School",
+      "city": "Indianapolis",
+      "control": "private",
+      "why": "Niche 2027 #4 private high school in Indiana and #6 on Stacker's combined Niche-based Indiana list (Aug 31 2026); PolarisList (2015-2026 matriculation data) #3 in Indiana for Harvard/Princeton/MIT placement, the top day school on that list; school news headline reports 11 National Merit Finalists in the class of 2026 (seen in search results; the school page itself returned 403, so the count is not page-verified)."
+    },
+    {
+      "name": "Carmel High School",
+      "city": "Carmel",
+      "control": "public",
+      "why": "Most National Merit semifinalists found for any Indiana school: 52 in the 2026 program (Carmel Clay Schools post, via search result), 44 in 2024, 56 in 2023; PolarisList #2 in Indiana (2015-2026 data) and top public; Niche 2027 #4 public in Indiana; US News 2024 #6 in Indiana (dated). Boys' volleyball reached the 2026 IHSAA state semifinals."
+    },
+    {
+      "name": "Culver Academies",
+      "city": "Culver",
+      "control": "private",
+      "why": "Niche 2027 #1 private high school in Indiana and #3 on the combined Niche-based list; PolarisList #1 in Indiana for Harvard/Princeton/MIT placement (2015-2026 data, counts not shown on the page). Boarding school. No National Merit count or official matriculation counts found."
+    },
+    {
+      "name": "Signature School",
+      "city": "Evansville",
+      "control": "public",
+      "why": "US News 2026-27 #1 in Indiana and #2 nationally (fourth straight year at #2); Niche 2027 #2 public in Indiana; PolarisList #7 in Indiana; school annual report 2024-25: 7 National Merit Finalists, senior SAT composite 1318 (84 tested). Charter school."
+    },
+    {
+      "name": "Indiana Academy for Science, Mathematics, and Humanities",
+      "city": "Muncie",
+      "control": "public",
+      "why": "Niche 2027 #1 public high school in Indiana and #1 on the combined Niche-based list; US News 2024 #2 in Indiana (dated). State residential school for grades 11-12 on the Ball State campus. No current National Merit or matriculation counts found."
+    },
+    {
+      "name": "West Lafayette Junior/Senior High School",
+      "city": "West Lafayette",
+      "control": "public",
+      "why": "Niche 2027 #3 public in Indiana and #5 on the combined list; US News #2 in Indiana and #170 nationally (as cited by College Transitions, Feb 2026; edition not stated); PolarisList #9 in Indiana; school profile 2023-24 lists 17 National Merit Finalists in 2023 and 18 in 2022 (dated, from search result)."
+    },
+    {
+      "name": "Zionsville Community High School",
+      "city": "Zionsville",
+      "control": "public",
+      "why": "PolarisList #4 in Indiana (2015-2026 data); Niche 2027 #8 public in Indiana; US News 2024 #4 in Indiana (dated); 8 National Merit semifinalists in the 2025 program (local press, via search result)."
+    },
+    {
+      "name": "Brebeuf Jesuit Preparatory School",
+      "city": "Indianapolis",
+      "control": "private",
+      "why": "#9 on Stacker's combined Niche-based Indiana list (Aug 31 2026) with an A+ grade; PolarisList #10 in Indiana (2015-2026 data); Niche 2027 private list places it #16 (A). No National Merit count found."
+    },
+    {
+      "name": "Canterbury School",
+      "city": "Fort Wayne",
+      "control": "private",
+      "why": "Niche 2027 #5 private high school in Indiana (A+); PolarisList #6 in Indiana (2015-2026 data). No current National Merit count found."
+    },
+    {
+      "name": "International School of Indiana",
+      "city": "Indianapolis",
+      "control": "private",
+      "why": "Niche 2027 #2 private high school in Indiana (A+, 6:1 student-teacher ratio) and #4 on the combined Niche-based list; IB World School. Not on PolarisList's Indiana top 10; no National Merit or matriculation counts found."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Indiana High School Athletic Association (IHSAA)",
+    "since": "2024-25 school year (first IHSAA state tournament spring 2025)",
+    "season": "Spring",
+    "note": "IHSAA Board approved full recognition on April 29, 2024, effective 2024-25, after boys volleyball entered the Emerging Sport Process in 2022; more than 100 teams at approval and 133 entered the inaugural 2025 tournament. Before that the Indiana Boys Volleyball Coaches Association ran a state tournament from 1994. Roncalli won the 2025 and 2026 IHSAA titles, both over Cathedral (Indianapolis); Carmel and Lake Central were 2026 semifinalists (per press coverage in search results).",
+    "source": "https://ihsaa.org/sites/default/files/documents/042924.Board_.pdf"
+  },
+  "listSources": [
+    {
+      "label": "Stacker: best private high schools in Indiana (Niche 2027), Sep 29 2026",
+      "url": "https://stacker.com/stories/indiana/best-private-high-schools-indiana"
+    },
+    {
+      "label": "Stacker: best public high schools in Indiana (Niche 2027), Oct 16 2026",
+      "url": "https://stacker.com/stories/indiana/best-public-high-schools-indiana"
+    },
+    {
+      "label": "Stacker: best high schools in Indiana, public and private combined (Niche), Aug 31 2026",
+      "url": "https://stacker.com/stories/indiana/best-high-schools-indiana"
+    },
+    {
+      "label": "PolarisList: best high schools in Indiana (Harvard/Princeton/MIT, 2015-2026 data)",
+      "url": "https://www.polarislist.com/best-high-schools-in-indiana"
+    },
+    {
+      "label": "IndyStar via AOL: US News 2024 Indiana top 10 (dated)",
+      "url": "https://www.aol.com/u-news-world-report-names-163208172.html"
+    },
+    {
+      "label": "US News 2026-27: Fishers #8, HSE #12 in Indiana",
+      "url": "https://www.larryinfishers.com/2026/08/18/fishers-hse-high-schools-climb-in-new-u-s-news-rankings/"
+    },
+    {
+      "label": "US News 2026-27: Bloomington South #16 in Indiana (490 ranked)",
+      "url": "https://news.mccsc.edu/2026/09/10/mccsc-schools-in-top-5-of-indiana-high-schools-ranked-by-u-s-news-world-report/"
+    },
+    {
+      "label": "College Transitions: West Lafayette Jr/Sr HS (US News rank, National Merit)",
+      "url": "https://www.collegetransitions.com/blog/top-high-schools-west-lafayette-in/"
+    },
+    {
+      "label": "Carmel Clay Schools: 52 National Merit semifinalists, 2026 program (403 on fetch; from search result)",
+      "url": "https://www.ccs.k12.in.us/cce/about/news/default-news-page/~board/district-news/post/congratulations-to-national-merit-scholarship-commended-students-1758544056724"
+    },
+    {
+      "label": "Park Tudor: 11 National Merit Finalists, class of 2026 (403 on fetch; from search result)",
+      "url": "https://www.parktudor.org/news/posts/~board/school-news/post/eleven-members-of-the-class-of-2026-named-national-merit-finalists"
+    },
+    {
+      "label": "Signature School annual report 2024-25 (from search result; PDF too large to fetch)",
+      "url": "https://signature.edu/sites/default/files/content/documents/2025-12/sigschool2025annualreport.pdf"
+    },
+    {
+      "label": "IHSAA Board release, April 29 2024: full recognition for boys volleyball",
+      "url": "https://ihsaa.org/sites/default/files/documents/042924.Board_.pdf"
+    },
+    {
+      "label": "IHSAA: pairings for inaugural boys volleyball state tournament (133 teams)",
+      "url": "https://www.ihsaa.org/media/news/pairings-announced-inaugural-boys-volleyball-state-tournament"
+    },
+    {
+      "label": "IndyStar (republished): Roncalli wins 2026 IHSAA boys volleyball title (403 on fetch; from search result)",
+      "url": "https://bluewaterhealthyliving.com/news/national-news/indiana/call-it-a-dynasty-roncalli-claims-ihsaa-boys-volleyball-state-championship/"
+    }
+  ]
+}

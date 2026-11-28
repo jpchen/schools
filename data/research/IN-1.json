@@ -1,0 +1,1470 @@
+{
+ "state": "IN",
+ "part": 1,
+ "schools": [
+  {
+   "state": "IN",
+   "religion": null,
+   "selective": null,
+   "classSize": 14,
+   "studentTeacherRatio": 9,
+   "gradClassSize": 112,
+   "enrollmentHS": null,
+   "id": "in-park-tudor-school",
+   "name": "Park Tudor School",
+   "city": "Indianapolis",
+   "metro": "Indianapolis",
+   "website": "https://www.parktudor.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 951,
+   "tuition": {
+    "day": 29590,
+    "boarding": null,
+    "lower": 27660,
+    "year": "2026-27",
+    "note": "Grades 9-12 $29,590; grades 6-8 $29,460; Senior Kindergarten-grade 5 $27,660; Junior Kindergarten (full day) $24,090. Lunch, books, technology, activity fees, field trips and after-school program are extra."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 3,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Floors only, no exact counts. The 2026-27 College Profile lists colleges attended by the classes of 2022-2026 and separately names those with three or more students attending: Harvard and Stanford are in the three-or-more group (floor 3); MIT is on the attended list but not in that group (one or two, floor 1). Harvard is also marked as having two or more from the class of 2026.",
+    "source": "https://resources.finalsite.net/images/v1784555665/parktudor/bkpo15yclutgaqdc55v1/2026-2027-CollegeProfile_07-15-26_digital_1.pdf"
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 11,
+     "year": 2026,
+     "source": "https://www.parktudor.org/news/posts/~board/school-news/post/eleven-members-of-the-class-of-2026-named-national-merit-semifinalists"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Indiana (2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level rests on Niche 2027 #4 private high school in Indiana (read via Stacker; Niche itself was blocked, so no national rank was verified). Class of 2026: 11 National Merit Semifinalists, all 11 named Finalists, in a 112-member class (9.8%, just under the 10% line for level 4). The school publishes no SAT/ACT averages (\"consistently among the highest average SAT scores in the state\")."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus I, AP Calculus BC, AP Calculus II (extends past BC into partial differentiation, vector-valued functions and multiple integrals), AP Statistics, Mathematics Seminar (rotating post-calculus topics such as Game Theory, grades 11-12 by departmental approval)",
+    "via": null,
+    "source": "https://www.parktudor.org/academics/upper-school/math"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not determinable: the school's curriculum site (elevate.parktudor.org) lists Math A, Math B, Algebra A, Algebra B and a course titled \"Geometry (MS/US)\", but the pages that loaded do not say which grade takes which course.",
+    "source": "https://elevate.parktudor.org/"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Fields varsity and middle school boys' volleyball teams. 7-10 in 2025-26 (MaxPreps). In the 2026 IHSAA Sectional 9 (Pike) beat University 3-2, then lost the semifinal 0-3 to North Central; no sectional title in 2025 or 2026.",
+    "source": "https://www.parktudor.org/athletics/teams-schedules/boys-volleyball"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, orchestra, choir ensembles, jazz band, Renaissance string ensemble, applied musical theatre, dance, theatre (acting, directing, technical), visual arts; Ayres Gallery with the Janet Flanner Visiting Artist Series. The school says 80% of students participate in fine arts.",
+    "source": "https://www.parktudor.org/arts/music"
+   },
+   "highlights": "JK-12 day school; all Upper School courses are taught at honors level and juniors and seniors can enter the Global Scholars Program, the school's own version of the IB.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.parktudor.org/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "Fast Facts (ratio, class size)",
+     "url": "https://www.parktudor.org/about/fast-facts"
+    },
+    {
+     "label": "College counseling (class of 2026 accomplishments)",
+     "url": "https://www.parktudor.org/academics/college-counseling"
+    },
+    {
+     "label": "Class of 2026 announcement (PDF)",
+     "url": "https://resources.finalsite.net/images/v1778780662/parktudor/v5b0ma7xqcdx1vfjxzhg/2026_PT_IBJ_Graduation_5-12-26.pdf"
+    },
+    {
+     "label": "11 National Merit Semifinalists, class of 2026 (Sep 11 2025)",
+     "url": "https://www.parktudor.org/news/posts/~board/school-news/post/eleven-members-of-the-class-of-2026-named-national-merit-semifinalists"
+    },
+    {
+     "label": "11 National Merit Finalists, class of 2026 (Feb 26 2026)",
+     "url": "https://www.parktudor.org/news/posts/~board/school-news/post/eleven-members-of-the-class-of-2026-named-national-merit-finalists"
+    },
+    {
+     "label": "Upper School mathematics courses",
+     "url": "https://www.parktudor.org/academics/upper-school/math"
+    },
+    {
+     "label": "Boys volleyball team page",
+     "url": "https://www.parktudor.org/athletics/teams-schedules/boys-volleyball"
+    },
+    {
+     "label": "MaxPreps: Park Tudor boys volleyball (2025-26 record)",
+     "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/volleyball/boys/spring/schedule/"
+    },
+    {
+     "label": "MaxPreps: 2026 IHSAA Sectional 9 (Pike) bracket",
+     "url": "https://www.maxpreps.com/tournament/iicn7r5kgU-3v1IMYhl4FA/_cHO2zSsQ0G4dR1AB0K51w/boys-volleyball-26/2025-26-ihsaa-boys-volleyball-state-tournament-s9-pike.htm"
+    },
+    {
+     "label": "IHSAA all-time boys volleyball sectional champions (2025)",
+     "url": "https://www.ihsaa.org/boys-volleyball-all-time-sectional-championships"
+    },
+    {
+     "label": "Music program",
+     "url": "https://www.parktudor.org/arts/music"
+    },
+    {
+     "label": "Arts overview",
+     "url": "https://www.parktudor.org/arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Indiana (via Stacker, Sep 29 2026; Niche itself blocked)",
+     "url": "https://stacker.com/stories/indiana/best-private-high-schools-indiana"
+    },
+    {
+     "label": "PolarisList Indiana",
+     "url": "https://www.polarislist.com/best-high-schools-in-indiana"
+    },
+    {
+     "label": "Elevate curriculum site (course list)",
+     "url": "https://elevate.parktudor.org/"
+    },
+    {
+     "label": "College Profile 2026-27 (PDF, matriculation 2022-2026)",
+     "url": "https://resources.finalsite.net/images/v1784555665/parktudor/bkpo15yclutgaqdc55v1/2026-2027-CollegeProfile_07-15-26_digital_1.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "math8.text: the curriculum site did load on re-check; it lists a middle/upper school Geometry course but no grade placement, so level stays null and the text and source were corrected",
+     "2026-12-31: added hsm floors (Harvard 3+, Stanford 3+, MIT 1+) from the matriculation list in the 2026-27 College Profile"
+    ],
+    "confirmed": [
+     "tuition",
+     "classSize",
+     "studentTeacherRatio",
+     "gradClassSize",
+     "enrollment",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "IN",
+   "religion": null,
+   "selective": "Zoned (Carmel Clay Schools residency)",
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "gradClassSize": 1343,
+   "enrollmentHS": 5239,
+   "id": "in-carmel-high-school",
+   "name": "Carmel High School",
+   "city": "Carmel",
+   "metro": "Indianapolis",
+   "website": "https://www.ccs.k12.in.us/chs",
+   "control": "public",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 5239,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": 10,
+    "stanford": 4,
+    "mit": null,
+    "window": "2022-25",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 school profile lists colleges attended by graduates of 2022-2025 in bands: Harvard is marked \"++\" (10 or more enrollees) and Stanford \"+\" (four or more), so both numbers are floors. MIT does not appear on that list; it is left null rather than 0 because PolarisList shows MIT matriculants from Carmel. PolarisList's Indiana table shows smaller Harvard and MIT figures for Carmel for a window it does not state clearly; the school's own profile is used here.",
+    "source": "https://resources.finalsite.net/images/v1786712183/ccsk12inus/v9ott5ukrgfn3nyk4wbh/CollegeProfile8_14_26.pdf"
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1162,
+    "actAvg": 26.7,
+    "nationalMerit": {
+     "semifinalists": 52,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1786712183/ccsk12inus/v9ott5ukrgfn3nyk4wbh/CollegeProfile8_14_26.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Indiana (2027, via Stacker)",
+    "usNewsRank": "#316 National, #7 Indiana (2026-2027)",
+    "text": "Level rests on Niche 2027 #4 public high school in Indiana (via Stacker). US News 2026-2027: #7 in Indiana, #316 nationally. School profile 2026-27: SAT ERW 586 + Math 576 (1162), ACT composite 26.7, 52 National Merit Semifinalists and 54 Commended (2026) against a senior class of 1,343; 5,185 AP exams in 2026 with a 93% pass rate, plus 27 IB courses."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, IB Mathematics Analysis and Approaches HL, IB Applications and Interpretation HL, Finite Mathematics (IU ACP), Introduction to Linear Algebra and Multivariable Calculus (honors, after AP Calculus BC)",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1aoOOWqIlKZE0VnDE0Zk9r8zt_DgG9PfAWXNXyPWU4HI/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "2026 IHSAA state semifinalist: won the Peru regional (3-0 over Carroll, 3-0 over Zionsville), then lost the state semifinal 0-3 to eventual champion Roncalli on May 30, 2026. Indiana has a single class.",
+    "source": "https://www.ihsaa.org/sports/boys/volleyball/2025-26-tournament?round=state-finals"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Separate band, choir, orchestra, theatre, dance and visual arts departments; AP Music Theory & Composition, AP Art History and three AP Studio Art portfolios. No awards were verified on the pages opened.",
+    "source": "https://www.ccs.k12.in.us/chs/arts"
+   },
+   "highlights": "One of the largest high schools in Indiana (about 5,300 students) offering both AP and the IB Diploma; 52 National Merit Semifinalists in 2026.",
+   "sources": [
+    {
+     "label": "Carmel High School Profile 2026-2027 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1786712183/ccsk12inus/v9ott5ukrgfn3nyk4wbh/CollegeProfile8_14_26.pdf"
+    },
+    {
+     "label": "College & Career Resource Center (links the profile)",
+     "url": "https://www.ccs.k12.in.us/chs/student-services/ccrc"
+    },
+    {
+     "label": "Math Program of Studies",
+     "url": "https://docs.google.com/document/d/1aoOOWqIlKZE0VnDE0Zk9r8zt_DgG9PfAWXNXyPWU4HI/edit?usp=sharing"
+    },
+    {
+     "label": "Program of Studies index",
+     "url": "https://www.ccs.k12.in.us/chs/academics/program-of-studies"
+    },
+    {
+     "label": "About CHS (enrollment)",
+     "url": "https://www.ccs.k12.in.us/chs/about"
+    },
+    {
+     "label": "IHSAA 2025-26 boys volleyball state finals",
+     "url": "https://www.ihsaa.org/sports/boys/volleyball/2025-26-tournament?round=state-finals"
+    },
+    {
+     "label": "MaxPreps: 2026 IHSAA regional and state bracket",
+     "url": "https://www.maxpreps.com/tournament/iicn7r5kgU-3v1IMYhl4FA/_i-ycQuwkkGeR7y-08CKJw/boys-volleyball-26/2025-26-ihsaa-boys-volleyball-state-tournament-state-championship.htm"
+    },
+    {
+     "label": "Arts departments",
+     "url": "https://www.ccs.k12.in.us/chs/arts"
+    },
+    {
+     "label": "US News 2026-2027 Best High Schools in Indiana (Wayback snapshot Dec 7 2026; live site blocked)",
+     "url": "https://web.archive.org/web/20261207114222/https://www.usnews.com/education/best-high-schools/indiana/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Indiana (via Stacker, Oct 16 2026; Niche itself blocked)",
+     "url": "https://stacker.com/stories/indiana/best-public-high-schools-indiana"
+    },
+    {
+     "label": "PolarisList Indiana",
+     "url": "https://www.polarislist.com/best-high-schools-in-indiana"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.note: added that PolarisList's figures differ from the school profile's bands (no value changed)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "gradClassSize",
+     "enrollmentHS",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "IN",
+   "religion": null,
+   "selective": null,
+   "classSize": 14,
+   "studentTeacherRatio": 7,
+   "gradClassSize": null,
+   "enrollmentHS": 830,
+   "id": "in-culver-academies",
+   "name": "Culver Academies",
+   "city": "Culver",
+   "metro": null,
+   "website": "https://www.culver.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "boarding",
+   "enrollment": 830,
+   "tuition": {
+    "day": null,
+    "boarding": 69500,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition, room and board $69,500. The school reports 100% of students living on campus and publishes no day rate."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Class of 2026 acceptance list marks matriculations with an asterisk but gives no counts: Stanford is starred (at least one enrolled, recorded as a floor of 1). Harvard and MIT do not appear on the list at all (no acceptances). Only one class is published.",
+    "source": "https://resources.finalsite.net/images/v1786457743/culverorg/blpfqynmslbkezdmliil/Classof2026AcceptanceList.pdf"
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Indiana (2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level rests on Niche 2027 #1 private high school in Indiana (via Stacker; Niche itself was blocked, so no national rank was verified). The school publishes no SAT/ACT averages or National Merit counts. At a Glance: 24 AP classes, 761 AP exams taken, 20 honors programs."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Advanced Topics: Multivariable Calculus, Modelling with Linear Algebra, Modelling with Differential Equations, Honors Seminar: Mathematics (research project)",
+    "via": null,
+    "source": "https://www.culver.org/academics/course-catalog/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics site lists every sport; volleyball appears for girls only (women's volleyball). Culver Academies is not in any IHSAA boys' volleyball sectional in 2025 or 2026.",
+    "source": "https://culverathletics.com/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Four fine arts disciplines (music, dance, theatre and film, visual arts). Music courses include Concert Band, Orchestra, Jazz Ensemble, Vocal Ensemble, AP Music Theory and an Honors Seminar in Music.",
+    "source": "https://www.culver.org/academics/course-catalog/music"
+   },
+   "highlights": "All-boarding school on 1,800 acres made up of Culver Military Academy (boys, military system) and Culver Girls Academy (prefect system); $713 million endowment and a 94-stall equestrian center.",
+   "sources": [
+    {
+     "label": "At a Glance (enrollment, ratio, class size, AP)",
+     "url": "https://www.culver.org/about/at-a-glance"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.culver.org/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "Class of 2026 Acceptance List (PDF)",
+     "url": "https://resources.finalsite.net/images/v1786457743/culverorg/blpfqynmslbkezdmliil/Classof2026AcceptanceList.pdf"
+    },
+    {
+     "label": "Mathematics course catalog",
+     "url": "https://www.culver.org/academics/course-catalog/mathematics"
+    },
+    {
+     "label": "Music course catalog",
+     "url": "https://www.culver.org/academics/course-catalog/music"
+    },
+    {
+     "label": "College advising",
+     "url": "https://www.culver.org/academics/advising/college"
+    },
+    {
+     "label": "Culver athletics (sports list)",
+     "url": "https://culverathletics.com/"
+    },
+    {
+     "label": "IHSAA 2025-26 boys volleyball sectional assignments",
+     "url": "https://www.ihsaa.org/sports/boys/volleyball/2025-26-tournament?round=sectionals"
+    },
+    {
+     "label": "IHSAA 2024-25 boys volleyball sectional assignments",
+     "url": "https://www.ihsaa.org/sports/boys/volleyball/2024-25-tournament?round=sectionals"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Indiana (via Stacker, Sep 29 2026; Niche itself blocked)",
+     "url": "https://stacker.com/stories/indiana/best-private-high-schools-indiana"
+    },
+    {
+     "label": "PolarisList Indiana",
+     "url": "https://www.polarislist.com/best-high-schools-in-indiana"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball (no boys' team on the athletics site or in IHSAA sectionals)",
+     "arts",
+     "boarding",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "IN",
+   "religion": null,
+   "selective": "Open-admission, tuition-free charter for Indiana students; freshmen chosen by public lottery (applications have exceeded capacity since 2008)",
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "gradClassSize": 98,
+   "enrollmentHS": 376,
+   "id": "in-signature-school",
+   "name": "Signature School",
+   "city": "Evansville",
+   "metro": "Evansville",
+   "website": "https://www.signature.edu",
+   "control": "public",
+   "kind": "Charter",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 376,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public charter school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile's \"College Acceptances and Attendance, 2018-Current\" list marks Harvard, Stanford and MIT with an asterisk (attended by at least one graduate since 2018) but gives no counts; none of the three carries the mark for class of 2025 attendance.",
+    "source": "https://signature.edu/sites/default/files/content/documents/2026-10/2025-26profile.pdf"
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Lottery; rate not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1320,
+    "actAvg": 30,
+    "nationalMerit": null,
+    "apCount": 22,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Indiana (2027, via Stacker)",
+    "usNewsRank": "#2 National, #1 Indiana (2026-2027)",
+    "text": "Level rests on US News 2026-2027: #2 in the national rankings and #1 in Indiana. Class of 2025 profile: SAT 1320 (best single sitting, 100% tested), ACT 30 (42% tested), 7 National Merit Finalists and 12 Commended in a class of 98 (semifinalist count not published); 22 AP and 22 IB courses, 61 IB Diplomas."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB/BC, IB Math SL (Analysis and Approaches / Applications and Interpretation), IB Math HL1 and HL2 (Analysis and Approaches HL)",
+    "via": null,
+    "source": "https://signature.edu/sites/default/files/content/documents/2026-02/program-of-studies-2026-27.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school profile lists the full athletics offering as \"3 lifetime sports: golf, cross country, and track/field\"; no volleyball. Not in any IHSAA boys' volleyball sectional in 2025 or 2026.",
+    "source": "https://signature.edu/sites/default/files/content/documents/2026-10/2025-26profile.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert choir, band, orchestra and jazz band (rehearsing before school), musical theatre with a fall play and spring musical, dance at pre-IB/SL/HL, visual art through IB Art HL, AP Music Theory and IB Music.",
+    "source": "https://www.signature.edu/life-at-sig/fine-arts"
+   },
+   "highlights": "Downtown Evansville charter where every four-year student works toward three diplomas (Indiana Academic Honors, AP Capstone, IB); ranked #2 nationally by US News.",
+   "sources": [
+    {
+     "label": "School profile page",
+     "url": "https://www.signature.edu/about/school-profile"
+    },
+    {
+     "label": "School Profile PDF (class of 2025 data)",
+     "url": "https://signature.edu/sites/default/files/content/documents/2026-10/2025-26profile.pdf"
+    },
+    {
+     "label": "Program of Studies 2026-27 (PDF)",
+     "url": "https://signature.edu/sites/default/files/content/documents/2026-02/program-of-studies-2026-27.pdf"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.signature.edu/life-at-sig/athletics"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://www.signature.edu/life-at-sig/fine-arts"
+    },
+    {
+     "label": "IHSAA 2025-26 boys volleyball sectional assignments",
+     "url": "https://www.ihsaa.org/sports/boys/volleyball/2025-26-tournament?round=sectionals"
+    },
+    {
+     "label": "US News 2026-2027 Best High Schools in Indiana (Wayback snapshot Dec 7 2026; live site blocked)",
+     "url": "https://web.archive.org/web/20261207114222/https://www.usnews.com/education/best-high-schools/indiana/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Indiana (via Stacker, Oct 16 2026; Niche itself blocked)",
+     "url": "https://stacker.com/stories/indiana/best-public-high-schools-indiana"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (asterisks only, no counts; the separate 2021-2024 acceptance list also has no counts)",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.apCount",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "gradClassSize",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "tuition",
+     "selective",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "IN",
+   "religion": null,
+   "selective": "Application-based admission for high-ability Indiana sophomores, juniors and seniors; about 140 new students admitted each year; residential or non-residential",
+   "classSize": null,
+   "studentTeacherRatio": 10,
+   "gradClassSize": null,
+   "enrollmentHS": 218,
+   "id": "in-indiana-academy-for-science-mathematics-and-humanities",
+   "name": "Indiana Academy for Science, Mathematics, and Humanities",
+   "city": "Muncie",
+   "metro": "Muncie",
+   "website": "https://academy.bsu.edu",
+   "control": "public",
+   "kind": "State residential",
+   "grades": "10-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "enrollment": 218,
+   "tuition": {
+    "day": 0,
+    "boarding": 2700,
+    "lower": null,
+    "year": "2026-27",
+    "note": "No tuition for Indiana students. Residential students pay a room and board fee of $1,350 per semester ($2,700 a year, meals included); income-based assistance available."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school's \"Colleges Attended by Alumni\" page lists Harvard, Stanford and MIT among all-time destinations but gives no counts or years.",
+    "source": "https://academy.bsu.edu/alumni/colleges/"
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not published; about 140 new students admitted each year",
+    "source": "https://academy.bsu.edu/admissions/faqs/"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Indiana (2027, via Stacker); #15 Best Public High Schools in America (Niche 2026 edition, per the school's site)",
+    "usNewsRank": "#275 National, #5 Indiana (2026-2027)",
+    "text": "Level rests on Niche's national list: the school's By The Numbers page reports #15 Best Public High Schools in America in Niche's 2026 edition (the 2027 national position could not be read because Niche itself was blocked). Niche 2027 #1 public high school in Indiana (via Stacker). US News 2026-2027: #5 in Indiana, #275 nationally. No current SAT/ACT averages or National Merit counts found: the only profile linked on the school site is for the class of 2023 and the link is broken. About 50 dual-credit courses with Ball State."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Discrete Mathematics, Linear Algebra, Multivariable Calculus, Differential Equations (all dual credit with Ball State); students may also enroll in Ball State courses subject to availability",
+    "via": null,
+    "source": "https://academy.bsu.edu/wp-content/uploads/Course-Catalog-2026-2027.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics page (teams are shared with Burris Laboratory School) lists boys' sports as cross country, soccer, tennis, basketball, swimming & diving, wrestling, baseball, golf and track & field; volleyball is a girls' fall sport only. Not in any IHSAA boys' volleyball sectional in 2025 or 2026.",
+    "source": "https://academy.bsu.edu/student-life/athletics/"
+   },
+   "arts": {
+    "level": 1,
+    "text": "The Academy's own fine arts courses are art history and visual-culture electives plus yearbook; performing ensembles (Advanced Concert Band, Advanced Chorus, Advanced Orchestra) are taken through Burris Laboratory School, subject to space.",
+    "source": "https://academy.bsu.edu/catalog/academy-burris/"
+   },
+   "highlights": "State-sponsored residential high school on the Ball State University campus for grades 10-12, with college-style schedules, a two-week May Term and roughly 50 Ball State dual-credit courses.",
+   "sources": [
+    {
+     "label": "By The Numbers",
+     "url": "https://academy.bsu.edu/about/by-the-numbers/"
+    },
+    {
+     "label": "Admissions FAQ (cost, enrollment, sophomores)",
+     "url": "https://academy.bsu.edu/admissions/faqs/"
+    },
+    {
+     "label": "Sophomore admission",
+     "url": "https://academy.bsu.edu/admissions/sophomore/"
+    },
+    {
+     "label": "Course Catalog 2026-2027 (PDF)",
+     "url": "https://academy.bsu.edu/wp-content/uploads/Course-Catalog-2026-2027.pdf"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://academy.bsu.edu/student-life/athletics/"
+    },
+    {
+     "label": "Fine arts courses (Academy and Burris)",
+     "url": "https://academy.bsu.edu/catalog/academy-burris/"
+    },
+    {
+     "label": "Colleges Attended by Alumni",
+     "url": "https://academy.bsu.edu/alumni/colleges/"
+    },
+    {
+     "label": "College counseling (class of 2023 profile link, broken)",
+     "url": "https://academy.bsu.edu/counseling/"
+    },
+    {
+     "label": "IHSAA 2025-26 boys volleyball sectional assignments",
+     "url": "https://www.ihsaa.org/sports/boys/volleyball/2025-26-tournament?round=sectionals"
+    },
+    {
+     "label": "US News 2026-2027 Best High Schools in Indiana (Wayback snapshot Dec 7 2026; live site blocked)",
+     "url": "https://web.archive.org/web/20261207114222/https://www.usnews.com/education/best-high-schools/indiana/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Indiana (via Stacker, Oct 16 2026; Niche itself blocked)",
+     "url": "https://stacker.com/stories/indiana/best-public-high-schools-indiana"
+    },
+    {
+     "label": "School home page (Niche 2026 national rank #15)",
+     "url": "https://academy.bsu.edu/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 3 -> 5: the school's own By The Numbers page and home page report Niche 2026 edition #15 Best Public High Schools in America (national top 50), which the first pass missed",
+     "academics.nicheRank and academics.text updated to name that criterion and its edition"
+    ],
+    "confirmed": [
+     "tuition",
+     "academics.usNewsRank",
+     "academics.nicheRank (state)",
+     "enrollmentHS",
+     "studentTeacherRatio",
+     "hsm (no counts published)",
+     "math",
+     "volleyball",
+     "arts",
+     "selective",
+     "boarding",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "IN",
+   "religion": null,
+   "selective": "Zoned (West Lafayette Community School Corporation)",
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "gradClassSize": null,
+   "enrollmentHS": 752,
+   "id": "in-west-lafayette-junior-senior-high-school",
+   "name": "West Lafayette Junior/Senior High School",
+   "city": "West Lafayette",
+   "metro": "Lafayette",
+   "website": "https://www.wl.k12.in.us/jrsr",
+   "control": "public",
+   "kind": "District public",
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 1149,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list was found on the school's site; the school does not publish counts.",
+    "source": null
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1200,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 17,
+     "year": 2026,
+     "source": "https://www.wl.k12.in.us/document-library/school-board-information/board-meeting-documents/2025-4/2025-11-10-regular-board-meeting/4210-jshs-presentation/file"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Indiana (2027, via Stacker)",
+    "usNewsRank": "#170 National, #2 Indiana (2026-2027)",
+    "text": "Level rests on US News 2026-2027: #170 in the national rankings and #2 in Indiana (graduation rate 93%, college readiness 70.7). Niche 2027 #3 public high school in Indiana. The school's November 10, 2025 board presentation reports 17 National Merit Semifinalists (announced fall 2025, i.e. the 2026 program) and an average SAT of 1200 for 11th graders in 2025 (the state school-day SAT taken by all juniors, not a graduating-class average); no ACT average or school profile was found."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics, Finite Math (IU dual credit). The course guide's honors sequence shows \"AP Stats or Purdue course\" for seniors who finish AP Calculus in 11th grade, without naming the Purdue courses.",
+    "via": null,
+    "source": "https://www.wl.k12.in.us/handouts-forms-flyers/jr-sr-high-school-documents/counseling/course-offerings-and-information/4657-2026-27-course-guide-8/file"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Course guide sequences: Algebra I Honors (or Algebra I CT) in 8th grade on the advanced tracks, with Geometry Honors in 9th; standard track takes Math 8.",
+    "source": "https://www.wl.k12.in.us/handouts-forms-flyers/jr-sr-high-school-documents/counseling/course-offerings-and-information/4657-2026-27-course-guide-8/file"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics site's team list has volleyball for girls only (7th, 8th, C, V/JV). West Lafayette is not in any IHSAA boys' volleyball sectional in 2025 or 2026 (the \"Harrison (West Lafayette)\" entry is a different school).",
+    "source": "https://westlafayetteathletics.com/Teams/Spring"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphonic Band, Wind Ensemble, Concert Choir, Advanced Orchestra, junior-high band and orchestra, AP Music Theory, AP Art History and AP Studio Art in the 2026-27 course guide.",
+    "source": "https://www.wl.k12.in.us/handouts-forms-flyers/jr-sr-high-school-documents/counseling/course-offerings-and-information/4657-2026-27-course-guide-8/file"
+   },
+   "highlights": "Small grades 7-12 public school next to Purdue University; ranked #2 in Indiana and #170 nationally by US News.",
+   "sources": [
+    {
+     "label": "2026-27 Course Guide (PDF)",
+     "url": "https://www.wl.k12.in.us/handouts-forms-flyers/jr-sr-high-school-documents/counseling/course-offerings-and-information/4657-2026-27-course-guide-8/file"
+    },
+    {
+     "label": "Counseling documents",
+     "url": "https://www.wl.k12.in.us/handouts-forms-flyers/jr-sr-high-school-documents/counseling"
+    },
+    {
+     "label": "Athletics team list",
+     "url": "https://westlafayetteathletics.com/Teams/Spring"
+    },
+    {
+     "label": "IHSAA 2025-26 boys volleyball sectional assignments",
+     "url": "https://www.ihsaa.org/sports/boys/volleyball/2025-26-tournament?round=sectionals"
+    },
+    {
+     "label": "IHSAA 2024-25 boys volleyball sectional assignments",
+     "url": "https://www.ihsaa.org/sports/boys/volleyball/2024-25-tournament?round=sectionals"
+    },
+    {
+     "label": "US News 2026-2027 Best High Schools in Indiana (Wayback snapshot Dec 7 2026; live site blocked)",
+     "url": "https://web.archive.org/web/20261207114222/https://www.usnews.com/education/best-high-schools/indiana/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Indiana (via Stacker, Oct 16 2026; Niche itself blocked)",
+     "url": "https://stacker.com/stories/indiana/best-public-high-schools-indiana"
+    },
+    {
+     "label": "School board presentation, Nov 10 2025 (enrollment 1,149, SAT average, 17 National Merit Semifinalists)",
+     "url": "https://www.wl.k12.in.us/document-library/school-board-information/board-meeting-documents/2025-4/2025-11-10-regular-board-meeting/4210-jshs-presentation/file"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.nationalMerit added: 17 semifinalists, from the school's Nov 10 2025 board presentation",
+     "academics.satAvg added: 1200 (2025 average for 11th graders, same presentation)",
+     "enrollment 1116 -> 1149 (school's own figure, Nov 2025; 1,116 was Niche's)"
+    ],
+    "confirmed": [
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "enrollmentHS",
+     "studentTeacherRatio",
+     "hsm (nothing published)",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "IN",
+   "religion": null,
+   "selective": "Zoned (Zionsville Community Schools)",
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "gradClassSize": 585,
+   "enrollmentHS": 2325,
+   "id": "in-zionsville-community-high-school",
+   "name": "Zionsville Community High School",
+   "city": "Zionsville",
+   "metro": "Indianapolis",
+   "website": "https://zhs.zcs.k12.in.us",
+   "control": "public",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 2325,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile has no matriculation list; the school does not publish counts.",
+    "source": "https://resources.finalsite.net/images/v1790275854/zcsk12inus/f5ctu7toidd88bovjqat/2026-27Profileedits.pdf"
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#8 Best Public High School in Indiana (2027, via Stacker)",
+    "usNewsRank": "#230 National, #3 Indiana (2026-2027)",
+    "text": "Level rests on US News 2026-2027: #230 in the national rankings and #3 in Indiana (graduation rate 95%, college readiness 71.6). Niche 2027 #8 public high school in Indiana. The 2026-27 profile gives no SAT/ACT averages or National Merit counts; class of 2026 earned 393 Academic Honors Diplomas with a 98% graduation rate. The profile cites a \"class ratio of 1:25\"."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Finite Mathematics, Advanced Math Topics (after Calculus BC: multivariable calculus, logic and proof, set theory, graph theory, game theory, encryption)",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1sRS_Ra9mP7s5hV5Ajt5z5cmhcfrgxIT5R-MmudNlMdk/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "IHSAA sectional champion in 2025 and 2026 (2026 Sectional 7 final: 3-1 over McCutcheon). In 2026 beat Homestead 3-1 in the Peru regional semifinal and lost the regional final 0-3 to Carmel (last eight in a single-class state). Rated 3 as a two-time sectional champion; it has not won a regional.",
+    "source": "https://www.maxpreps.com/tournament/iicn7r5kgU-3v1IMYhl4FA/9Uc-CjHqhUOZKynG0NGcpg/boys-volleyball-26/2025-26-ihsaa-boys-volleyball-state-tournament-s7-mccutcheon.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphonic Band, Wind Ensemble, percussion and jazz ensembles; six choirs including Choralaires and Royalaires; four orchestras; technical theatre, dance, electronic music and AP Music Theory. The school site links the STAR Performing Arts Center. No awards were verified on the pages opened.",
+    "source": "https://docs.google.com/document/d/1CethpKfdJLmK58K3O86ztmWFeo2-ZPA4ZKTFlQ9ZkKo/edit?usp=sharing"
+   },
+   "highlights": "Suburban Indianapolis public school on a block schedule with 25 athletic teams and 90+ clubs; ranked #3 in Indiana by US News.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1790275854/zcsk12inus/f5ctu7toidd88bovjqat/2026-27Profileedits.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://zhs.zcs.k12.in.us/about-us/school-profile"
+    },
+    {
+     "label": "Course information and descriptions",
+     "url": "https://zhs.zcs.k12.in.us/academics/course-descriptions-clone"
+    },
+    {
+     "label": "Math course descriptions",
+     "url": "https://docs.google.com/document/d/1sRS_Ra9mP7s5hV5Ajt5z5cmhcfrgxIT5R-MmudNlMdk/edit?usp=sharing"
+    },
+    {
+     "label": "Performing arts course descriptions",
+     "url": "https://docs.google.com/document/d/1CethpKfdJLmK58K3O86ztmWFeo2-ZPA4ZKTFlQ9ZkKo/edit?usp=sharing"
+    },
+    {
+     "label": "IHSAA all-time boys volleyball sectional champions (2025)",
+     "url": "https://www.ihsaa.org/boys-volleyball-all-time-sectional-championships"
+    },
+    {
+     "label": "MaxPreps: 2026 IHSAA Sectional 7 (McCutcheon) bracket",
+     "url": "https://www.maxpreps.com/tournament/iicn7r5kgU-3v1IMYhl4FA/9Uc-CjHqhUOZKynG0NGcpg/boys-volleyball-26/2025-26-ihsaa-boys-volleyball-state-tournament-s7-mccutcheon.htm"
+    },
+    {
+     "label": "MaxPreps: 2026 IHSAA regional and state bracket",
+     "url": "https://www.maxpreps.com/tournament/iicn7r5kgU-3v1IMYhl4FA/_i-ycQuwkkGeR7y-08CKJw/boys-volleyball-26/2025-26-ihsaa-boys-volleyball-state-tournament-state-championship.htm"
+    },
+    {
+     "label": "US News 2026-2027 Best High Schools in Indiana (Wayback snapshot Dec 7 2026; live site blocked)",
+     "url": "https://web.archive.org/web/20261207114222/https://www.usnews.com/education/best-high-schools/indiana/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Indiana (via Stacker, Oct 16 2026; Niche itself blocked)",
+     "url": "https://stacker.com/stories/indiana/best-public-high-schools-indiana"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (profile has no matriculation list)",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.level",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball (2025 and 2026 sectional titles, 2026 regional final loss)",
+     "arts",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "IN",
+   "religion": "Catholic (Jesuit)",
+   "selective": null,
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "gradClassSize": 206,
+   "enrollmentHS": 814,
+   "id": "in-brebeuf-jesuit-preparatory-school",
+   "name": "Brebeuf Jesuit Preparatory School",
+   "city": "Indianapolis",
+   "metro": "Indianapolis",
+   "website": "https://www.brebeuf.org",
+   "control": "private",
+   "kind": "Jesuit",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 814,
+   "tuition": {
+    "day": 23710,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition $23,710. Indiana residents qualify for a Choice Scholarship of about $6,300-$7,400, for an estimated net $16,310-$17,410. Athletic participation, learning center and retreat fees are separate."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2021-26",
+    "years": 6,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Floors only, no counts. The 2026-27 profile's \"College Acceptances and Matriculations (2021-2026)\" list prints matriculations in red bold and acceptances in plain type; Harvard, Stanford and MIT are all in red bold, so each is at least 1 matriculation over the six classes.",
+    "source": "https://resources.finalsite.net/images/v1790253759/brebeuforg/espoap5ct2lbm7bz8qoy/ProfileforColleges-2026-2027_v3f.pdf"
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": null,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 12,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1790253759/brebeuforg/espoap5ct2lbm7bz8qoy/ProfileforColleges-2026-2027_v3f.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#16 Best Private High School in Indiana (2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "No level assigned: none of the rubric's criteria could be verified. The school publishes middle-50% ranges, not averages: class of 2026 SAT 1140-1390 (203 students) and ACT 22-30 (166 students). 12 National Merit Semifinalists and 7 Commended in 2026 (class of about 206, under 10%); 1,232 AP exams in May 2026 with an 87% pass rate. Niche 2027 #16 private high school in Indiana (outside the state top 10), grade A."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, ACP Calculus (IU M211), AP Statistics, Vector Calculus (independent study, after Calculus BC), Multivariable Calculus by dual enrollment",
+    "via": "Multivariable Calculus is dual enrollment through the Arrupe Virtual Learning Institute (Creighton University); Vector Calculus is an on-campus independent study",
+    "source": "https://resources.finalsite.net/images/v1772077763/brebeuforg/fw0poyldjj2qtrw209on/CourseCatalog-2026_f1.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Fields varsity and JV boys' volleyball. Lost 1-3 to North Central in the first round of the 2026 IHSAA Sectional 9 (Pike); no sectional title in 2025 or 2026.",
+    "source": "https://brebeufathletics.org/Teams/Spring"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Camerata Orchestra, Wind Ensemble, Percussion Ensemble, three choirs (Varsity Singers, Men's Glee, Bella Valiente), theatre and visual arts including AP 2-D and 3-D Art and Design; one arts course required to graduate.",
+    "source": "https://www.brebeuf.org/vpa"
+   },
+   "highlights": "Coed Jesuit high school; students complete 40 hours of direct service through a required Community Service course, and the school offers AP Capstone plus IU, Butler and Ivy Tech dual credit.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.brebeuf.org/admissions/tuition"
+    },
+    {
+     "label": "School Profile page",
+     "url": "https://www.brebeuf.org/about/school-profile"
+    },
+    {
+     "label": "Profile for Colleges 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1790253759/brebeuforg/espoap5ct2lbm7bz8qoy/ProfileforColleges-2026-2027_v3f.pdf"
+    },
+    {
+     "label": "Course Catalog (PDF)",
+     "url": "https://resources.finalsite.net/images/v1772077763/brebeuforg/fw0poyldjj2qtrw209on/CourseCatalog-2026_f1.pdf"
+    },
+    {
+     "label": "Brebeuf athletics spring teams",
+     "url": "https://brebeufathletics.org/Teams/Spring"
+    },
+    {
+     "label": "MaxPreps: 2026 IHSAA Sectional 9 (Pike) bracket",
+     "url": "https://www.maxpreps.com/tournament/iicn7r5kgU-3v1IMYhl4FA/_cHO2zSsQ0G4dR1AB0K51w/boys-volleyball-26/2025-26-ihsaa-boys-volleyball-state-tournament-s9-pike.htm"
+    },
+    {
+     "label": "IHSAA all-time boys volleyball sectional champions (2025)",
+     "url": "https://www.ihsaa.org/boys-volleyball-all-time-sectional-championships"
+    },
+    {
+     "label": "Visual and Performing Arts",
+     "url": "https://www.brebeuf.org/vpa"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Indiana (via Stacker, Sep 29 2026; Niche itself blocked)",
+     "url": "https://stacker.com/stories/indiana/best-private-high-schools-indiana"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.level 2 -> null: the level had been inferred from the midpoint of the published middle-50% SAT/ACT ranges, which is not a published average; no rubric criterion (average score, National Merit share, Niche/US News rank) is met by a verified figure",
+     "2026-12-31: added hsm floors (1+ each) from the color-coded matriculations in the 2026-27 profile"
+    ],
+    "confirmed": [
+     "tuition",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "IN",
+   "religion": null,
+   "selective": null,
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "gradClassSize": 53,
+   "enrollmentHS": 211,
+   "id": "in-canterbury-school",
+   "name": "Canterbury School",
+   "city": "Fort Wayne",
+   "metro": "Fort Wayne",
+   "website": "https://www.canterburyschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 806,
+   "tuition": {
+    "day": 24560,
+    "boarding": null,
+    "lower": 17140,
+    "year": "2026-27",
+    "note": "Grade 12 $24,560; grade 9 $23,620; grades 6-8 $23,100; Kindergarten $17,140. Uniforms, field trips, devices (grades 5-12), lunch and bus are extra."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2021-26",
+    "years": 6,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the 2026-27 High School Profile's \"College Matriculation 2021-2026\" list, which shows a count in parentheses only when more than one graduate enrolled: Harvard (2); Stanford and MIT are listed without a number (one each).",
+    "source": "https://resources.finalsite.net/images/v1789152612/canterburyftwayne/oknd1p2lny2uifju1y8c/CanterburyHSProfile2026-2027-v7.pdf"
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in Indiana (2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level rests on Niche 2027 #5 private high school in Indiana (via Stacker). The profile gives ranges, not averages: class of 2026 (43 students) SAT middle 50% 1140-1420; class of 2025 ACT middle 50% 26-32. \"National Merit Recognized\": 7 in the class of 2026 (semifinalists not broken out). 72% of the class of 2026 were AP Scholars; AP exams in 25 subjects in 2026 with an 84% pass rate over 2024-2026."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, Multivariable Calculus, AP Statistics on campus; Linear Algebra among recent Malone Schools Online Network seminars",
+    "via": "Linear Algebra is taken through the Malone Schools Online Network; Multivariable Calculus is taught on campus",
+    "source": "https://resources.finalsite.net/images/v1789152612/canterburyftwayne/oknd1p2lny2uifju1y8c/CanterburyHSProfile2026-2027-v7.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement not found on the pages opened.",
+    "source": "https://www.canterburyschool.org/academics/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics site's full team list has volleyball for girls only (varsity and JV). Canterbury is not in any IHSAA boys' volleyball sectional in 2025 or 2026.",
+    "source": "https://canterburyathletics.com/Teams/Spring"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Audition-based Academy of the Arts with conservatory-style instruction in visual arts, instrumental or vocal music, or theatre (a recital or presentation each semester, weekly showcases). Band, orchestra, choir, dance and drama from middle school; strings for all students from grade 3; AP Art & Design. Two fine arts credits required.",
+    "source": "https://resources.finalsite.net/images/v1789152612/canterburyftwayne/oknd1p2lny2uifju1y8c/CanterburyHSProfile2026-2027-v7.pdf"
+   },
+   "highlights": "Age 2 through grade 12 day school and Indiana's only Malone Scholars school, giving students access to Malone Schools Online Network courses; 17 IHSAA state championships.",
+   "sources": [
+    {
+     "label": "High School Profile 2026-2027 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1789152612/canterburyftwayne/oknd1p2lny2uifju1y8c/CanterburyHSProfile2026-2027-v7.pdf"
+    },
+    {
+     "label": "High School Profile page",
+     "url": "https://www.canterburyschool.org/academics/high-school/high-school-fast-facts"
+    },
+    {
+     "label": "2026-27 K-12 Tuition (PDF)",
+     "url": "https://resources.finalsite.net/images/v1769804882/canterburyftwayne/g5p7lflpzazmswbycdrk/CanterburyTuition2026-2027.pdf"
+    },
+    {
+     "label": "Tuition and Affordability",
+     "url": "https://www.canterburyschool.org/admissions/financing-your-education"
+    },
+    {
+     "label": "Facts at a Glance",
+     "url": "https://www.canterburyschool.org/our-school/facts"
+    },
+    {
+     "label": "Canterbury athletics team list",
+     "url": "https://canterburyathletics.com/Teams/Spring"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.canterburyschool.org/arts"
+    },
+    {
+     "label": "IHSAA 2025-26 boys volleyball sectional assignments",
+     "url": "https://www.ihsaa.org/sports/boys/volleyball/2025-26-tournament?round=sectionals"
+    },
+    {
+     "label": "IHSAA 2024-25 boys volleyball sectional assignments",
+     "url": "https://www.ihsaa.org/sports/boys/volleyball/2024-25-tournament?round=sectionals"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Indiana (via Stacker, Sep 29 2026; Niche itself blocked)",
+     "url": "https://stacker.com/stories/indiana/best-private-high-schools-indiana"
+    },
+    {
+     "label": "PolarisList Indiana",
+     "url": "https://www.polarislist.com/best-high-schools-in-indiana"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball (girls only on the athletics site; not in IHSAA boys' sectionals)",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "IN",
+   "religion": null,
+   "selective": null,
+   "classSize": null,
+   "studentTeacherRatio": 6,
+   "gradClassSize": null,
+   "enrollmentHS": 118,
+   "id": "in-international-school-of-indiana",
+   "name": "International School of Indiana",
+   "city": "Indianapolis",
+   "metro": "Indianapolis",
+   "website": "https://www.isind.org",
+   "control": "private",
+   "kind": "International",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 590,
+   "tuition": {
+    "day": 28312,
+    "boarding": null,
+    "lower": 25399,
+    "year": "2027-28",
+    "note": "Only the 2027-28 schedule is posted: grades 9-12 $28,312; grades 6-8 $26,384; grades 1-5 $25,945; Kindergarten $25,399 (lunch and textbooks included). Indiana Choice vouchers of about $6,100-$7,500 reduce this for residents. F-1 visa bundle with homestay $36,750 (a homestay programme, not school boarding)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The College Admits page lists the colleges that have accepted ISI students since the first graduating class in 2004, with matriculations in bold: Harvard, Stanford and MIT are all in bold. No counts, and no class years beyond the 2004 start, are given, so no numbers are recorded.",
+    "source": "https://www.isind.org/programs/college-counseling/college-admits"
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Indiana (2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level rests on Niche 2027 #2 private high school in Indiana (via Stacker). No AP: every student takes IB Diploma Programme coursework. High School Profile: 20 students in the IB Diploma cohort, 85% diploma pass rate, 17 diplomas; no SAT/ACT averages or National Merit counts are published. The profile gives 13-16 students per class."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Mathematics: Analysis and Approaches HL/SL, IB Mathematics: Applications and Interpretation HL/SL; Extended Mathematics in grades 9-10 (through Pre-Calculus and Introduction to Calculus)",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1787257107/isindorg/isindorg/skwusttmyjnn6jl4onot/HighSchoolProfile.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school follows IB MYP mathematics; no 8th-grade acceleration detail found.",
+    "source": "https://www.isind.org/programs/middle-school"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Fields a boys' varsity volleyball team and a grades 6-8 boys' team. Lost 0-3 to Pike in the first round of the 2026 IHSAA Sectional 9; no sectional title in 2025 or 2026.",
+    "source": "https://www.isind.org/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "IB Music, Theatre Arts and Visual Arts at HL/SL; music, drama and visual arts in grades 9-10; instrumental ensembles, community band and choir, and a season of theatre productions and arts concerts.",
+    "source": "https://www.isind.org/arts"
+   },
+   "highlights": "Full-continuum IB school with language immersion in French, Mandarin and Spanish; more than 50 nationalities among 590 students, and every high school student takes IB Diploma coursework.",
+   "sources": [
+    {
+     "label": "High School Profile (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787257107/isindorg/isindorg/skwusttmyjnn6jl4onot/HighSchoolProfile.pdf"
+    },
+    {
+     "label": "Tuition and Fee Schedule 2027-28 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1797368370/isindorg/aq5ge5nwrsry8dbbs5tl/TuitionFees2027-28.pdf"
+    },
+    {
+     "label": "Tuition, Fees & Financial Aid",
+     "url": "https://www.isind.org/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "College Admits",
+     "url": "https://www.isind.org/programs/college-counseling/college-admits"
+    },
+    {
+     "label": "High School Course Options",
+     "url": "https://www.isind.org/programs/hs-course-options"
+    },
+    {
+     "label": "Athletics teams",
+     "url": "https://www.isind.org/athletics/teams"
+    },
+    {
+     "label": "MaxPreps: 2026 IHSAA Sectional 9 (Pike) bracket",
+     "url": "https://www.maxpreps.com/tournament/iicn7r5kgU-3v1IMYhl4FA/_cHO2zSsQ0G4dR1AB0K51w/boys-volleyball-26/2025-26-ihsaa-boys-volleyball-state-tournament-s9-pike.htm"
+    },
+    {
+     "label": "IHSAA 2024-25 boys volleyball sectional assignments",
+     "url": "https://www.ihsaa.org/sports/boys/volleyball/2024-25-tournament?round=sectionals"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.isind.org/arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Indiana (via Stacker, Sep 29 2026; Niche itself blocked)",
+     "url": "https://stacker.com/stories/indiana/best-private-high-schools-indiana"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: hsm.note corrected: Harvard is also in bold (a matriculation) on the College Admits page; counts stay null"
+    ],
+    "confirmed": [
+     "tuition (2027-28 schedule is the only one posted)",
+     "hsm (no counts published)",
+     "enrollment",
+     "enrollmentHS",
+     "studentTeacherRatio",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}
