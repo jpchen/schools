@@ -1,0 +1,98 @@
+{
+  "state": "WI",
+  "target": 10,
+  "schools": [
+    {
+      "name": "Madison West High School",
+      "city": "Madison",
+      "control": "public",
+      "why": "Most National Merit semifinalists of any Wisconsin high school in both the 2027 program (25, tallied from the NMSC list) and the 2026 program (28, Madison365); Niche 2027 #11 public in WI (2026: #13); US News 2025-26 #28 in WI. College Transitions (Dec 2025) notes Science Olympiad finishes of 13th nationally in 2024 and 7th in 2025. No published Harvard/Stanford/MIT counts found at selection stage."
+    },
+    {
+      "name": "Middleton High School",
+      "city": "Middleton",
+      "control": "public",
+      "why": "20 National Merit semifinalists in the 2027 program (NMSC list; district headline confirms 20), second-most in WI; Niche 2027 #4 public in WI (2026: #3, #396 nationally); US News 2025-26 #14 in WI. Boys' volleyball: WIAA state champion 2023, 2025 and 2026, runner-up 2024."
+    },
+    {
+      "name": "Brookfield East High School",
+      "city": "Brookfield",
+      "control": "public",
+      "why": "14 National Merit semifinalists in the 2027 program (NMSC list), third-most in WI; Niche 2027 and 2026 #2 public in WI (#345 nationally in 2026); US News 2025-26 #7 in WI (#438 nationally)."
+    },
+    {
+      "name": "University School of Milwaukee",
+      "city": "Milwaukee",
+      "control": "private",
+      "why": "Niche 2027 #6 private in WI (2026: #5, #427 nationally); 5 National Merit semifinalists in the 2027 program (NMSC list), second-most among WI private schools; College Transitions (2025) reports 18 AP and 9 post-AP courses and names it among the Milwaukee-area schools with the strongest selective-college representation. Harvard club page lists 2 USM admits to Harvard's Class of 2020 (dated); the school's own matriculation pages returned 403, so no current Harvard/Stanford/MIT counts."
+    },
+    {
+      "name": "Brookfield Academy",
+      "city": "Brookfield",
+      "control": "private",
+      "why": "Niche 2027 #5 private in WI (2026: #2, #359 nationally); school Fast Facts: Class of 2026 had 7 National Merit finalists among 83 seniors, ACT composite 28; 4 semifinalists in the 2027 program (NMSC list). Named by College Transitions among the Milwaukee-area schools with the strongest selective-college representation; no Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Whitefish Bay High School",
+      "city": "Whitefish Bay",
+      "control": "public",
+      "why": "US News #1 public high school in WI in the 2025 edition (#164 nationally) and the 2025-26 edition (#157 nationally); Niche 2026 #1 public in WI (#285 nationally), Niche 2027 #3; 5 National Merit semifinalists in the 2027 program (NMSC list)."
+    },
+    {
+      "name": "Marquette University High School",
+      "city": "Milwaukee",
+      "control": "private",
+      "why": "Most National Merit semifinalists of any WI private school in the 2027 program (7, NMSC list); the only WI school for which Harvard/Stanford/MIT enrollment counts were found: Harvard 1, Stanford 2, MIT 1 over the classes of 2023-26 (College Transitions reading of the school's list); Niche 2027 #10 private in WI (2026: #9). Boys' volleyball: WIAA state champion 2021, runner-up 2020."
+    },
+    {
+      "name": "Madison Country Day School",
+      "city": "Waunakee",
+      "control": "private",
+      "why": "Niche #1 private high school in WI in both the 2026 (#323 nationally) and 2027 rankings; IB school; College Transitions (Dec 2025) reports average SAT 1350, ACT 30, average class size 18, enrollment 497; 2 National Merit semifinalists in the 2027 program (NMSC list)."
+    },
+    {
+      "name": "Brookfield Central High School",
+      "city": "Brookfield",
+      "control": "public",
+      "why": "6 National Merit semifinalists in the 2027 program (NMSC list); Niche 2027 #6 public in WI (2026: #5; 2025: #2); US News 2025-26 #8 in WI (#570 nationally)."
+    },
+    {
+      "name": "Hamilton High School",
+      "city": "Sussex",
+      "control": "public",
+      "why": "9 National Merit semifinalists in the 2027 program (NMSC list), fourth-most in WI; US News 2026-27 #11 of 467 in WI and #640 nationally (district release); Niche 2027 #14 public in WI. Boys' volleyball: WIAA state champion 2024, runner-up 2026."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Wisconsin Interscholastic Athletic Association (WIAA)",
+    "since": "1947 is the first WIAA boys' volleyball state champion (Madison West) on the WIAA results archive; the 2021 tournament was billed as the 58th. Some early titles (e.g. 1967, 1969) were played in spring.",
+    "season": "Fall (state tournament in early November at the Resch Center, Green Bay)",
+    "note": "WIAA runs a single-division boys' volleyball state tournament with an eight-team state field; 57 schools offered the sport in 2021 (WIAA preview). Recent finals per the WIAA archive: 2026 Middleton def. Hamilton; 2025 Middleton def. Germantown; 2024 Hamilton def. Middleton; 2023 Middleton def. Arrowhead; 2022 Catholic Memorial def. Arrowhead; 2021 Marquette def. Westosha Central. Private schools (Marquette, Catholic Memorial) compete in the same WIAA tournament. Relatively few Wisconsin schools sponsor the sport, so each school's program must be confirmed individually.",
+    "source": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Wisconsin, top 25 (via Stacker, 2026-09-29)", "url": "https://stacker.com/stories/wisconsin/best-private-high-schools-wisconsin" },
+    { "label": "Niche 2027 Best Public High Schools in Wisconsin, top 25 (via Stacker, 2026-10-16)", "url": "https://stacker.com/stories/wisconsin/best-public-high-schools-wisconsin" },
+    { "label": "Niche 2026 Best Public High Schools in Wisconsin, top 50 (via Patch, 2025-10-01)", "url": "https://new.patch.com/wisconsin/across-wi/these-are-best-public-high-schools-wi-new-ranking-says" },
+    { "label": "Niche 2026 Best Private High Schools in Wisconsin, top 10 with national ranks (via Patch, 2025-09-30)", "url": "https://patch.com/wisconsin/across-wi/wisconsin-s-top-private-high-school-costs-25-706-new-rankings-show" },
+    { "label": "Niche 2025 Wisconsin public and private top 10 (via CBS News, 2025-08-06)", "url": "https://www.cbsnews.com/minnesota/news/best-high-schools-minnesota-wisconsin-ranking" },
+    { "label": "US News Best High Schools 2025-26, Wisconsin top 30 (via Patch, 2025-08-19); the full 2026-27 state list was not obtainable", "url": "https://new.patch.com/wisconsin/whitefishbay/top-30-high-schools-wi-2025-26-u-s-news-world-report" },
+    { "label": "US News 2025 edition, Wisconsin top 10 (via AOL, 2024-11-15; dated)", "url": "https://aol.com/top-10-high-schools-wisconsin-180640677.html" },
+    { "label": "US News 2026-27: Hamilton High School #11 in WI, #640 nationally (district release, 2026-08-26)", "url": "https://www.hamilton.k12.wi.us/?p=54818" },
+    { "label": "US News 2026-27: New Berlin Eisenhower #6 and West #17 in WI (district release, 2026-08-18)", "url": "https://www.nbexcellence.org/USNewsWorldReport2026RV2.pdf" },
+    { "label": "US News 2026-27: Reagan College Prep #10 and Golda Meir #25 in WI (MPS release, 2026-08-18)", "url": "https://urbanmilwaukee.com/pressrelease/5-mps-schools-ranked-among-nations-best-high-schools/" },
+    { "label": "NMSC press list: Wisconsin semifinalists in the 2027 National Merit Scholarship Program (2026-09-09); per-school counts tallied from it", "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf" },
+    { "label": "Madison365: MMSD National Merit semifinalists, 2026 program (West 28, Vel Phillips Memorial 11, East 4)", "url": "https://madison365.com/mmsd-leads-the-state-in-national-merit-scholarship-program-semifinalists/" },
+    { "label": "Middleton-Cross Plains district: 20 National Merit semifinalists for 2027", "url": "https://www.mcpasd.k12.wi.us/article/3119606" },
+    { "label": "Brookfield Academy Fast Facts (Class of 2026 National Merit, ACT, enrollment)", "url": "https://www.brookfieldacademy.org/fast-facts" },
+    { "label": "College Transitions: Marquette University High School enrollments, classes of 2023-26 (from the school's list)", "url": "https://www.collegetransitions.com/blog/marquette-university-high-school-college-matriculation-2023-2026/" },
+    { "label": "College Transitions: Milwaukee's top high schools (2025-05-29)", "url": "https://www.collegetransitions.com/blog/milwaukees-top-high-schools-what-families-should-know-for-college-admissions/" },
+    { "label": "College Transitions: top high schools in the Madison area (2025-12-01)", "url": "https://www.collegetransitions.com/blog/top-high-schools-in-the-madison-wi-area/" },
+    { "label": "Harvard Club of Wisconsin: Wisconsin admits to Harvard classes of 2020 and 2021 by high school (dated)", "url": "https://hcwisconsin.clubs.harvard.edu/article.html?aid=135" },
+    { "label": "WIAA boys' volleyball state results archive (champions and runners-up)", "url": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive" },
+    { "label": "WIAA 2021 state volleyball tournaments preview (58th boys' tournament, single division, 57 programs)", "url": "https://www.wiaawi.org/about-wiaa/news/state-boys-girls-volleyball-tournaments-preview" },
+    { "label": "WIAA boys' volleyball page (fall sport; 2025 and 2026 champion headlines)", "url": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball" }
+  ],
+  "selectionNote": "Order blends 2027 (and 2026) National Merit semifinalist counts, Niche 2025-2027, US News 2025-26 (plus the 2026-27 ranks that districts published) and the little Harvard/Stanford/MIT evidence that exists for Wisconsin. Published H/S/M counts were found only for Marquette University High School; niche.com, usnews.com and usm.org pages could not be opened directly (403 or timeouts), so rankings come from press reproductions. In the NMSC PDF the 25-name 'WEST H. S.' block sits under MADISON and the Hamilton (Sussex) list continues across a column break (6 + 3 = 9). Grade span, gender and boarding attributes were not verified at selection stage. Near misses: Shorewood High School (Niche 2027 #5 public, US News 2025-26 #9, 4 semifinalists), Nicolet Union High School (Niche 2027 #1 public but 1 semifinalist), Homestead High School (Niche 2027 #8, US News 2025-26 #5, 2 semifinalists), Vel Phillips Memorial High School (8 semifinalists in 2027, 11 in 2026), Germantown High School (7 semifinalists; 2025 WIAA boys' volleyball runner-up), The Prairie School (Niche 2027 #2 private; no 2027 semifinalists), Wayland Academy (Niche 2027 #3 private; boarding), New Berlin Eisenhower (US News 2026-27 #6 in WI), Cedarburg High School (US News 2025-26 #4), Arrowhead High School (Niche 2027 #7; 2022 and 2023 WIAA boys' volleyball runner-up)."
+}

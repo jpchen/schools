@@ -1,0 +1,1718 @@
+{
+  "state": "WI",
+  "part": 1,
+  "schools": [
+    {
+      "id": "wi-madison-west-high-school",
+      "name": "Madison West High School",
+      "state": "WI",
+      "city": "Madison",
+      "metro": "Madison",
+      "website": "https://west.madison.k12.wi.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 2246,
+      "enrollmentHS": 2246,
+      "gradClassSize": 619,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school-published Harvard/Stanford/MIT counts found; the College Transitions profile of the school gives none.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 17,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable (public school)",
+        "source": null
+      },
+      "academics": {
+        "level": 1,
+        "satAvg": null,
+        "actAvg": 23.3,
+        "nationalMerit": {
+          "semifinalists": 25,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 20,
+        "nicheGrade": "A",
+        "nicheRank": "#11 Best Public High School in Wisconsin (2027); #13 in 2026",
+        "usNewsRank": "#28 Wisconsin / #1,137 National (2025-26)",
+        "text": "Rubric level rests on the state ACT: composite 23.3 for the 436 juniors tested in 2025-26 (Wisconsin DPI; the ACT is given to every junior, so this is not a college-bound-only average). Outside the Niche state top 10 (#11 in 2027) and US News national top 250 (#1,137 in 2025-26). It has 25 National Merit semifinalists in the 2027 program, about 4% of a senior class of roughly 600. AP count of 20 is from College Transitions (Dec 2025, year not stated)."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics, AP Precalculus (highest courses in the Mathematics section of the school course catalog)",
+        "via": null,
+        "source": "https://west.madison.k12.wi.us/students/west-high-school-course-catalog"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "WIAA sectional finalist in 2024, 2025 and 2026, losing each sectional final to Middleton (state runner-up 2024, state champion 2025 and 2026).",
+        "source": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2026/2026_Volleyball_Boys_Div1_Sec3_4.html"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Course catalog has separate Performing Arts departments for Band, Choral, Orchestra, Theatre Arts and General Music, plus an Art department.",
+        "source": "https://west.madison.k12.wi.us/students/west-high-school-course-catalog"
+      },
+      "highlights": "25 National Merit semifinalists in the 2027 program; Science Olympiad team placed 13th nationally in 2024 and 7th in 2025 per College Transitions.",
+      "sources": [
+        {
+          "label": "NMSC press list: Wisconsin semifinalists, 2027 National Merit Scholarship Program (per-school count tallied from the list)",
+          "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "Wisconsin DPI WISEdash download files index",
+          "url": "https://dpi.wi.gov/wisedash/download-files"
+        },
+        {
+          "label": "Wisconsin DPI ACT Statewide certified file 2025-26 (grade 11 state ACT, composite average by school)",
+          "url": "https://dpi.wi.gov/media/55954/download?attachment"
+        },
+        {
+          "label": "Wisconsin DPI Enrollment by Grade Level certified file 2025-26",
+          "url": "https://dpi.wi.gov/sites/default/files/wise/downloads/enrollment_by_gradelevel_certified_2025-26.zip"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Wisconsin, top 25, as reproduced by Stacker (16 Oct 2026)",
+          "url": "https://stacker.com/stories/wisconsin/best-public-high-schools-wisconsin"
+        },
+        {
+          "label": "Niche 2026 Best Public High Schools in Wisconsin, as reproduced by Patch (1 Oct 2025)",
+          "url": "https://new.patch.com/wisconsin/across-wi/these-are-best-public-high-schools-wi-new-ranking-says"
+        },
+        {
+          "label": "US News Best High Schools 2025-26, Wisconsin top 30 with national ranks, as reproduced by Patch (19 Aug 2025)",
+          "url": "https://new.patch.com/wisconsin/whitefishbay/top-30-high-schools-wi-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "College Transitions: top high schools in the Madison area (1 Dec 2025): AP count, Science Olympiad",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-in-the-madison-wi-area/"
+        },
+        {
+          "label": "West High School course catalog (Mathematics filter; arts departments)",
+          "url": "https://west.madison.k12.wi.us/students/west-high-school-course-catalog"
+        },
+        {
+          "label": "WIAA boys volleyball state results archive (champions, runners-up, semifinalists, quarterfinalists)",
+          "url": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+        },
+        {
+          "label": "WIAA 2024 boys volleyball sectional 1 & 2 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2024/2024_Volleyball_Boys_Div1_Sec1_2.html"
+        },
+        {
+          "label": "WIAA 2025 boys volleyball sectional 1 & 2 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2025/2025_Volleyball_Boys_Div1_Sec1_2.html"
+        },
+        {
+          "label": "WIAA 2026 boys volleyball sectional 3 & 4 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2026/2026_Volleyball_Boys_Div1_Sec3_4.html"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (students, classroom teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&ID=550852000967"
+        },
+        {
+          "label": "West High School: all courses on one page (Mathematics and arts departments)",
+          "url": "https://west.madison.k12.wi.us/fs/pages/10044"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "studentTeacherRatio 16 -> 17 (NCES 2025-26: 2,246 students / 132.09 FTE = 17.00; the 16 had no source)",
+          "added all-courses catalog page as a source for math and arts"
+        ],
+        "confirmed": [
+          "hsm (none published; left null)",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "arts",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "wi-middleton-high-school",
+      "name": "Middleton High School",
+      "state": "WI",
+      "city": "Middleton",
+      "metro": "Madison",
+      "website": "https://www.mcpasd.k12.wi.us/o/mhs",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 2367,
+      "enrollmentHS": 2367,
+      "gradClassSize": 618,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school-published Harvard/Stanford/MIT counts found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 15,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable (public school)",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": 23.6,
+        "nationalMerit": {
+          "semifinalists": 20,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 24,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Public High School in Wisconsin (2027); 2026: #3 in Wisconsin, #396 nationally",
+        "usNewsRank": "#8 Wisconsin (2026-27); #14 Wisconsin / #822 National (2025-26)",
+        "text": "Level 3 on Niche: #4 public high school in Wisconsin for 2027 (#3 and #396 nationally in 2026). US News 2026-27 ranks it 8th in Wisconsin (district release; national rank not given). State ACT composite 23.6 for the 500 juniors tested in 2025-26 (all-junior state test). 20 National Merit semifinalists in the 2027 program. AP count tallied from the 2026-27 course offerings site."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics; honors integrated HIGAP A/B sequence (no post-BC course in the 2026-27 mathematics listing)",
+        "via": null,
+        "source": "https://sites.google.com/mcpasd.k12.wi.us/mhs-course-offerings-site-2026/course-listings/mathematics"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 4,
+        "text": "WIAA state champion 2025 and 2026; state runner-up 2024; also champion in 2023. Wisconsin has a single boys volleyball division.",
+        "source": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Music listings include Concert Band, Cardinal Band, Chamber Wind Ensemble, Concert Choir, Cardinal Chorale, Orchestra and Symphony Orchestra; separate Fine Arts sections for Art and Theatre; AP Music Theory and AP Art History (online).",
+        "source": "https://sites.google.com/mcpasd.k12.wi.us/mhs-course-offerings-site-2026/course-listings/fine-arts-music"
+      },
+      "highlights": "Three WIAA boys volleyball state titles in four years (2023, 2025, 2026) and 20 National Merit semifinalists in the 2027 program.",
+      "sources": [
+        {
+          "label": "NMSC press list: Wisconsin semifinalists, 2027 National Merit Scholarship Program (per-school count tallied from the list)",
+          "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "Wisconsin DPI WISEdash download files index",
+          "url": "https://dpi.wi.gov/wisedash/download-files"
+        },
+        {
+          "label": "Wisconsin DPI ACT Statewide certified file 2025-26 (grade 11 state ACT, composite average by school)",
+          "url": "https://dpi.wi.gov/media/55954/download?attachment"
+        },
+        {
+          "label": "Wisconsin DPI Enrollment by Grade Level certified file 2025-26",
+          "url": "https://dpi.wi.gov/sites/default/files/wise/downloads/enrollment_by_gradelevel_certified_2025-26.zip"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Wisconsin, top 25, as reproduced by Stacker (16 Oct 2026)",
+          "url": "https://stacker.com/stories/wisconsin/best-public-high-schools-wisconsin"
+        },
+        {
+          "label": "Niche 2026 Best Public High Schools in Wisconsin, as reproduced by Patch (1 Oct 2025)",
+          "url": "https://new.patch.com/wisconsin/across-wi/these-are-best-public-high-schools-wi-new-ranking-says"
+        },
+        {
+          "label": "US News Best High Schools 2025-26, Wisconsin top 30 with national ranks, as reproduced by Patch (19 Aug 2025)",
+          "url": "https://new.patch.com/wisconsin/whitefishbay/top-30-high-schools-wi-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "Middleton-Cross Plains district: Middleton High School 8th in Wisconsin, US News 2026-27; four team state titles in 2025-26 (live page is behind a bot challenge; read via Wayback snapshot of 9 Oct 2026: https://web.archive.org/web/20261009053719/https://www.mcpasd.k12.wi.us/article/3080751/)",
+          "url": "https://www.mcpasd.k12.wi.us/article/3080751"
+        },
+        {
+          "label": "MHS Course Offerings 2026-27: Mathematics",
+          "url": "https://sites.google.com/mcpasd.k12.wi.us/mhs-course-offerings-site-2026/course-listings/mathematics"
+        },
+        {
+          "label": "MHS Course Offerings 2026-27: Advanced Placement list",
+          "url": "https://sites.google.com/mcpasd.k12.wi.us/mhs-course-offerings-site-2026/course-listings/advanced-placement-ap"
+        },
+        {
+          "label": "MHS Course Offerings 2026-27: Dual college credit",
+          "url": "https://sites.google.com/mcpasd.k12.wi.us/mhs-course-offerings-site-2026/course-listings/dual-college-credit"
+        },
+        {
+          "label": "MHS Course Offerings 2026-27: Fine Arts - Music",
+          "url": "https://sites.google.com/mcpasd.k12.wi.us/mhs-course-offerings-site-2026/course-listings/fine-arts-music"
+        },
+        {
+          "label": "College Transitions: top high schools in the Madison area (1 Dec 2025)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-in-the-madison-wi-area/"
+        },
+        {
+          "label": "WIAA boys volleyball state results archive (champions, runners-up, semifinalists, quarterfinalists)",
+          "url": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+        },
+        {
+          "label": "WIAA 2026 boys volleyball tournament brackets",
+          "url": "https://tournaments.wiaawi.org/VBB2026D1"
+        },
+        {
+          "label": "WIAA 2025 boys volleyball tournament brackets",
+          "url": "https://tournaments.wiaawi.org/VBB2025D1"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (students, classroom teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&ID=550951001107"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "no value changes; added NCES 2025-26 as a second source for the 15:1 ratio (15.11) and noted the archive snapshot used to read the US News district release"
+        ],
+        "confirmed": [
+          "hsm (none published; left null)",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "arts",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "wi-brookfield-east-high-school",
+      "name": "Brookfield East High School",
+      "state": "WI",
+      "city": "Brookfield",
+      "metro": "Milwaukee",
+      "website": "https://brookfieldeast.elmbrookschools.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "School District of Elmbrook attendance-area school",
+      "enrollment": 1406,
+      "enrollmentHS": 1406,
+      "gradClassSize": 366,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2025-26 school profile lists Harvard University and Massachusetts Institute of Technology (not Stanford) among \"Notable Colleges, Class of 2026\" with no counts and without saying whether these are acceptances or enrollments, so no counts are recorded.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable (public school)",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": 24.2,
+        "nationalMerit": {
+          "semifinalists": 14,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 25,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Public High School in Wisconsin (2027); 2026: #2 in Wisconsin, #345 nationally",
+        "usNewsRank": "#7 Wisconsin / #438 National (2025-26)",
+        "text": "Level 3 on Niche: #2 public high school in Wisconsin for 2027 (#345 nationally in 2026). State ACT composite 24.2 for the 352 juniors tested in 2025-26 (all-junior state test; the school profile shows 23.1 for 2025). 14 National Merit semifinalists in the 2027 program; 8 finalists and 366 graduates in the class of 2026; 91% of AP exams scored 3+ in 2026 (school profile)."
+      },
+      "math": {
+        "level": 4,
+        "courses": "DE Calculus III, DE Linear Algebra, AP Calculus BC, AP Calculus AB, AP Statistics, DE Statistics & Data Analysis",
+        "via": "dual enrollment courses taught on campus (partner college not named in the profile)",
+        "source": "https://resources.finalsite.net/images/v1790799826/elmbrookschoolsorg/tvgcepyitj22kew7ixky/BrookfieldEastHighSchoolProfile25-26.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "Seeded No. 2, No. 2 and No. 3 in its WIAA sectional in 2024, 2025 and 2026 and won its regional opener each year, without reaching state; WIAA state semifinalist in 2019.",
+        "source": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2026/2026_Volleyball_Boys_Div1_Sec7_8.html"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, choir, orchestra and drama programs; the profile cites marching band, symphony orchestra and chamber choirs, with major performances at the Sharon Lynne Wilson Center. District publishes 9-12 band, choir and orchestra curricula.",
+        "source": "https://resources.finalsite.net/images/v1790799826/elmbrookschoolsorg/tvgcepyitj22kew7ixky/BrookfieldEastHighSchoolProfile25-26.pdf"
+      },
+      "highlights": "National Blue Ribbon School; Elmbrook dual-enrollment math reaches Calculus III and Linear Algebra on campus.",
+      "sources": [
+        {
+          "label": "Brookfield East High School Profile 2025-26 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1790799826/elmbrookschoolsorg/tvgcepyitj22kew7ixky/BrookfieldEastHighSchoolProfile25-26.pdf"
+        },
+        {
+          "label": "Brookfield East: High School Profile page",
+          "url": "https://brookfieldeast.elmbrookschools.org/about/high-school-profile"
+        },
+        {
+          "label": "Elmbrook high school curriculum and course list",
+          "url": "https://www.elmbrookschools.org/teaching-learning/curriculum-courses/high-school-curriculum"
+        },
+        {
+          "label": "NMSC press list: Wisconsin semifinalists, 2027 National Merit Scholarship Program (per-school count tallied from the list)",
+          "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "Wisconsin DPI WISEdash download files index",
+          "url": "https://dpi.wi.gov/wisedash/download-files"
+        },
+        {
+          "label": "Wisconsin DPI ACT Statewide certified file 2025-26 (grade 11 state ACT, composite average by school)",
+          "url": "https://dpi.wi.gov/media/55954/download?attachment"
+        },
+        {
+          "label": "Wisconsin DPI Enrollment by Grade Level certified file 2025-26",
+          "url": "https://dpi.wi.gov/sites/default/files/wise/downloads/enrollment_by_gradelevel_certified_2025-26.zip"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Wisconsin, top 25, as reproduced by Stacker (16 Oct 2026)",
+          "url": "https://stacker.com/stories/wisconsin/best-public-high-schools-wisconsin"
+        },
+        {
+          "label": "Niche 2026 Best Public High Schools in Wisconsin, as reproduced by Patch (1 Oct 2025)",
+          "url": "https://new.patch.com/wisconsin/across-wi/these-are-best-public-high-schools-wi-new-ranking-says"
+        },
+        {
+          "label": "US News Best High Schools 2025-26, Wisconsin top 30 with national ranks, as reproduced by Patch (19 Aug 2025)",
+          "url": "https://new.patch.com/wisconsin/whitefishbay/top-30-high-schools-wi-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "WIAA boys volleyball state results archive (champions, runners-up, semifinalists, quarterfinalists)",
+          "url": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+        },
+        {
+          "label": "WIAA 2024 boys volleyball sectional 5 & 6 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2024/2024_Volleyball_Boys_Div1_Sec5_6.html"
+        },
+        {
+          "label": "WIAA 2025 boys volleyball sectional 7 & 8 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2025/2025_Volleyball_Boys_Div1_Sec7_8.html"
+        },
+        {
+          "label": "WIAA 2026 boys volleyball sectional 7 & 8 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2026/2026_Volleyball_Boys_Div1_Sec7_8.html"
+        },
+        {
+          "label": "Brookfield East homepage (athletics and fine arts menus, boys volleyball page)",
+          "url": "https://www.elmbrookschools.org/brookfield-east-high-school"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (students, classroom teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&ID=550177000215"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "no value changes; added NCES 2025-26 as the source for the 18:1 ratio (17.87), which previously had none"
+        ],
+        "confirmed": [
+          "hsm (profile lists Harvard and MIT without counts or admit/enroll status; left null)",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "arts",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "wi-university-school-of-milwaukee",
+      "name": "University School of Milwaukee",
+      "state": "WI",
+      "city": "Milwaukee",
+      "metro": "Milwaukee",
+      "website": "https://www.usm.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1088,
+      "enrollmentHS": null,
+      "gradClassSize": 111,
+      "tuition": {
+        "day": 36730,
+        "boarding": null,
+        "lower": 25620,
+        "year": "2026-27",
+        "note": "Grade 12 $36,730; grade 9 $33,950; kindergarten $25,620. Mandatory fees extra: technology $200, Parents' Association $40, graduation $125 (grade 12)."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 0,
+        "mit": 1,
+        "window": "2026",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The school's Class of 2026 matriculation list (111 students, 66 institutions) names Harvard University and Massachusetts Institute of Technology without per-college counts, so 1 is a floor for each; Stanford is not on the list.",
+        "source": "https://www.usm.org/fs/pages/705"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": 28.4,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 19,
+        "nicheGrade": "A+",
+        "nicheRank": "#6 Best Private High School in Wisconsin (2027); 2026: #5 in Wisconsin, #427 nationally",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche: #6 private high school in Wisconsin for 2027 (#427 nationally in 2026). School At a Glance page gives a 28.4 average ACT, 19 AP courses, an 87% AP pass rate (2025-26) and 86 National Merit finalists over the past 10 years; 5 semifinalists in the 2027 program."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Multivariable Calculus, Linear Algebra, AP Calculus BC, AP Calculus AB, AP Statistics",
+        "via": null,
+        "source": "https://www.usm.org/upperschool/academics"
+      },
+      "math8": {
+        "level": 3,
+        "text": "8th grade offers Algebra and Honors Algebra; \"higher levels of math are also available through Upper School courses for qualified Middle School students.\"",
+        "source": "https://www.usm.org/middleschool/academics"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys volleyball: the Upper School list of 27 varsity sports has girls volleyball only, and USM does not appear in the 2024-2026 WIAA boys brackets.",
+        "source": "https://www.usm.org/athletics/athletic-program/upper-school-athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Arts instruction from prekindergarten through grade 12; Upper School courses include Chamber Orchestra, Concert Band and Concert Choir plus technical theatre; 493-seat theatre on campus.",
+        "source": "https://www.usm.org/about/at-a-glance"
+      },
+      "highlights": "PK-12 independent day school on a 135-acre campus with a $120+ million endowment; 16 Intel ISEF winners in the past 10 years per the school.",
+      "sources": [
+        {
+          "label": "USM At a Glance (enrollment 2026-27, ACT, AP, ratio, theatre)",
+          "url": "https://www.usm.org/about/at-a-glance"
+        },
+        {
+          "label": "USM Tuition and Affordability 2026-27",
+          "url": "https://www.usm.org/admission/tuition-and-affordability"
+        },
+        {
+          "label": "USM Class of 2026 Matriculation list",
+          "url": "https://www.usm.org/fs/pages/705"
+        },
+        {
+          "label": "USM Upper School academics (math and arts course lists)",
+          "url": "https://www.usm.org/upperschool/academics"
+        },
+        {
+          "label": "USM Middle School academics (8th grade math)",
+          "url": "https://www.usm.org/middleschool/academics"
+        },
+        {
+          "label": "USM Upper School athletics (full sports list)",
+          "url": "https://www.usm.org/athletics/athletic-program/upper-school-athletics"
+        },
+        {
+          "label": "USM Arts",
+          "url": "https://www.usm.org/arts"
+        },
+        {
+          "label": "NMSC press list: Wisconsin semifinalists, 2027 National Merit Scholarship Program (per-school count tallied from the list)",
+          "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Wisconsin, top 25, as reproduced by Stacker (29 Sep 2026)",
+          "url": "https://stacker.com/stories/wisconsin/best-private-high-schools-wisconsin"
+        },
+        {
+          "label": "Niche 2026 Best Private High Schools in Wisconsin with national ranks, as reproduced by Patch (30 Sep 2025)",
+          "url": "https://patch.com/wisconsin/across-wi/wisconsin-s-top-private-high-school-costs-25-706-new-rankings-show"
+        },
+        {
+          "label": "College Transitions: Milwaukee's top high schools (29 May 2025)",
+          "url": "https://www.collegetransitions.com/blog/milwaukees-top-high-schools-what-families-should-know-for-college-admissions/"
+        },
+        {
+          "label": "WIAA 2026 boys volleyball tournament brackets (USM absent)",
+          "url": "https://tournaments.wiaawi.org/VBB2026D1"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "math8",
+          "arts",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "wi-brookfield-academy",
+      "name": "Brookfield Academy",
+      "state": "WI",
+      "city": "Brookfield",
+      "metro": "Milwaukee",
+      "website": "https://www.brookfieldacademy.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 842,
+      "enrollmentHS": 289,
+      "gradClassSize": 83,
+      "tuition": {
+        "day": 26900,
+        "boarding": null,
+        "lower": 20200,
+        "year": "2026-27",
+        "note": "Levels 11-12 $26,900; Level 9 $25,300; Levels B-1 (first full-day primary levels) $20,200. The posted 2027-28 schedule lists $27,500 for Levels 11-12. Upper School students buy their own books; $2,000 deposit is part of tuition."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2021-25",
+        "years": 5,
+        "kind": "admit",
+        "floor": true,
+        "note": "Floors only, no counts. The college counseling page lists the schools that \"have offered our students admission\" from 2021-2025; Harvard, Stanford and MIT are all on it, so each is at least 1 acceptance. Matriculations are not stated. The separate class of 2026 acceptance list includes Stanford but not Harvard or MIT.",
+        "source": "https://www.brookfieldacademy.org/college-counseling"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1263,
+        "actAvg": 28,
+        "nationalMerit": {
+          "semifinalists": 4,
+          "year": 2027,
+          "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1201/misc/misc_243862.pdf"
+        },
+        "apCount": 23,
+        "nicheGrade": "A+",
+        "nicheRank": "#5 Best Private High School in Wisconsin (2027); 2026: #2 in Wisconsin, #359 nationally",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche: #5 private high school in Wisconsin for 2027 (#2 and #359 nationally in 2026). 2026-27 school profile: class of 2026 ACT composite 28 and SAT 1263; 93% of 2026 AP exams scored 3+ (average 4.0); 4 National Merit semifinalists in a 79-student class of 2027; class of 2026 had 7 finalists among 83 seniors. School states average class size as 11-17."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Calculus 3/Linear Algebra (post-AP course), AP Calculus BC, AP Calculus AB, AP Statistics",
+        "via": null,
+        "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1201/misc/misc_243862.pdf"
+      },
+      "math8": {
+        "level": 4,
+        "text": "Students ordinarily take Algebra I in Level 8; the Middle School also offers Geometry and, for selected students who have completed Algebra I and Geometry, Honors Algebra II (2026-27 Curriculum Guide).",
+        "source": "https://www.brookfieldacademy.org/ftpimages/1201/download/download_3141282.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys volleyball: the Upper School sports list has girls volleyball only (WIAA Division 3), and the school does not appear in the 2024-2026 WIAA boys brackets.",
+        "source": "https://www.brookfieldacademy.org/upper-school-athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, Instrumental Music, Choral Music (and honors), Percussion Ensemble, AP Music Theory, Studio Art 1-4, AP Art, Theater 1-4 and stagecraft courses; six theatre productions a year.",
+        "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1201/misc/misc_243862.pdf"
+      },
+      "highlights": "Independent K3-12 day school founded 1962 that accepts no government funding; one year of Latin required; math and Certamen teams cited as regular top finishers.",
+      "sources": [
+        {
+          "label": "Brookfield Academy School Profile 2026-27 (PDF)",
+          "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1201/misc/misc_243862.pdf"
+        },
+        {
+          "label": "Brookfield Academy Fast Facts",
+          "url": "https://www.brookfieldacademy.org/fast-facts"
+        },
+        {
+          "label": "Brookfield Academy Tuition Schedule 2026-27 (PDF)",
+          "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1201/misc/misc_239800.pdf"
+        },
+        {
+          "label": "Brookfield Academy Tuition Schedule 2027-28 (PDF)",
+          "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1201/misc/misc_245435.pdf"
+        },
+        {
+          "label": "Brookfield Academy Affordability and Tuition",
+          "url": "https://www.brookfieldacademy.org/affordability-and-tuition"
+        },
+        {
+          "label": "Brookfield Academy Curriculum Guide 2026-27 (PDF)",
+          "url": "https://www.brookfieldacademy.org/ftpimages/1201/download/download_3141282.pdf"
+        },
+        {
+          "label": "Brookfield Academy Upper School Athletics (sports list)",
+          "url": "https://www.brookfieldacademy.org/upper-school-athletics"
+        },
+        {
+          "label": "Brookfield Academy Arts",
+          "url": "https://www.brookfieldacademy.org/arts"
+        },
+        {
+          "label": "NMSC press list: Wisconsin semifinalists, 2027 National Merit Scholarship Program (per-school count tallied from the list)",
+          "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Wisconsin, top 25, as reproduced by Stacker (29 Sep 2026)",
+          "url": "https://stacker.com/stories/wisconsin/best-private-high-schools-wisconsin"
+        },
+        {
+          "label": "Niche 2026 Best Private High Schools in Wisconsin with national ranks, as reproduced by Patch (30 Sep 2025)",
+          "url": "https://patch.com/wisconsin/across-wi/wisconsin-s-top-private-high-school-costs-25-706-new-rankings-show"
+        },
+        {
+          "label": "College Transitions: Milwaukee's top high schools (29 May 2025)",
+          "url": "https://www.collegetransitions.com/blog/milwaukees-top-high-schools-what-families-should-know-for-college-admissions/"
+        },
+        {
+          "label": "WIAA 2026 boys volleyball tournament brackets (Brookfield Academy absent)",
+          "url": "https://tournaments.wiaawi.org/VBB2026D1"
+        },
+        {
+          "label": "College counseling (colleges offering admission 2021-2025)",
+          "url": "https://www.brookfieldacademy.org/college-counseling"
+        },
+        {
+          "label": "College acceptances, Class of 2026 (PDF)",
+          "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1201/misc/misc_242001.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "2026-12-31: added hsm floors (1+ acceptance each) from the 2021-2025 admissions list on the college counseling page"
+        ],
+        "confirmed": [
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "math8",
+          "arts",
+          "studentTeacherRatio",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "wi-whitefish-bay-high-school",
+      "name": "Whitefish Bay High School",
+      "state": "WI",
+      "city": "Whitefish Bay",
+      "metro": "Milwaukee",
+      "website": "https://www.wfbschools.com/schools/high/",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Whitefish Bay School District attendance-area school",
+      "enrollment": 915,
+      "enrollmentHS": 915,
+      "gradClassSize": 230,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school-published Harvard/Stanford/MIT counts found (the most recent school profile located, 2023, has no college list).",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 15,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable (public school)",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": 24.5,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 24,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Public High School in Wisconsin (2027); 2026: #1 in Wisconsin, #285 nationally",
+        "usNewsRank": "#1 Wisconsin / #103 National (2026-27)",
+        "text": "Level 4 on US News: #1 in Wisconsin and #103 nationally in the 2026 Best High Schools edition (district release, 18 Aug 2026), its third straight year at #1 in the state. State ACT composite 24.5 in 2025-26 (all juniors tested; district release and DPI). 5 National Merit semifinalists in the 2027 program. AP count tallied from the 2026-27 course guide list."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Calculus III / AP Physics C E&M (integrated course: partial derivatives, vector products, line, surface and volume integrals), AP Calculus BC, AP Calculus AB, AP Statistics, AP Precalculus",
+        "via": null,
+        "source": "https://www.wfbschools.com/Counseling/26%2027%20Academic%20Career%20Planning%20and%20Course%20Guide%20edited.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "Fields a WIAA boys varsity team; seeded No. 5, No. 7 and No. 6 in its sectional in 2024-2026 and lost its regional opener each year.",
+        "source": "https://www.wfbschools.com/schools/high/athletics-activities/boys-volleyball.cfm"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Band, Wind Ensemble, Jazz I and II, Concert and Chamber Orchestra, concert choirs, AP Music Theory, AP Studio Art and AP Art History, theater program and school musicals.",
+        "source": "https://www.wfbschools.com/Counseling/26%2027%20Academic%20Career%20Planning%20and%20Course%20Guide%20edited.pdf"
+      },
+      "highlights": "US News #1 public high school in Wisconsin three years running (2024-2026 editions) with a senior class of about 230.",
+      "sources": [
+        {
+          "label": "Whitefish Bay district release: #1 in Wisconsin, #103 nationally, US News 2026 Best High Schools (18 Aug 2026)",
+          "url": "https://drive.google.com/file/d/18F8whsefYEdd3qBct1vS6wibwHZZVXH5/view"
+        },
+        {
+          "label": "Whitefish Bay district release: 2025-26 ACT, Pre-ACT and Forward Exam scores (2 Oct 2026)",
+          "url": "https://docs.google.com/document/d/14PZm4rKIDZwRIN-hosMGl7wbUItsCu9mkQicb-xdPBs/edit?usp=sharing"
+        },
+        {
+          "label": "Whitefish Bay School District performance page",
+          "url": "https://www.wfbschools.com/prospective-families/schoolperformance.cfm"
+        },
+        {
+          "label": "WFBHS 2026-27 Academic Career Planning and Course Guide (PDF)",
+          "url": "https://www.wfbschools.com/Counseling/26%2027%20Academic%20Career%20Planning%20and%20Course%20Guide%20edited.pdf"
+        },
+        {
+          "label": "WFBHS 2023 school profile (PDF; ACT history, National Merit 2017-2023)",
+          "url": "https://wfbschools.com/cms_files/resources/Profile%202023%20-%20FINAL.pdf"
+        },
+        {
+          "label": "WFBHS site (athletics list incl. boys volleyball; music, theater links)",
+          "url": "https://www.wfbschools.com/schools/high/"
+        },
+        {
+          "label": "NMSC press list: Wisconsin semifinalists, 2027 National Merit Scholarship Program (per-school count tallied from the list)",
+          "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "Wisconsin DPI WISEdash download files index",
+          "url": "https://dpi.wi.gov/wisedash/download-files"
+        },
+        {
+          "label": "Wisconsin DPI ACT Statewide certified file 2025-26 (grade 11 state ACT, composite average by school)",
+          "url": "https://dpi.wi.gov/media/55954/download?attachment"
+        },
+        {
+          "label": "Wisconsin DPI Enrollment by Grade Level certified file 2025-26",
+          "url": "https://dpi.wi.gov/sites/default/files/wise/downloads/enrollment_by_gradelevel_certified_2025-26.zip"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Wisconsin, top 25, as reproduced by Stacker (16 Oct 2026)",
+          "url": "https://stacker.com/stories/wisconsin/best-public-high-schools-wisconsin"
+        },
+        {
+          "label": "Niche 2026 Best Public High Schools in Wisconsin, as reproduced by Patch (1 Oct 2025)",
+          "url": "https://new.patch.com/wisconsin/across-wi/these-are-best-public-high-schools-wi-new-ranking-says"
+        },
+        {
+          "label": "US News Best High Schools 2025-26, Wisconsin top 30 with national ranks, as reproduced by Patch (19 Aug 2025)",
+          "url": "https://new.patch.com/wisconsin/whitefishbay/top-30-high-schools-wi-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "WIAA 2024 boys volleyball sectional 3 & 4 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2024/2024_Volleyball_Boys_Div1_Sec3_4.html"
+        },
+        {
+          "label": "WIAA 2025 boys volleyball sectional 7 & 8 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2025/2025_Volleyball_Boys_Div1_Sec7_8.html"
+        },
+        {
+          "label": "WIAA 2026 boys volleyball sectional 7 & 8 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2026/2026_Volleyball_Boys_Div1_Sec7_8.html"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (students, classroom teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&ID=551662002170"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "studentTeacherRatio 16 -> 15 (NCES 2025-26: 915 students / 60.91 FTE = 15.02; the 16 had no source)"
+        ],
+        "confirmed": [
+          "hsm (none published; left null)",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "arts",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "wi-marquette-university-high-school",
+      "name": "Marquette University High School",
+      "state": "WI",
+      "city": "Milwaukee",
+      "metro": "Milwaukee",
+      "website": "https://www.muhs.edu",
+      "control": "private",
+      "kind": "Jesuit",
+      "religion": "Catholic (Jesuit)",
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Boys",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 930,
+      "enrollmentHS": 930,
+      "gradClassSize": 221,
+      "tuition": {
+        "day": 16955,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Net of a $9,900 benefactor grant applied to every student; stated cost per student before grants is $26,855."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 2,
+        "mit": 1,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "From the school's \"Accepted and Enrolled Colleges for Class of 2023-2026\" list; numbers in parentheses are graduates who enrolled.",
+        "source": "https://www.muhs.edu/uploaded/College_Counseling/Admits_Enrollments_Class_of_2023-2026.pdf"
+      },
+      "classSize": 21,
+      "studentTeacherRatio": 11,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published; the school describes its admissions as selective",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": 26,
+        "nationalMerit": {
+          "semifinalists": 7,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 22,
+        "nicheGrade": "A+",
+        "nicheRank": "#10 Best Private High School in Wisconsin (2027); 2026: #9 in Wisconsin, #491 nationally",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche: #10 private high school in Wisconsin for 2027. School site gives a five-year ACT average of 26 with 100% of the class tested; the 2026-27 profile reports 22 AP courses, 94% of AP students scoring 3+, and a three-year average of 9 National Merit semifinalists. 7 semifinalists in the 2027 program in a class of about 221."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Multivariable Calculus (Saint Louis University 1818 dual credit), AP Calculus BC, AP Calculus AB, AP Statistics, AP Precalculus",
+        "via": "taught at MUHS by MUHS faculty; college credit through Saint Louis University 1818 dual enrollment",
+        "source": "https://www.muhs.edu/uploaded/College_Counseling/school_profile_2026.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 3,
+        "text": "WIAA state semifinalist in 2024 and 2025; top sectional seed in 2026 but lost the sectional final to Wauwatosa East. State champion 2021, runner-up 2020.",
+        "source": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Jazz Labs 1-4, Chorus and Select Chorus; visual arts through AP Studio Art; Prep Players stage a winter play and spring musical; annual Fine Arts Night. No concert band or orchestra listed.",
+        "source": "https://www.muhs.edu/arts"
+      },
+      "highlights": "All-boys Jesuit school founded 1857; 2021 National Blue Ribbon School; the only Wisconsin school in this group that publishes per-college enrollment counts.",
+      "sources": [
+        {
+          "label": "MUHS School Profile 2026-27 (PDF)",
+          "url": "https://www.muhs.edu/uploaded/College_Counseling/school_profile_2026.pdf"
+        },
+        {
+          "label": "MUHS Accepted and Enrolled Colleges, Classes of 2023-2026 (PDF)",
+          "url": "https://www.muhs.edu/uploaded/College_Counseling/Admits_Enrollments_Class_of_2023-2026.pdf"
+        },
+        {
+          "label": "MUHS School Profile web page (ACT, class size, ratio)",
+          "url": "https://www.muhs.edu/about-muhs/school-profile"
+        },
+        {
+          "label": "MUHS For College Admission Reps (profile and enrollment list links)",
+          "url": "https://www.muhs.edu/student-life/college-counseling/college-admissions-reps"
+        },
+        {
+          "label": "MUHS Tuition & Financial Aid 2026-27",
+          "url": "https://www.muhs.edu/admissions/tuition-and-financial-aid"
+        },
+        {
+          "label": "MUHS Sports list",
+          "url": "https://www.muhs.edu/athletics/sports"
+        },
+        {
+          "label": "MUHS Arts",
+          "url": "https://www.muhs.edu/arts"
+        },
+        {
+          "label": "MUHS Performing Arts",
+          "url": "https://www.muhs.edu/arts/performing-arts"
+        },
+        {
+          "label": "NMSC press list: Wisconsin semifinalists, 2027 National Merit Scholarship Program (per-school count tallied from the list)",
+          "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Wisconsin, top 25, as reproduced by Stacker (29 Sep 2026)",
+          "url": "https://stacker.com/stories/wisconsin/best-private-high-schools-wisconsin"
+        },
+        {
+          "label": "Niche 2026 Best Private High Schools in Wisconsin with national ranks, as reproduced by Patch (30 Sep 2025)",
+          "url": "https://patch.com/wisconsin/across-wi/wisconsin-s-top-private-high-school-costs-25-706-new-rankings-show"
+        },
+        {
+          "label": "WIAA boys volleyball state results archive (champions, runners-up, semifinalists, quarterfinalists)",
+          "url": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+        },
+        {
+          "label": "WIAA 2026 boys volleyball sectional 7 & 8 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2026/2026_Volleyball_Boys_Div1_Sec7_8.html"
+        },
+        {
+          "label": "College Transitions: Milwaukee's top high schools (29 May 2025)",
+          "url": "https://www.collegetransitions.com/blog/milwaukees-top-high-schools-what-families-should-know-for-college-admissions/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "arts",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "wi-madison-country-day-school",
+      "name": "Madison Country Day School",
+      "state": "WI",
+      "city": "Waunakee",
+      "metro": "Madison",
+      "website": "https://www.madisoncountryday.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 497,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 26838,
+        "boarding": null,
+        "lower": 22445,
+        "year": "2026-27",
+        "note": "Grades 9-12 $26,838; grades 5-8 $25,607; grades 1-4 $24,778; kindergarten $22,445; pre-K $20,927. $100 Parent Guild fee; IB exam fees extra."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The school's \"College Matriculations and Acceptances 2022-2026\" graphic marks Harvard, Stanford and MIT in bold as matriculations but gives no counts, so 1 is a floor for each.",
+        "source": "https://www.madisoncountryday.org/sites/default/files/inline-images/Class-of-2026-College-Acceptances-graphic_FULL-LIST-2022-26_2026-05-15_thumb.jpg"
+      },
+      "classSize": 18,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": 31,
+        "note": "As reported by College Transitions (Dec 2025); year and original source not stated",
+        "source": "https://www.collegetransitions.com/blog/top-high-schools-in-the-madison-wi-area/"
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1350,
+        "actAvg": 30,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Private High School in Wisconsin (2027); 2026: #1 in Wisconsin, #323 nationally",
+        "usNewsRank": null,
+        "text": "Level 3: average SAT 1350 and ACT 30 as reported by College Transitions (Dec 2025; year not stated, not published on the school site), and Niche #1 private high school in Wisconsin for 2025, 2026 and 2027 (#323 nationally in 2026). IB World School: no AP; 24 IB Diploma courses. 2 National Merit semifinalists in the 2027 program."
+      },
+      "math": {
+        "level": 2,
+        "courses": "IB Mathematics: Analysis and Approaches HL (\"vectors and advanced calculus\") is the highest course described",
+        "via": null,
+        "source": "https://www.madisoncountryday.org/math-more-mcds"
+      },
+      "math8": {
+        "level": null,
+        "text": "From grade 6 there are three math course options per grade, including grade advancement; the 8th-grade course names are not published.",
+        "source": "https://www.madisoncountryday.org/math-more-mcds"
+      },
+      "volleyball": {
+        "level": 1,
+        "text": "Boys JV/varsity volleyball through a WIAA co-op (school site: co-op with Edgewood, Big Eight Conference; WIAA brackets list Madison Country Day/Abundant Life Christian in 2025 and 2026). No. 8 sectional seed in 2026: won its regional opener, then lost to Middleton.",
+        "source": "https://www.madisoncountryday.org/high-school-sports"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, choir and orchestra ensembles from middle school through high school with private lessons and music theory; annual Jazz Showcase and Choral Pops concert; visual arts program; theatre productions with Jerry Award nominations.",
+        "source": "https://www.madisoncountryday.org/music"
+      },
+      "highlights": "Pre-K to 12 IB continuum school (PYP, MYP, Diploma) with about 500 students; Niche #1 private high school in Wisconsin three years running.",
+      "sources": [
+        {
+          "label": "MCDS Fast Facts (enrollment 2025-26, class size, ratio, IB courses)",
+          "url": "https://www.madisoncountryday.org/fast-facts"
+        },
+        {
+          "label": "MCDS Tuition and Affordability 2026-27",
+          "url": "https://www.madisoncountryday.org/tuition-and-affordability"
+        },
+        {
+          "label": "MCDS Matriculation page",
+          "url": "https://www.madisoncountryday.org/matriculation"
+        },
+        {
+          "label": "MCDS College Matriculations and Acceptances 2022-2026 (graphic)",
+          "url": "https://www.madisoncountryday.org/sites/default/files/inline-images/Class-of-2026-College-Acceptances-graphic_FULL-LIST-2022-26_2026-05-15_thumb.jpg"
+        },
+        {
+          "label": "MCDS High School sports",
+          "url": "https://www.madisoncountryday.org/high-school-sports"
+        },
+        {
+          "label": "MCDS Math & More",
+          "url": "https://www.madisoncountryday.org/math-more-mcds"
+        },
+        {
+          "label": "MCDS Music",
+          "url": "https://www.madisoncountryday.org/music"
+        },
+        {
+          "label": "MCDS IB program",
+          "url": "https://www.madisoncountryday.org/ib-program"
+        },
+        {
+          "label": "College Transitions: top high schools in the Madison area (1 Dec 2025): SAT, ACT, acceptance rate",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-in-the-madison-wi-area/"
+        },
+        {
+          "label": "NMSC press list: Wisconsin semifinalists, 2027 National Merit Scholarship Program (per-school count tallied from the list)",
+          "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Wisconsin, top 25, as reproduced by Stacker (29 Sep 2026)",
+          "url": "https://stacker.com/stories/wisconsin/best-private-high-schools-wisconsin"
+        },
+        {
+          "label": "Niche 2026 Best Private High Schools in Wisconsin with national ranks, as reproduced by Patch (30 Sep 2025)",
+          "url": "https://patch.com/wisconsin/across-wi/wisconsin-s-top-private-high-school-costs-25-706-new-rankings-show"
+        },
+        {
+          "label": "Niche 2025 Wisconsin top 10 lists, as reproduced by CBS News (6 Aug 2025)",
+          "url": "https://www.cbsnews.com/minnesota/news/best-high-schools-minnesota-wisconsin-ranking"
+        },
+        {
+          "label": "WIAA 2026 boys volleyball sectional 3 & 4 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2026/2026_Volleyball_Boys_Div1_Sec3_4.html"
+        },
+        {
+          "label": "WIAA 2025 boys volleyball sectional 1 & 2 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2025/2025_Volleyball_Boys_Div1_Sec1_2.html"
+        },
+        {
+          "label": "WIAA 2024 boys volleyball sectional 1 & 2 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2024/2024_Volleyball_Boys_Div1_Sec1_2.html"
+        }
+      ],
+      "dated": [
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "academics.satAvg (third-party: College Transitions)",
+          "academics.actAvg (third-party: College Transitions)",
+          "admitRate (third-party: College Transitions)",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "math8",
+          "arts",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "wi-brookfield-central-high-school",
+      "name": "Brookfield Central High School",
+      "state": "WI",
+      "city": "Brookfield",
+      "metro": "Milwaukee",
+      "website": "https://brookfieldcentral.elmbrookschools.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "School District of Elmbrook attendance-area school",
+      "enrollment": 1180,
+      "enrollmentHS": 1180,
+      "gradClassSize": 289,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2025-26 school profile lists Massachusetts Institute of Technology and Stanford University (not Harvard) among \"Notable Colleges, Class of 2026\" with no counts and without saying whether these are acceptances or enrollments, so no counts are recorded.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 17,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable (public school)",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": 24.2,
+        "nationalMerit": {
+          "semifinalists": 6,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 25,
+        "nicheGrade": "A+",
+        "nicheRank": "#6 Best Public High School in Wisconsin (2027); #5 in 2026; #2 in 2025",
+        "usNewsRank": "#8 Wisconsin / #570 National (2025-26)",
+        "text": "Level 3 on Niche: #6 public high school in Wisconsin for 2027. State ACT composite 24.2 for the 283 juniors tested in 2025-26 (all-junior state test; the school profile shows 22.9 for 2025). 15 National Merit finalists and 289 graduates in the class of 2026; 6 semifinalists in the 2027 program; 90% of AP exams scored 3+ in 2026 (school profile)."
+      },
+      "math": {
+        "level": 4,
+        "courses": "DE Calculus III, DE Linear Algebra, AP Calculus BC, AP Calculus AB, AP Statistics, DE Statistics & Data Analysis",
+        "via": "dual enrollment courses taught on campus (partner college not named in the profile)",
+        "source": "https://resources.finalsite.net/images/v1790799673/elmbrookschoolsorg/vjm97kn39hs5hoxqcke5/BrookfieldCentralHighSchoolProfile25-26.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 3,
+        "text": "WIAA sectional champion and state quarterfinalist in 2025 (top sectional seed); No. 5 sectional seed in 2024 and No. 7 in 2026.",
+        "source": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, choir, orchestra and theatre; the profile cites marching band, symphony orchestra and chamber choirs, 30% of students in music in 2026, and major performances at the Sharon Lynne Wilson Center.",
+        "source": "https://resources.finalsite.net/images/v1790799673/elmbrookschoolsorg/vjm97kn39hs5hoxqcke5/BrookfieldCentralHighSchoolProfile25-26.pdf"
+      },
+      "highlights": "2026 Wisconsin Mock Trial state champion; 15 National Merit finalists in the class of 2026; dual-enrollment math reaches Calculus III and Linear Algebra on campus.",
+      "sources": [
+        {
+          "label": "Brookfield Central High School Profile 2025-26 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1790799673/elmbrookschoolsorg/vjm97kn39hs5hoxqcke5/BrookfieldCentralHighSchoolProfile25-26.pdf"
+        },
+        {
+          "label": "Brookfield Central: High School Profile page",
+          "url": "https://brookfieldcentral.elmbrookschools.org/about/high-school-profile"
+        },
+        {
+          "label": "Elmbrook high school curriculum and course list",
+          "url": "https://www.elmbrookschools.org/teaching-learning/curriculum-courses/high-school-curriculum"
+        },
+        {
+          "label": "NMSC press list: Wisconsin semifinalists, 2027 National Merit Scholarship Program (per-school count tallied from the list)",
+          "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "Wisconsin DPI WISEdash download files index",
+          "url": "https://dpi.wi.gov/wisedash/download-files"
+        },
+        {
+          "label": "Wisconsin DPI ACT Statewide certified file 2025-26 (grade 11 state ACT, composite average by school)",
+          "url": "https://dpi.wi.gov/media/55954/download?attachment"
+        },
+        {
+          "label": "Wisconsin DPI Enrollment by Grade Level certified file 2025-26",
+          "url": "https://dpi.wi.gov/sites/default/files/wise/downloads/enrollment_by_gradelevel_certified_2025-26.zip"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Wisconsin, top 25, as reproduced by Stacker (16 Oct 2026)",
+          "url": "https://stacker.com/stories/wisconsin/best-public-high-schools-wisconsin"
+        },
+        {
+          "label": "Niche 2026 Best Public High Schools in Wisconsin, as reproduced by Patch (1 Oct 2025)",
+          "url": "https://new.patch.com/wisconsin/across-wi/these-are-best-public-high-schools-wi-new-ranking-says"
+        },
+        {
+          "label": "US News Best High Schools 2025-26, Wisconsin top 30 with national ranks, as reproduced by Patch (19 Aug 2025)",
+          "url": "https://new.patch.com/wisconsin/whitefishbay/top-30-high-schools-wi-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "Niche 2025 Wisconsin top 10 lists, as reproduced by CBS News (6 Aug 2025)",
+          "url": "https://www.cbsnews.com/minnesota/news/best-high-schools-minnesota-wisconsin-ranking"
+        },
+        {
+          "label": "WIAA boys volleyball state results archive (champions, runners-up, semifinalists, quarterfinalists)",
+          "url": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+        },
+        {
+          "label": "WIAA 2025 boys volleyball sectional 7 & 8 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2025/2025_Volleyball_Boys_Div1_Sec7_8.html"
+        },
+        {
+          "label": "WIAA 2024 boys volleyball sectional 5 & 6 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2024/2024_Volleyball_Boys_Div1_Sec5_6.html"
+        },
+        {
+          "label": "WIAA 2026 boys volleyball sectional 7 & 8 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2026/2026_Volleyball_Boys_Div1_Sec7_8.html"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (students, classroom teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&ID=550177000214"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "no value changes; added NCES 2025-26 as the source for the 17:1 ratio (16.73), which previously had none"
+        ],
+        "confirmed": [
+          "hsm (profile lists MIT and Stanford without counts or admit/enroll status; left null)",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "arts",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "wi-hamilton-high-school",
+      "name": "Hamilton High School",
+      "state": "WI",
+      "city": "Sussex",
+      "metro": "Milwaukee",
+      "website": "https://www.hamilton.k12.wi.us/schools/hamilton/",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1525,
+      "enrollmentHS": 1525,
+      "gradClassSize": 397,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school-published Harvard/Stanford/MIT counts found. The live district site blocks automated access; the high school page was read through a Wayback snapshot (23 Nov 2026), and its School Profile page shows no retrievable profile content.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Not applicable (public school)",
+        "source": null
+      },
+      "academics": {
+        "level": 1,
+        "satAvg": null,
+        "actAvg": 23,
+        "nationalMerit": {
+          "semifinalists": 9,
+          "year": 2027,
+          "source": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        "apCount": 25,
+        "nicheGrade": "A",
+        "nicheRank": "#14 Best Public High School in Wisconsin (2027); #17 in 2026",
+        "usNewsRank": "#11 Wisconsin / #640 National (2026-27); #16 Wisconsin / #918 National (2025-26)",
+        "text": "Rubric level rests on the state ACT: composite 23.0 for the 346 juniors tested in 2025-26 (Wisconsin DPI; all-junior state test, not a college-bound-only average). Outside the Niche state top 10 (#14 in 2027) and US News national top 250 (#640 in 2026-27 per the district release, #918 in 2025-26). 9 National Merit semifinalists in the 2027 program. AP count of 25 is tallied from the AP subjects named in the 2026-27 course catalog (Art and Design Drawing/2D/3D and Physics 1/2/C counted separately; offered \"contingent on class enrollment\")."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus (two-semester course; semester 1 prepares for the AB exam, both semesters for the BC exam), AP Statistics, Pre-Calculus I and II (no post-BC course in the 2026-27 catalog)",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1gbLtH1wy39bCy5MgA6DCoc_yUZ8LIIZYJD0HRUQnNHc/edit?tab=t.0"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 4,
+        "text": "WIAA state champion 2024 (beat Middleton in the final); state runner-up 2026 (lost to Middleton); top sectional seed in 2025, when Catholic Memorial won the sectional. Wisconsin has a single boys volleyball division.",
+        "source": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+      },
+      "arts": {
+        "level": 2,
+        "text": "2026-27 course catalog lists Symphonic Band, Wind Ensemble, Charger Singers and A Cappella Choir, a Performing Arts (theater) department, and AP Art and Design (Drawing, 2D, 3D); no orchestra course. The district operates the Hamilton Fine Arts Center.",
+        "source": "https://docs.google.com/document/d/1gbLtH1wy39bCy5MgA6DCoc_yUZ8LIIZYJD0HRUQnNHc/edit?tab=t.0"
+      },
+      "highlights": "WIAA boys volleyball state champion in 2024 and runner-up in 2026.",
+      "sources": [
+        {
+          "label": "NMSC press list: Wisconsin semifinalists, 2027 National Merit Scholarship Program (per-school count tallied from the list)",
+          "url": "https://www.digitalpsat.org/pdf/27-WI-Semifinalists-NatlMeritProgram.pdf"
+        },
+        {
+          "label": "Wisconsin DPI WISEdash download files index",
+          "url": "https://dpi.wi.gov/wisedash/download-files"
+        },
+        {
+          "label": "Wisconsin DPI ACT Statewide certified file 2025-26 (grade 11 state ACT, composite average by school)",
+          "url": "https://dpi.wi.gov/media/55954/download?attachment"
+        },
+        {
+          "label": "Wisconsin DPI Enrollment by Grade Level certified file 2025-26",
+          "url": "https://dpi.wi.gov/sites/default/files/wise/downloads/enrollment_by_gradelevel_certified_2025-26.zip"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Wisconsin, top 25, as reproduced by Stacker (16 Oct 2026)",
+          "url": "https://stacker.com/stories/wisconsin/best-public-high-schools-wisconsin"
+        },
+        {
+          "label": "Niche 2026 Best Public High Schools in Wisconsin, as reproduced by Patch (1 Oct 2025)",
+          "url": "https://new.patch.com/wisconsin/across-wi/these-are-best-public-high-schools-wi-new-ranking-says"
+        },
+        {
+          "label": "US News Best High Schools 2025-26, Wisconsin top 30 with national ranks, as reproduced by Patch (19 Aug 2025)",
+          "url": "https://new.patch.com/wisconsin/whitefishbay/top-30-high-schools-wi-2025-26-u-s-news-world-report"
+        },
+        {
+          "label": "WIAA boys volleyball state results archive (champions, runners-up, semifinalists, quarterfinalists)",
+          "url": "https://www.wiaawi.org/Sports/Fall/Boys-Volleyball/State-Results-Archive"
+        },
+        {
+          "label": "WIAA 2026 boys volleyball tournament brackets",
+          "url": "https://tournaments.wiaawi.org/VBB2026D1"
+        },
+        {
+          "label": "WIAA 2024 boys volleyball sectional 3 & 4 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2024/2024_Volleyball_Boys_Div1_Sec3_4.html"
+        },
+        {
+          "label": "WIAA 2025 boys volleyball sectional 5 & 6 bracket",
+          "url": "https://tournaments.wiaawi.org/brackets/Volleyball/Boys/2025/2025_Volleyball_Boys_Div1_Sec5_6.html"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (students, classroom teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&ID=550603000664"
+        },
+        {
+          "label": "Hamilton High School 2026-27 Course Catalog (Google Doc linked from the school page)",
+          "url": "https://docs.google.com/document/d/1gbLtH1wy39bCy5MgA6DCoc_yUZ8LIIZYJD0HRUQnNHc/edit?tab=t.0"
+        },
+        {
+          "label": "Hamilton High School page (Wayback snapshot 23 Nov 2026; live site blocks automated access): links to course catalog and school profile",
+          "url": "https://web.archive.org/web/20261123001355/https://www.hamilton.k12.wi.us/schools/hamilton/"
+        },
+        {
+          "label": "Hamilton School District release, Aug 2026: 11th in Wisconsin and 640th nationally, US News 2026-2027 Best High Schools (Wayback snapshot 22 Nov 2026)",
+          "url": "https://web.archive.org/web/20261122224828/https://www.hamilton.k12.wi.us/news-releases/2026/08/hamilton-named-to-americas-best-high-school-list-8/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "studentTeacherRatio 15 -> 18 (NCES 2025-26: 1,525 students / 86.42 FTE = 17.65; the 15 had no source)",
+          "math: null -> level 2 (AP Calculus AB/BC is the ceiling in the 2026-27 course catalog, which the researcher had not found)",
+          "arts: null -> level 2 (band, choir, theater and visual art courses in the 2026-27 course catalog)",
+          "academics.apCount: null -> 25 (tallied from the AP list in the 2026-27 course catalog)",
+          "academics.usNewsRank: added 2026-27 rank (#11 Wisconsin / #640 national) from the district release; academics.text updated; level unchanged at 1",
+          "hsm note and sources updated; confidence low -> medium"
+        ],
+        "confirmed": [
+          "hsm (none published; left null)",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    }
+  ]
+}
