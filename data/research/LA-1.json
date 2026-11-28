@@ -1,0 +1,1494 @@
+{
+  "state": "LA",
+  "part": 1,
+  "schools": [
+    {
+      "id": "la-benjamin-franklin-high-school",
+      "name": "Benjamin Franklin High School",
+      "state": "LA",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "website": "https://www.bfhsla.org",
+      "control": "public",
+      "kind": "Exam/selective public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "City-wide selective admission: matrix of standardized test scores and GPA (school profile 2026-27)",
+      "enrollment": 1118,
+      "enrollmentHS": 1118,
+      "gradClassSize": 242,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition"
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "admit",
+        "floor": true,
+        "note": "The 2026-27 school profile lists Harvard, Stanford and MIT in its 'College Admissions Summary - Classes of 2022-2026' without counts, so each is recorded as at least 1 admit over five classes. None of the three is in bold (bold marks colleges class of 2025 members are attending). No matriculation counts are published.",
+        "source": "https://www.bfhsla.org/wp-content/uploads/2026/10/School-Profile-2026-27.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": 27.4,
+        "nationalMerit": {
+          "semifinalists": 18,
+          "year": 2027,
+          "source": "https://www.bfhsla.org/wp-content/uploads/2026/10/School-Profile-2026-27.pdf"
+        },
+        "apCount": 29,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Public High School in Louisiana (Niche 2027, via Stacker)",
+        "usNewsRank": "#1 Louisiana, #53 National (U.S. News 2026-27 edition). It was #1 Louisiana, #99 National in the 2025-26 edition (NOLA Public Schools release, Aug 21, 2025).",
+        "text": "Level 4 on U.S. News national rank (#53 in the 2026-27 edition, which falls in the 51-250 band). School profile 2026-27: class of 2026 ACT mean composite 27.4 (272 tested; the school's academics web page says 28.4), SAT middle 50% 1210-1430 (77 tested; no usable SAT mean is printed), 18 National Merit semifinalists in the class of 2027 out of 242 seniors (an EBR Schools release of Sept 9, 2026 says 19)."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus BC; Linear Algebra & Differential Equations (year course, one semester each); Discrete Mathematics - Graph Theory (research honors); AP Statistics",
+        "via": null,
+        "source": "https://docs.google.com/document/d/10Cp85GqtCApQpGTNdBVGeMOgHXe_6_520UhhQeaWnNA/edit?usp=sharing"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's full sports list (21 teams) has no boys' volleyball; its only volleyball is the fall girls' team. The LHSAA sports menu lists no boys' volleyball.",
+        "source": "https://www.bfhsla.org/athletics/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Orchestra and band (beginner to advanced), Music Theory and AP Music Theory, theater in a renovated auditorium, visual arts, creative writing; Talented Arts Program; partnership lets students train half-days at NOCCA.",
+        "source": "https://www.bfhsla.org/fine-arts/"
+      },
+      "highlights": "Selective public high school on the University of New Orleans (LSU New Orleans) campus; every student must complete at least 3 AP courses and a research-intensive course.",
+      "sources": [
+        {
+          "label": "School Profile 2026-27 (PDF)",
+          "url": "https://www.bfhsla.org/wp-content/uploads/2026/10/School-Profile-2026-27.pdf"
+        },
+        {
+          "label": "Academics page (ACT, AP count, U.S. News claim)",
+          "url": "https://www.bfhsla.org/academics/"
+        },
+        {
+          "label": "Course catalog (Google Doc)",
+          "url": "https://docs.google.com/document/d/10Cp85GqtCApQpGTNdBVGeMOgHXe_6_520UhhQeaWnNA/edit?usp=sharing"
+        },
+        {
+          "label": "Athletics page (sports list)",
+          "url": "https://www.bfhsla.org/athletics/"
+        },
+        {
+          "label": "Fine Arts page",
+          "url": "https://www.bfhsla.org/fine-arts/"
+        },
+        {
+          "label": "Niche 2027 public high schools in Louisiana via Stacker (rank, grade, 16:1 ratio)",
+          "url": "https://stacker.com/stories/louisiana/best-public-high-schools-louisiana"
+        },
+        {
+          "label": "U.S. News 2025-26 Louisiana top 10 via KPEL",
+          "url": "https://kpel965.com/ixp/33/p/best-high-schools-louisiana-2025/"
+        },
+        {
+          "label": "LHSAA sports menu",
+          "url": "https://www.lhsaa.org/sports"
+        },
+        {
+          "label": "U.S. News 2026-27 Best High Schools in Louisiana (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/louisiana/rankings"
+        },
+        {
+          "label": "NOLA Public Schools release, Aug 21, 2025 (U.S. News #1 Louisiana, #99 national, 2025-26 edition)",
+          "url": "https://nolapublicschools.com/news/press-releases/nola-public-schools-celebrates-benjamin-franklin-high-school-as-louisiana-s-top-ranked-high-school?format=amp"
+        },
+        {
+          "label": "EBR Schools, Sept 9, 2026: National Merit semifinalists, 2027 program (Ben Franklin 19)",
+          "url": "https://ebrschools.org/?p=90187"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "usNewsRank corrected to the 2026-27 edition read directly on usnews.com: #1 Louisiana, #53 National (the record led with the older #99 figure and had not opened a U.S. News page); level 4 unchanged"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics.level",
+          "actAvg",
+          "nationalMerit",
+          "apCount",
+          "nicheRank",
+          "nicheGrade",
+          "usNewsRank",
+          "enrollment",
+          "gradClassSize",
+          "math",
+          "volleyball",
+          "tuition",
+          "arts",
+          "grades",
+          "studentTeacherRatio",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "la-isidore-newman-school",
+      "name": "Isidore Newman School",
+      "state": "LA",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "website": "https://www.newmanschool.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1073,
+      "enrollmentHS": 357,
+      "gradClassSize": 86,
+      "tuition": {
+        "day": 29936,
+        "boarding": null,
+        "lower": 23073,
+        "year": "2026-27",
+        "note": "Tuition only. With lunch, technology, enrichment and trip fees the 12th-grade total is $32,236 and Kindergarten $24,683. Enrollment 1,073 is the Pre-K-12 figure on the school's At a Glance page (the school profile says 1,070); the Green Trees early childhood program (164) is listed separately. Senior class: 86 in the class of 2027 (school profile); the class of 2026 had 105 graduates."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": 0,
+        "mit": 2,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "School profile lists every college the 375 graduates of 2023-2026 matriculated to (145 colleges); bold marks colleges with multiple attendees. Harvard and MIT are both in bold (2 or more each; recorded as 2, a floor). Stanford is not on the list (0). The class of 2026 matriculation summary shows MIT 1, Harvard 0, Stanford 0.",
+        "source": "https://newmanschool.myschoolapp.com/ftpimages/161/download/download_12145867.pdf"
+      },
+      "classSize": 15,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 19,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Private High School in Louisiana (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 4 on National Merit: the school profile reports 44 semifinalists across the classes of 2023-2026 (375 graduates), about 11.7% of those classes. That 44 is a four-class total, so no single-year count is recorded. Mid-50% SAT EBRW 630-740 and Math 600-750; mid-50% ACT 24-30; no averages published."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC Honors with Differential Equations (top of the on-campus sequence); AP Calculus AB Honors; AP Statistics",
+        "via": null,
+        "source": "https://newmanschool.myschoolapp.com/ftpimages/161/download/download_12145867.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Eighth grade: Algebra I (8) or Algebra II (Newman's sequence runs Algebra I, Algebra II, then Geometry, so accelerated 8th graders are one year past Algebra I).",
+        "source": "https://www.newmanschool.org/academics/middle-school/curriculum"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's 2026-27 team list has volleyball only in the fall girls' season (varsity, JV, middle school) and no boys' volleyball team. LHSAA lists no boys' volleyball.",
+        "source": "https://www.newmanschool.org/page/team-detail?fromId=217723&Team=&SeasonLabel=2026+-+2027"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, choir and percussion ensembles from 4th grade through 12th; acting, dance and technical theater with fall and spring productions; visual arts with the Reynolds Ryan Art Gallery; Art History or History of Jazz required for graduation.",
+        "source": "https://www.newmanschool.org/arts/music"
+      },
+      "highlights": "Non-sectarian independent day school in Uptown New Orleans; members of Global Online Academy and One Schoolhouse for courses beyond the campus catalog.",
+      "sources": [
+        {
+          "label": "Profile of Isidore Newman School (PDF, classes of 2023-2026)",
+          "url": "https://newmanschool.myschoolapp.com/ftpimages/161/download/download_12145867.pdf"
+        },
+        {
+          "label": "Class of 2026 Matriculation Summary (PDF)",
+          "url": "https://newmanschool.myschoolapp.com/ftpimages/161/download/download_12145837.pdf"
+        },
+        {
+          "label": "Upper School Course of Study (PDF)",
+          "url": "https://newmanschool.myschoolapp.com/ftpimages/161/download/download_11871524.pdf"
+        },
+        {
+          "label": "Tuition and Fees 2026-27 (PDF)",
+          "url": "https://newmanschool.myschoolapp.com/ftpimages/161/download/download_11594122.pdf"
+        },
+        {
+          "label": "Newman at a Glance (enrollment, class size, ratio)",
+          "url": "https://www.newmanschool.org/about-us/newman-at-a-glance"
+        },
+        {
+          "label": "College Counseling page",
+          "url": "https://www.newmanschool.org/academics/college-counseling"
+        },
+        {
+          "label": "Middle School curriculum",
+          "url": "https://www.newmanschool.org/academics/middle-school/curriculum"
+        },
+        {
+          "label": "Team list 2026-27",
+          "url": "https://www.newmanschool.org/page/team-detail?fromId=217723&Team=&SeasonLabel=2026+-+2027"
+        },
+        {
+          "label": "Music",
+          "url": "https://www.newmanschool.org/arts/music"
+        },
+        {
+          "label": "Performing Arts",
+          "url": "https://www.newmanschool.org/arts/performing-arts"
+        },
+        {
+          "label": "Niche 2027 private high schools in Louisiana via Stacker",
+          "url": "https://stacker.com/stories/louisiana/best-private-high-schools-louisiana"
+        },
+        {
+          "label": "LHSAA sports menu",
+          "url": "https://www.lhsaa.org/sports"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "gradClassSize 94 was not on any page (it matches 375 graduates / 4); replaced with 86, the class of 2027 size printed in the school profile (class of 2026 had 105 graduates)",
+          "academics.nationalMerit {44, 2026} removed: 44 is the profile's four-class total for 2023-2026, not a 2026 count; the figure stays in academics.text and level 4 is unchanged"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "academics.level",
+          "apCount",
+          "nicheRank",
+          "enrollment",
+          "enrollmentHS",
+          "classSize",
+          "studentTeacherRatio",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "la-baton-rouge-magnet-high-school",
+      "name": "Baton Rouge Magnet High School",
+      "state": "LA",
+      "city": "Baton Rouge",
+      "metro": "Baton Rouge",
+      "website": "https://ebrschools.org/schools/baton-rouge-magnet-high-school/",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "East Baton Rouge Parish magnet with its own admissions office; admission criteria were not found on the pages opened",
+      "enrollment": 1587,
+      "enrollmentHS": 1587,
+      "gradClassSize": 395,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 school profile has no college matriculation or acceptance list.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1338,
+        "actAvg": 26.3,
+        "nationalMerit": {
+          "semifinalists": 29,
+          "year": 2027,
+          "source": "https://ebrschools.org/?p=90187"
+        },
+        "apCount": 33,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Public High School in Louisiana (Niche 2027, via Stacker)",
+        "usNewsRank": "#6 Louisiana, #209 National (U.S. News 2026-27 edition)",
+        "text": "Level 4 on U.S. News national rank (#209 in the 2026-27 edition). School profile 2026-27: 2025 ACT average 26.3; 2025 SAT 676 ERW + 662 Math = 1338; 395 seniors; 585 AP Scholars in 2026. National Merit semifinalists: 29 in the 2027 program, the most in Louisiana (EBR Schools, Sept 9, 2026); the profile lists 21 for 2026, 19 for 2025 and 27 for 2024."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus BC; Multidimensional Calculus 3 (Honors); Special Topics in Mathematics: Differential Equations and Linear Algebra (Honors); AP Statistics",
+        "via": null,
+        "source": "https://ebrschools.org/wp-content/uploads/2026/08/BRMH-2026-Course-Directory.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": null,
+        "text": "Not determinable: the school profile says 'Boys and girls can excel in teams for track, cross country, swimming, soccer, gymnastics, wrestling, powerlifting, golf, bowling, tennis, and volleyball' without saying which teams are boys'. No per-gender team list was found, and LHSAA lists no boys' volleyball. MaxPreps lists volleyball for this school under girls only, which is not the school's own list, so the level stays undetermined.",
+        "source": "https://ebrschools.org/wp-content/uploads/2026/08/BRMH-2026-Profile8.11.2026.pdf"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Course directory lists symphonic band, jazz ensemble, intermediate, advanced and chamber orchestra, studio piano I-IV, theatre I-IV and theatre design, dance, art and talented art, and a student radio station; profile lists a 2026 Visual & Performing Arts Sweepstakes.",
+        "source": "https://ebrschools.org/wp-content/uploads/2026/08/BRMH-2026-Course-Directory.pdf"
+      },
+      "highlights": "Magnet created in 1976 in a 1926 neo-Gothic building; 2026 state champions in Science Olympiad and Science Bowl per the school profile.",
+      "sources": [
+        {
+          "label": "School Profile 2026-27 (PDF)",
+          "url": "https://ebrschools.org/wp-content/uploads/2026/08/BRMH-2026-Profile8.11.2026.pdf"
+        },
+        {
+          "label": "Course Directory 2026 (PDF)",
+          "url": "https://ebrschools.org/wp-content/uploads/2026/08/BRMH-2026-Course-Directory.pdf"
+        },
+        {
+          "label": "EBR Schools school page",
+          "url": "https://ebrschools.org/schools/baton-rouge-magnet-high-school/"
+        },
+        {
+          "label": "Niche 2027 public high schools in Louisiana via Stacker (rank, grade, 18:1 ratio)",
+          "url": "https://stacker.com/stories/louisiana/best-public-high-schools-louisiana"
+        },
+        {
+          "label": "U.S. News 2025-26 Louisiana top 10 via KPEL",
+          "url": "https://kpel965.com/ixp/33/p/best-high-schools-louisiana-2025/"
+        },
+        {
+          "label": "LHSAA sports menu",
+          "url": "https://www.lhsaa.org/sports"
+        },
+        {
+          "label": "U.S. News 2026-27 Best High Schools in Louisiana (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/louisiana/rankings"
+        },
+        {
+          "label": "EBR Schools, Aug 20, 2026: U.S. News 2026-27 #6 Louisiana, #209 national",
+          "url": "https://ebrschools.org/?p=89202"
+        },
+        {
+          "label": "EBR Schools, Sept 9, 2026: 29 National Merit semifinalists, 2027 program",
+          "url": "https://ebrschools.org/?p=90187"
+        },
+        {
+          "label": "MaxPreps school page (sports list)",
+          "url": "https://www.maxpreps.com/la/baton-rouge/baton-rouge-bulldogs/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "nationalMerit updated from 21 (profile column 2026) to 29 for the 2027 program, per the EBR Schools release of Sept 9, 2026 and WBRZ",
+          "usNewsRank had been copied from the selection file without opening a source; now confirmed on usnews.com and the EBR Schools release (#6 Louisiana, #209 National, 2026-27) and the text rewritten"
+        ],
+        "confirmed": [
+          "academics.level",
+          "satAvg",
+          "actAvg",
+          "apCount",
+          "usNewsRank",
+          "nicheRank",
+          "enrollment",
+          "gradClassSize",
+          "math",
+          "arts",
+          "tuition",
+          "grades",
+          "hsm (confirmed none published in profile)",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "la-jesuit-high-school",
+      "name": "Jesuit High School",
+      "state": "LA",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "website": "https://www.jesuitnola.org",
+      "control": "private",
+      "kind": "Jesuit",
+      "religion": "Catholic (Jesuit)",
+      "grades": "8-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Boys",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1268,
+      "enrollmentHS": null,
+      "gradClassSize": 212,
+      "tuition": {
+        "day": 12950,
+        "boarding": null,
+        "lower": 12950,
+        "year": "2026-27",
+        "note": "Same tuition for grades 8-12; plus $350 registration fee. Enrollment (1,268, grades 8-12) and senior class (212, class of 2026) are from the 2025-26 college profile; the school's profile web page says 1,287."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2021-25",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The 2025-26 college profile lists 'Colleges & universities Jesuit graduates have attended in the past five years' without counts. Harvard is on the list (recorded as at least 1); Stanford and MIT are not on it (0). The exact five classes are not stated; 2021-25 is assumed from the profile year.",
+        "source": "https://cdn.jesuitnola.org/wp-content/uploads/2026/05/Jesuit-Profile-25-26_Final.pdf"
+      },
+      "classSize": 21,
+      "studentTeacherRatio": 11,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1361,
+        "actAvg": 28,
+        "nationalMerit": {
+          "semifinalists": 19,
+          "year": 2027,
+          "source": "https://ebrschools.org/?p=90187"
+        },
+        "apCount": 12,
+        "nicheGrade": "A",
+        "nicheRank": "#17 Best Private High School in Louisiana (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on mean SAT 1361 (class of 2025: EBRW 685, Math 677; mean ACT 28; college profile 2025-26). National Merit semifinalists: 19 in the class of 2027 (EBR Schools, Sept 9, 2026), 17 in the class of 2026 (school post, Sept 18, 2025; 8.0% of 212 seniors) and 27 in the class of 2025 (11.1% of 243). The most recent class with a known size is under the 10% needed for level 4. 2025 AP exams: 92% scored 3 or higher."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC; AP Calculus AB; AP Statistics; dual-enrollment Pre-Calculus (LSU)",
+        "via": null,
+        "source": "https://cdn.jesuitnola.org/wp-content/uploads/2026/07/2026-27_Bulletin_20260706.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Accelerated students earn high school credit for Algebra I in 8th grade (college profile).",
+        "source": "https://cdn.jesuitnola.org/wp-content/uploads/2026/05/Jesuit-Profile-25-26_Final.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' indoor volleyball among the school's athletic teams. The school runs a boys' beach volleyball club (varsity, JV and junior high) that its page says 'is not sanctioned by the Louisiana High School Athletic Association'; beach volleyball is a different sport and is not scored here.",
+        "source": "https://www.jesuitnola.org/co-curriculars/club-sports/beach-volleyball/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Blue Jay Band (concert, marching, jazz band that has played Jazz Fest), choir, studio art and digital media; the Philelectic Society drama department stages musicals and plays in an 894-seat auditorium.",
+        "source": "https://www.jesuitnola.org/co-curriculars/blue-jay-band/"
+      },
+      "highlights": "Boys' Jesuit school, grades 8-12, founded 1847; classical curriculum with a five-year theology requirement and up to 7 credits in two languages including Latin.",
+      "sources": [
+        {
+          "label": "College Profile 2025-26 (PDF)",
+          "url": "https://cdn.jesuitnola.org/wp-content/uploads/2026/05/Jesuit-Profile-25-26_Final.pdf"
+        },
+        {
+          "label": "2026-27 Bulletin (PDF; tuition, course sequences)",
+          "url": "https://cdn.jesuitnola.org/wp-content/uploads/2026/07/2026-27_Bulletin_20260706.pdf"
+        },
+        {
+          "label": "Tuition and Financial Aid",
+          "url": "https://www.jesuitnola.org/?p=41"
+        },
+        {
+          "label": "School Profile page (class size, ratio)",
+          "url": "https://www.jesuitnola.org/?p=432"
+        },
+        {
+          "label": "Athletics (team list)",
+          "url": "https://www.jesuitnola.org/athletics/"
+        },
+        {
+          "label": "Beach Volleyball club",
+          "url": "https://www.jesuitnola.org/co-curriculars/club-sports/beach-volleyball/"
+        },
+        {
+          "label": "Blue Jay Band",
+          "url": "https://www.jesuitnola.org/co-curriculars/blue-jay-band/"
+        },
+        {
+          "label": "Philelectic Society",
+          "url": "https://www.jesuitnola.org/co-curriculars/philelectic-society/"
+        },
+        {
+          "label": "Niche 2027 private high schools in Louisiana via Stacker",
+          "url": "https://stacker.com/stories/louisiana/best-private-high-schools-louisiana"
+        },
+        {
+          "label": "EBR Schools, Sept 9, 2026: National Merit semifinalists, 2027 program (Jesuit 19)",
+          "url": "https://ebrschools.org/?p=90187"
+        },
+        {
+          "label": "Jesuit post, Sept 18, 2025: 17 National Merit semifinalists, class of 2026",
+          "url": "https://www.jesuitnola.org/?p=189273"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.level 4 -> 3: level 4 rested on the class of 2025 National Merit share (27 of 243, 11.1%), but newer counts exist: 17 of 212 for the class of 2026 (8.0%) and 19 for the class of 2027; the level now rests on mean SAT 1361",
+          "nationalMerit updated from 27 (class of 2025) to 19 (class of 2027) with the EBR Schools source"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "satAvg",
+          "actAvg",
+          "apCount",
+          "nicheRank",
+          "enrollment",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "grades",
+          "gender",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "la-louisiana-school-for-math-science-and-the-arts",
+      "name": "Louisiana School for Math, Science, and the Arts",
+      "state": "LA",
+      "city": "Natchitoches",
+      "metro": null,
+      "website": "https://www.lsmsa.edu",
+      "control": "public",
+      "kind": "State residential",
+      "religion": null,
+      "grades": "10-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "boarding",
+      "selective": "Competitive statewide admission for Louisiana sophomores, juniors and seniors; all students live on campus",
+      "enrollment": 287,
+      "enrollmentHS": 287,
+      "gradClassSize": 96,
+      "tuition": {
+        "day": 0,
+        "boarding": 1200,
+        "lower": null,
+        "year": "2026-27",
+        "note": "No tuition. Required fees total $1,200 a year ($1,000 room and board, plus computer, lab, facility fees and a new-student deposit); with student activity fees new students pay $1,460-$1,540. Fee year is not stated on the page (read December 2026)."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 college admission profile gives a 'Partial list of college acceptances' with no counts and no class years; Harvard, Stanford and MIT all appear on it. No counts can be recorded.",
+        "source": "https://www.lsmsa.edu/ftpimages/947/download/download_11840065.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": 27.5,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Public High School in Louisiana; #53 of 20,664 Best Public High Schools in America (Niche 2027, as printed in the school's 2026-27 profile)",
+        "usNewsRank": "#16 Louisiana, #1,833 National (U.S. News 2026-27 edition)",
+        "text": "Level 4 on Niche national rank (#53 of 20,664 public high schools, Niche 2027, as printed in the school's 2026-27 profile). 2025-26 ACT mean composite 27.5 (school profile). All courses are college-level; the school does not build its program around AP. U.S. News 2026-27 ranks it #16 in Louisiana and #1,833 nationally."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Calculus I, II & III; Vector Calculus; Differential Equations; Linear Algebra; Graph Theory; Chaos Theory; Advanced Statistics",
+        "via": null,
+        "source": "https://www.lsmsa.edu/ftpimages/947/download/download_11840065.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "The school lists 'Volleyball - Boys' among its varsity teams, which compete in the Association of Christian Educators of Louisiana (ACEL) league, not LHSAA. No 2024-2026 results were found.",
+        "source": "https://www.lsmsa.edu/student-life/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "College-level courses in visual arts (architecture, ceramics, printmaking, sculpture, photography), music (chorale, voice, piano, composition, music theory), theatre and dance. No band or orchestra is listed.",
+        "source": "https://www.lsmsa.edu/ftpimages/947/download/download_11840065.pdf"
+      },
+      "highlights": "Tuition-free state residential school for grades 10-12; students can earn more than 70 college credit hours through articulation agreements with Louisiana universities.",
+      "sources": [
+        {
+          "label": "College Admission Profile 2026-27 (PDF)",
+          "url": "https://www.lsmsa.edu/ftpimages/947/download/download_11840065.pdf"
+        },
+        {
+          "label": "College Counseling page",
+          "url": "https://www.lsmsa.edu/academics/college-counseling"
+        },
+        {
+          "label": "Athletics (varsity team list)",
+          "url": "https://www.lsmsa.edu/student-life/athletics"
+        },
+        {
+          "label": "Fees",
+          "url": "https://www.lsmsa.edu/admissions/fees"
+        },
+        {
+          "label": "About Us",
+          "url": "https://www.lsmsa.edu/who-we-are/about-us"
+        },
+        {
+          "label": "Curriculum",
+          "url": "https://www.lsmsa.edu/academics/curriculum"
+        },
+        {
+          "label": "Niche 2027 public high schools in Louisiana via Stacker (rank, 7:1 ratio)",
+          "url": "https://stacker.com/stories/louisiana/best-public-high-schools-louisiana"
+        },
+        {
+          "label": "U.S. News 2026-27 Best High Schools in Louisiana (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/louisiana/rankings"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "usNewsRank was null ('not found'); added #16 Louisiana, #1,833 National from the U.S. News 2026-27 Louisiana list; level 4 unchanged (Niche #53 national)"
+        ],
+        "confirmed": [
+          "hsm (partial acceptance list, no counts)",
+          "academics.level",
+          "actAvg",
+          "nicheRank",
+          "enrollment",
+          "gradClassSize",
+          "tuition",
+          "math",
+          "volleyball",
+          "arts",
+          "studentTeacherRatio",
+          "grades",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "la-haynes-academy-school-for-advanced-studies",
+      "name": "Haynes Academy School for Advanced Studies",
+      "state": "LA",
+      "city": "Metairie",
+      "metro": "New Orleans",
+      "website": "https://haynes.jpschools.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "MS-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Jefferson Parish Advanced Study Academy; admission criteria were not found on the pages opened",
+      "enrollment": 872,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": 0,
+        "year": "2026-27",
+        "note": "Public school, no tuition. The exact grade span was not found: the school has a middle school (8th-grade courses in the catalog, a middle school bell schedule, and the district lists it under both middle and high schools)."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school profile, matriculation list or acceptance list was found on the school's site.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 17,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": 30,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#5 Best Public High School in Louisiana (Niche 2027, via Stacker)",
+        "usNewsRank": "#2 Louisiana, #66 National (U.S. News 2026-27 edition). The school's homepage still quotes #1 Louisiana and #49 National from an older edition.",
+        "text": "Level 4 on U.S. News national rank (#66 in the 2026-27 edition). The school homepage gives an average ACT of 30 with no year. No National Merit count for 2026 or 2027 was found."
+      },
+      "math": {
+        "level": 1,
+        "courses": "AP Calculus AB (Calculus H / AP Calculus H, full year); AP Statistics; AP Precalculus; dual-enrollment College Algebra, Trigonometry and Elementary Statistics through Southeastern Louisiana University",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1IOk4CF3uV7-r_ZmDJGEH_MCDeRXdQdqr/edit?usp=sharing&ouid=108226746930343207843&rtpof=true&sd=true"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Algebra I Honors is listed as the 8th-grade math course in the 2025-26 scheduling handbook.",
+        "source": "https://docs.google.com/document/d/1IOk4CF3uV7-r_ZmDJGEH_MCDeRXdQdqr/edit?usp=sharing&ouid=108226746930343207843&rtpof=true&sd=true"
+      },
+      "volleyball": {
+        "level": null,
+        "text": "Not determinable: the school's Athletics page is empty and no sports list was found. The district says its teams play under LHSAA, which lists no boys' volleyball. MaxPreps lists volleyball for this school under girls only, which is not the school's own list, so the level stays undetermined.",
+        "source": "https://haynes.jpschools.org/student-life/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Yellow Jacket Band (marching, symphonic, jazz, beginner), Fine Art and AP Art & Design portfolios, Talented Art and Talented Theater I-IV, Theater Design and Tech, and a school music program page.",
+        "source": "https://docs.google.com/document/d/1IOk4CF3uV7-r_ZmDJGEH_MCDeRXdQdqr/edit?usp=sharing&ouid=108226746930343207843&rtpof=true&sd=true"
+      },
+      "highlights": "Jefferson Parish advanced-studies academy with middle and high school grades.",
+      "sources": [
+        {
+          "label": "School homepage ('School at a glance': ACT 30, U.S. News #49)",
+          "url": "https://haynes.jpschools.org/"
+        },
+        {
+          "label": "2025-2026 Course Catalog / Scheduling Handbook (Google Doc)",
+          "url": "https://docs.google.com/document/d/1IOk4CF3uV7-r_ZmDJGEH_MCDeRXdQdqr/edit?usp=sharing&ouid=108226746930343207843&rtpof=true&sd=true"
+        },
+        {
+          "label": "Academics page",
+          "url": "https://haynes.jpschools.org/student-life/academics"
+        },
+        {
+          "label": "Athletics page (empty)",
+          "url": "https://haynes.jpschools.org/student-life/athletics"
+        },
+        {
+          "label": "JP Schools Athletics (LHSAA)",
+          "url": "https://www.jpschools.org/departments/athletics"
+        },
+        {
+          "label": "Niche 2027 public high schools in Louisiana via Stacker (rank, 872 students, 17:1)",
+          "url": "https://stacker.com/stories/louisiana/best-public-high-schools-louisiana"
+        },
+        {
+          "label": "U.S. News 2025-26 Louisiana top 10 via KPEL",
+          "url": "https://kpel965.com/ixp/33/p/best-high-schools-louisiana-2025/"
+        },
+        {
+          "label": "U.S. News 2024 ranks (Unfiltered with Kiran, May 6, 2024)",
+          "url": "https://unfilteredwithkiran.com/10-area-high-schools-rank-in-the-top-25-in-louisiana-us-news-and-world-report-2024-rankings/?amp=1"
+        },
+        {
+          "label": "LHSAA sports menu",
+          "url": "https://www.lhsaa.org/sports"
+        },
+        {
+          "label": "U.S. News 2026-27 Best High Schools in Louisiana (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/louisiana/rankings"
+        },
+        {
+          "label": "MaxPreps school page (sports list)",
+          "url": "https://www.maxpreps.com/la/metairie/haynes-academy/"
+        }
+      ],
+      "dated": [],
+      "confidence": "low",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics level 4 had rested on the 2024 U.S. News edition (#49) with the current national rank 'not found'; replaced with the 2026-27 rank read on usnews.com (#2 Louisiana, #66 National); level stays 4 and 'academics' removed from dated"
+        ],
+        "confirmed": [
+          "academics.level",
+          "actAvg",
+          "usNewsRank",
+          "nicheRank",
+          "enrollment",
+          "studentTeacherRatio",
+          "math",
+          "math8",
+          "arts",
+          "tuition",
+          "hsm (none published)"
+        ]
+      }
+    },
+    {
+      "id": "la-episcopal-school-of-baton-rouge",
+      "name": "Episcopal School of Baton Rouge",
+      "state": "LA",
+      "city": "Baton Rouge",
+      "metro": "Baton Rouge",
+      "website": "https://www.episcopalbr.org",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 933,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 22685,
+        "boarding": null,
+        "lower": 15118,
+        "year": "2026-27",
+        "note": "Grades 9-12 tuition; Kindergarten $15,118 (PreK-3/4 $12,745). Additional per-grade fees are listed on the tuition page. Enrollment (933) is the Niche figure via Stacker; the school's pages opened give no enrollment."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": 1,
+        "window": "2022-25",
+        "years": 4,
+        "kind": "admit",
+        "floor": true,
+        "note": "The school's 'College Acceptances 2022-2025' list has no counts. MIT is on it (recorded as at least 1 admit); Harvard and Stanford are not on it, but the list is described only as 'recent college acceptances', not as complete, so they are left null. No school profile PDF was found.",
+        "source": "https://www.episcopalbr.org/our-program/college-acceptance"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 12,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 7,
+          "year": 2027,
+          "source": "https://www.wbrz.com/news/baton-rouge-magnet-leads-louisiana-in-national-merit-competition"
+        },
+        "apCount": 22,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Private High School in Louisiana (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche state rank (#1 private high school in Louisiana, Niche 2027); no national rank or SAT/ACT average was found. 7 National Merit semifinalists in the September 2026 announcement (WBRZ, listed as 'Episcopal H.S., Baton Rouge'); senior class size not found. The school says 10-12% of each graduating class is recognized by the National Merit program (which includes commended students) and 87% of AP exams score 3 or higher."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC; AP Calculus AB; AP Statistics. The school says students can take post-AP mathematics courses and dual-enrollment math through Louisiana State University, but no course catalog or course titles were found, so nothing beyond AP Calculus BC is confirmed.",
+        "via": null,
+        "source": "https://www.episcopalbr.org/our-program/upper-school"
+      },
+      "math8": {
+        "level": 4,
+        "text": "Qualified middle schoolers can earn Upper School credit in Algebra I, Geometry and Algebra II.",
+        "source": "https://www.episcopalbr.org/our-program/middle-school"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The Upper School team list has a single volleyball program (the LHSAA fall program with 11 state titles since 1978) and no boys' volleyball team; other sports are split into boys' and girls' teams. LHSAA lists no boys' volleyball.",
+        "source": "https://www.episcopalbr.org/athletics/upper-school-teams"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Dedicated Visual and Performing Arts Center with a 450-seat theatre, black box theatre, band hall, dance studio, choir space and three art studios; band, choir, dance, theatre, musical theatre, AP Music Theory and Dance and Theatre Masters Seminar courses.",
+        "source": "https://www.episcopalbr.org/arts/arts-at-episcopal"
+      },
+      "highlights": "PreK-3 through 12 Episcopal school; two-year ESTAAR research program pairs students with LSU researchers, plus a Thesis program.",
+      "sources": [
+        {
+          "label": "At a Glance",
+          "url": "https://www.episcopalbr.org/discover-episcopal/at-a-glance"
+        },
+        {
+          "label": "Tuition and Tuition Assistance 2026-27",
+          "url": "https://www.episcopalbr.org/admission/tuition-and-tuition-assistance"
+        },
+        {
+          "label": "College Acceptance 2022-2025",
+          "url": "https://www.episcopalbr.org/our-program/college-acceptance"
+        },
+        {
+          "label": "Upper School (AP list, post-AP math)",
+          "url": "https://www.episcopalbr.org/our-program/upper-school"
+        },
+        {
+          "label": "Middle School",
+          "url": "https://www.episcopalbr.org/our-program/middle-school"
+        },
+        {
+          "label": "Upper School Teams",
+          "url": "https://www.episcopalbr.org/athletics/upper-school-teams"
+        },
+        {
+          "label": "Volleyball",
+          "url": "https://www.episcopalbr.org/athletics/upper-school-teams/volleyball"
+        },
+        {
+          "label": "Arts at Episcopal",
+          "url": "https://www.episcopalbr.org/arts/arts-at-episcopal"
+        },
+        {
+          "label": "Music Education",
+          "url": "https://www.episcopalbr.org/arts/music-education"
+        },
+        {
+          "label": "Niche 2027 private high schools in Louisiana via Stacker (rank, 933 students)",
+          "url": "https://stacker.com/stories/louisiana/best-private-high-schools-louisiana"
+        },
+        {
+          "label": "LHSAA sports menu",
+          "url": "https://www.lhsaa.org/sports"
+        },
+        {
+          "label": "WBRZ, Sept 9, 2026: National Merit semifinalists by school (Episcopal 7)",
+          "url": "https://www.wbrz.com/news/baton-rouge-magnet-leads-louisiana-in-national-merit-competition"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "math.level 3 -> 2: level 3 rested on a sentence that 'post-AP' math courses exist; no catalog or course title could be found, so only AP Calculus BC is confirmed",
+          "nationalMerit added: 7 semifinalists in the 2027 program (WBRZ, Sept 9, 2026), which the researcher had left null"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "academics.level",
+          "apCount",
+          "nicheRank",
+          "enrollment",
+          "studentTeacherRatio",
+          "math8",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "la-caddo-parish-magnet-high-school",
+      "name": "Caddo Parish Magnet High School",
+      "state": "LA",
+      "city": "Shreveport",
+      "metro": "Shreveport-Bossier City",
+      "website": "https://caddomagnet.net",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Caddo Parish magnet with an admission application; criteria were not found on the pages opened",
+      "enrollment": 869,
+      "enrollmentHS": 869,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school profile, matriculation list or acceptance list was found on the school's site.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 14,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 12,
+          "year": 2025,
+          "source": "https://caddomagnet.net/magnet/academics/national-merit-semifinalists/"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Public High School in Louisiana (Niche 2027, via Stacker)",
+        "usNewsRank": "#5 Louisiana, #185 National (U.S. News 2026-27 edition). #6 Louisiana in the 2025-26 edition (KPEL).",
+        "text": "Level 4 on U.S. News national rank (#185 in the 2026-27 edition). Niche 2027 #4 public high school in Louisiana. No SAT/ACT average was found. The school's page names 12 National Merit semifinalists for 2024-25, the newest year it lists."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC (after AP Calculus AB); AP Statistics; AP Precalculus",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1ooVcFBVE2ZbHuI7Hr2nSt_b6pWzmsDEU/edit?usp=sharing&ouid=114854069511455320171&rtpof=true&sd=true"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics menu has one volleyball program, described on its page as the 'Lady Mustang Volleyball Team'; no boys' volleyball is listed (men's teams are listed for soccer and lacrosse). LHSAA lists no boys' volleyball.",
+        "source": "https://caddomagnet.net/magnet/athletics/volleyball/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Describes itself as a college preparatory school for academics and performing arts: intermediate and advanced band, jazz, chamber orchestra, Concert and Beau Chant choirs, drama and technical theatre, Talented Drama, visual art.",
+        "source": "https://docs.google.com/document/d/1ooVcFBVE2ZbHuI7Hr2nSt_b6pWzmsDEU/edit?usp=sharing&ouid=114854069511455320171&rtpof=true&sd=true"
+      },
+      "highlights": "Shreveport magnet for academics and performing arts; U.S. Department of Education Blue Ribbon School per the school's accolades page.",
+      "sources": [
+        {
+          "label": "School homepage",
+          "url": "https://caddomagnet.net/"
+        },
+        {
+          "label": "CMHS Course Catalog (Google Doc)",
+          "url": "https://docs.google.com/document/d/1ooVcFBVE2ZbHuI7Hr2nSt_b6pWzmsDEU/edit?usp=sharing&ouid=114854069511455320171&rtpof=true&sd=true"
+        },
+        {
+          "label": "National Merit Semifinalists/Finalists",
+          "url": "https://caddomagnet.net/magnet/academics/national-merit-semifinalists/"
+        },
+        {
+          "label": "Accolades",
+          "url": "https://caddomagnet.net/magnet/admissions/about-magnet/accolades/"
+        },
+        {
+          "label": "Volleyball",
+          "url": "https://caddomagnet.net/magnet/athletics/volleyball/"
+        },
+        {
+          "label": "Niche 2027 public high schools in Louisiana via Stacker (rank, 869 students, 14:1)",
+          "url": "https://stacker.com/stories/louisiana/best-public-high-schools-louisiana"
+        },
+        {
+          "label": "U.S. News 2025-26 Louisiana top 10 via KPEL",
+          "url": "https://kpel965.com/ixp/33/p/best-high-schools-louisiana-2025/"
+        },
+        {
+          "label": "LHSAA sports menu",
+          "url": "https://www.lhsaa.org/sports"
+        },
+        {
+          "label": "U.S. News 2026-27 Best High Schools in Louisiana (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/louisiana/rankings"
+        }
+      ],
+      "dated": [
+        "nationalMerit"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.level 3 -> 4: the record said no national rank was found; U.S. News 2026-27 ranks the school #185 nationally (#5 in Louisiana), which is the 51-250 band",
+          "usNewsRank updated from the 2025-26 state rank to the 2026-27 state and national ranks",
+          "added 'nationalMerit' to dated: the newest count on the school's page is for 2024-25"
+        ],
+        "confirmed": [
+          "nationalMerit",
+          "nicheRank",
+          "enrollment",
+          "studentTeacherRatio",
+          "math",
+          "volleyball",
+          "arts",
+          "tuition",
+          "grades",
+          "hsm (none published)",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "la-metairie-park-country-day-school",
+      "name": "Metairie Park Country Day School",
+      "state": "LA",
+      "city": "Metairie",
+      "metro": "New Orleans",
+      "website": "https://www.mpcds.com",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 845,
+      "enrollmentHS": 242,
+      "gradClassSize": 60,
+      "tuition": {
+        "day": 27760,
+        "boarding": null,
+        "lower": 22610,
+        "year": "2026-27",
+        "note": "Grades 1-12 $27,760; Kindergarten $22,610; Pre-K full day $20,745. Dining ($1,950 in grades 6-12), technology and trip fees are extra."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": 1,
+        "mit": null,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "admit",
+        "floor": true,
+        "note": "The 2026-27 college profile lists acceptances for 2022-2026 without counts; bold marks enrollment. Stanford is listed, not in bold (at least 1 admit, no enrollment). Harvard and MIT are not on the list, but it is headed 'include the following', not presented as complete, so they are left null.",
+        "source": "https://resources.finalsite.net/images/v1790963308/mpcdscom/tgcyciiensmrbuzzt30o/MPCDCollegeProfile2026-2027_10012026_v3.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 20,
+        "nicheGrade": "A",
+        "nicheRank": "#5 Best Private High School in Louisiana (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche state rank (#5 private high school in Louisiana). Class of 2026 mid-50% SAT 1270-1440 (23 students) and ACT 22-32 (43 students); no averages and no National Merit count are published. 91% of 238 AP exams in May 2026 scored 3 or higher."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC; AP Calculus AB; Honors Calculus; AP Statistics. Global Online Academy membership gives access to online courses beyond the campus catalog (specific math courses not verified).",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1790963308/mpcdscom/tgcyciiensmrbuzzt30o/MPCDCollegeProfile2026-2027_10012026_v3.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "8th grade: Algebra 1 with an honors option (Honors Algebra I is offered in 8th grade for high school credit); 7th grade Pre-Algebra.",
+        "source": "https://www.mpcds.com/academics/middle-school/middle-school-curriculum-and-schedule"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletic team list has volleyball and middle school volleyball only as the fall LHSAA program and no boys' volleyball team, while other sports are listed separately as boys' and girls' teams. LHSAA lists no boys' volleyball. (Jesuit's page names Country Day as an opponent of its non-sanctioned boys' beach volleyball club; that is not indoor volleyball.)",
+        "source": "https://www.mpcds.com/athletics/athletic-teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Orchestra, band, jazz band, chorale and advanced chorale, drama, visual arts; AP Art & Design, AP Art History, AP Music Theory; students compete for Louisiana Music Educators honor ensembles and ACDA honor choruses.",
+        "source": "https://www.mpcds.com/arts/music"
+      },
+      "highlights": "Small coed independent day school (60 in the class of 2027) on a 15-acre campus; required senior Global Humanities / New Orleans Scholars course and capstone paper.",
+      "sources": [
+        {
+          "label": "Profile for College Admission 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1790963308/mpcdscom/tgcyciiensmrbuzzt30o/MPCDCollegeProfile2026-2027_10012026_v3.pdf"
+        },
+        {
+          "label": "For Colleges and Universities",
+          "url": "https://www.mpcds.com/academics/college-counseling/for-colleges-and-universities"
+        },
+        {
+          "label": "Tuition & Fees 2026-27",
+          "url": "https://www.mpcds.com/admissions/tuition"
+        },
+        {
+          "label": "Athletic Teams",
+          "url": "https://www.mpcds.com/athletics/athletic-teams"
+        },
+        {
+          "label": "Middle School Curriculum and Schedule",
+          "url": "https://www.mpcds.com/academics/middle-school/middle-school-curriculum-and-schedule"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.mpcds.com/arts"
+        },
+        {
+          "label": "Music",
+          "url": "https://www.mpcds.com/arts/music"
+        },
+        {
+          "label": "Niche 2027 private high schools in Louisiana via Stacker (rank, 7:1 ratio)",
+          "url": "https://stacker.com/stories/louisiana/best-private-high-schools-louisiana"
+        },
+        {
+          "label": "Jesuit beach volleyball club page (names Country Day)",
+          "url": "https://www.jesuitnola.org/co-curriculars/club-sports/beach-volleyball/"
+        },
+        {
+          "label": "LHSAA sports menu",
+          "url": "https://www.lhsaa.org/sports"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "academics.level",
+          "apCount",
+          "nicheRank",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "la-patrick-f-taylor-science-technology-academy",
+      "name": "Patrick F. Taylor Science & Technology Academy",
+      "state": "LA",
+      "city": "Avondale",
+      "metro": "New Orleans",
+      "website": "https://patricktaylor.jpschools.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Jefferson Parish Advanced Study Academy; admission criteria were not found on the pages opened",
+      "enrollment": 870,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": 0,
+        "year": "2026-27",
+        "note": "Public school, no tuition"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school profile, matriculation list or acceptance list was found on the school's site.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 19,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": 28,
+        "nationalMerit": {
+          "semifinalists": 9,
+          "year": 2026,
+          "source": "https://patricktaylor.jpschools.org/students/2024-2025-national-merit-semi-finalists"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#6 Best Public High School in Louisiana (Niche 2027, via Stacker)",
+        "usNewsRank": "#3 Louisiana, #95 National (U.S. News 2026-27 edition)",
+        "text": "Level 4 on U.S. News national rank (#95 in the 2026-27 edition). The school homepage gives an average ACT of 28 (no year) and its '2025-2026 National Merit Scholars' page counts nine semifinalists."
+      },
+      "math": {
+        "level": 1,
+        "courses": "AP Calculus AB (grade 12, paired with Particular Topics in Calculus); AP Statistics; AP Precalculus; dual-enrollment college math",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1NjUNkIZ3s4Lmr1DS6QaXcoQf33znkjaB/edit?usp=sharing&ouid=101966873214002934689&rtpof=true&sd=true"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Algebra I Honors is a full-year grade 8 course in the 2025-2026 course catalog.",
+        "source": "https://docs.google.com/document/d/1NjUNkIZ3s4Lmr1DS6QaXcoQf33znkjaB/edit?usp=sharing&ouid=101966873214002934689&rtpof=true&sd=true"
+      },
+      "volleyball": {
+        "level": null,
+        "text": "Not determinable: the school's Athletics page says sports follow LHSAA eligibility rules but gives no list of teams. LHSAA lists no boys' volleyball.",
+        "source": "https://patricktaylor.jpschools.org/students/athletics"
+      },
+      "arts": {
+        "level": 1,
+        "text": "Band (concert and marching; after-school band club), art and AP Studio Art, Art Club; music and theatre beyond that are offered through the Talented program for identified students and a dual-enrollment theatre survey. No choir or orchestra is listed.",
+        "source": "https://docs.google.com/document/d/1NjUNkIZ3s4Lmr1DS6QaXcoQf33znkjaB/edit?usp=sharing&ouid=101966873214002934689&rtpof=true&sd=true"
+      },
+      "highlights": "Jefferson Parish science and technology academy for grades 6-12; eighth graders earn high school credits.",
+      "sources": [
+        {
+          "label": "School homepage ('School at a glance': ACT 28, 870 students, 19:1)",
+          "url": "https://patricktaylor.jpschools.org/"
+        },
+        {
+          "label": "2025-2026 National Merit Scholars",
+          "url": "https://patricktaylor.jpschools.org/students/2024-2025-national-merit-semi-finalists"
+        },
+        {
+          "label": "2025-2026 Course Catalog (Google Doc)",
+          "url": "https://docs.google.com/document/d/1NjUNkIZ3s4Lmr1DS6QaXcoQf33znkjaB/edit?usp=sharing&ouid=101966873214002934689&rtpof=true&sd=true"
+        },
+        {
+          "label": "High School Academic Counseling",
+          "url": "https://patricktaylor.jpschools.org/students/hs-counseling"
+        },
+        {
+          "label": "Academics",
+          "url": "https://patricktaylor.jpschools.org/students/academics"
+        },
+        {
+          "label": "Athletics",
+          "url": "https://patricktaylor.jpschools.org/students/athletics"
+        },
+        {
+          "label": "Clubs (grades 6-12, band, art)",
+          "url": "https://patricktaylor.jpschools.org/students/clubs"
+        },
+        {
+          "label": "Niche 2027 public high schools in Louisiana via Stacker",
+          "url": "https://stacker.com/stories/louisiana/best-public-high-schools-louisiana"
+        },
+        {
+          "label": "U.S. News 2025-26 Louisiana top 10 via KPEL",
+          "url": "https://kpel965.com/ixp/33/p/best-high-schools-louisiana-2025/"
+        },
+        {
+          "label": "U.S. News 2024 ranks (Unfiltered with Kiran, May 6, 2024)",
+          "url": "https://unfilteredwithkiran.com/10-area-high-schools-rank-in-the-top-25-in-louisiana-us-news-and-world-report-2024-rankings/?amp=1"
+        },
+        {
+          "label": "LHSAA sports menu",
+          "url": "https://www.lhsaa.org/sports"
+        },
+        {
+          "label": "U.S. News 2026-27 Best High Schools in Louisiana (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/louisiana/rankings"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics level 4 had rested on the 2024 U.S. News edition (#89) with the current national rank 'not found'; replaced with the 2026-27 rank read on usnews.com (#3 Louisiana, #95 National); level stays 4 and 'academics' removed from dated"
+        ],
+        "confirmed": [
+          "academics.level",
+          "actAvg",
+          "nationalMerit",
+          "usNewsRank",
+          "nicheRank",
+          "enrollment",
+          "studentTeacherRatio",
+          "math",
+          "math8",
+          "arts",
+          "tuition",
+          "grades",
+          "hsm (none published)",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    }
+  ]
+}

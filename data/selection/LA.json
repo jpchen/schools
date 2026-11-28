@@ -1,0 +1,93 @@
+{
+  "state": "LA",
+  "target": 10,
+  "schools": [
+    {
+      "name": "Benjamin Franklin High School",
+      "city": "New Orleans",
+      "control": "public",
+      "why": "U.S. News #1 in Louisiana and #99 nationally in the 2025-26 edition (NOLA Public Schools release, Aug 21, 2025). Niche 2027 #2 public high school in Louisiana (A+). 19 National Merit semifinalists in the 2027 program, tied for second in the state (EBR Schools / WBRZ, Sept 2026). Selective-admission public charter, grades 9-12."
+    },
+    {
+      "name": "Isidore Newman School",
+      "city": "New Orleans",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Louisiana (A+). The only Louisiana school for which a recent published matriculation list was found: class of 2026 (105 graduates) sent 1 to MIT, 1 to Yale, 2 to Penn, 1 each to Cornell, Dartmouth, Duke and Chicago; Harvard and Stanford are not on that list (College Transitions reading of the school's Class of 2026 Matriculation Summary)."
+    },
+    {
+      "name": "Baton Rouge Magnet High School",
+      "city": "Baton Rouge",
+      "control": "public",
+      "why": "Led Louisiana with 29 National Merit semifinalists in the 2027 program (EBR Schools, Sept 9, 2026). U.S. News 2026-27: #6 in Louisiana, #209 nationally (EBR Schools / WBRZ, Aug 20, 2026). Niche 2027 #3 public high school in Louisiana (A+). East Baton Rouge Parish magnet."
+    },
+    {
+      "name": "Jesuit High School",
+      "city": "New Orleans",
+      "control": "private",
+      "why": "19 National Merit semifinalists in the 2027 program, tied for second in the state (EBR Schools / WBRZ, Sept 2026); the school's own posts report 17 for the class of 2026 (with six seniors scoring 36 on the ACT) and 27 for the class of 2025. #17 on Niche's 2027 Best Private High Schools in Louisiana (A). Catholic (Jesuit) boys' school."
+    },
+    {
+      "name": "Louisiana School for Math, Science, and the Arts",
+      "city": "Natchitoches",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Louisiana (A+). State residential public high school. 4 National Merit semifinalists in the class of 2027 (KEDM, Sept 10, 2026). Not found in the U.S. News top-10 lists opened."
+    },
+    {
+      "name": "Haynes Academy School for Advanced Studies",
+      "city": "Metairie",
+      "control": "public",
+      "why": "U.S. News #2 in Louisiana in the 2025-26 edition (KPEL, Aug 21, 2025). Niche 2027 #5 public high school in Louisiana (A+). Jefferson Parish advanced-studies academy. No 2027-program National Merit count was found (search results cite 20 semifinalists in the 2023 program, not opened)."
+    },
+    {
+      "name": "Episcopal School of Baton Rouge",
+      "city": "Baton Rouge",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Louisiana (A+). 7 National Merit semifinalists in the 2027 program (WBRZ, Sept 9, 2026), listed there as 'Episcopal H.S.'. No published Harvard/Stanford/MIT counts were opened."
+    },
+    {
+      "name": "Caddo Parish Magnet High School",
+      "city": "Shreveport",
+      "control": "public",
+      "why": "Niche 2027 #4 public high school in Louisiana (A+) and U.S. News #6 in Louisiana in the 2025-26 edition (KPEL). The school's National Merit page lists 12 semifinalists for 2024-25, 14 for 2022-23 and 13 for 2021-22 (counts of names in captions; no 2027-program count found)."
+    },
+    {
+      "name": "Metairie Park Country Day School",
+      "city": "Metairie",
+      "control": "private",
+      "why": "#5 on Niche's 2027 Best Private High Schools in Louisiana (A). No National Merit or matriculation figures were found in this session, so the placement rests on the Niche list alone."
+    },
+    {
+      "name": "Patrick F. Taylor Science & Technology Academy",
+      "city": "Avondale",
+      "control": "public",
+      "why": "U.S. News #3 in Louisiana in the 2025-26 edition (KPEL, Aug 21, 2025) and Niche 2027 #6 public high school in Louisiana (A+). Jefferson Parish STEM academy. No National Merit count for the 2027 program was found."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Not sanctioned by the Louisiana High School Athletic Association (LHSAA)",
+    "since": null,
+    "season": null,
+    "note": "Club/emerging only. The LHSAA sports menu (opened Dec 2026) lists a single fall 'Volleyball' (the Sugar Bowl/LHSAA State Volleyball Tournament each November at the Cajundome, which MaxPreps labels as the Louisiana girls volleyball playoffs) and no boys' volleyball among sanctioned or listed non-sanctioned sports. MaxPreps' Louisiana boys volleyball pages show only homeschool and small Christian programs (e.g. NELA Christian Homeschool, Acadiana Home School Athletics, Southwest Louisiana HomeSchool, Midstate Homeschool, First Baptist Christian in Lafayette), with no league or association named. New Orleans boys' schools run beach volleyball clubs instead: Jesuit's page says its beach volleyball is 'a competitive club sport and is not sanctioned by the Louisiana High School Athletic Association', playing fall and spring against Brother Martin, Archbishop Rummel, Archbishop Shaw and Country Day. No explicit LHSAA statement on boys' indoor volleyball and no sanctioning vote was found; the LHSAA bulletin PDFs could not be opened (redirected to an error page). Beach volleyball clubs are not boys' varsity indoor volleyball and should not be scored as such.",
+    "source": "https://www.lhsaa.org/volleyball"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Louisiana (via Stacker, top 25, Sept 29, 2026)", "url": "https://stacker.com/stories/louisiana/best-private-high-schools-louisiana" },
+    { "label": "Niche 2027 Best Public High Schools in Louisiana (via Stacker, top 25, Oct 16, 2026)", "url": "https://stacker.com/stories/louisiana/best-public-high-schools-louisiana" },
+    { "label": "U.S. News 2025-26 top 10 Louisiana high schools (KPEL, Aug 21, 2025)", "url": "https://kpel965.com/ixp/33/p/best-high-schools-louisiana-2025/" },
+    { "label": "Benjamin Franklin HS: U.S. News #1 Louisiana, #99 national (NOLA Public Schools, Aug 21, 2025)", "url": "https://nolapublicschools.com/news/press-releases/nola-public-schools-celebrates-benjamin-franklin-high-school-as-louisiana-s-top-ranked-high-school?format=amp" },
+    { "label": "U.S. News 2026-27: Baton Rouge Magnet #6 Louisiana, #209 national (EBR Schools, Aug 20, 2026)", "url": "https://ebrschools.org/?p=89202" },
+    { "label": "U.S. News 2026-27: Baton Rouge Magnet and Liberty (WBRZ, Aug 20, 2026)", "url": "https://content.wbrz.com/news/baton-rouge-magnet-high-ranks-among-top-1-of-high-schools-nationally-in-2026-27" },
+    { "label": "National Merit semifinalists, 2027 program: Baton Rouge Magnet 29, Ben Franklin 19, Jesuit 19; 229 statewide (EBR Schools, Sept 9, 2026)", "url": "https://ebrschools.org/?p=90187" },
+    { "label": "National Merit semifinalists by school, Capital Region (WBRZ, Sept 9, 2026)", "url": "https://www.wbrz.com/news/baton-rouge-magnet-leads-louisiana-in-national-merit-competition" },
+    { "label": "LSMSA: four National Merit semifinalists, class of 2027 (KEDM, Sept 10, 2026)", "url": "https://www.kedm.org/kedm-news/2026-09-10/four-students-of-lsmsa-were-named-national-merit-scholarship-semifinalists" },
+    { "label": "Jesuit: 17 National Merit semifinalists, class of 2026 (school post, Sept 18, 2025)", "url": "https://www.jesuitnola.org/?p=189273" },
+    { "label": "Caddo Magnet National Merit semifinalists/finalists by year (school page)", "url": "https://caddomagnet.net/academics/national-merit-semifinalists/" },
+    { "label": "Isidore Newman class of 2026 matriculation (College Transitions reading of the school's summary)", "url": "https://www.collegetransitions.com/blog/isidore-newman-school-college-matriculation-2026/" },
+    { "label": "LHSAA volleyball page and sports menu (no boys' volleyball listed)", "url": "https://www.lhsaa.org/volleyball" },
+    { "label": "MaxPreps Louisiana boys volleyball athletes (homeschool / Christian programs only)", "url": "https://www.maxpreps.com/la/volleyball/boys/athletes/" },
+    { "label": "MaxPreps Louisiana boys volleyball stat leaders", "url": "https://www.maxpreps.com/la/volleyball/boys/stat-leaders/" },
+    { "label": "Jesuit beach volleyball club: not LHSAA-sanctioned", "url": "https://www.jesuitnola.org/co-curriculars/club-sports/beach-volleyball/" }
+  ],
+  "selectionNotes": "Niche.com was not opened directly; Niche ranks are from Stacker's republication of the 2027 lists. The full U.S. News 2026-27 Louisiana top 10 was not found (only Baton Rouge Magnet #6 and Liberty #12); other state ranks are from the 2025-26 edition, in which KPEL lists Baton Rouge Magnet #5. A statewide school-by-school National Merit list for the 2027 program was not found: counts are confirmed only for Baton Rouge Magnet, Ben Franklin, Jesuit, LSMSA and the Capital Region schools; none was found for Newman, Country Day, Haynes, Caddo Magnet or Patrick Taylor. KEDM calls the program the 73rd annual and EBR Schools the 72nd; both describe the September 2026 announcement for the class of 2027. Harvard/Stanford/MIT evidence is thin: only Newman's class of 2026 list was opened (MIT 1, no Harvard or Stanford). A search snippet (page not opened) says Episcopal Baton Rouge's 2024 valedictorian enrolled at MIT. Considered and left out: Episcopal School of Acadiana (Niche #4 private), Academy of the Sacred Heart, New Orleans (Niche #3 private, girls), The Willow School (U.S. News #4 in 2025-26, Niche #7 public), Catholic High School, Baton Rouge (9 semifinalists in the 2027 program, Niche #18 private), St. Martin's Episcopal and Louise S. McGehee (Niche #7 and #8 private), New Orleans Center for Creative Arts (Niche #8 public), Liberty Magnet (U.S. News #12 in 2026-27). Order is a judgement across these sources, not a single published ranking. City for Patrick F. Taylor is as given by KPEL (Avondale)."
+}
