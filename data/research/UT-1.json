@@ -1,0 +1,1566 @@
+{
+ "state": "UT",
+ "part": 1,
+ "schools": [
+  {
+   "id": "ut-waterford-school",
+   "name": "Waterford School",
+   "state": "UT",
+   "city": "Sandy",
+   "metro": "Salt Lake City",
+   "website": "https://waterfordschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1097,
+   "enrollmentHS": 334,
+   "gradClassSize": 97,
+   "tuition": {
+    "day": 35720,
+    "boarding": null,
+    "lower": 27080,
+    "year": "2026-27",
+    "note": "Classes VIII-XII $35,720; Classes IV-VII $31,920; Classes I-III $27,865; full-day Kindergarten $27,080. One-time $2,000 matriculation fee for new families; the page also lists annual fees of $425-$775."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 Upper School Profile lists the colleges where graduates of the classes of 2023-2026 enrolled, without counts; Harvard, Stanford and MIT are all on it, so each is at least 1. The school's Class of 2026 list shows one college-by-college detail: MIT is a matriculation, Harvard an acceptance only, and Stanford is absent.",
+    "source": "https://drive.google.com/file/d/1cjy_-6QZBmlhmb6AB0lptBi-x75wuiAi/view?usp=sharing"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1381,
+    "actAvg": 31,
+    "nationalMerit": {
+     "semifinalists": 20,
+     "year": 2027,
+     "source": "https://drive.google.com/file/d/1cjy_-6QZBmlhmb6AB0lptBi-x75wuiAi/view?usp=sharing"
+    },
+    "apCount": 17,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Utah (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 5 on National Merit share: the 2026-27 Upper School Profile reports 20 semifinalists in the class of 2027 (97 students, 20.6%); earlier classes were 12 of 74 (2026), 18 of 76 (2025), 12 of 70 (2024) and 6 of 73 (2023). The same profile gives an ACT composite of 31 and SAT total of 1381 for the class of 2027, which alone would be level 3. 17 AP subjects; 462 AP exams in 2026 with 89% scoring 3+. Average Upper School class size 15 and 7:1 ratio are Upper School figures from the profile."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, then Advanced Topics (post-AP; content set each term and may include linear algebra, number theory, multivariate calculus, history of mathematics, advanced proof and reasoning). Rated 3 rather than 4 because the guide says the topics 'may include' these rather than guaranteeing both multivariable calculus and linear algebra.",
+    "via": null,
+    "source": "https://docs.google.com/document/d/19wx2jT5BvKVZ4m3Kuz4TNRksKtamSezHF_K_-TSDbXs/edit?usp=sharing"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The Middle/Upper School curriculum guide lists MS Geometry as a Middle School course, after Prealgebra and Algebra.",
+    "source": "https://docs.google.com/document/d/19wx2jT5BvKVZ4m3Kuz4TNRksKtamSezHF_K_-TSDbXs/edit?usp=sharing"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's Upper School team list has Volleyball: Women only, and the curriculum guide lists only US Women's Volleyball and MS Girls' Volleyball. Waterford is not in any 2026 UHSAA boys volleyball ranking.",
+    "source": "https://waterfordschool.org/our-school/quick-facts/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Every Upper School student takes six terms of performing arts and six terms of visual art. Choirs (Concert Choir, auditioned Troubadours), orchestra, concert band, jazz, dance, theater, ceramics, photography; about 50 performances a year; concert hall and gallery on campus. The profile reports the Waterford Quartet and Trio won first prize at the 2025 Tokyo Golden Classical Music Awards International Competition and 133 regional Scholastic Art & Writing awards plus 3 national medals in 2026.",
+    "source": "https://waterfordschool.org/arts/music/"
+   },
+   "highlights": "Liberal arts PK-12 day school on a 41-acre campus; the only Utah school with a Cum Laude Society chapter, per its profile.",
+   "sources": [
+    {
+     "label": "Tuition schedule 2026-27",
+     "url": "https://waterfordschool.org/admissions/tuition/"
+    },
+    {
+     "label": "Upper School Profile 2026-27 (enrollment, class size, scores, National Merit, matriculation)",
+     "url": "https://drive.google.com/file/d/1cjy_-6QZBmlhmb6AB0lptBi-x75wuiAi/view?usp=sharing"
+    },
+    {
+     "label": "College counseling page (links the profile)",
+     "url": "https://waterfordschool.org/our-school/college-counseling/"
+    },
+    {
+     "label": "Class of 2026 by the numbers (acceptances and matriculations)",
+     "url": "https://waterfordschool.org/class-of-2026-by-the-numbers/"
+    },
+    {
+     "label": "Quick Facts (enrollment, team list)",
+     "url": "https://waterfordschool.org/our-school/quick-facts/"
+    },
+    {
+     "label": "Curriculum guides page",
+     "url": "https://waterfordschool.org/curriculum-guides/"
+    },
+    {
+     "label": "Middle/Upper School curriculum guide (math sequence, teams)",
+     "url": "https://docs.google.com/document/d/19wx2jT5BvKVZ4m3Kuz4TNRksKtamSezHF_K_-TSDbXs/edit?usp=sharing"
+    },
+    {
+     "label": "Music program",
+     "url": "https://waterfordschool.org/arts/music/"
+    },
+    {
+     "label": "Niche 2027 Utah private high schools via Stacker",
+     "url": "https://www.aol.com/best-private-high-schools-utah-174022773.html"
+    },
+    {
+     "label": "UHSAA 2026 2A boys volleyball bracket and rankings",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/2A.pdf"
+    },
+    {
+     "label": "UHSAA 2026 3A boys volleyball bracket and rankings",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/3A.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "nationalMerit",
+     "satAvg",
+     "actAvg",
+     "apCount",
+     "nicheRank",
+     "tuition",
+     "volleyball",
+     "math",
+     "math8",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ut-rowland-hall",
+   "name": "Rowland Hall",
+   "state": "UT",
+   "city": "Salt Lake City",
+   "metro": "Salt Lake City",
+   "website": "https://www.rowlandhall.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 963,
+   "enrollmentHS": null,
+   "gradClassSize": 71,
+   "tuition": {
+    "day": 39750,
+    "boarding": null,
+    "lower": 28950,
+    "year": "2026-27",
+    "note": "2026-27 schedule read from the 2 June 2026 archive snapshot of the tuition page: grade 12 $39,750; grades 9-11 $38,750; grade 8 $38,450; grade 7 $37,600; grade 6 $37,200; grades 1-5 $29,950; kindergarten $28,950. The live page now shows 2027-28 only (grades 8-12 $39,950; grades 6-7 $38,450; K-5 $31,400). One-time $2,000 new-family matriculation fee."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 2,
+    "mit": 2,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Counted from the Matriculation lists on the school's College Admission and Matriculation page: Stanford 1 (2026) and 1 (2022); Harvard 1 (2025) and 1 (2023); MIT 2 (2024). College Transitions' tally of the same lists gives the same totals and notes the lists may not include every graduate (67 enrollments listed for 71 graduates in 2026).",
+    "source": "https://www.rowlandhall.org/academics/college-counseling/admission-and-matriculation"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "source": "https://www.rowlandhall.org/stories/story/~board/all/post/achievements-of-the-class-of-2026"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Utah (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #2 on the 2027 Best Private High Schools in Utah list (A+), read through Stacker. The school reports five National Merit semifinalists among the 71 graduates of the class of 2026 (7%), below the level-4 threshold. No SAT/ACT averages were found on pages that could be opened (the school profile PDF linked from the college counseling page sits behind a bot wall), and no national Niche rank was verified. AP count is a tally of AP course titles in the 2026-27 Upper School course catalog, which also has Advanced Research (AR) courses beyond AP. 963 students, 8:1 ratio and average class size 15 are from the school's Fast Facts; 71 graduates in 2026 is from the school's class of 2026 story."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Accelerated path: Advanced Algebra, Advanced Precalculus, AP Calculus BC, then AP Statistics. Also AP Calculus AB, Calculus, Data Science. No course beyond AP Calculus BC in the 2026-27 catalog.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/t_file_download/v1785959048/rowland/xmlsapjbpao3bp1eomyc/rowland-hall-upper-school-course-catalog.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle School lists Math 8 and Accelerated Math 8; the course content could not be read, so the level is not rated.",
+    "source": "https://www.rowlandhall.org/academics/middle-school/curriculum"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No Upper School (grades 9-12) boys' volleyball team: the school's Boys Volleyball page lists only Middle School club-league teams (A1, A2 and C), and Rowland Hall is absent from the UHSAA 2026 final boys volleyball rankings for 2A and 3A, which list every team. The Middle School club teams are not counted as a high school program.",
+    "source": "https://www.rowlandhall.org/athletics/sports/boys-volleyball"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra (Chamber Orchestra, Advanced Chamber Ensemble), band, choir, dance and theatre; visual arts including ceramics, metal arts and public art; media arts (filmmaking, photography, audio production). AP Music Theory, AP Studio Art and AP Art History in the catalog.",
+    "source": "https://www.rowlandhall.org/arts/performing-arts"
+   },
+   "highlights": "Utah's oldest independent school (159 years) and its only Malone Family Foundation school; home of the Rowmark Ski Academy.",
+   "sources": [
+    {
+     "label": "Tuition page, archived 2026-06-02 (2026-27 rates)",
+     "url": "https://web.archive.org/web/20260602174552/https://www.rowlandhall.org/admission/tuition-financial-aid-and-scholarships"
+    },
+    {
+     "label": "Tuition page, live (2027-28 rates)",
+     "url": "https://www.rowlandhall.org/admission/tuition-financial-aid-and-scholarships"
+    },
+    {
+     "label": "Fast Facts",
+     "url": "https://www.rowlandhall.org/about/fast-facts"
+    },
+    {
+     "label": "College Admission and Matriculation, classes of 2022-2026",
+     "url": "https://www.rowlandhall.org/academics/college-counseling/admission-and-matriculation"
+    },
+    {
+     "label": "College Transitions tally of the matriculation lists",
+     "url": "https://www.collegetransitions.com/blog/rowland-hall-college-matriculation-2022-2026/"
+    },
+    {
+     "label": "Upper School course catalog 2026-27",
+     "url": "https://resources.finalsite.net/images/t_file_download/v1785959048/rowland/xmlsapjbpao3bp1eomyc/rowland-hall-upper-school-course-catalog.pdf"
+    },
+    {
+     "label": "Upper School curriculum page (links the catalog)",
+     "url": "https://www.rowlandhall.org/academics/upper-school/curriculum"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://www.rowlandhall.org/academics/middle-school/curriculum"
+    },
+    {
+     "label": "Boys volleyball page",
+     "url": "https://www.rowlandhall.org/athletics/sports/boys-volleyball"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://www.rowlandhall.org/arts/performing-arts"
+    },
+    {
+     "label": "Niche 2027 Utah private high schools via Stacker",
+     "url": "https://www.aol.com/best-private-high-schools-utah-174022773.html"
+    },
+    {
+     "label": "UHSAA 2026 2A boys volleyball bracket and rankings",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/2A.pdf"
+    },
+    {
+     "label": "UHSAA 2026 3A boys volleyball bracket and rankings",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/3A.pdf"
+    },
+    {
+     "label": "Achievements of the class of 2026 (71 graduates, five National Merit semifinalists)",
+     "url": "https://www.rowlandhall.org/stories/story/~board/all/post/achievements-of-the-class-of-2026"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "tuition: replaced 2027-28 figures (day 39950, lower 31400) with the 2026-27 schedule from the 2 June 2026 archive snapshot (grade 12 $39,750, kindergarten $28,950)",
+     "academics.nationalMerit: added 5 semifinalists in the class of 2026 (71 graduates) from the school's class of 2026 story; level unchanged at 3",
+     "volleyball: level 1 -> 0; the only boys' teams are Middle School club-league teams, there is no Upper School team and the school is not in the UHSAA 2026 2A/3A rankings",
+     "volleyball: removed the MaxPreps claim and source, which was not re-verified"
+    ],
+    "confirmed": [
+     "hsm",
+     "apCount",
+     "nicheRank",
+     "nicheGrade",
+     "math",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ut-west-high-school",
+   "name": "West High School",
+   "state": "UT",
+   "city": "Salt Lake City",
+   "metro": "Salt Lake City",
+   "website": "https://west.slcschools.org",
+   "control": "public",
+   "kind": "District public (IB)",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Salt Lake City School District high school with IB Diploma and Career-related Programmes; also hosts the district's magnet Extended Learning Program for identified 7th and 8th graders.",
+   "enrollment": 2503,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition (course and activity fees apply)."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 3,
+    "mit": 1,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "admit",
+    "floor": true,
+    "note": "From the school's 'College Acceptances' reports for the classes of 2023-2026, which are self-reported by students and name colleges without counts. Each class in which a college is named is counted as 1: Harvard 2023 and 2024; Stanford 2023, 2025 and 2026; MIT 2026. These are acceptances, not enrollments.",
+    "source": "https://west.slcschools.org/ib-student-success"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 23,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1340,
+    "actAvg": 27,
+    "nationalMerit": {
+     "semifinalists": null,
+     "finalists": 12,
+     "year": 2026,
+     "source": "https://west.slcschools.org/ib-student-success"
+    },
+    "apCount": 20,
+    "nicheGrade": "A",
+    "nicheRank": "#14 Best Public High School in Utah (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on an average SAT of 1340, which is Niche's user-reported figure (124 responses) on a December 2024 archive snapshot; the ACT average there is 27 (574 responses), which alone would be level 2. These are self-reported and dated. The school's own page reports twelve 2026 National Merit finalists (semifinalist count not published), eleven 2026 U.S. Presidential Scholars candidates and a 2026 IB Diploma cohort. The school says it offers 20 AP courses alongside IB. Niche 2027 rank is #14 in Utah; it was #10 on the 2024 snapshot. Enrollment 2,503 and 23:1 are Niche 2027 figures via Stacker. No U.S. News rank was found (not in the Utah top 10 for 2026-27)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus, IB Math Analysis & Approaches SL and HL (HL 1 is taught with AP Calculus BC; HL 2 in grade 12), IB Math AI SL, CE Math 1040. No multivariable calculus or linear algebra in the 2024-25 catalog or the 12th-grade course selection sheet.",
+    "via": null,
+    "source": "https://files.smartsites.parentsquare.com/9110/coursecatalog2024-2025.pdf"
+   },
+   "math8": {
+    "level": 4,
+    "text": "The 8th-grade course selection sheet (ELP students) lists Secondary Math I Extended, Secondary Math II Extended and Secondary Math III, so 8th graders can be placed up to two years beyond the standard sequence.",
+    "source": "https://files.smartsites.parentsquare.com/9110/8thgradecourseselectionsheet1-13-2025final.pdf"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "UHSAA 5A team that reached the 24-team state bracket in all three sanctioned seasons: No. 20 seed in 2024 (8-15), No. 18 in 2025 (12-11), No. 18 in 2026 (12-12), losing 3-0 to Alta in the 2026 first round.",
+    "source": "https://www.uhsaa.org/rpi/boysvolleyball/2026/5A.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Chorus, concert band, symphony orchestra, percussion ensemble, dance, theatre and visual arts, plus IB Music. The school reports more than thirty choir students performed at Carnegie Hall in 2026 and first-, third- and fifth-place finishes at the 2026 State Theatre Competition.",
+    "source": "https://west.slcschools.org/ib-student-success"
+   },
+   "highlights": "Utah's first IB Diploma school (since 1984), with a magnet program that brings 7th and 8th graders onto the high school campus.",
+   "sources": [
+    {
+     "label": "IB Student Success (National Merit finalists, awards, college acceptance reports)",
+     "url": "https://west.slcschools.org/ib-student-success"
+    },
+    {
+     "label": "Class of 2026 college acceptances",
+     "url": "https://files.smartsites.parentsquare.com/9110/2026_colleges_accepted_by_west_high_graduates.pdf"
+    },
+    {
+     "label": "Class of 2025 college acceptances",
+     "url": "https://files.smartsites.parentsquare.com/9110/2025_college_acceptances_by_west_high_graduates.pdf"
+    },
+    {
+     "label": "Class of 2024 college acceptances",
+     "url": "https://files.smartsites.parentsquare.com/9110/2024_colleges_accepted_by_west_high_graduates.pdf"
+    },
+    {
+     "label": "Class of 2023 college acceptances",
+     "url": "https://files.smartsites.parentsquare.com/9110/2023_colleges_accepted_by_west_high_graduates.pdf"
+    },
+    {
+     "label": "IB programmes and courses",
+     "url": "https://west.slcschools.org/ib-programs-and-courses"
+    },
+    {
+     "label": "Extended Learning Program (grades 7-8)",
+     "url": "https://west.slcschools.org/extended-learning-program-elp"
+    },
+    {
+     "label": "Advanced Placement page (20 AP courses)",
+     "url": "https://west.slcschools.org/advanced-placement-ap"
+    },
+    {
+     "label": "Course registration info",
+     "url": "https://west.slcschools.org/course-registration-info"
+    },
+    {
+     "label": "Course catalog 2024-25",
+     "url": "https://files.smartsites.parentsquare.com/9110/coursecatalog2024-2025.pdf"
+    },
+    {
+     "label": "12th-grade course selection sheet",
+     "url": "https://files.smartsites.parentsquare.com/9110/12thgradecourseselectionsheet12-131.pdf"
+    },
+    {
+     "label": "8th-grade course selection sheet",
+     "url": "https://files.smartsites.parentsquare.com/9110/8thgradecourseselectionsheet1-13-2025final.pdf"
+    },
+    {
+     "label": "Niche profile, archived 2024-12-01 (SAT/ACT averages)",
+     "url": "https://web.archive.org/web/20241201203310/https://www.niche.com/k12/west-high-school-salt-lake-city-ut/"
+    },
+    {
+     "label": "Niche 2027 Utah public high schools via Stacker",
+     "url": "https://www.stacker.com/utah/best-public-high-schools-utah"
+    },
+    {
+     "label": "UHSAA 2024 5A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2024/5Abracketandrpi.pdf"
+    },
+    {
+     "label": "UHSAA 2025 5A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2025/5Abracketandrpi.pdf"
+    },
+    {
+     "label": "UHSAA 2026 5A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/5A.pdf"
+    },
+    {
+     "label": "Deseret News 2026 boys volleyball state tournament results",
+     "url": "https://www.deseret.com/sports/2026/04/29/high-school-boys-volleyball-6a-5a-4a-3a-2a-1a-state-tournament-schedules/"
+    }
+   ],
+   "dated": [
+    "academics",
+    "math"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "satAvg",
+     "actAvg",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "math",
+     "math8",
+     "volleyball",
+     "tuition",
+     "grades",
+     "enrollment",
+     "studentTeacherRatio",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ut-hillcrest-high-school",
+   "name": "Hillcrest High School",
+   "state": "UT",
+   "city": "Midvale",
+   "metro": "Salt Lake City",
+   "website": "https://hhs.canyonsdistrict.org",
+   "control": "public",
+   "kind": "District public (IB)",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Canyons School District boundary school with an IB programme.",
+   "enrollment": 1971,
+   "enrollmentHS": 1971,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition (course and activity fees apply)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published. The school's IB page says the IB class of 2026 was accepted to 93 institutions but names none.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1330,
+    "actAvg": 27,
+    "nationalMerit": {
+     "semifinalists": 13,
+     "year": 2024,
+     "source": "https://www.canyonsdistrict.org/general-news/recognizing-26-csds-2025-national-merit-scholarship-semifinalists/"
+    },
+    "apCount": 20,
+    "nicheGrade": "A",
+    "nicheRank": "#26 Best Public High School in Utah (Niche, January 2023 archive snapshot); not in the 2027 top 25",
+    "usNewsRank": null,
+    "text": "Level 3 on an average SAT of 1330, which is Niche's user-reported figure (59 responses) on a January 2023 archive snapshot; the ACT average there is 27 (553 responses), which alone would be level 2. Both are self-reported and dated. A Canyons District release published 21 September 2023 lists 13 Hillcrest National Merit semifinalists, the most of the district's five high schools (the release is titled for 2025; its date matches the class of 2024). The school says it offers twenty AP courses alongside IB. Enrollment 1,971 is from the 2023 Niche snapshot. Not in the U.S. News 2026-27 Utah top 10."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB and BC on the school's AP course list; concurrent enrollment Math 1030, 1040, 1050 and 1060 for 2026-27. No course beyond AP Calculus BC appears on either list. The school's course catalog page has no working math listing, so IB math levels were not confirmed.",
+    "via": null,
+    "source": "https://hhs.canyonsdistrict.org/ap-program/"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "UHSAA team that reached the 24-team state bracket in 2025 (4A No. 22 seed, 10-18) and 2026 (5A No. 23 seed, 9-17), losing 3-0 to Viewmont in the 2026 first round. In 2024 it finished 1-18 and ranked 25th of 26 in 4A, outside the bracket.",
+    "source": "https://www.uhsaa.org/rpi/boysvolleyball/2026/5A.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, choir, orchestra, dance company and a theatre department, each with its own page linked from the school site; visual and performing arts courses. The theatre department staged 'Something Rotten!' in November 2026.",
+    "source": "https://hhs.canyonsdistrict.org/courses-catalog/"
+   },
+   "highlights": "IB school whose class of 2026 IB cohort reported $7.9 million in scholarships.",
+   "sources": [
+    {
+     "label": "AP program page (twenty AP courses, list)",
+     "url": "https://hhs.canyonsdistrict.org/ap-program/"
+    },
+    {
+     "label": "IB page (class of 2026 acceptances)",
+     "url": "https://hhs.canyonsdistrict.org/ib/"
+    },
+    {
+     "label": "Courses and catalog page",
+     "url": "https://hhs.canyonsdistrict.org/courses-catalog/"
+    },
+    {
+     "label": "Concurrent enrollment offerings 2026-27",
+     "url": "https://docs.google.com/document/d/1IojDwj0efUV0YCK6ys3G48PSLC1ErRoG/edit?usp=sharing"
+    },
+    {
+     "label": "Canyons District National Merit semifinalists by school (published 2023-09-21)",
+     "url": "https://www.canyonsdistrict.org/general-news/recognizing-26-csds-2025-national-merit-scholarship-semifinalists/"
+    },
+    {
+     "label": "Niche profile, archived 2023-01-31 (SAT/ACT, enrollment, rank)",
+     "url": "https://web.archive.org/web/20230131033202/https://www.niche.com/k12/hillcrest-high-school-midvale-ut/"
+    },
+    {
+     "label": "Niche 2027 Utah public high schools via Stacker (Hillcrest absent)",
+     "url": "https://www.stacker.com/utah/best-public-high-schools-utah"
+    },
+    {
+     "label": "Canyons District: fall musicals, November 2026",
+     "url": "https://www.canyonsdistrict.org/general-news/the-stage-is-set-for-canyons-high-school-fall-musicals/"
+    },
+    {
+     "label": "UHSAA 2024 4A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2024/4Abracketandrpi.pdf"
+    },
+    {
+     "label": "UHSAA 2025 4A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2025/4Abracketandrpi.pdf"
+    },
+    {
+     "label": "UHSAA 2026 5A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/5A.pdf"
+    },
+    {
+     "label": "Deseret News 2026 boys volleyball state tournament results",
+     "url": "https://www.deseret.com/sports/2026/04/29/high-school-boys-volleyball-6a-5a-4a-3a-2a-1a-state-tournament-schedules/"
+    }
+   ],
+   "dated": [
+    "academics",
+    "enrollment",
+    "nationalMerit"
+   ],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "nationalMerit: count of 13 confirmed on the district page, but the page is titled for 2025 and dated 21 September 2023, so the class year (2024 or 2025) could not be settled; left at 2024 as already explained in academics.text"
+    ],
+    "confirmed": [
+     "hsm",
+     "satAvg",
+     "actAvg",
+     "nicheRank",
+     "nicheGrade",
+     "apCount",
+     "enrollment",
+     "math",
+     "volleyball",
+     "tuition",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ut-skyline-high-school",
+   "name": "Skyline High School",
+   "state": "UT",
+   "city": "Millcreek",
+   "metro": "Salt Lake City",
+   "website": "https://schools.graniteschools.org/skylinehigh/",
+   "control": "public",
+   "kind": "District public (IB)",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Granite School District comprehensive high school; IB World School since 2004.",
+   "enrollment": 2213,
+   "enrollmentHS": 2213,
+   "gradClassSize": 521,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition (course and activity fees apply)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published. The 2026-27 school profile has no college list.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 29,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 23.3,
+    "nationalMerit": {
+     "semifinalists": 16,
+     "year": 2026,
+     "source": "https://drive.google.com/file/d/1JIe0rxzAYWxY-AWEpvr5bu-Fc9mjD_uH/view?usp=sharing"
+    },
+    "apCount": 25,
+    "nicheGrade": "A",
+    "nicheRank": "#9 Best Public High School in Utah (Niche 2027, via Stacker)",
+    "usNewsRank": "#2 in Utah, #468 National (2026-27)",
+    "text": "Level 3 on Niche: #9 on the 2027 Best Public High Schools in Utah list. The 2026-27 school profile gives a 2026 ACT average of 23.3 (24.0 in 2025), which alone would be level 1, and 16 National Merit semifinalists in 2026 (20 in 2025) in a senior class of 521. 25 AP courses or exams are listed; 2,194 AP exams in 2026 with 86% at 3+; 190 IB students took 974 exams in 2025-26 with an 87% diploma pass rate. Enrollment 2,213 and a 1:29.25 teacher-student ratio are from the profile. The profile reports SAT math only (657 for 74 students), so no SAT total is recorded."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC / IB Mathematics HL 1, then IB Mathematics HL 2/Statistics (for students who have already taken AP Calculus) and IB Further Math HL (differential equations, discrete math; sets, relations and groups). No course titled multivariable calculus or linear algebra in the 2027-28 catalog.",
+    "via": null,
+    "source": "https://drive.google.com/file/d/17kD4GsWGpZ8U0JObraDrXl2M5L9Vo68x/view?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "UHSAA 5A team in the state bracket all three sanctioned seasons: No. 10 seed in 2024 (15-13), No. 19 in 2025 (10-16), No. 16 in 2026 (8-12). In 2026 it beat Payson 3-2 in the first round and lost 3-0 to top seed Wasatch in the second.",
+    "source": "https://www.uhsaa.org/rpi/boysvolleyball/2026/5A.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Wind ensemble, jazz ensemble, symphony strings/orchestra, four advanced choirs (Madrigals, Concert Choir, Highlites, Troubadours), theatre, dance company, ceramics and studio art; IB Dance, Music and Theatre. The profile says the instrumental groups consistently earn superior ratings at region, state and national festivals.",
+    "source": "https://drive.google.com/file/d/1JIe0rxzAYWxY-AWEpvr5bu-Fc9mjD_uH/view?usp=sharing"
+   },
+   "highlights": "Comprehensive high school offering both 25 AP courses and the IB Diploma, with 16 National Merit semifinalists in 2026.",
+   "sources": [
+    {
+     "label": "Skyline Profile 2026-27",
+     "url": "https://drive.google.com/file/d/1JIe0rxzAYWxY-AWEpvr5bu-Fc9mjD_uH/view?usp=sharing"
+    },
+    {
+     "label": "Course selection page (links the catalog)",
+     "url": "https://schools.graniteschools.org/skylinehigh/skyline-high-school-counseling-center/course-selection/"
+    },
+    {
+     "label": "Course catalog 2027-28",
+     "url": "https://drive.google.com/file/d/17kD4GsWGpZ8U0JObraDrXl2M5L9Vo68x/view?usp=sharing"
+    },
+    {
+     "label": "School home page",
+     "url": "https://schools.graniteschools.org/skylinehigh/"
+    },
+    {
+     "label": "U.S. News Utah rankings, archived 2026-12-08",
+     "url": "https://web.archive.org/web/20261208031012/https://www.usnews.com/education/best-high-schools/utah/rankings"
+    },
+    {
+     "label": "U.S. News 2026-27 Utah top 10 (Salt Lake Tribune)",
+     "url": "https://sltrib.com/news/education/2026/08/18/utahs-best-high-schools-2026-27"
+    },
+    {
+     "label": "Niche 2027 Utah public high schools via Stacker",
+     "url": "https://www.stacker.com/utah/best-public-high-schools-utah"
+    },
+    {
+     "label": "UHSAA 2024 5A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2024/5Abracketandrpi.pdf"
+    },
+    {
+     "label": "UHSAA 2025 5A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2025/5Abracketandrpi.pdf"
+    },
+    {
+     "label": "UHSAA 2026 5A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/5A.pdf"
+    },
+    {
+     "label": "Deseret News 2026 boys volleyball state tournament results",
+     "url": "https://www.deseret.com/sports/2026/04/29/high-school-boys-volleyball-6a-5a-4a-3a-2a-1a-state-tournament-schedules/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "actAvg",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "usNewsRank",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "tuition",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ut-karl-g-maeser-preparatory-academy",
+   "name": "Karl G. Maeser Preparatory Academy",
+   "state": "UT",
+   "city": "Lindon",
+   "metro": "Provo-Orem",
+   "website": "https://maeserprep.org",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Public charter open to all Utah students; admission by lottery with sibling, founder and staff priority. 7th grade is the main entry point (about 50-75% of applicants receive offers).",
+   "enrollment": 656,
+   "enrollmentHS": 430,
+   "gradClassSize": 100,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public charter; no tuition. Fees for technology, materials, Winterim and extracurriculars."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school, and none were found in a named news or data source.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Lottery; the school says about 50-75% of 7th-grade applicants, 10-15% of 8th-grade applicants and most 9th-12th grade applicants receive offers.",
+    "source": "https://maeserprep.org/admissions/"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 24,
+    "nationalMerit": null,
+    "apCount": 12,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Utah (Niche 2027, via Stacker)",
+    "usNewsRank": "#1 in Utah, #399 National (2026-27)",
+    "text": "Level 3 on Niche: #2 on the 2027 Best Public High Schools in Utah list (A+). U.S. News ranks it #1 in Utah and #399 nationally for 2026-27, outside the national top 250. The school's academics page gives an ACT average of 24, which alone would be level 1, and a 12:1 student-teacher ratio (Niche lists 18:1). 12 AP courses are in the 2026-27 high school catalog, plus concurrent enrollment courses. Enrollment 656 is Niche's figure via Stacker, 430 in grades 9-12 is from U.S. News; senior classes are about 100 and the charter caps enrollment at 790."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC (begins multivariable calculus in the second semester), AP Statistics, CE Math 1030/1040 and 1050/1060. No course beyond AP Calculus BC in the 2026-27 catalog.",
+    "via": null,
+    "source": "https://maeserprep.org/wp-content/uploads/2026/08/HS-Course-Catalog-2026-27.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "A middle school math sequence was not found; the high school catalog starts at Secondary Math 1 in 9th grade.",
+    "source": "https://maeserprep.org/wp-content/uploads/2026/08/HS-Course-Catalog-2026-27.pdf"
+   },
+   "volleyball": {
+    "level": 3,
+    "text": "UHSAA 2A state semifinalist in 2026: as the No. 5 seed (7-10) it beat Rockwell and No. 4 Freedom Prep, then lost 3-0 to eventual champion Salt Lake Academy. Boys volleyball is on the school's high school and middle school sports lists.",
+    "source": "https://www.deseret.com/sports/2026/04/29/high-school-boys-volleyball-6a-5a-4a-3a-2a-1a-state-tournament-schedules/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra, choir (including Madrigals), drama (including a Shakespeare program), dance company, 2-D and 3-D arts; AP Studio Art. No band is listed.",
+    "source": "https://maeserprep.org/the-arts/"
+   },
+   "highlights": "Classical charter school built around a daily two-hour Socratic Seminar that combines history and language arts.",
+   "sources": [
+    {
+     "label": "Academics (ACT average, ratio, AP and college course count)",
+     "url": "https://maeserprep.org/academics/"
+    },
+    {
+     "label": "Admissions (lottery, class sizes, enrollment cap)",
+     "url": "https://maeserprep.org/admissions/"
+    },
+    {
+     "label": "Counseling page (links the catalog)",
+     "url": "https://maeserprep.org/counseling/"
+    },
+    {
+     "label": "High school course catalog 2026-27",
+     "url": "https://maeserprep.org/wp-content/uploads/2026/08/HS-Course-Catalog-2026-27.pdf"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://maeserprep.org/athletics/"
+    },
+    {
+     "label": "The Arts",
+     "url": "https://maeserprep.org/the-arts/"
+    },
+    {
+     "label": "U.S. News Utah rankings, archived 2026-12-08",
+     "url": "https://web.archive.org/web/20261208031012/https://www.usnews.com/education/best-high-schools/utah/rankings"
+    },
+    {
+     "label": "U.S. News 2026-27 Utah top 10 (Salt Lake Tribune)",
+     "url": "https://sltrib.com/news/education/2026/08/18/utahs-best-high-schools-2026-27"
+    },
+    {
+     "label": "U.S. News 2026-27 Utah top 10 (Deseret News)",
+     "url": "https://www.deseret.com/education/2026/08/19/maeser-prep-top-high-school-utah/"
+    },
+    {
+     "label": "Niche 2027 Utah public high schools via Stacker",
+     "url": "https://www.stacker.com/utah/best-public-high-schools-utah"
+    },
+    {
+     "label": "UHSAA 2026 2A boys volleyball bracket and rankings",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/2A.pdf"
+    },
+    {
+     "label": "Deseret News 2026 boys volleyball state tournament results",
+     "url": "https://www.deseret.com/sports/2026/04/29/high-school-boys-volleyball-6a-5a-4a-3a-2a-1a-state-tournament-schedules/"
+    },
+    {
+     "label": "KSL: 2026 boys volleyball championships",
+     "url": "https://www.ksl.com/article/51496220/high-school-boys-volleyball-championships-highlights-from-every-state-classification"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "actAvg",
+     "apCount",
+     "nicheRank",
+     "usNewsRank",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "math",
+     "volleyball",
+     "tuition",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ut-park-city-high-school",
+   "name": "Park City High School",
+   "state": "UT",
+   "city": "Park City",
+   "metro": "Park City",
+   "website": "https://pchs.pcschools.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Park City School District's only high school; AP and honors courses are open enrollment.",
+   "enrollment": 1532,
+   "enrollmentHS": 1532,
+   "gradClassSize": 375,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition (course and activity fees apply)."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 school profile lists 'Class of 2026 College Destinations' (109 schools) without counts; Harvard, Stanford and MIT are all named, so each is at least 1. Earlier classes are not listed.",
+    "source": "https://resources.finalsite.net/images/v1791839371/pcschoolsus/gbxobjhpjpli7lsomujn/PCHSProfile2026-2027.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1220,
+    "actAvg": 24.7,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2026,
+     "source": "https://townlift.com/2025/09/park-city-high-school-celebrates-seven-national-merit-scholarship-semi-finalists/"
+    },
+    "apCount": 30,
+    "nicheGrade": "A",
+    "nicheRank": "#7 Best Public High School in Utah (Niche 2027, via Stacker)",
+    "usNewsRank": "#3 in Utah, #704 National (2026-27)",
+    "text": "Level 3 on Niche: #7 on the 2027 Best Public High Schools in Utah list. The 2026-27 profile reports class of 2026 averages of ACT 24.7 (562 exams) and SAT 1220 (60 students), which alone would be level 2 on SAT. 30 AP courses; 935 students took 2,154 AP exams in May 2026 with an 88% pass rate. Seven seniors were 2026 National Merit semifinalists (TownLift). Enrollment 1,532 and 375 graduates in 2026 are from the profile; 9th grade moved into the building in July 2025. The 18:1 ratio is Niche's via Stacker (the profile gives a district-wide 14:1 and average class size 22). The profile itself says U.S. News ranked it #2 in Utah in 2026; the U.S. News list read here shows #3."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus, concurrent enrollment Math 1010, 1030, 1040 and 1050 with UVU. No course beyond AP Calculus BC in the 2026-27 catalog.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1784737946/pcschoolsus/yemvtyhcajamjdtlymfg/26-27_PCHS_Catalog_July2026.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "UHSAA 4A team in the state bracket all three sanctioned seasons: No. 11 seed in 2024 (16-9), No. 16 in 2025 (8-10), No. 21 in 2026 (8-15), losing 3-1 to Murray in the 2026 first round. Boys/Girls Volleyball is on the profile's UHSAA sports list.",
+    "source": "https://www.uhsaa.org/rpi/boysvolleyball/2026/4A.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choir, band, jazz band, orchestra, percussion ensemble, extracurricular marching band, theatre (including a Theatre Productions Conservatory course and technical theatre), ceramics and AP studio art; AP Music Theory. The profile reports superior ratings at region and state festivals and UMEA All-State selections.",
+    "source": "https://resources.finalsite.net/images/v1784737946/pcschoolsus/yemvtyhcajamjdtlymfg/26-27_PCHS_Catalog_July2026.pdf"
+   },
+   "highlights": "Open-enrollment AP program of 30 courses with an 88% pass rate on 2,154 exams in 2026.",
+   "sources": [
+    {
+     "label": "School profile page",
+     "url": "https://pchs.pcschools.us/about-us/pchs-school-profile"
+    },
+    {
+     "label": "PCHS School Profile 2026-27",
+     "url": "https://resources.finalsite.net/images/v1791839371/pcschoolsus/gbxobjhpjpli7lsomujn/PCHSProfile2026-2027.pdf"
+    },
+    {
+     "label": "Course catalog page",
+     "url": "https://pchs.pcschools.us/academics/course-offerings-course-catalog"
+    },
+    {
+     "label": "PCHS Course Catalog 2026-27",
+     "url": "https://resources.finalsite.net/images/v1784737946/pcschoolsus/yemvtyhcajamjdtlymfg/26-27_PCHS_Catalog_July2026.pdf"
+    },
+    {
+     "label": "Advanced Placement page",
+     "url": "https://pchs.pcschools.us/academics/advanced-placement-ap"
+    },
+    {
+     "label": "TownLift: seven 2026 National Merit semifinalists",
+     "url": "https://townlift.com/2025/09/park-city-high-school-celebrates-seven-national-merit-scholarship-semi-finalists/"
+    },
+    {
+     "label": "U.S. News Utah rankings, archived 2026-12-08",
+     "url": "https://web.archive.org/web/20261208031012/https://www.usnews.com/education/best-high-schools/utah/rankings"
+    },
+    {
+     "label": "Niche 2027 Utah public high schools via Stacker",
+     "url": "https://www.stacker.com/utah/best-public-high-schools-utah"
+    },
+    {
+     "label": "UHSAA 2024 4A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2024/4Abracketandrpi.pdf"
+    },
+    {
+     "label": "UHSAA 2025 4A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2025/4Abracketandrpi.pdf"
+    },
+    {
+     "label": "UHSAA 2026 4A boys volleyball bracket and rankings",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/4A.pdf"
+    },
+    {
+     "label": "Deseret News 2026 boys volleyball state tournament results",
+     "url": "https://www.deseret.com/sports/2026/04/29/high-school-boys-volleyball-6a-5a-4a-3a-2a-1a-state-tournament-schedules/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "satAvg",
+     "actAvg",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "usNewsRank",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "tuition",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ut-corner-canyon-high-school",
+   "name": "Corner Canyon High School",
+   "state": "UT",
+   "city": "Draper",
+   "metro": "Salt Lake City",
+   "website": "https://cchs.canyonsdistrict.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Canyons School District boundary school serving Draper; district transfer applications accepted.",
+   "enrollment": 2437,
+   "enrollmentHS": 2437,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition (course and activity fees apply)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school, and none were found in a named news or data source.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 26,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2024,
+     "source": "https://www.canyonsdistrict.org/general-news/recognizing-26-csds-2025-national-merit-scholarship-semifinalists/"
+    },
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#6 Best Public High School in Utah (Niche 2027, via Stacker)",
+    "usNewsRank": "#5 in Utah, #1,034 National (2026-27)",
+    "text": "Level 3 on Niche: #6 on the 2027 Best Public High Schools in Utah list. No ACT or SAT average was found. A Canyons District release published 21 September 2023 lists 5 National Merit semifinalists (class of 2024); nothing newer was found. The school's two AP lists differ (the About page adds English, art and music theory courses to the student center's list of about 20), so no AP count is recorded; the About page's AP result (814 students, 1,257 exams, 78% at 3+) is from 2020-21. Enrollment 2,437 is from U.S. News and Niche; 26:1 is Niche's via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; concurrent enrollment Math 1030, 1040, 1050 and 1060 (SLCC). No course beyond AP Calculus BC on the school's AP and 2026-27 concurrent enrollment lists; a full course catalog was not found.",
+    "via": null,
+    "source": "https://ccstudentcenter.weebly.com/college-credit-in-high-school.html"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "UHSAA 6A team in the state bracket all three sanctioned seasons: No. 10 seed in 2024 (13-12), No. 9 in 2025 (13-7), No. 6 in 2026 (10-7). In 2026 it beat Riverton 3-1 in the second round and lost 3-0 to Lone Peak in the quarterfinals.",
+    "source": "https://www.deseret.com/sports/2026/04/29/high-school-boys-volleyball-6a-5a-4a-3a-2a-1a-state-tournament-schedules/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "The 2026-27 fee schedule lists band, symphonic band, wind symphony, jazz band, percussion ensemble, orchestra, several choirs, madrigals, drama and dance company. The staff directory has performing arts and visual arts departments. Stages a fall musical (Disney's 'Frozen', November 2026) and lists AP Music Theory, AP Art History and AP Studio Art.",
+    "source": "https://feeschedules.canyonsdistrict.org/#/Home?schoolId=711"
+   },
+   "highlights": "Large Draper high school ranked fifth in Utah by U.S. News for 2026-27.",
+   "sources": [
+    {
+     "label": "About Us (enrollment, AP list, 2020-21 AP results)",
+     "url": "https://cchs.canyonsdistrict.org/about-us-2/"
+    },
+    {
+     "label": "Student Center: college credit in high school (AP list)",
+     "url": "https://ccstudentcenter.weebly.com/college-credit-in-high-school.html"
+    },
+    {
+     "label": "2026-27 concurrent enrollment and AP courses document",
+     "url": "https://ccstudentcenter.weebly.com/uploads/4/7/5/4/47549561/2026-2027_ap-ce_courses.docx"
+    },
+    {
+     "label": "Canyons District National Merit semifinalists by school (published 2023-09-21)",
+     "url": "https://www.canyonsdistrict.org/general-news/recognizing-26-csds-2025-national-merit-scholarship-semifinalists/"
+    },
+    {
+     "label": "Canyons District: fall musicals, November 2026",
+     "url": "https://www.canyonsdistrict.org/general-news/the-stage-is-set-for-canyons-high-school-fall-musicals/"
+    },
+    {
+     "label": "U.S. News Utah rankings, archived 2026-12-08",
+     "url": "https://web.archive.org/web/20261208031012/https://www.usnews.com/education/best-high-schools/utah/rankings"
+    },
+    {
+     "label": "Niche 2027 Utah public high schools via Stacker",
+     "url": "https://www.stacker.com/utah/best-public-high-schools-utah"
+    },
+    {
+     "label": "UHSAA 2024 6A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2024/6Abracketandrpi.pdf"
+    },
+    {
+     "label": "UHSAA 2025 6A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2025/6Abracketandrpi.pdf"
+    },
+    {
+     "label": "UHSAA 2026 6A boys volleyball bracket and RPI",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/6A.pdf"
+    },
+    {
+     "label": "Deseret News 2026 boys volleyball state tournament results",
+     "url": "https://www.deseret.com/sports/2026/04/29/high-school-boys-volleyball-6a-5a-4a-3a-2a-1a-state-tournament-schedules/"
+    },
+    {
+     "label": "Fee schedule 2026-27 (performing groups)",
+     "url": "https://feeschedules.canyonsdistrict.org/#/Home?schoolId=711"
+    },
+    {
+     "label": "Staff directory",
+     "url": "https://csdstaff.canyonsdistrict.org/#/ViewDirectory?Slug=cchs"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: added arts level 2 from the 2026-27 school fee schedule"
+    ],
+    "confirmed": [
+     "hsm",
+     "nationalMerit",
+     "nicheRank",
+     "usNewsRank",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "tuition"
+    ]
+   }
+  },
+  {
+   "id": "ut-utah-county-academy-of-sciences",
+   "name": "Utah County Academy of Sciences (UCAS)",
+   "state": "UT",
+   "city": "Orem",
+   "metro": "Provo-Orem",
+   "website": "https://www.ucas-edu.net",
+   "control": "public",
+   "kind": "Charter (early college)",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Public early-college charter partnered with Utah Valley University; admission by application (the school's FAQ has a lottery section, which was not read in detail).",
+   "enrollment": 505,
+   "enrollmentHS": 505,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public charter; no tuition. The school says it pays for students' UVU college classes."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school, and none were found in a named news or data source.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 21,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Utah (Niche 2027, via Stacker)",
+    "usNewsRank": "#19 in Utah, #2,674 National (2026-27)",
+    "text": "Level 3 on Niche: #1 on the 2027 Best Public High Schools in Utah list (A+). No ACT/SAT average or National Merit count was found. The program is concurrent enrollment with Utah Valley University rather than AP: the school's early-college page says 85% of 2026 graduates earned a UVU associate degree (its home page says 77% and its UVU partnership page 83%, neither with a year) and the home page says the average student graduates with 64 college credits. Enrollment 505 and 21:1 are Niche's via Stacker (U.S. News lists 510; the school's home page says 25:1)."
+   },
+   "math": {
+    "level": 1,
+    "courses": "On campus: Math 1010, Math 1050 and Math 1060 (Trigonometry) as concurrent enrollment; the catalog says 'Math courses beyond Math 1060 are offered at UVU'. UVU's UCAS pathways page shows MATH 1210 Calculus I. Rated on Calculus I because that is the highest course the pages name; UCAS students may take further UVU math, but none was documented.",
+    "via": "concurrent enrollment at Utah Valley University",
+    "source": "https://vahara-04-public.s3.us-west-2.amazonaws.com/media/83135/Course-Descriptions.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": null,
+    "text": "Could not determine: the school publishes no sports list. Its clubs page mentions only student-led lunchtime groups (volleyball among them), and UCAS is not in the 2026 UHSAA boys volleyball rankings.",
+    "source": "https://www.ucas-edu.net/clubs-organizations"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Limited: the 2024-25 course descriptions list Art 1010 (concurrent enrollment) toward a 1.0-credit fine arts requirement; no band, choir, orchestra or theatre courses appear.",
+    "source": "https://vahara-04-public.s3.us-west-2.amazonaws.com/media/83135/Course-Descriptions.pdf"
+   },
+   "highlights": "Early-college STEM charter where most graduates leave with a UVU associate degree alongside the diploma.",
+   "sources": [
+    {
+     "label": "School home page",
+     "url": "https://www.ucas-edu.net/"
+    },
+    {
+     "label": "An Early College High School",
+     "url": "https://www.ucas-edu.net/an-early-college-high-school"
+    },
+    {
+     "label": "UVU partnership",
+     "url": "https://www.ucas-edu.net/uvu-partnership"
+    },
+    {
+     "label": "Graduation requirements and course descriptions page",
+     "url": "https://www.ucas-edu.net/graduation-requirements-course-descriptions"
+    },
+    {
+     "label": "UCAS course descriptions 2024-25",
+     "url": "https://vahara-04-public.s3.us-west-2.amazonaws.com/media/83135/Course-Descriptions.pdf"
+    },
+    {
+     "label": "UVU pathways for UCAS students",
+     "url": "https://www.uvu.edu/pathways/ucas/"
+    },
+    {
+     "label": "Clubs and groups",
+     "url": "https://www.ucas-edu.net/clubs-organizations"
+    },
+    {
+     "label": "FAQ",
+     "url": "https://www.ucas-edu.net/faq"
+    },
+    {
+     "label": "U.S. News Utah rankings, archived 2026-12-08",
+     "url": "https://web.archive.org/web/20261208031012/https://www.usnews.com/education/best-high-schools/utah/rankings"
+    },
+    {
+     "label": "Niche 2027 Utah public high schools via Stacker",
+     "url": "https://www.stacker.com/utah/best-public-high-schools-utah"
+    },
+    {
+     "label": "UHSAA 2026 2A boys volleyball bracket and rankings",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/2A.pdf"
+    },
+    {
+     "label": "UHSAA 2026 3A boys volleyball bracket and rankings",
+     "url": "https://www.uhsaa.org/rpi/boysvolleyball/2026/3A.pdf"
+    }
+   ],
+   "dated": [
+    "math",
+    "arts"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.text: noted that the school's own pages give three different associate-degree rates (85% for 2026, 77%, 83%)"
+    ],
+    "confirmed": [
+     "hsm",
+     "nicheRank",
+     "usNewsRank",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "tuition",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ut-intech-collegiate-academy",
+   "name": "InTech Collegiate Academy",
+   "state": "UT",
+   "city": "Logan",
+   "metro": "Logan",
+   "website": "https://intechacademy.org",
+   "control": "public",
+   "kind": "Charter (early college STEM)",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Public charter; random enrollment lottery each year when applicants exceed seats, with a waiting list.",
+   "enrollment": 194,
+   "enrollmentHS": 145,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public charter; no tuition. For early-college courses at Utah State University, USU gives a 50% tuition scholarship and InTech funds the rest for at least one class a semester."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school, and none were found in a named news or data source.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Lottery; rate not published",
+    "source": "https://intechacademy.org/lottery-faq"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Utah (Niche 2027, via Stacker)",
+    "usNewsRank": "#8 in Utah, #1,332 National (2026-27)",
+    "text": "Level 3 on Niche: #3 on the 2027 Best Public High Schools in Utah list (A+). The school's home page gives its average ACT only as '25+', so no exact ACT average is recorded; no SAT average or National Merit count was found. The school offers 'a select number' of AP and concurrent enrollment courses plus early-college enrollment at Utah State University, and requires 4.0 credits of advanced/STEM coursework beyond the state minimum. Enrollment 194 and 17:1 are Niche's via Stacker; 145 in grades 9-12 is from U.S. News."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB or BC, CE Math 1050, CE Math 1060, CE Stats 1040 on the school's graduation requirements list. Qualified students can also enroll at Utah State University, but no specific higher math course is documented.",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1rCtOwYD1C9wO95JgedY8sGt3QgzsUryXth3UILwB5yk/edit?usp=sharing"
+   },
+   "math8": {
+    "level": null,
+    "text": "Junior high math placement was not found.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No school sports teams: the clubs page says students 'have the opportunity to participate in athletics and performing arts at their district schools'; the only competitive teams it lists are clubs such as E-Sports and VEX Robotics.",
+    "source": "https://intechacademy.org/clubs-internships"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Limited: fine arts credit comes from Art Foundations, Social Dance, concurrent enrollment MUSC 1010 and ART 1010, or independent art study; the school points students to district schools for performing arts.",
+    "source": "https://docs.google.com/document/d/1rCtOwYD1C9wO95JgedY8sGt3QgzsUryXth3UILwB5yk/edit?usp=sharing"
+   },
+   "highlights": "STEM charter of under 200 students sharing a campus with Bridgerland Technical College, where students can earn 60+ college credits.",
+   "sources": [
+    {
+     "label": "School home page",
+     "url": "https://intechacademy.org/"
+    },
+    {
+     "label": "Early college / college credit",
+     "url": "https://intechacademy.org/college-credit"
+    },
+    {
+     "label": "Counseling page (links graduation requirements)",
+     "url": "https://intechacademy.org/counseling"
+    },
+    {
+     "label": "Graduation requirements",
+     "url": "https://docs.google.com/document/d/1rCtOwYD1C9wO95JgedY8sGt3QgzsUryXth3UILwB5yk/edit?usp=sharing"
+    },
+    {
+     "label": "Clubs and internships (athletics at district schools)",
+     "url": "https://intechacademy.org/clubs-internships"
+    },
+    {
+     "label": "Lottery FAQ",
+     "url": "https://intechacademy.org/lottery-faq"
+    },
+    {
+     "label": "Our mission (grades 7-12)",
+     "url": "https://intechacademy.org/our-mission"
+    },
+    {
+     "label": "U.S. News Utah rankings, archived 2026-12-08",
+     "url": "https://web.archive.org/web/20261208031012/https://www.usnews.com/education/best-high-schools/utah/rankings"
+    },
+    {
+     "label": "U.S. News 2026-27 Utah top 10 (Salt Lake Tribune)",
+     "url": "https://sltrib.com/news/education/2026/08/18/utahs-best-high-schools-2026-27"
+    },
+    {
+     "label": "Niche 2027 Utah public high schools via Stacker",
+     "url": "https://www.stacker.com/utah/best-public-high-schools-utah"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "website and source URLs: intechchs.org now redirects to intechacademy.org; URLs updated",
+     "volleyball.text: removed the claim about a student review saying there are no sports teams, which is not on the pages opened; level 0 stands on the clubs page statement",
+     "academics.text: added the school's published \"25+\" average ACT (a floor, so actAvg stays null)"
+    ],
+    "confirmed": [
+     "hsm",
+     "nicheRank",
+     "usNewsRank",
+     "enrollment",
+     "enrollmentHS",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "tuition",
+     "grades",
+     "arts"
+    ]
+   }
+  }
+ ]
+}

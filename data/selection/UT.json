@@ -1,0 +1,89 @@
+{
+  "state": "UT",
+  "target": 10,
+  "schools": [
+    {
+      "name": "Waterford School",
+      "city": "Sandy",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Utah (A+, 1,100 students PK-12, 7:1, via Stacker/AOL). The school's 'Class of 2026 - By the Numbers' page reports 74 graduates and 12 National Merit Finalists (about 16% of the class). Its 2026 acceptance/matriculation list shows a matriculation at MIT, an acceptance (not matriculating) at Harvard, and Stanford absent; matriculations also include Caltech, Princeton, Columbia, Cornell (2), Penn (3), Duke and UChicago. The school's four-year matriculation history for the classes of 2022-2025 lists Harvard, Stanford and MIT (no per-college counts published)."
+    },
+    {
+      "name": "Rowland Hall",
+      "city": "Salt Lake City",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Utah (A+, 1,022 students PK-12, 8:1, via Stacker/AOL). College Transitions' tally of the school's class lists for 2022-2026 shows 2 enrolled at Harvard, 2 at Stanford and 2 at MIT out of 345 enrollments, plus 20 at the other seven Ivies (the tally notes the lists may not include every graduate). The school's class of 2026 post, as reported in search results (the page itself returned 403), cites 71 graduates and 5 National Merit semifinalists."
+    },
+    {
+      "name": "West High School",
+      "city": "Salt Lake City",
+      "control": "public",
+      "why": "Salt Lake City School District school with an IB Diploma Programme. Its own 'IB Student Success' page reports twelve 2026 National Merit Scholarship finalists, eleven 2026 U.S. Presidential Scholars candidates, a 2026 Regeneron Science Talent Search Scholar, and a 2026 IB Diploma cohort of 63 students with 79% awarded the diploma. #14 on Niche's 2027 Best Public High Schools in Utah (A, 2,503 students, via Stacker). College acceptances are published only in linked PDF reports that were not opened; no Harvard/Stanford/MIT count was verified."
+    },
+    {
+      "name": "Hillcrest High School",
+      "city": "Midvale",
+      "control": "public",
+      "why": "Canyons School District school with an IB programme. A Canyons District release (published September 2023, titled for the '2025' program) lists 13 National Merit semifinalists at Hillcrest, the most of the district's five high schools. The school's IB page says the IB class of 2026 was accepted to 93 institutions with $7,929,696 in scholarships; it names no colleges. Not in the U.S. News 2026-27 Utah top 10 or Niche's 2027 public top 25, so the placement rests on the National Merit count and IB programme. Dated: no semifinalist count newer than the September 2023 release was found."
+    },
+    {
+      "name": "Skyline High School",
+      "city": "Millcreek",
+      "control": "public",
+      "why": "#2 in Utah in the U.S. News 2026-27 Best High Schools rankings (Deseret News and Salt Lake Tribune, August 2026), the highest-ranked traditional district school, and #9 on Niche's 2027 Best Public High Schools in Utah (A, 2,186 students, 27:1, via Stacker). Granite School District. No National Merit count newer than 2021 and no Harvard/Stanford/MIT data were found."
+    },
+    {
+      "name": "Karl G. Maeser Preparatory Academy",
+      "city": "Lindon",
+      "control": "public",
+      "why": "Charter school ranked #1 in Utah and #399 nationally (#84 among charters) in the U.S. News 2026-27 rankings (Salt Lake Tribune, Deseret News), and #2 on Niche's 2027 Best Public High Schools in Utah (A+, 656 students, 18:1, via Stacker). No National Merit count, test averages or Harvard/Stanford/MIT data were found."
+    },
+    {
+      "name": "Park City High School",
+      "city": "Park City",
+      "control": "public",
+      "why": "#3 in Utah in the U.S. News 2026-27 rankings (Deseret News, Salt Lake Tribune) and #7 on Niche's 2027 Best Public High Schools in Utah (A, 1,177 students, 18:1, via Stacker). Seven seniors were named semifinalists in the 2026 National Merit Scholarship Program (TownLift, September 2025). No Harvard/Stanford/MIT data were found."
+    },
+    {
+      "name": "Corner Canyon High School",
+      "city": "Draper",
+      "control": "public",
+      "why": "#5 in Utah in the U.S. News 2026-27 rankings (Deseret News, Salt Lake Tribune) and #6 on Niche's 2027 Best Public High Schools in Utah (A, 2,437 students, 26:1, via Stacker). The Canyons District release published September 2023 lists 5 National Merit semifinalists. No Harvard/Stanford/MIT data were found."
+    },
+    {
+      "name": "Utah County Academy of Sciences (UCAS)",
+      "city": "Orem",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Utah (A+, 505 students, 21:1, via Stacker). Early-college charter. Not in the U.S. News 2026-27 Utah top 10; rests on the Niche ranking alone. No National Merit or Harvard/Stanford/MIT data were found."
+    },
+    {
+      "name": "InTech Collegiate Academy",
+      "city": "Logan",
+      "control": "public",
+      "why": "#3 on Niche's 2027 Best Public High Schools in Utah (A+, 194 students, 17:1, via Stacker) and #8 in Utah in the U.S. News 2026-27 rankings (Deseret News, Salt Lake Tribune). Early-college charter. No National Merit or Harvard/Stanford/MIT data were found."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Utah High School Activities Association (UHSAA)",
+    "since": "2023-24 school year (first sanctioned season spring 2024); approved by the UHSAA board of trustees in March 2022",
+    "season": "Spring",
+    "note": "KSL reported the UHSAA board vote of March 2022 to sanction boys volleyball as a spring sport starting in the 2023-24 academic year. The 2026 state tournaments (May 7-9, 2026, UCCU Center, Orem) were described by KSL as the third season of the sanctioned sport, with titles in five classifications: 6A Lehi over Bingham, 5A Bountiful over Wasatch, 4A Mountain View over Desert Hills, 3A Morgan over Ogden, 2A Salt Lake Academy over American Heritage.",
+    "source": "https://www.ksl.com/article/50375609/it-was-euphoria-why-uhsaa-sanctioned-boys-volleyball-as-5th-new-sport-since-2016"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Utah (via Stacker on AOL)", "url": "https://www.aol.com/best-private-high-schools-utah-174022773.html" },
+    { "label": "Niche 2027 Best Public High Schools in Utah (via Stacker)", "url": "https://www.stacker.com/utah/best-public-high-schools-utah" },
+    { "label": "U.S. News 2026-27 Utah top 10 (Deseret News, Aug 2026)", "url": "https://www.deseret.com/education/2026/08/19/maeser-prep-top-high-school-utah/" },
+    { "label": "U.S. News 2026-27 Utah top 10 with Maeser national rank (Salt Lake Tribune, Aug 2026)", "url": "https://sltrib.com/news/education/2026/08/18/utahs-best-high-schools-2026-27" },
+    { "label": "Waterford Class of 2026 - By the Numbers", "url": "https://waterfordschool.org/class-of-2026-by-the-numbers/" },
+    { "label": "Waterford college counseling: matriculation history 2022-2025", "url": "https://waterfordschool.org/our-school/college-counseling/" },
+    { "label": "College Transitions: Rowland Hall matriculation 2022-2026", "url": "https://www.collegetransitions.com/blog/rowland-hall-college-matriculation-2022-2026/" },
+    { "label": "West High IB Student Success (2026 National Merit finalists, IB results)", "url": "https://west.slcschools.org/ib-student-success" },
+    { "label": "Canyons District National Merit semifinalists by school (published Sept 2023)", "url": "https://www.canyonsdistrict.org/general-news/recognizing-26-csds-2025-national-merit-scholarship-semifinalists/" },
+    { "label": "Hillcrest High IB page (class of 2026 acceptances)", "url": "https://hhs.canyonsdistrict.org/ib/" },
+    { "label": "Park City High: seven 2026 National Merit semifinalists (TownLift)", "url": "https://townlift.com/2025/09/park-city-high-school-celebrates-seven-national-merit-scholarship-semi-finalists/" },
+    { "label": "KSL: 2026 boys volleyball state championships, all classifications", "url": "https://www.ksl.com/article/51496220/high-school-boys-volleyball-championships-highlights-from-every-state-classification" }
+  ],
+  "notes": "Niche's own pages returned 403; both Niche lists were read through Stacker's 2027-edition republications. No statewide school-by-school National Merit list was found for the 2026 or 2027 programs; per-school counts come from individual school, district and press pages and cover different years (Waterford and West: 2026 finalists; Park City: 2026 semifinalists; Hillcrest and Corner Canyon: a district release published September 2023). Harvard/Stanford/MIT evidence exists only for Waterford and Rowland Hall; none was verified for any public school. The order is a judgement across these sources, not a single published ranking: the two independents lead on published matriculation and National Merit density, West and Hillcrest follow on National Merit counts and IB programmes, and the rest follow on U.S. News and Niche rank. UCAS rests on one ranking. Considered and left out: Wasatch Academy, Mount Pleasant (Niche #3 private, the state's boarding school; no academic or matriculation data verified), Juan Diego Catholic (Niche #4 private), Saint Joseph Catholic, Ogden (Niche #5 private), Judge Memorial Catholic (Niche #6 private), American Preparatory Academy Draper (U.S. News #4, Niche #25 public), Academy for Math, Engineering & Science (U.S. News #6, Niche #12 public), Itineris Early College (U.S. News #7, Niche #5 public), NUAMES (Niche #4 public), Timpview (U.S. News #9), Crimson Cliffs (U.S. News #10), Brighton (6 semifinalists in the September 2023 Canyons release), Beehive Science & Technology Academy (U.S. News #11, Niche #10 public), Lone Peak, Bingham, Davis."
+}
