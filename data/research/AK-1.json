@@ -1,0 +1,1013 @@
+{
+  "state": "AK",
+  "part": 1,
+  "schools": [
+    {
+      "id": "ak-west-anchorage-high-school",
+      "name": "West Anchorage High School",
+      "state": "AK",
+      "city": "Anchorage",
+      "metro": "Anchorage",
+      "website": "https://west.asdk12.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Anchorage School District high school; the Russian and Spanish immersion strands are filled by district lottery and the Highly Gifted program is for students in the top 2% on nationally normed tests",
+      "enrollment": 1759,
+      "enrollmentHS": 1759,
+      "gradClassSize": 377,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2025-26 school profile has no college matriculation list; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 22,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 6,
+          "year": 2026,
+          "source": "https://resources.finalsite.net/images/v1757549648/asdk12org/dkl2elfumqipem94htk2/WestProfile25-26.pdf"
+        },
+        "apCount": 12,
+        "nicheGrade": "A",
+        "nicheRank": "#4 Best Public High School in Alaska (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (#4 public high school in Alaska on the 2027 list, grade A). The school profile for 2025-26 reports 6 National Merit semifinalists in a class of 377 (about 1.6%), 33 IB courses and 12 AP courses, and 304 AP exams in 2024-25 with an average score of 3.6 and 83% scoring 3 or higher. IB World School offering the IB Diploma Programme. No SAT or ACT average is published. U.S. News pages timed out or were blocked in this session, so no U.S. News rank is recorded. Niche.com itself was blocked (bot wall); the Niche grade and state rank are taken from Stacker's republication of the Niche 2027 list."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, IB Math Analysis I (SL) and II (HL), IB Math Applications",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1757549648/asdk12org/dkl2elfumqipem94htk2/WestProfile25-26.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's sports page and 2025-26 profile list a single Volleyball team, which in Alaska is the ASAA girls' sport (the ASAA handbook lists only \"Volleyball (Girls & Mix Six)\"). No boys' volleyball team is listed.",
+        "source": "https://west.asdk12.org/sports-activities/sports"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, orchestra and choir teachers plus art and digital art/photography on the staff list; IB Music, IB Visual Arts and IB Dance courses; DanceWest program; Drama Club / West Theatre and a Thespian Society.",
+        "source": "https://west.asdk12.org/staff/classroom-teachers"
+      },
+      "highlights": "Alaska's IB Diploma high school in Anchorage, with 33 IB courses, a Highly Gifted program and Russian and Spanish immersion strands.",
+      "sources": [
+        {
+          "label": "West school profile 2025-26 (enrollment, class of 2026, National Merit, AP/IB lists, sports)",
+          "url": "https://resources.finalsite.net/images/v1757549648/asdk12org/dkl2elfumqipem94htk2/WestProfile25-26.pdf"
+        },
+        {
+          "label": "West school profile page",
+          "url": "https://west.asdk12.org/school-info/school-profile-2024-2025"
+        },
+        {
+          "label": "West sports page",
+          "url": "https://west.asdk12.org/sports-activities/sports"
+        },
+        {
+          "label": "West classroom teachers (band, orchestra, choir, art)",
+          "url": "https://west.asdk12.org/staff/classroom-teachers"
+        },
+        {
+          "label": "West clubs",
+          "url": "https://west.asdk12.org/sports-activities/clubs"
+        },
+        {
+          "label": "West IB Diploma Programme page",
+          "url": "https://west.asdk12.org/academics/international-baccalaureate"
+        },
+        {
+          "label": "ASD 2026-27 High School Program of Studies (math course ceiling)",
+          "url": "https://resources.finalsite.net/images/v1787006100/asdk12org/eac5ocjkjhhgkw7izyqd/HS_POS_Accessible.pdf"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Alaska (via Stacker, Oct 16 2026)",
+          "url": "https://stacker.com/stories/alaska/best-public-high-schools-alaska"
+        },
+        {
+          "label": "ASAA 2025-26 Handbook: Volleyball (Girls & Mix Six)",
+          "url": "https://asaa.org/wp-content/uploads/handbook/2026handbook/asaa/complete/2025-2026-ASAA-Handbook.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (2025-26 profile re-read: no matriculation list, nulls correct)",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "arts",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "selective"
+        ],
+        "notes": "No web search was available in this verification session (search budget exhausted), so no independent search for Harvard/Stanford/MIT news reports could be run; hsm stays as the cited documents support it."
+      }
+    },
+    {
+      "id": "ak-steller-secondary-school",
+      "name": "Steller Secondary School",
+      "state": "AK",
+      "city": "Anchorage",
+      "metro": "Anchorage",
+      "website": "https://steller.asdk12.org",
+      "control": "public",
+      "kind": "Alternative public (lottery)",
+      "religion": null,
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Anchorage School District lottery school of choice; students must keep a 2.0 GPA to stay in the program",
+      "enrollment": 305,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school profile or matriculation list was found on the school site; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 20,
+      "admitRate": {
+        "pct": null,
+        "note": "Admission by district lottery; rate not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A",
+        "nicheRank": "#5 Best Public High School in Alaska (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (#5 public high school in Alaska on the 2027 list, grade A). Self-directed alternative program: students complete three \"Passages\" projects and two \"Intensives\" a year. The spring 2027 course list shows one AP course (AP Computer Science Principles). No SAT, ACT or National Merit figures were found. Enrollment (305) and ratio (20:1) are Niche figures via Stacker. U.S. News pages timed out or were blocked in this session, so no U.S. News rank is recorded. Niche.com itself was blocked (bot wall); the Niche grade and state rank are taken from Stacker's republication of the Niche 2027 list."
+      },
+      "math": {
+        "level": 1,
+        "courses": "Algebra I, Geometry, Algebra II, Pre-Calculus, Calculus (not labeled AP). The district also lists AP Calculus AB and BC online through AKChoice Virtual, but Steller's own course list stops at Calculus.",
+        "via": null,
+        "source": "https://steller.asdk12.org/students/academics/course-descriptions"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Middle school math placement is by teacher recommendation and MAP scores; Algebra I is open to grades 7-12 and Geometry to grades 7-11.",
+        "source": "https://steller.asdk12.org/students/academics/course-descriptions"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Steller fields no interscholastic teams of its own; under the ASD activities handbook, alternative-school students designate a district high school as their School of Eligibility. The district's only volleyball is the ASAA girls' sport, so there is no boys' volleyball.",
+        "source": "https://resources.finalsite.net/images/v1783702161/asdk12org/enw9ldsorq2eeeov3ldi/HS-Activities_Accessible.pdf"
+      },
+      "arts": {
+        "level": 1,
+        "text": "Band, Orchestra, Art Studio and a Music Entertainment Technology class on the spring 2027 course list; no choir or theater course is listed.",
+        "source": "https://steller.asdk12.org/students/academics/course-descriptions"
+      },
+      "highlights": "Small lottery-admission alternative school (grades 6-12) built around self-directed learning, student-designed \"Passages\" and twice-yearly Intensives.",
+      "sources": [
+        {
+          "label": "Steller course descriptions page (2nd semester 2026-27)",
+          "url": "https://steller.asdk12.org/students/academics/course-descriptions"
+        },
+        {
+          "label": "Steller course descriptions document embedded on that page",
+          "url": "https://docs.google.com/document/d/e/2PACX-1vT1_NF4QBiGLIWxZDsWsKnG-bv3BYGjXQLhj1AoaY5Ttu0p0z7GFp1jimpTrjploOc-MBHFlCKESXRT/pub?embedded=true"
+        },
+        {
+          "label": "Steller: About (philosophy)",
+          "url": "https://steller.asdk12.org/about-steller"
+        },
+        {
+          "label": "ASD 2026-27 High School Program of Studies (Steller description: lottery, grades 6-12, requirements)",
+          "url": "https://resources.finalsite.net/images/v1787006100/asdk12org/eac5ocjkjhhgkw7izyqd/HS_POS_Accessible.pdf"
+        },
+        {
+          "label": "ASD High School Activities Handbook 2026-27 (School of Eligibility rule, sports list)",
+          "url": "https://resources.finalsite.net/images/v1783702161/asdk12org/enw9ldsorq2eeeov3ldi/HS-Activities_Accessible.pdf"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Alaska (via Stacker, Oct 16 2026)",
+          "url": "https://stacker.com/stories/alaska/best-public-high-schools-alaska"
+        },
+        {
+          "label": "ASAA 2025-26 Handbook: Volleyball (Girls & Mix Six)",
+          "url": "https://asaa.org/wp-content/uploads/handbook/2026handbook/asaa/complete/2025-2026-ASAA-Handbook.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "math8",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "selective"
+        ],
+        "notes": "No web search was available in this verification session (search budget exhausted), so no independent search for Harvard/Stanford/MIT news reports could be run; hsm stays as the cited documents support it."
+      }
+    },
+    {
+      "id": "ak-holy-rosary-academy",
+      "name": "Holy Rosary Academy",
+      "state": "AK",
+      "city": "Anchorage",
+      "metro": "Anchorage",
+      "website": "https://hraak.org",
+      "control": "private",
+      "kind": "Catholic",
+      "religion": "Catholic (independent, classical)",
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 139,
+      "enrollmentHS": 37,
+      "gradClassSize": 10,
+      "tuition": {
+        "day": 8600,
+        "boarding": null,
+        "lower": 8600,
+        "year": "2026-27",
+        "note": "K-12 tuition is $8,600; Pre-K is $11,000. Families must also take part in the CARS fundraising and volunteer program (pledges, auction, raffle and share hours) or pay the dollar equivalent. Sibling discounts apply."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 academic profile gives only \"a sample\" of colleges attended, with no counts; Harvard, Stanford and MIT are not on it. Because the list is a sample, this is recorded as not published rather than zero.",
+        "source": null
+      },
+      "classSize": 11,
+      "studentTeacherRatio": 15,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1216,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 0,
+        "nicheGrade": "A",
+        "nicheRank": "#3 Best Private High School in Alaska (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (#3 private high school in Alaska on the 2027 list, grade A). The school's 2026-27 academic profile reports an average SAT of 1216 (633 reading and writing, 583 math) as a five-year average for the classes of 2022-2026, which alone would be level 2. Classical curriculum with no AP courses; every senior earns 3 college credits from The Catholic University of America. Enrollment by grade (139 total, 37 in grades 9-12) and average class size are from Private School Review; Niche lists 211 students, and the school does not publish a count. Niche.com itself was blocked (bot wall); the Niche grade and state rank are taken from Stacker's republication of the Niche 2027 list."
+      },
+      "math": {
+        "level": 1,
+        "courses": "Algebra I, Algebra II, Euclidean Geometry, Advanced Math, Pre-Calculus, Calculus (not AP); math is taken at ability level",
+        "via": null,
+        "source": "https://hraak.org/wp-content/uploads/2026/10/HRA-Academic-Profile-2026-2027.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Junior high (grades 7-8) core studies list \"Saxon Pre-Algebra & Algebra\". The junior high page does not describe placement; the upper school profile says mathematics is taken at ability level.",
+        "source": "https://hraak.org/academics/junior-high-7-8/"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's full sports list is soccer (indoor and outdoor), volleyball, basketball and track and field. The volleyball team is not labeled by gender, and ASAA offers only girls' volleyball and coed Mix Six (three boys and three girls on court) for the smallest schools, so no boys' volleyball team exists.",
+        "source": "https://hraak.org/student-life/"
+      },
+      "arts": {
+        "level": 1,
+        "text": "Choir (two days a week) and drama are mandatory in grades 9-12, with a fine arts elective, full-scale drama productions, an annual art show and a K-12 Festival of Poetry and Song. No band or orchestra is listed.",
+        "source": "https://hraak.org/wp-content/uploads/2026/10/HRA-Academic-Profile-2026-2027.pdf"
+      },
+      "highlights": "Classical Catholic PK-12 academy founded in 1987, with Latin through level V, a publicly defended junior and senior thesis and a 28.5-credit graduation requirement.",
+      "sources": [
+        {
+          "label": "Tuition and school information 2026-27",
+          "url": "https://hraak.org/wp-content/uploads/2026/07/TuitionandSchoolInformation26-27.pdf"
+        },
+        {
+          "label": "Upper School academic profile 2026-27 (SAT, colleges, course list)",
+          "url": "https://hraak.org/wp-content/uploads/2026/10/HRA-Academic-Profile-2026-2027.pdf"
+        },
+        {
+          "label": "College and outcomes page",
+          "url": "https://hraak.org/academics/college-outcomes/"
+        },
+        {
+          "label": "High school (grades 9-12) page",
+          "url": "https://hraak.org/academics/high-school-9-12/"
+        },
+        {
+          "label": "Junior high (grades 7-8) page",
+          "url": "https://hraak.org/academics/junior-high-7-8/"
+        },
+        {
+          "label": "Student life: fine arts and athletics",
+          "url": "https://hraak.org/student-life/"
+        },
+        {
+          "label": "Home page (15:1 student-teacher ratio)",
+          "url": "https://hraak.org/"
+        },
+        {
+          "label": "Private School Review profile (enrollment by grade, class size)",
+          "url": "https://www.privateschoolreview.com/holy-rosary-academy-profile"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Alaska (via Stacker, Sep 29 2026)",
+          "url": "https://stacker.com/stories/alaska/best-private-high-schools-alaska"
+        },
+        {
+          "label": "ASAA 2025-26 Handbook: Volleyball (Girls & Mix Six)",
+          "url": "https://asaa.org/wp-content/uploads/handbook/2026handbook/asaa/complete/2025-2026-ASAA-Handbook.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "math8.text: removed the claim that the junior high page says math is taken at ability level (that sentence is in the upper school profile); level unchanged",
+          "volleyball.text: reworded to state exactly what the school page and ASAA handbook say; level unchanged"
+        ],
+        "confirmed": [
+          "hsm (profile lists only \"a sample\" of colleges, nulls correct)",
+          "tuition",
+          "academics.satAvg",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "academics.apCount",
+          "math",
+          "math8.level",
+          "volleyball.level",
+          "arts",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ],
+        "notes": "No web search was available in this verification session (search budget exhausted), so no independent search for Harvard/Stanford/MIT news reports could be run; hsm stays as the cited documents support it."
+      }
+    },
+    {
+      "id": "ak-south-anchorage-high-school",
+      "name": "South Anchorage High School",
+      "state": "AK",
+      "city": "Anchorage",
+      "metro": "Anchorage",
+      "website": "https://south.asdk12.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Anchorage School District high school",
+      "enrollment": 1341,
+      "enrollmentHS": 1341,
+      "gradClassSize": 333,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2025-26 school profile has no college matriculation list; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 23,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1196,
+        "actAvg": 24.2,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2026,
+          "source": "https://south.asdk12.org/about/south-national-merit-scholars"
+        },
+        "apCount": 15,
+        "nicheGrade": "A-",
+        "nicheRank": "#8 Best Public High School in Alaska (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (#8 public high school in Alaska on the 2027 list, grade A-). The school's College Board Scores page gives SAT 602 reading/writing plus 594 math (1196) and an ACT composite of 24.2 against a state 20.8, but does not say which year the figures are for. 2 National Merit semifinalists in 2025-26 in a class of 333. The 2025-26 profile lists 15 AP courses and a dual-credit Civic Leadership Program. U.S. News pages timed out or were blocked in this session, so no U.S. News rank is recorded. Niche.com itself was blocked (bot wall); the Niche grade and state rank are taken from Stacker's republication of the Niche 2027 list."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Pre-Calculus",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1772754562/asdk12org/rt4lxctfz8hrv7tngbna/SAHSSchoolProfile25261.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's sports list and 2025-26 profile show a single Volleyball team, which in Alaska is the ASAA girls' sport (the ASAA handbook lists only \"Volleyball (Girls & Mix Six)\"). No boys' volleyball team is listed.",
+        "source": "https://south.asdk12.org/sports-activities/sports"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert, Symphonic and Jazz Band; three orchestras (Chamber, Concert, Camerata); Mixed, Concert and Swing Choir; guitar; a theater program; visual arts courses.",
+        "source": "https://south.asdk12.org/sports-activities/music-department"
+      },
+      "highlights": "Large comprehensive Anchorage high school with 15 AP courses and the district's first dual-credit pathway, the Civic Leadership Program.",
+      "sources": [
+        {
+          "label": "South school profile 2025-26 (enrollment, class of 2026, AP list, athletics)",
+          "url": "https://resources.finalsite.net/images/v1772754562/asdk12org/rt4lxctfz8hrv7tngbna/SAHSSchoolProfile25261.pdf"
+        },
+        {
+          "label": "South school profile page",
+          "url": "https://south.asdk12.org/about/south-high-school-profile-24-25"
+        },
+        {
+          "label": "College Board Scores (SAT and ACT averages, year not stated)",
+          "url": "https://south.asdk12.org/about/college-board-scores"
+        },
+        {
+          "label": "South National Merit Scholars by year",
+          "url": "https://south.asdk12.org/about/south-national-merit-scholars"
+        },
+        {
+          "label": "South sports page",
+          "url": "https://south.asdk12.org/sports-activities/sports"
+        },
+        {
+          "label": "South music department",
+          "url": "https://south.asdk12.org/sports-activities/music-department"
+        },
+        {
+          "label": "About SAHS",
+          "url": "https://south.asdk12.org/about"
+        },
+        {
+          "label": "ASD 2026-27 High School Program of Studies",
+          "url": "https://resources.finalsite.net/images/v1787006100/asdk12org/eac5ocjkjhhgkw7izyqd/HS_POS_Accessible.pdf"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Alaska (via Stacker, Oct 16 2026)",
+          "url": "https://stacker.com/stories/alaska/best-public-high-schools-alaska"
+        },
+        {
+          "label": "ASAA 2025-26 Handbook: Volleyball (Girls & Mix Six)",
+          "url": "https://asaa.org/wp-content/uploads/handbook/2026handbook/asaa/complete/2025-2026-ASAA-Handbook.pdf"
+        }
+      ],
+      "dated": [
+        "satAvg",
+        "actAvg"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (2025-26 profile re-read: no matriculation list, nulls correct)",
+          "academics.satAvg (published without a year, kept in dated)",
+          "academics.actAvg (published without a year, kept in dated)",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "tuition",
+          "math",
+          "arts",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ],
+        "notes": "No web search was available in this verification session (search budget exhausted), so no independent search for Harvard/Stanford/MIT news reports could be run; hsm stays as the cited documents support it."
+      }
+    },
+    {
+      "id": "ak-mat-su-career-tech-high-school",
+      "name": "Mat-Su Career & Tech Education High School",
+      "state": "AK",
+      "city": "Wasilla",
+      "metro": "Anchorage",
+      "website": "https://cts.matsuk12.us",
+      "control": "public",
+      "kind": "Career-technical public (lottery)",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Matanuska-Susitna Borough School District school of choice; admission by application and lottery",
+      "enrollment": 705,
+      "enrollmentHS": 705,
+      "gradClassSize": 136,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2025-26 school profile has no college matriculation list; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 17,
+      "admitRate": {
+        "pct": null,
+        "note": "Admission by application and lottery; rate not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 17,
+        "nicheGrade": "A-",
+        "nicheRank": "#6 Best Public High School in Alaska (Niche 2027, via Stacker)",
+        "usNewsRank": "#1 in Alaska in 2022 and 2023, as stated in the school's 2025-26 profile; current rank not verified",
+        "text": "Level 3 on Niche (#6 public high school in Alaska on the 2027 list, grade A-). The school's 2025-26 profile says it offers \"over 17 AP classes\" (it names 16, and the 2026-27 master schedule adds AP Calculus BC), more than 20 dual-enrollment courses and 28 CTE programs in 8 career pathways, and that U.S. News named it the best high school in Alaska in 2022 and 2023. The profile says the school enrolls 800 students; the 705 total and 136 twelfth graders recorded here are 2025 counts from Public School Review. No SAT, ACT or National Merit figures were found. U.S. News pages timed out or were blocked in this session, so no U.S. News rank is recorded. Niche.com itself was blocked (bot wall); the Niche grade and state rank are taken from Stacker's republication of the Niche 2027 list."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Pre-Calculus, College Algebra (dual enrollment)",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1785533804/matsuk12us/cq7uo6cjyhrfeyauwai2/CTHS26-27MasterSchedulePDF.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's site lists activities (career-technical student organizations, robotics, Science Bowl, Battle of the Books, student government) and no athletic teams of its own. ASAA does not sanction boys' volleyball in Alaska.",
+        "source": "https://cts.matsuk12.us/activities"
+      },
+      "arts": {
+        "level": 1,
+        "text": "No band, orchestra, choir or theater courses appear on the school's course list; arts are limited to Cinema as Art, Digital Media, Interior Design and an Art Club.",
+        "source": "https://resources.finalsite.net/images/v1772845370/matsuk12us/kyahqzb9b3cdtljpkyyd/SchoolProfile2025-2026Showcase1.pdf"
+      },
+      "highlights": "Lottery-admission career academy opened in 2007, combining AP courses with 28 career-technical programs across eight pathways.",
+      "sources": [
+        {
+          "label": "CTHS school profile 2025-26 (courses, AP list, admission)",
+          "url": "https://resources.finalsite.net/images/v1772845370/matsuk12us/kyahqzb9b3cdtljpkyyd/SchoolProfile2025-2026Showcase1.pdf"
+        },
+        {
+          "label": "CTHS 2026-27 master schedule (AP Calc AB and BC)",
+          "url": "https://resources.finalsite.net/images/v1785533804/matsuk12us/cq7uo6cjyhrfeyauwai2/CTHS26-27MasterSchedulePDF.pdf"
+        },
+        {
+          "label": "CTHS general information page",
+          "url": "https://cts.matsuk12.us/about-us/general-information"
+        },
+        {
+          "label": "CTHS activities page",
+          "url": "https://cts.matsuk12.us/activities"
+        },
+        {
+          "label": "CTHS student handbook FY27",
+          "url": "https://resources.finalsite.net/images/v1786398884/matsuk12us/a7kas11gs7yxpyagdpg6/FY27StudentHandbook.pdf"
+        },
+        {
+          "label": "Public School Review profile (2025 enrollment by grade, ratio)",
+          "url": "https://www.publicschoolreview.com/mat-su-career-tech-ed-high-school-profile"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Alaska (via Stacker, Oct 16 2026)",
+          "url": "https://stacker.com/stories/alaska/best-public-high-schools-alaska"
+        },
+        {
+          "label": "ASAA 2025-26 Handbook: Volleyball (Girls & Mix Six)",
+          "url": "https://asaa.org/wp-content/uploads/handbook/2026handbook/asaa/complete/2025-2026-ASAA-Handbook.pdf"
+        }
+      ],
+      "dated": [
+        "enrollment",
+        "gradClassSize",
+        "usNewsRank"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (2025-26 profile re-read: no matriculation list, nulls correct)",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "academics.usNewsRank (as the school's own 2022 and 2023 claim only)",
+          "volleyball",
+          "tuition",
+          "math",
+          "arts",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "selective"
+        ],
+        "notes": "No web search was available in this verification session (search budget exhausted), so no independent search for Harvard/Stanford/MIT news reports could be run; hsm stays as the cited documents support it."
+      }
+    },
+    {
+      "id": "ak-mt-edgecumbe-high-school",
+      "name": "Mt. Edgecumbe High School",
+      "state": "AK",
+      "city": "Sitka",
+      "metro": null,
+      "website": "https://www.mehs.us",
+      "control": "public",
+      "kind": "State residential",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "boarding",
+      "selective": "State-run public boarding school for Alaska residents; admission by application, weighing whether a high school program exists in the home community, need for a residential setting, and transcripts and test scores",
+      "enrollment": 422,
+      "enrollmentHS": 422,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": 0,
+        "lower": null,
+        "year": "2026-27",
+        "note": "State-operated public boarding school; the school's Fast Facts \"Cost\" section lists only a $250 annual student activities fee, says the school provides transportation to Sitka in August and home in May, and that students pay for travel home over winter break. No tuition or room-and-board charge is listed."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": null,
+        "mit": null,
+        "window": "2024",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "One class of 2024 graduate was reported by KNOM (June 7, 2024) as accepted to Harvard and Yale and choosing to attend Harvard. This is a single news report, not a school-published matriculation list, so the Harvard figure is a lower bound for that class (at least 1); the school publishes no counts, so Stanford and MIT are unknown.",
+        "source": "https://knom.org/?p=70283"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 17,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 1,
+        "satAvg": 1040,
+        "actAvg": 20,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "B+",
+        "nicheRank": "#22 Best Public High School in Alaska (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 1 rests on Niche's user-reported averages, ACT 20 (85 responses) and SAT 1040 (39 responses), read from an archived Niche page with a 2022 copyright line (exact snapshot date not captured); these are self-reported and dated. No school-published averages or National Merit figures were found, and Niche places the school #22 among Alaska public high schools (2027, grade B+), outside the top 10 needed for level 3. The school says 90% of students go on to four-year colleges or other post-secondary education, that no class is larger than 30, and that qualified students may take up to two tuition-paid courses at the adjoining University of Alaska Southeast campus. Its curriculum overview lists AP Composition & Literature, AP Government and AP Calculus, and the course requirements page also lists AP Biology; the total number of AP courses is not published. Enrollment (422) and ratio (17:1) are Niche figures via Stacker; the school says \"over 400\". U.S. News pages timed out or were blocked in this session, so no U.S. News rank is recorded. The live Niche site was blocked (bot wall); the Niche grade and state rank are taken from Stacker's republication of the Niche 2027 list."
+      },
+      "math": {
+        "level": 1,
+        "courses": "Pre-Algebra, Algebra 1, Geometry, Algebra 2, Pre-Calculus, AP Calculus AB (the posted 2024-25 syllabus is titled \"Advanced Placement Calculus AB\"), Statistics, Financial Math. The course requirements page also lists dual-credit \"UAS Math 151/152\" through the University of Alaska Southeast; no course beyond AP Calculus AB is listed.",
+        "via": null,
+        "source": "https://www.mehs.us/UserFiles/Servers/Server_250684/File/AP%20Calculus%20A&B%20-%20Buck.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's sports are basketball, cheerleading, cross country, Native Youth Olympics, volleyball and wrestling; the volleyball program is the girls' \"Lady Braves\" team. No boys' volleyball team is listed.",
+        "source": "https://www.mehs.us/athletics___activities/sports/volleyball"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band 1 and 2, Choir, Guitar and Ukulele, Art, Drawing & Painting, Ceramics, Northwest Coast Art, Digital Photography and a Drama & Debate course.",
+        "source": "https://www.mehs.us/academics/course_information/course_information/curriculum_overview"
+      },
+      "highlights": "Alaska's state-operated public boarding high school, drawing over 400 students from about 100 communities, most of them Alaska Native students from rural villages.",
+      "sources": [
+        {
+          "label": "About Us (history, demographics, selection criteria, graduation requirements)",
+          "url": "https://www.mehs.us/about_us"
+        },
+        {
+          "label": "Fast Facts (students, cost, class size cap)",
+          "url": "https://www.mehs.us/admissions/fast_facts"
+        },
+        {
+          "label": "Curriculum overview (course list)",
+          "url": "https://www.mehs.us/academics/course_information/course_information/curriculum_overview"
+        },
+        {
+          "label": "Volleyball page (Lady Braves)",
+          "url": "https://www.mehs.us/athletics___activities/sports/volleyball"
+        },
+        {
+          "label": "Athletics & Activities",
+          "url": "https://www.mehs.us/athletics___activities"
+        },
+        {
+          "label": "KNOM, June 2024: Mt. Edgecumbe graduate headed to Harvard",
+          "url": "https://knom.org/?p=70283"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Alaska (via Stacker, Oct 16 2026)",
+          "url": "https://stacker.com/stories/alaska/best-public-high-schools-alaska"
+        },
+        {
+          "label": "ASAA 2025-26 Handbook: Volleyball (Girls & Mix Six)",
+          "url": "https://asaa.org/wp-content/uploads/handbook/2026handbook/asaa/complete/2025-2026-ASAA-Handbook.pdf"
+        },
+        {
+          "label": "Course requirements (course list by department, AP and UAS dual-credit courses)",
+          "url": "https://www.mehs.us/academics/course_information/course_information"
+        },
+        {
+          "label": "AP Calculus AB syllabus 2024-25 (confirms the AP Calculus course is AB)",
+          "url": "https://www.mehs.us/UserFiles/Servers/Server_250684/File/AP%20Calculus%20A&B%20-%20Buck.pdf"
+        },
+        {
+          "label": "Archived Niche page (2022 copyright line): user-reported SAT/ACT averages",
+          "url": "https://web.archive.org/web/2026/https://www.niche.com/k12/mt-edgecumbe-high-school-sitka-ak/"
+        }
+      ],
+      "dated": [
+        "hsm",
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "math.courses: AP Calculus confirmed as AB from the posted syllabus (was \"AB or BC not specified\"); added the dual-credit UAS Math 151/152 listing; source changed to the syllabus; level 1 unchanged",
+          "hsm.floor: set to true and note reworded, because a single news report of one Harvard-bound graduate is a lower bound, not a complete count",
+          "tuition.note: reworded to what the Fast Facts page actually lists",
+          "academics.text: added AP Biology, which the course requirements page lists",
+          "2026-12-31: academics.level null -> 1, satAvg and actAvg from an archived Niche page (user-reported, dated)"
+        ],
+        "confirmed": [
+          "hsm.harvard (KNOM article re-read: 2024 graduate chose to attend Harvard)",
+          "hsm.kind",
+          "hsm.window",
+          "tuition",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "math.level",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "boarding",
+          "selective"
+        ],
+        "notes": "No web search was available in this verification session (search budget exhausted), so no independent search for Harvard/Stanford/MIT news reports could be run; hsm stays as the cited documents support it."
+      }
+    },
+    {
+      "id": "ak-lumen-christi-catholic-high-school",
+      "name": "Lumen Christi Catholic High School",
+      "state": "AK",
+      "city": "Anchorage",
+      "metro": "Anchorage",
+      "website": "https://lumenchristiak.org",
+      "control": "private",
+      "kind": "Catholic",
+      "religion": "Catholic (ministry of St. Benedict Parish)",
+      "grades": "7-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 143,
+      "enrollmentHS": 90,
+      "gradClassSize": 24,
+      "tuition": {
+        "day": 11000,
+        "boarding": null,
+        "lower": 11000,
+        "year": "2026-27",
+        "note": "Yearly tuition is $11,000 per student for grades 7-12 ($15,000 for international students), plus a $100 application fee for new students and a $150 annual re-enrollment fee."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No matriculation list or school profile with college counts was found; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": 18,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": 90,
+        "note": "Acceptance rate as listed on Private School Review (2026-27, school verified)",
+        "source": "https://www.privateschoolreview.com/lumen-christi-high-school-profile"
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1210,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 0,
+        "nicheGrade": "A-",
+        "nicheRank": "#6 Best Private High School in Alaska (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (#6 private high school in Alaska on the 2027 list, grade A-). Private School Review lists an average SAT of 1210 (school-verified 2026-27 profile, not published on the school's own site), which alone would be level 2. The 2026-27 course catalog has no AP courses; honors options, two dual-credit courses with Saint Francis University and UAF online courses are offered. Enrollment by grade, ratio and class size are from Private School Review; Niche lists 132 students and 13:1. Niche.com itself was blocked (bot wall); the Niche grade and state rank are taken from Stacker's republication of the Niche 2027 list."
+      },
+      "math": {
+        "level": 1,
+        "courses": "Algebra I, Geometry, Algebra II, Pre-Calc/Trig, Honors Calculus (not AP)",
+        "via": null,
+        "source": "https://lumenchristiak.org/wp-content/uploads/2026/08/Course-Catalog-2026-2027-1.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "8th grade math is Pre-Algebra or Survey of Algebra, with Algebra I on a case-by-case basis.",
+        "source": "https://lumenchristiak.org/wp-content/uploads/2026/08/Course-Catalog-2026-2027-1.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The 2026-27 handbook lists the high school sports as coed outdoor soccer, girls' volleyball, boys' and girls' basketball, track and cross country, and riflery. Volleyball is girls only at the high school level (coed in junior high).",
+        "source": "https://lumenchristiak.org/wp-content/uploads/2026/08/LCHS-Handbook-2026-2027-2.pdf"
+      },
+      "arts": {
+        "level": 1,
+        "text": "Band is a graded elective two to three times a week with two concerts a year; choir meets once a week to support Mass; art club and drama club run only when offered.",
+        "source": "https://lumenchristiak.org/wp-content/uploads/2026/08/LCHS-Handbook-2026-2027-2.pdf"
+      },
+      "highlights": "Small Catholic school for grades 7-12, founded in 1996, with a house system and an agreement that lets students play sports it does not offer at their zoned Anchorage public high school.",
+      "sources": [
+        {
+          "label": "Parent/Student Handbook 2026-27 (tuition, athletics, band and choir, history)",
+          "url": "https://lumenchristiak.org/wp-content/uploads/2026/08/LCHS-Handbook-2026-2027-2.pdf"
+        },
+        {
+          "label": "Course Catalog 2026-27",
+          "url": "https://lumenchristiak.org/wp-content/uploads/2026/08/Course-Catalog-2026-2027-1.pdf"
+        },
+        {
+          "label": "Academics page",
+          "url": "https://lumenchristiak.org/academics/"
+        },
+        {
+          "label": "Athletics page",
+          "url": "https://lumenchristiak.org/athletic-life-at-lumen/"
+        },
+        {
+          "label": "College credit page",
+          "url": "https://lumenchristiak.org/about/college-credit/"
+        },
+        {
+          "label": "About Us (grades 7-12, accreditation)",
+          "url": "https://lumenchristiak.org/about/"
+        },
+        {
+          "label": "Private School Review profile (enrollment by grade, SAT, ratio, class size, acceptance rate)",
+          "url": "https://www.privateschoolreview.com/lumen-christi-high-school-profile"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Alaska (via Stacker, Sep 29 2026)",
+          "url": "https://stacker.com/stories/alaska/best-private-high-schools-alaska"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (handbook, catalog and Private School Review profile carry no college counts, nulls correct)",
+          "tuition",
+          "academics.satAvg (Private School Review, school-verified profile)",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.level",
+          "academics.apCount",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "admitRate",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ],
+        "notes": "No web search was available in this verification session (search budget exhausted), so no independent search for Harvard/Stanford/MIT news reports could be run; hsm stays as the cited documents support it."
+      }
+    }
+  ]
+}

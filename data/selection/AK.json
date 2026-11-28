@@ -1,0 +1,76 @@
+{
+  "state": "AK",
+  "target": 8,
+  "schools": [
+    {
+      "name": "West Anchorage High School",
+      "city": "Anchorage",
+      "control": "public",
+      "why": "#4 on Niche's 2027 Best Public High Schools in Alaska (A, via Stacker) and the highest-placed comprehensive high school on that list (the three above it are a 186-student charter, a homeschool program and a small village school). IB World School since February 2004 and the only IB high school in the Anchorage School District (Wikipedia). #4 of all Anchorage-metro high schools, public and private, on Stacker's June 2025 Niche list. The district's 2024-25 school profile is reported in search results as listing 6 National Merit semifinalists, but the PDF itself could not be opened this session, so treat that count as unverified. District public 9-12."
+    },
+    {
+      "name": "Steller Secondary School",
+      "city": "Anchorage",
+      "control": "public",
+      "why": "#5 on Niche's 2027 Best Public High Schools in Alaska (A, via Stacker) and #3 of all Anchorage-metro high schools on Stacker's June 2025 Niche list. Public School Review ranks it #1 among Alaska's Blue Ribbon public high schools with 60-64% math and 60-64% reading proficiency, the highest proficiency found for any Alaska school with grades 9-12. Small Anchorage School District alternative/magnet school, grades 6-12, about 305 students."
+    },
+    {
+      "name": "Holy Rosary Academy",
+      "city": "Anchorage",
+      "control": "private",
+      "why": "#3 on Niche's 2027 Best Private High Schools in Alaska (A, via Stacker) and #1 of all Anchorage-metro high schools, public and private, on Stacker's June 2025 Niche list. Highest average SAT of any Alaska private high school on Private School Review (1231, page labeled 2026-27; third-party figure, not school-published). Classical Catholic K-12 day school, 211 students."
+    },
+    {
+      "name": "South Anchorage High School",
+      "city": "Anchorage",
+      "control": "public",
+      "why": "#8 on Niche's 2027 Best Public High Schools in Alaska (A-, via Stacker) and #7 of all Anchorage-metro high schools on Stacker's June 2025 Niche list; the second large comprehensive Anchorage high school after West. US News 2026-27 is reported in search results as ranking it #5 in Alaska, but the US News page timed out and could not be opened, so that rank is unverified. District public 9-12."
+    },
+    {
+      "name": "Mat-Su Career & Tech Education High School",
+      "city": "Wasilla",
+      "control": "public",
+      "why": "#6 on Niche's 2027 Best Public High Schools in Alaska (A-, via Stacker) and #5 of all Anchorage-metro high schools on Stacker's June 2025 Niche list. National Blue Ribbon school; Public School Review lists 35-39% math and 30-34% reading proficiency, 705 students, grades 9-12. US News 2026-27 is reported in search results as ranking it #1 in Alaska (#728 nationally), but the US News page could not be opened, so that rank is unverified. Career-technical focus rather than a classic college-prep school."
+    },
+    {
+      "name": "American Charter Academy",
+      "city": "Wasilla",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Alaska (A, via Stacker) and #2 of all Anchorage-metro high schools on Stacker's June 2025 Niche list. Small K-12 public charter in the Matanuska-Susitna Borough School District; its size (about 186 students K-12 per search results, not opened) means a very small high school, so course breadth needs checking in research."
+    },
+    {
+      "name": "Mt. Edgecumbe High School",
+      "city": "Sitka",
+      "control": "public",
+      "why": "Alaska's state-run public boarding high school and the only Alaska school for which a Harvard matriculation was found: KNOM (June 7, 2024) reports class of 2024 graduate Cash Arrington admitted to Harvard and Yale and attending Harvard. No school-published matriculation list was found for any Alaska school. Niche 2027 places it only #22 among Alaska public high schools (B+, via Stacker), so its case rests on the residential model and that placement, not on average test scores."
+    },
+    {
+      "name": "Lumen Christi Catholic High School",
+      "city": "Anchorage",
+      "control": "private",
+      "why": "#6 on Niche's 2027 Best Private High Schools in Alaska (A-, via Stacker) and #9 of all Anchorage-metro high schools on Stacker's June 2025 Niche list, the second private school there after Holy Rosary. Second-highest average SAT among Alaska private high schools on Private School Review (1210, page labeled 2026-27; third-party figure). Small Catholic school, 132 students."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Alaska School Activities Association (ASAA)",
+    "since": null,
+    "season": "Fall (girls and Mix Six only; 3A/4A August to mid-November, Mix Six/2A September to early December)",
+    "note": "ASAA does not sanction boys' volleyball. The 2025-26 ASAA Handbook lists the sport as 'Volleyball (Girls & Mix Six)' and states that 'Participants on 2A, 3A, 4A teams shall be limited to females'. Boys can only play ASAA volleyball in Mix Six, a coed format (three males and three females on court) for the smallest schools (1-60 students). An Alaska Association of Student Governments resolution passed in fall 2023 (submitted 10/13/23 from Sitka) asked for an ASAA-sanctioned men's volleyball league; no ASAA action adopting it was found, and the 2025-26 handbook is unchanged. No school-run boys' club league was found either. Expect volleyball level 0 for the larger schools here unless a school itself shows a boys' team; small schools may field coed Mix Six teams, which are not boys' volleyball.",
+    "source": "https://asaa.org/wp-content/uploads/handbook/2026handbook/asaa/complete/2025-2026-ASAA-Handbook.pdf"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Public High Schools in Alaska (via Stacker, Oct 16 2026)", "url": "https://stacker.com/stories/alaska/best-public-high-schools-alaska" },
+    { "label": "Niche 2027 Best Private High Schools in Alaska (via Stacker, Sep 29 2026)", "url": "https://stacker.com/stories/alaska/best-private-high-schools-alaska" },
+    { "label": "Best high schools in the Anchorage metro area, public and private combined (Stacker from Niche, Jun 26 2025)", "url": "https://stacker.com/stories/alaska/anchorage/best-high-schools-anchorage-metro-area" },
+    { "label": "Private School Review: average SAT, Alaska private high schools (2026-27)", "url": "https://www.privateschoolreview.com/sat-score-stats/alaska/high" },
+    { "label": "Public School Review: Alaska Blue Ribbon public high schools", "url": "https://www.publicschoolreview.com/alaska/blue-ribbon-public-schools/high" },
+    { "label": "West Anchorage High School (Wikipedia): IB since 2004, enrollment", "url": "https://en.wikipedia.org/wiki/West_Anchorage_High_School" },
+    { "label": "KNOM, Jun 7 2024: Mt. Edgecumbe graduate heading to Harvard", "url": "https://knom.org/?p=70283" },
+    { "label": "US News 2026-27 Best High Schools in Alaska (page timed out; ranks seen only in search-result summaries, unverified)", "url": "https://www.usnews.com/education/best-high-schools/alaska/rankings" },
+    { "label": "ASAA 2025-26 Handbook: Volleyball (Girls & Mix Six)", "url": "https://asaa.org/wp-content/uploads/handbook/2026handbook/asaa/complete/2025-2026-ASAA-Handbook.pdf" },
+    { "label": "ASAA volleyball page (2026 season dates and championships)", "url": "https://asaa.org/activities/volleyball/" },
+    { "label": "AASG Resolution #11, fall 2023: ASAA Sanctioned Men's Volleyball", "url": "https://www.kcaw.org/wp-content/uploads/2023/11/Resolution-11-Francis-Myers_Sitka.pdf" }
+  ],
+  "notes": "Evidence for Alaska is thin. No school-level National Merit semifinalist list for the classes of 2026 or 2027 could be found, and no Alaska school publishes a matriculation list that was reachable; Anchorage School District pages (school profiles) and US News returned 403 or timed out. Excluded: AKChoice K-12 Learning (Niche #2 public; homeschool/correspondence program), Tanalian School (Niche #3 public; very small village school), IDEA (correspondence). Close alternates not selected: Eagle River High School (Niche #20 public, B+; US News #2 in Alaska per unverified search summary), Eagle River Christian School (Niche #1 private, A, 143 students), Birchwood Christian School (Niche #2 private, A; SAT 1200 on Private School Review), Dimond High School, West Valley High School (Fairbanks), Grace Christian School (Niche #7 private; SAT 1113 on Private School Review)."
+}
