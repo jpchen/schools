@@ -1,0 +1,1443 @@
+{
+  "state": "SC",
+  "part": 1,
+  "schools": [
+    {
+      "id": "sc-governors-school-for-science-and-mathematics",
+      "name": "South Carolina Governor's School for Science & Mathematics",
+      "state": "SC",
+      "city": "Hartsville",
+      "metro": null,
+      "website": "https://www.scgssm.org",
+      "control": "public",
+      "kind": "State residential",
+      "religion": null,
+      "grades": "11-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "boarding",
+      "selective": "Statewide selective, competitive application for South Carolina residents; residential program for juniors and seniors",
+      "enrollment": 290,
+      "enrollmentHS": 290,
+      "gradClassSize": 150,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "State public residential school; tuition is $0. The school's fees page lists a $3,528 student meal fee for 2026-27 and a one-time $100 security deposit."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": 1,
+        "window": "2022-25",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The 2025-26 school profile lists '2022-2025 Acceptances & Matriculations' with matriculations in bold and no counts. MIT is bold (at least one matriculation, recorded as a floor of 1). Harvard and Stanford do not appear on the list at all; the list does not state that it is complete, so they are left null. Princeton, Yale, Caltech and Duke are also bold.",
+        "source": "https://www.scgssm.org/sites/default/files/2024-06/2025-2026%20School%20Profile%209.14.2025.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1371,
+        "actAvg": 30,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Public High School in South Carolina (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Class of 2025 mean SAT 1371 (686 EBRW + 685 Math, N=124) and mean ACT 30 (N=81), which alone is level 3; raised to level 4 because the profile reports 19 National Merit Finalists in the Class of 2025 (finalists are a subset of semifinalists, and classes run about 140-150 students, so semifinalists were at least 10% of the class; the semifinalist count itself is not published). Niche 2027 #1 public high school in SC (A+, 290 students, 6:1, via Stacker); Niche national rank not verified. Of 83 STEM courses, 13% are AP, 22% above AP, 16% dual enrollment."
+      },
+      "math": {
+        "level": 5,
+        "courses": "Calculus I & II (dual enrollment), Linear Algebra, Multivariable Calculus, Ordinary Differential Equations, Discrete Mathematics, Abstract Algebra, Number Theory (2026-27 catalog; upper electives alternate years), AP Statistics",
+        "via": null,
+        "source": "https://www.scgssm.org/sites/default/files/Academic%20Course%20Catalog%202026-2027%208_4_26.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball found: the athletics page lists 16 varsity teams and names one volleyball team alongside separately labelled men's and women's tennis and golf; its 2026 schedule is against Class A girls' programs, and SCHSL boys' volleyball brackets exist only in 4A and 5A. GSSM is not among the SC boys' teams on the MaxPreps pages opened.",
+        "source": "https://www.scgssm.org/student-life/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Chamber Orchestra, Concert Choir, AP Music Theory, Ceramics, Painting, Advanced Studio Art, AP Art History (2025-26 course listing); no theater course listed",
+        "source": "https://www.scgssm.org/sites/default/files/2024-06/2025-2026%20School%20Profile%209.14.2025.pdf"
+      },
+      "highlights": "Two-year state residential STEM school where every student completes mentored research; math electives run through Abstract Algebra and Number Theory.",
+      "sources": [
+        {
+          "label": "GSSM School Profile 2025-2026 (enrollment, SAT/ACT, National Merit, course listing, 2022-25 matriculation list)",
+          "url": "https://www.scgssm.org/sites/default/files/2024-06/2025-2026%20School%20Profile%209.14.2025.pdf"
+        },
+        {
+          "label": "GSSM Athletics page (16 varsity teams, sports list)",
+          "url": "https://www.scgssm.org/student-life/athletics"
+        },
+        {
+          "label": "GSSM 2026 volleyball schedule",
+          "url": "https://www.scgssm.org/sites/default/files/Volleyball%202026.pdf"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in South Carolina (via Stacker, Oct 16, 2026)",
+          "url": "https://stacker.com/stories/south-carolina/best-public-high-schools-south-carolina"
+        },
+        {
+          "label": "MaxPreps 2026 SCHSL Class 4A boys volleyball bracket (brackets exist only for 4A/5A)",
+          "url": "https://www.maxpreps.com/tournament/PfoBuHV3QEG6MWEJ3G0xcg/3F1r6KKPk0uY3fvdl-72IA/boys-volleyball-fall-26/2026-south-carolina-boys-volleyball-state-championships-(schsl)-class-4a-boys-volleyball.htm"
+        },
+        {
+          "label": "GSSM Fees & Financial Aid",
+          "url": "https://www.scgssm.org/admissions/fees-financial-aid"
+        },
+        {
+          "label": "GSSM Academic Course Catalog 2026-27",
+          "url": "https://www.scgssm.org/sites/default/files/Academic%20Course%20Catalog%202026-2027%208_4_26.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "tuition.note: filled in meal fee and deposit from the fees page",
+          "math: course list and source moved to the 2026-27 catalog (level 5 unchanged)"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics",
+          "volleyball",
+          "tuition",
+          "math",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "sc-academic-magnet-high-school",
+      "name": "Academic Magnet High School",
+      "state": "SC",
+      "city": "North Charleston",
+      "metro": "Charleston",
+      "website": "https://amhs.ccsdschools.com",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Countywide (Charleston County) competitive application: standardized tests, GPA, writing sample, math assessment and teacher recommendations",
+      "enrollment": 758,
+      "enrollmentHS": 758,
+      "gradClassSize": 189,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public magnet school; no tuition."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": null,
+        "mit": null,
+        "window": "2021-25",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The 2025-26 school profile lists colleges with 'multiple matriculations, classes 2021-2025' without counts. Harvard is on it (recorded as a floor of 2). Stanford and MIT are not on the multiple-matriculation list, which says nothing about single matriculations, so they are null. An older school list of enrollments for 2017-2023 includes both Harvard and Stanford; MIT does not appear on it.",
+        "source": "https://drive.google.com/file/d/16Gcqqb8Qz8uwezhRsa36vZWdH5qNSaod/preview"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": 1353,
+        "actAvg": 29.1,
+        "nationalMerit": {
+          "semifinalists": 31,
+          "year": 2026,
+          "source": "https://sic.ed.sc.edu/network/reports/252_SchoolRpt_4292026122648.pdf"
+        },
+        "apCount": 27,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Public High School in South Carolina (Niche 2027, via Stacker)",
+        "usNewsRank": "#23 National, #3 in South Carolina (2026-27, per Charleston County School District release)",
+        "text": "U.S. News 2026-27: #23 in the United States and #3 in South Carolina (district release), which is the level-5 criterion. Average 2025 SAT 1353 and ACT 29.1, 31 National Merit Semifinalists in 2026 and a 94% AP pass rate across 1,988 exams (2025-26 SIC community report). 27 AP courses; every student takes AP Seminar and AP Research. Enrollment and class sizes are from the 2025-26 profile (classes of 2026-2029: 181, 189, 193, 195)."
+      },
+      "math": {
+        "level": 2,
+        "courses": "Calculus Honors, AP Calculus AB, AP Calculus BC, AP Statistics",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1BEXdzlbptIjdYpPRyJonHK25Wm47Jwj4/preview"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "Fields varsity boys' volleyball. SCHSL Class 4A playoffs in 2026 (Lower State #4 seed, lost in the second round to Hanahan 3-1; 12-5 and region champion at 6-0 on MaxPreps) and in 2025 (beat Battery Creek 3-1 in the first round, lost to Bluffton in the second).",
+        "source": "https://www.maxpreps.com/tournament/PfoBuHV3QEG6MWEJ3G0xcg/3F1r6KKPk0uY3fvdl-72IA/boys-volleyball-fall-26/2026-south-carolina-boys-volleyball-state-championships-(schsl)-class-4a-boys-volleyball.htm"
+      },
+      "arts": {
+        "level": 1,
+        "text": "The 2026-27 Program of Studies lists Theatre 1, Art 1, Photography 1, AP Art Studio, Guitar 1-2 and AP Music Theory; no band, orchestra or chorus course is listed.",
+        "source": "https://drive.google.com/file/d/1BEXdzlbptIjdYpPRyJonHK25Wm47Jwj4/preview"
+      },
+      "highlights": "Selective Charleston County magnet where all core courses are honors or AP and every student completes an AP Capstone research project.",
+      "sources": [
+        {
+          "label": "AMHS School Profile 2025-26 (enrollment, AP list, multiple matriculations 2021-25)",
+          "url": "https://drive.google.com/file/d/16Gcqqb8Qz8uwezhRsa36vZWdH5qNSaod/preview"
+        },
+        {
+          "label": "AMHS School Profile page",
+          "url": "https://amhs.ccsdschools.com/about-us/school-profile"
+        },
+        {
+          "label": "AMHS SIC Community Report 2025-26 (SAT, ACT, National Merit, AP pass rate)",
+          "url": "https://sic.ed.sc.edu/network/reports/252_SchoolRpt_4292026122648.pdf"
+        },
+        {
+          "label": "CCSD release: U.S. News 2026-27 ranks (AMHS #23 national, #3 SC; School of the Arts #4 SC)",
+          "url": "https://www.ccsdschools.com/news2/2026-2027-news-clone/news/~board/2026-2027-news/post/four-ccsd-high-schools-named-among-south-carolinas-top-10-by-us-news-world-report"
+        },
+        {
+          "label": "AMHS Program of Studies 2026-2027 (math courses)",
+          "url": "https://drive.google.com/file/d/1BEXdzlbptIjdYpPRyJonHK25Wm47Jwj4/preview"
+        },
+        {
+          "label": "AMHS matriculation list 2017-2023",
+          "url": "https://resources.finalsite.net/images/v1721073687/ccsdschoolscom/qjtemj6m3sm9w0fyaz8y/AMHSMatriculation2017-2023.pdf"
+        },
+        {
+          "label": "AMHS athletics site (boys' volleyball varsity team listed)",
+          "url": "https://amhsraptorsathletics.com/"
+        },
+        {
+          "label": "MaxPreps 2026 SCHSL Class 4A boys volleyball bracket",
+          "url": "https://www.maxpreps.com/tournament/PfoBuHV3QEG6MWEJ3G0xcg/3F1r6KKPk0uY3fvdl-72IA/boys-volleyball-fall-26/2026-south-carolina-boys-volleyball-state-championships-(schsl)-class-4a-boys-volleyball.htm"
+        },
+        {
+          "label": "MaxPreps 2025 SCHSL Class AAAA boys volleyball bracket",
+          "url": "https://www.maxpreps.com/tournament/M9KJixJEbE2d-xRvpD11dA/IemSDVpcX02tBw3Kndzdtw/boys-volleyball-fall-25/2025-south-carolina-boys-volleyball-state-championships-(schsl)-class-aaaa.htm"
+        },
+        {
+          "label": "MaxPreps South Carolina boys volleyball rankings, fall 2026",
+          "url": "https://www.maxpreps.com/sc/volleyball/boys/fall/rankings/2/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in South Carolina (via Stacker)",
+          "url": "https://stacker.com/stories/south-carolina/best-public-high-schools-south-carolina"
+        },
+        {
+          "label": "MaxPreps Academic Magnet boys volleyball, fall 2026",
+          "url": "https://www.maxpreps.com/sc/north-charleston/academic-magnet-raptors/volleyball/boys/fall/schedule/"
+        },
+        {
+          "label": "U.S. News: Academic Magnet High School (2026-27)",
+          "url": "https://www.usnews.com/education/best-high-schools/south-carolina/districts/charleston-county-school-district/academic-magnet-high-school-17566"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "arts.level: null to 1 from the 2026-27 Program of Studies",
+          "volleyball.text: added 2026 region title (6-0)"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics",
+          "volleyball",
+          "tuition",
+          "math",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "sc-porter-gaud-school",
+      "name": "Porter-Gaud School",
+      "state": "SC",
+      "city": "Charleston",
+      "metro": "Charleston",
+      "website": "https://www.portergaud.edu",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "1-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1065,
+      "enrollmentHS": 432,
+      "gradClassSize": 103,
+      "tuition": {
+        "day": 36820,
+        "boarding": null,
+        "lower": 31620,
+        "year": "2026-27",
+        "note": "Grades 5-12 $36,820; grades 1-4 $31,620. The school also runs the O'Quinn preschool/kindergarten campuses, priced separately."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The 2026-27 school profile lists 'Acceptance and Matriculation, Classes of 2023, 2024, 2025, 2026' with matriculations in bold and no counts. Stanford and MIT are both bold (at least one matriculation each, recorded as floors of 1). Harvard does not appear on the list; the list does not state that it is complete, so Harvard is null.",
+        "source": "https://portergaud.static.amais.com/Profile_20262027__Public-3730.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 23,
+        "nicheGrade": "A",
+        "nicheRank": "#8 Best Private High School in South Carolina (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche 2027 #8 private high school in South Carolina (via Stacker). The school publishes middle-50% ranges rather than means: Class of 2026 SAT EBRW 590-680 and Math 570-670, ACT composite 25-31; 95% of 2025-26 AP students scored 3+. 23 AP classes. College Transitions (Sept 2025) quotes an average SAT of 1310 and ACT of 29, year unstated and above the midpoint of the school's own ranges, so neither is recorded as an average. The 10:1 ratio is Niche's figure."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Data Science, Multivariable Calculus & Linear Algebra (yearlong honors course after AP Calculus BC)",
+        "via": null,
+        "source": "https://www.portergaud.edu/ams/Upper_School_Course_Guide_20262027-2961.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "The upper school math sequence chart shows Geometry or Honors Geometry in 8th grade on the most accelerated track (leading to Multivariable Calculus & Linear Algebra in 12th).",
+        "source": "https://www.portergaud.edu/ams/Upper_School_Course_Guide_20262027-2961.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball listed: the school's team-sports list has a single volleyball program (varsity, JV and middle school), played in the fall; no boys' team appears on it or on MaxPreps' SC boys' volleyball pages opened.",
+        "source": "https://www.portergaud.edu/team-sports"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Choir, Chamber Singers, Jazz Ensemble, Handbells, AP Music Theory, Dance I-III, Studio Art through AP, Digital Design & Photography, Costume Design; theater productions",
+        "source": "https://portergaud.static.amais.com/Profile_20262027__Public-3730.pdf"
+      },
+      "highlights": "Charleston Episcopal day school (founded 1867) with a three-year accelerated computer science program and published matriculations to Stanford and MIT in 2023-26.",
+      "sources": [
+        {
+          "label": "Porter-Gaud School Profile 2026-2027 (enrollment, test ranges, curriculum, 2023-26 matriculation list)",
+          "url": "https://portergaud.static.amais.com/Profile_20262027__Public-3730.pdf"
+        },
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.portergaud.edu/tuition-and-financial-aid"
+        },
+        {
+          "label": "Upper School Course Guide 2026-2027 (math sequence)",
+          "url": "https://www.portergaud.edu/ams/Upper_School_Course_Guide_20262027-2961.pdf"
+        },
+        {
+          "label": "Team sports list",
+          "url": "https://www.portergaud.edu/team-sports"
+        },
+        {
+          "label": "Volleyball team page",
+          "url": "https://www.portergaud.edu/volleyball"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in South Carolina (via Stacker, Sept 29, 2026)",
+          "url": "https://stacker.com/stories/south-carolina/best-private-high-schools-south-carolina"
+        },
+        {
+          "label": "College Transitions: Top High Schools in Charleston, SC",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-charleston-sc/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics.text: added College Transitions ACT 29 and why it is not used"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics",
+          "volleyball",
+          "tuition",
+          "math",
+          "math8",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "sc-christ-church-episcopal-school",
+      "name": "Christ Church Episcopal School",
+      "state": "SC",
+      "city": "Greenville",
+      "metro": "Greenville",
+      "website": "https://www.cces.org",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "K-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1227,
+      "enrollmentHS": 436,
+      "gradClassSize": 111,
+      "tuition": {
+        "day": 28095,
+        "boarding": null,
+        "lower": 23555,
+        "year": "2026-27",
+        "note": "Grades 9-12 $28,095; Primer (K5)-grade 4 $23,555. A one-time matriculation fee of $2,000 (K-4) or $2,500 (5-12) and a $150 application fee are extra."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": null,
+        "mit": 1,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The 2026-27 school profile lists 'College Acceptance and Matriculation for Classes 2023-2026' with matriculations in bold and no counts. Harvard and MIT are both bold (at least one matriculation each, recorded as floors of 1). Stanford does not appear on the list; the list does not state that it is complete, so Stanford is null.",
+        "source": "https://resources.finalsite.net/images/v1787318536/ccesorg/poaxxbikcesnn8kvbtws/SchoolProfile2026-27pdf2.pdf"
+      },
+      "classSize": 11,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1224,
+        "actAvg": 26,
+        "nationalMerit": null,
+        "apCount": 22,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Private High School in South Carolina (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche 2027 #1 private high school in South Carolina (via Stacker); the average SAT of 1224 and ACT of 26 in the 2026-27 profile would be level 2. IB World School offering the IB Diploma alongside 22 AP courses; 77 IB Diploma recipients and 19 National Merit Finalists across 2023-2026; 94% of 2026 AP test takers scored 3+. Total enrollment and the 10:1 ratio are Niche figures."
+      },
+      "math": {
+        "level": 4,
+        "courses": "On campus the ceiling is AP Calculus BC / IB Math Analysis & Approaches HL (also AP Calculus AB, AP Statistics, IB Math AA SL and AI SL). Through Global Online Academy: Linear Algebra, Multivariable Calculus I & II, Number Theory",
+        "via": "Global Online Academy (online consortium; CCES is a member and its curriculum guide points students to the full GOA catalog). Taught on campus only through Calculus BC / IB AA HL, which would be level 2.",
+        "source": "https://view.flipdocs.com/?ID=10005676_953900"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Geometry Accelerated is listed as a grade 8 course in the Middle School Curriculum Guide.",
+        "source": "https://view.flipdocs.com/?ID=10005676_479484"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the school's team list shows 11 boys' varsity sports (cross country, football, swimming, basketball, wrestling, baseball, golf, lacrosse, soccer, tennis, track), matching the profile's count of eleven; volleyball is listed once, as a fall sport without a boys' team.",
+        "source": "https://www.cces.org/athletics/teams-and-schedules"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, orchestra, concert choir, theater, ceramics, sculpture, digital media, IB Visual Art, IB Music and IB Theatre; top honors at the 2025 South Carolina Theatre Association conference",
+        "source": "https://www.cces.org/arts"
+      },
+      "highlights": "The only school in this group offering the IB Diploma; German program for native speakers tied to the Greenville BMW community.",
+      "sources": [
+        {
+          "label": "CCES School Profile 2026-2027 (enrollment, class size, SAT/ACT, curriculum, 2023-26 matriculation list)",
+          "url": "https://resources.finalsite.net/images/v1787318536/ccesorg/poaxxbikcesnn8kvbtws/SchoolProfile2026-27pdf2.pdf"
+        },
+        {
+          "label": "Tuition & Fees 2026-27",
+          "url": "https://www.cces.org/admission/tuition-and-fees"
+        },
+        {
+          "label": "Teams and schedules (full team list)",
+          "url": "https://www.cces.org/athletics/teams-and-schedules"
+        },
+        {
+          "label": "Matriculations and Acceptances, Class of 2026",
+          "url": "https://www.cces.org/fs/pages/647"
+        },
+        {
+          "label": "Arts programs",
+          "url": "https://www.cces.org/arts"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in South Carolina (via Stacker)",
+          "url": "https://stacker.com/stories/south-carolina/best-private-high-schools-south-carolina"
+        },
+        {
+          "label": "Upper School Curriculum Guide (math, Global Online Academy)",
+          "url": "https://view.flipdocs.com/?ID=10005676_953900"
+        },
+        {
+          "label": "Middle School Curriculum Guide (grade 8 math)",
+          "url": "https://view.flipdocs.com/?ID=10005676_479484"
+        },
+        {
+          "label": "Global Online Academy 2026-27 Student Course Catalog",
+          "url": "https://cdn.craft.cloud/82502363-7c32-438f-a4bf-99b1dae163a8/assets/media/publications/2026-27-Student-Course-Catalog.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "math.level: 2 to 4 because consortium courses count (via Global Online Academy); on-campus ceiling is level 2",
+          "math8: null to 3 (Geometry Accelerated in grade 8)",
+          "tuition.note: the $2,000/$2,500 is a one-time matriculation fee"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics",
+          "volleyball",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "sc-hammond-school",
+      "name": "Hammond School",
+      "state": "SC",
+      "city": "Columbia",
+      "metro": "Columbia",
+      "website": "https://www.hammondschool.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1059,
+      "enrollmentHS": null,
+      "gradClassSize": 70,
+      "tuition": {
+        "day": 25190,
+        "boarding": null,
+        "lower": 18830,
+        "year": "2027-28",
+        "note": "The school's site links only the 2027-28 schedule: grades 9-12 $25,190, kindergarten $18,830 (pre-K $13,160). Class fees of $270-$415 are extra. The 2026-27 schedule was not found."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": 1,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "The 2026-27 profile's college list marks matriculations for 2022-2026 in red, without counts, and is labelled a partial list. MIT is red (at least one matriculation; the Class of 2026 list also shows MIT as a matriculation), recorded as a floor of 1. Harvard and Stanford appear only as acceptances (not red); Harvard was an acceptance for the Class of 2026. Because the list is partial, they are left null rather than 0.",
+        "source": "https://www.hammondschool.org/ams/Hammond_School_Profile_20262027-1021.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1290,
+        "actAvg": 28.3,
+        "nationalMerit": {
+          "semifinalists": 4,
+          "year": 2026,
+          "source": "https://www.hammondschool.org/ams/Hammond_School_Profile_20262027-1021.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Private High School in South Carolina (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche 2027 #3 private high school in South Carolina (via Stacker); the Class of 2026 average SAT of 1290 and ACT of 28.3 would be level 2. The profile reports 4 National Merit 'semi-finalists & finalists' for 2026 in a class of 70 (the senior statistics sheet calls them four Finalists), and an 82% AP pass rate on 430 exams in 2026. The 9:1 ratio is from the school profile."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Post-AP Multivariable Calculus, Post-AP Advanced Algebra/Discrete Math",
+        "via": null,
+        "source": "https://www.hammondschool.org/ams/Hammond_School_Profile_20262027-1021.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "The profile states that Algebra I Honors and Geometry Honors are the honors courses typically available to middle school students.",
+        "source": "https://www.hammondschool.org/ams/Hammond_School_Profile_20262027-1021.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball listed: the school's team list has a single volleyball program (varsity, JV and two middle school teams). MaxPreps carries only an empty, unclaimed 0-0 placeholder page for Hammond boys' volleyball with no schedule.",
+        "source": "https://www.hammondschool.org/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert band, chorus and an auditioned Select Ensemble that tours, dance, drama, technical theatre, 2D/3D art through AP Studio Art; five fine arts studios and a theater",
+        "source": "https://www.hammondschool.org/the-arts"
+      },
+      "highlights": "Columbia independent day school with post-AP math and design courses and a year-long Country of Study program; MIT matriculation in the Class of 2026.",
+      "sources": [
+        {
+          "label": "Hammond School Profile 2026-2027 (enrollment, SAT/ACT, National Merit, curriculum, 2022-26 matriculation list)",
+          "url": "https://www.hammondschool.org/ams/Hammond_School_Profile_20262027-1021.pdf"
+        },
+        {
+          "label": "Class of 2026 College Acceptances and Matriculations",
+          "url": "https://www.hammondschool.org/ams/College_Acceptances_and_Matriculations_2026__1_1022__1_-1023.pdf"
+        },
+        {
+          "label": "Class of 2026 Senior Statistics",
+          "url": "https://www.hammondschool.org/ams/Senior_Statistics_2026__Speech_Version__1_-1024.pdf"
+        },
+        {
+          "label": "Tuition and Fees 2027-2028",
+          "url": "http://www.hammondschool.org/ams/Tuition_and_Fees_20272028-1073.pdf"
+        },
+        {
+          "label": "Athletic teams list",
+          "url": "https://www.hammondschool.org/teams"
+        },
+        {
+          "label": "Volleyball team page",
+          "url": "https://www.hammondschool.org/volleyball"
+        },
+        {
+          "label": "The Arts at Hammond",
+          "url": "https://www.hammondschool.org/the-arts"
+        },
+        {
+          "label": "MaxPreps Hammond boys volleyball placeholder page",
+          "url": "https://www.maxpreps.com/sc/columbia/hammond-skyhawks/volleyball/boys/fall/schedule/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in South Carolina (via Stacker)",
+          "url": "https://stacker.com/stories/south-carolina/best-private-high-schools-south-carolina"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [],
+        "confirmed": [
+          "hsm",
+          "academics",
+          "volleyball",
+          "tuition",
+          "math",
+          "math8",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "sc-charleston-county-school-of-the-arts",
+      "name": "Charleston County School of the Arts",
+      "state": "SC",
+      "city": "North Charleston",
+      "metro": "Charleston",
+      "website": "https://soa.ccsdschools.com",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Countywide arts magnet; admission by audition in an arts major",
+      "enrollment": 1120,
+      "enrollmentHS": 634,
+      "gradClassSize": 145,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": 0,
+        "year": "2026-27",
+        "note": "Public magnet school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard/Stanford/MIT figures found on the pages opened.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1170,
+        "actAvg": 24.2,
+        "nationalMerit": {
+          "semifinalists": 3,
+          "year": 2025,
+          "source": "https://files.constantcontact.com/4965685a001/6a25a6ef-af9e-4043-8dfb-03d08bfc08d9.pdf"
+        },
+        "apCount": 19,
+        "nicheGrade": "A+",
+        "nicheRank": "#8 Best Public High School in South Carolina (Niche 2027, via Stacker)",
+        "usNewsRank": "#214 National, #4 in South Carolina (2026-27)",
+        "text": "Level 4 on the U.S. News rank: #214 in the nation and #4 in South Carolina for 2026-27. Test averages alone would be level 1: seniors in 2024-25 averaged SAT 1170 and ACT 24.2 (district dashboard in the School Renewal Plan). College Transitions quotes a higher SAT 1230 and ACT 28 without a year or source. 3 National Merit Semifinalists in the Class of 2025. 19 AP courses on the school's own list. Enrollment is the 2025-26 count in the renewal plan; the 16:1 ratio is Niche's."
+      },
+      "math": {
+        "level": 1,
+        "courses": "AP Calculus AB, AP Statistics (the only AP math courses on the school's AP list)",
+        "via": null,
+        "source": "https://soa.ccsdschools.com/school-counseling/ap-courses-offered-at-soa"
+      },
+      "math8": {
+        "level": null,
+        "text": "Not found on the pages opened",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school states: \"we do not have any school sponsored sports teams.\"",
+        "source": "https://drive.google.com/file/d/1xgqMktJrQEORh7xxcdqj5OTOOdpHoUOt/view"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Audition-admission arts magnet with majors in band, creative writing, dance, fashion design, piano, string orchestra, theatre, visual art and vocal music; performances in the Rose Maree Myers Theater",
+        "source": "https://soa.ccsdschools.com/about-us/fine-arts-programs"
+      },
+      "highlights": "Grades 6-12 arts magnet where every student is admitted by audition into one of nine arts majors.",
+      "sources": [
+        {
+          "label": "School of the Arts: Fine Arts Programs",
+          "url": "https://soa.ccsdschools.com/about-us/fine-arts-programs"
+        },
+        {
+          "label": "School of the Arts: AP courses offered",
+          "url": "https://soa.ccsdschools.com/school-counseling/ap-courses-offered-at-soa"
+        },
+        {
+          "label": "School of the Arts home page",
+          "url": "https://soa.ccsdschools.com/"
+        },
+        {
+          "label": "School of the Arts athletics links document",
+          "url": "https://docs.google.com/document/d/11yfg-x4ZiaFqNT7rVwL7a74YgXIpzecdagx6SEcPORw/edit?usp=sharing"
+        },
+        {
+          "label": "CCSD release: U.S. News 2026-27 ranks",
+          "url": "https://www.ccsdschools.com/news2/2026-2027-news-clone/news/~board/2026-2027-news/post/four-ccsd-high-schools-named-among-south-carolinas-top-10-by-us-news-world-report"
+        },
+        {
+          "label": "College Transitions: Top High Schools in Charleston, SC (SAT/ACT, national rank)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-charleston-sc/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in South Carolina (via Stacker)",
+          "url": "https://stacker.com/stories/south-carolina/best-public-high-schools-south-carolina"
+        },
+        {
+          "label": "School Renewal Plan (enrollment by grade, SAT/ACT averages)",
+          "url": "https://resources.finalsite.net/images/v1797518022/ccsdschoolscom/hcajw7prpewzdbfqn0xl/CharlestonSOA.pdf"
+        },
+        {
+          "label": "Sports at SOA document (no school-sponsored teams)",
+          "url": "https://drive.google.com/file/d/1xgqMktJrQEORh7xxcdqj5OTOOdpHoUOt/view"
+        },
+        {
+          "label": "U.S. News: Charleston School of the Arts (2026-27)",
+          "url": "https://www.usnews.com/education/best-high-schools/south-carolina/districts/charleston-county-school-district/charleston-school-of-the-arts-17565"
+        },
+        {
+          "label": "CCSD release: 2025 National Merit semifinalists by school",
+          "url": "https://files.constantcontact.com/4965685a001/6a25a6ef-af9e-4043-8dfb-03d08bfc08d9.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "volleyball: null to 0 (school has no sports teams)",
+          "academics.satAvg 1230 to 1170 and actAvg 28 to 24.2 (district figures)",
+          "academics.usNewsRank: national rank updated from #183 to #214 (2026-27); level 4 holds",
+          "academics.nationalMerit filled (3, 2025)",
+          "enrollment 1102 to 1120; enrollmentHS 634 and gradClassSize 145 filled"
+        ],
+        "confirmed": [
+          "academics.level",
+          "academics.apCount",
+          "tuition",
+          "math",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "sc-governors-school-for-the-arts-and-humanities",
+      "name": "South Carolina Governor's School for the Arts & Humanities",
+      "state": "SC",
+      "city": "Greenville",
+      "metro": "Greenville",
+      "website": "https://www.scgsah.org",
+      "control": "public",
+      "kind": "State residential",
+      "religion": null,
+      "grades": "10-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "boarding",
+      "selective": "Statewide application for South Carolina residents with audition or portfolio review in creative writing, dance, drama, film, music or visual arts",
+      "enrollment": 236,
+      "enrollmentHS": 236,
+      "gradClassSize": 116,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Tuition-free state residential school. Fees: $300 non-refundable residence hall fee and a $4,000 meal plan for 2026-27 ($4,200 for 2027-28)."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard/Stanford/MIT figures found on the pages opened.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1159,
+        "actAvg": 28.8,
+        "nationalMerit": {
+          "semifinalists": 2,
+          "year": 2025,
+          "source": "https://www.scgsah.org/p/~board/school-news/post/six-sc-governors-school-for-the-arts-and-humanities-students-recognized-in-the-2025-national-merit-scholarship-program"
+        },
+        "apCount": 12,
+        "nicheGrade": "A",
+        "nicheRank": "#12 Best Public High School in South Carolina (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on the 2024 composite ACT of 28.8 (state 18.8); the 2024 composite SAT of 1159 (state 1020) would be level 1. 12 AP courses; 82% of 193 AP exams scored 3-5. 2 National Merit Semifinalists in the Class of 2025. Of the 116-member Class of 2026, 22 were Palmetto Fellows and 35 National Honor Society members. Niche 2027 #12 public high school in SC (A). Enrollment is Niche's figure."
+      },
+      "math": {
+        "level": 1,
+        "courses": "Honors Precalculus, AP Calculus AB, AP Statistics",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1783456761/scgsahorg/f76vf1io1gzyz3xpd3bk/2026-2027CourseSelectionGuide.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school states it does not field interscholastic teams.",
+        "source": "https://www.scgsah.org/residential-high-school/campus-life"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Pre-professional residential training in creative writing, dance, drama, film, music and visual arts; 9 U.S. Presidential Scholars in the Arts; students recognized in YoungArts, Scholastic Art & Writing and Youth America Grand Prix",
+        "source": "https://www.scgsah.org/residential-high-school"
+      },
+      "highlights": "State-funded residential arts conservatory for grades 10-12 with nine U.S. Presidential Scholars in the Arts.",
+      "sources": [
+        {
+          "label": "About the Governor's School",
+          "url": "https://www.scgsah.org/about"
+        },
+        {
+          "label": "Residential High School overview (SAT 2024, AP results, arts recognition)",
+          "url": "https://www.scgsah.org/residential-high-school"
+        },
+        {
+          "label": "Academics (Class of 2026 figures)",
+          "url": "https://www.scgsah.org/residential-high-school/academics"
+        },
+        {
+          "label": "2026-2027 Course Selection Guide",
+          "url": "https://resources.finalsite.net/images/v1783456761/scgsahorg/f76vf1io1gzyz3xpd3bk/2026-2027CourseSelectionGuide.pdf"
+        },
+        {
+          "label": "Campus Life FAQ (no interscholastic teams)",
+          "url": "https://www.scgsah.org/residential-high-school/campus-life"
+        },
+        {
+          "label": "Fees & Payments",
+          "url": "https://www.scgsah.org/admissions/fees-payments"
+        },
+        {
+          "label": "Admissions",
+          "url": "https://www.scgsah.org/admissions"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in South Carolina (via Stacker)",
+          "url": "https://stacker.com/stories/south-carolina/best-public-high-schools-south-carolina"
+        },
+        {
+          "label": "Governor's School news: 2025 National Merit recognition",
+          "url": "https://www.scgsah.org/p/~board/school-news/post/six-sc-governors-school-for-the-arts-and-humanities-students-recognized-in-the-2025-national-merit-scholarship-program"
+        }
+      ],
+      "dated": [
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics.level: 1 to 3 on the published ACT of 28.8, which the record had missed",
+          "academics.actAvg and nationalMerit (2, 2025) filled",
+          "tuition.note: residence hall and meal fees filled"
+        ],
+        "confirmed": [
+          "academics.satAvg",
+          "academics.apCount",
+          "volleyball",
+          "tuition",
+          "math",
+          "enrollment",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "sc-heathwood-hall-episcopal-school",
+      "name": "Heathwood Hall Episcopal School",
+      "state": "SC",
+      "city": "Columbia",
+      "metro": "Columbia",
+      "website": "https://www.heathwood.org",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 950,
+      "enrollmentHS": 306,
+      "gradClassSize": 78,
+      "tuition": {
+        "day": 25525,
+        "boarding": null,
+        "lower": 19065,
+        "year": "2026-27",
+        "note": "Grades 9-12 $25,525; kindergarten $19,065 (early childhood $13,260)."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "Harvard, Stanford and MIT do not appear on the school's 2022-2026 admissions and matriculations list in the 2026-27 upper school profile; the list does not state that it is complete, so they are null rather than 0. Princeton shows one Class of 2026 matriculation.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Private High School in South Carolina (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche 2027 #4 private high school in South Carolina (via Stacker). The school publishes middle-50% ranges, with every senior tested: Class of 2026 (67 seniors) SAT composite 1100-1340, ACT composite 19-28. In May 2026, 179 students took 465 AP exams in 20 subjects with 90% scoring 3+. 113 National Merit Finalists since 1977."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus AB, AP Calculus BC (half year), Linear Algebra Advanced (half year), Multivariable Calculus (advanced), AP Statistics",
+        "via": null,
+        "source": "https://online.flippingbook.com/view/627304418/"
+      },
+      "math8": {
+        "level": 3,
+        "text": "The middle school page says students who complete Algebra I or Geometry in 8th grade earn an Upper School math credit.",
+        "source": "https://www.heathwood.org/middle-school"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball found: the school's volleyball page shows a single program (varsity and JV) whose 2025 varsity schedule is the fall SCISA season ending in the SCISA 4A state tournament. MaxPreps has only an empty, unclaimed boys' page and does not rank a Heathwood boys' team.",
+        "source": "https://www.heathwood.org/volleyball"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, jazz and strings, chorus, theatre arts and acting, drawing, painting, ceramics, photography, AP 2-D Art & Design, creative writing",
+        "source": "https://online.flippingbook.com/view/627304418/"
+      },
+      "highlights": "Columbia Episcopal day school with a required yearlong Senior Exhibition research project and the PEAK outdoor leadership program.",
+      "sources": [
+        {
+          "label": "Heathwood Hall Upper School Profile 2026-2027 (enrollment, test ranges, curriculum, 2022-26 admissions and matriculations)",
+          "url": "https://online.flippingbook.com/view/627304418/"
+        },
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.heathwood.org/tuition"
+        },
+        {
+          "label": "Athletics",
+          "url": "https://www.heathwood.org/athletics"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.heathwood.org/arts"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in South Carolina (via Stacker)",
+          "url": "https://stacker.com/stories/south-carolina/best-private-high-schools-south-carolina"
+        },
+        {
+          "label": "Volleyball program page (2025 rosters and schedules)",
+          "url": "https://www.heathwood.org/volleyball"
+        },
+        {
+          "label": "Middle School page (8th grade math)",
+          "url": "https://www.heathwood.org/middle-school"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "volleyball: null to 0 (single volleyball program on the school site)",
+          "math8: null to 3 (Geometry in 8th grade)"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics",
+          "tuition",
+          "math",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "sc-riverside-high-school",
+      "name": "Riverside High School",
+      "state": "SC",
+      "city": "Greer",
+      "metro": "Greenville",
+      "website": "https://www.greenville.k12.sc.us/rhs/",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Greenville County Schools high school",
+      "enrollment": 1839,
+      "enrollmentHS": 1839,
+      "gradClassSize": 454,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard/Stanford/MIT figures found on the pages opened.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 20,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 1,
+        "satAvg": 1124,
+        "actAvg": 23,
+        "nationalMerit": {
+          "semifinalists": 7,
+          "year": 2025,
+          "source": "https://greenville.com/?p=4348029"
+        },
+        "apCount": 25,
+        "nicheGrade": "A",
+        "nicheRank": "#18 Best Public High School in South Carolina (Niche 2027, via Stacker)",
+        "usNewsRank": "#1,244 National, #11 in South Carolina (2026-27)",
+        "text": "Level 1 on the rubric: the district's 2026-27 school profile lists a mean SAT of 1124 and mean ACT of 23 (test year not stated). 25 AP courses and the AP Capstone diploma; the profile cites the top AP pass rate in Greenville County Schools and 7 National Merit Finalists in the Class of 2024. Niche 2027 #18 public high school in SC (A). U.S. News 2026-27: #1,244 national, #11 in South Carolina. 7 National Merit Semifinalists in the Class of 2025. Senior class size (454) is the U.S. News 12th-grade enrollment. The 20:1 ratio is Niche's figure."
+      },
+      "math": {
+        "level": 2,
+        "courses": "Calculus Honors, Differential Calculus Honors, AP Calculus AB, AP Calculus BC",
+        "via": null,
+        "source": "http://public.greenville.k12.sc.us/CourseCatalog/017gcscoursecatalogforrising10th11thand12thgraders.html?v=2502"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 4,
+        "text": "MaxPreps ranks the fall 2026 team #1 in South Carolina and #6 nationally (33-1, Region 2-AAAA champion at 4-0). Reached the SCHSL Class 4A state semifinal (Upper State final), losing 3-2 to eventual champion Indian Land. In 2025 it lost in the Class 5A Division 2 second round to Eastside 3-2.",
+        "source": "https://www.maxpreps.com/sc/greer/riverside-warriors/volleyball/boys/fall/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, orchestra (most All-State members of any school, per the district profile) and chorus all earned Superior ratings at state concert performance assessment; 660-seat auditorium",
+        "source": "https://www.greenville.k12.sc.us/Schools/profile.asp?schoolid=riverside"
+      },
+      "highlights": "The strongest boys' volleyball program in this group: 33-1 in 2026 and ranked #1 in South Carolina by MaxPreps.",
+      "sources": [
+        {
+          "label": "Greenville County Schools profile for Riverside High, 2026-27",
+          "url": "https://www.greenville.k12.sc.us/Schools/profile.asp?schoolid=riverside"
+        },
+        {
+          "label": "District course catalog for rising 10th-12th graders",
+          "url": "http://public.greenville.k12.sc.us/CourseCatalog/017gcscoursecatalogforrising10th11thand12thgraders.html?v=2502"
+        },
+        {
+          "label": "MaxPreps Riverside boys volleyball, fall 2026 (record and rankings)",
+          "url": "https://www.maxpreps.com/sc/greer/riverside-warriors/volleyball/boys/fall/"
+        },
+        {
+          "label": "MaxPreps Riverside boys volleyball schedule, fall 2026",
+          "url": "https://www.maxpreps.com/sc/greer/riverside-warriors/volleyball/boys/fall/schedule/"
+        },
+        {
+          "label": "MaxPreps 2026 SCHSL Class 4A boys volleyball bracket",
+          "url": "https://www.maxpreps.com/tournament/PfoBuHV3QEG6MWEJ3G0xcg/3F1r6KKPk0uY3fvdl-72IA/boys-volleyball-fall-26/2026-south-carolina-boys-volleyball-state-championships-(schsl)-class-4a-boys-volleyball.htm"
+        },
+        {
+          "label": "MaxPreps 2025 SCHSL Class AAAAA Division 2 boys volleyball bracket",
+          "url": "https://www.maxpreps.com/tournament/M9KJixJEbE2d-xRvpD11dA/CFzGc7ZDqk2Nb8gcHE9bQw/boys-volleyball-fall-25/2025-south-carolina-boys-volleyball-state-championships-(schsl)-class-aaaaa-division-2.htm"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in South Carolina (via Stacker)",
+          "url": "https://stacker.com/stories/south-carolina/best-public-high-schools-south-carolina"
+        },
+        {
+          "label": "U.S. News: Riverside High School (2026-27)",
+          "url": "https://www.usnews.com/education/best-high-schools/south-carolina/districts/greenville-county-schools/riverside-high-school-17630"
+        },
+        {
+          "label": "Greenville.com: 2025 National Merit semifinalists by school",
+          "url": "https://greenville.com/?p=4348029"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics.usNewsRank filled (#1,244 national, #11 SC)",
+          "academics.nationalMerit filled (7, 2025)",
+          "gradClassSize filled (454, U.S. News)"
+        ],
+        "confirmed": [
+          "academics",
+          "volleyball",
+          "tuition",
+          "math",
+          "enrollment",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    },
+    {
+      "id": "sc-ashley-hall",
+      "name": "Ashley Hall",
+      "state": "SC",
+      "city": "Charleston",
+      "metro": "Charleston",
+      "website": "https://www.ashleyhall.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Girls",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 685,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 38000,
+        "boarding": null,
+        "lower": 28750,
+        "year": "2026-27",
+        "note": "Grades 9-12 $38,000; kindergarten and grade 1 $28,750 (Early School $25,500). Tuition includes lunch. The Early School is co-educational; kindergarten through grade 12 is all girls."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "Harvard, Stanford and MIT do not appear on the school's Class of 2026 college list, the only list found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published on the pages opened",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1290,
+        "actAvg": 29,
+        "nationalMerit": null,
+        "apCount": null,
+        "nicheGrade": "A",
+        "nicheRank": "#11 Best Private High School in South Carolina (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on an average ACT of 29; the average SAT of 1290 would be level 2. Both figures are from College Transitions (Sept 2025), with no test year stated, and no school profile was found to confirm them. Niche 2027 #11 private high school in SC (A). The Lower School is an authorized IB World School (Primary Years Programme) and the Middle School is an IB Middle Years Programme candidate. Enrollment and ratio are Niche figures."
+      },
+      "math": {
+        "level": 1,
+        "courses": "Honors Pre-Calculus, Honors Calculus, AP Calculus AB, AP Statistics. Upper-class students may apply to take One Schoolhouse online courses, but the guide names no post-calculus math course",
+        "via": null,
+        "source": "https://www.ashleyhall.org/ams/Upper_School_Curriculum_Guide_2026_2027-1154.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Honors Algebra I is offered in the Middle School Curriculum Guide; no geometry course is listed there.",
+        "source": "https://ashleyhall.static.amais.com/Middle_School_Curriculum_Guide__1_-1202.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Girls' school; no boys' teams.",
+        "source": "https://www.ashleyhall.org/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Chorus, dance, drama, instrumental music and visual art; annual Christmas Play staged since 1924",
+        "source": "https://www.ashleyhall.org/arts"
+      },
+      "highlights": "South Carolina's only independent girls' school (founded 1909), with a co-educational early school.",
+      "sources": [
+        {
+          "label": "Ashley Hall Financial Information 2026-2027",
+          "url": "https://www.ashleyhall.org/ams/2027_Financial_Information_Sheet_final__1_-1250.pdf"
+        },
+        {
+          "label": "Upper School Curriculum Guide 2026-2027",
+          "url": "https://www.ashleyhall.org/ams/Upper_School_Curriculum_Guide_2026_2027-1154.pdf"
+        },
+        {
+          "label": "Class of 2026 college list",
+          "url": "https://www.ashleyhall.org/ams/Classof2026_CollegeList-1207.pdf"
+        },
+        {
+          "label": "Academics",
+          "url": "https://www.ashleyhall.org/academics"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.ashleyhall.org/arts"
+        },
+        {
+          "label": "Athletics teams",
+          "url": "https://www.ashleyhall.org/teams"
+        },
+        {
+          "label": "College Transitions: Top High Schools in Charleston, SC (average SAT/ACT)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-charleston-sc/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in South Carolina (via Stacker)",
+          "url": "https://stacker.com/stories/south-carolina/best-private-high-schools-south-carolina"
+        },
+        {
+          "label": "Middle School Curriculum Guide",
+          "url": "https://ashleyhall.static.amais.com/Middle_School_Curriculum_Guide__1_-1202.pdf"
+        }
+      ],
+      "dated": [
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "math8: null to 2 (Honors Algebra I)",
+          "academics.text: IB status updated",
+          "math.courses: noted the One Schoolhouse online option (level 1 unchanged)"
+        ],
+        "confirmed": [
+          "hsm",
+          "academics",
+          "volleyball",
+          "tuition",
+          "math",
+          "enrollment",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "arts",
+          "hasHS",
+          "hasMS",
+          "hasES"
+        ]
+      }
+    }
+  ]
+}

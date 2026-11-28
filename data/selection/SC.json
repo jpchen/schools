@@ -1,0 +1,92 @@
+{
+  "state": "SC",
+  "target": 10,
+  "schools": [
+    {
+      "name": "South Carolina Governor's School for Science & Mathematics",
+      "city": "Hartsville",
+      "control": "public",
+      "why": "State residential STEM school for grades 11-12 (150 in the class of 2026, 140 in the class of 2027 per its 2025-26 profile). #1 on Niche's 2027 Best Public High Schools in South Carolina (A+, via Stacker). Class of 2025 SAT means 686 EBRW + 685 Math (N=124), ACT mean 30, and 19 National Merit Finalists (school profile). Deepest math catalog found in the state: Multivariable Calculus, Linear Algebra, Ordinary Differential Equations, Number Theory. Its 2022-25 acceptance/matriculation list shows matriculations (bold) at MIT, Princeton and Yale; Harvard and Stanford do not appear on that list. Semifinalist counts found only for older classes (20 in the 2023 program)."
+    },
+    {
+      "name": "Academic Magnet High School",
+      "city": "North Charleston",
+      "control": "public",
+      "why": "Charleston County's selective-admission magnet. #1 public high school in South Carolina and #14 in the nation per the 2025 U.S. News ranking (school's 2025-26 SIC report); #1 in SC / #8 nationally in the 2023-24 edition (The State). 31 National Merit semifinalists in the 2026 program, the largest count found for any SC school (14 in the 2025 program per the district release). Average 2025 SAT 1353, ACT 29.1; 27+ AP courses, 94% AP pass rate. #3 on Niche's 2027 SC public list (via Stacker). Harvard/Stanford/MIT counts not found in this pass."
+    },
+    {
+      "name": "Porter-Gaud School",
+      "city": "Charleston",
+      "control": "private",
+      "why": "Independent Episcopal day school (student body 1,065; upper school 432; class of 2027 has 103 students, per its 2026-27 profile). The only SC private school for which a published matriculation to both Stanford and MIT was verified (bold entries on the classes of 2023-26 acceptance/matriculation list; also Yale and Duke; Harvard is not on the list; no per-college counts). Class of 2026 SAT middle 50%: EBRW 590-680, Math 570-670. Offers Multivariable Calculus and Linear Algebra. #8 on Niche's 2027 Best Private High Schools in South Carolina (A, via Stacker). National Merit: 2 semifinalists in the 2024 program was the newest count found (search result, not opened)."
+    },
+    {
+      "name": "Christ Church Episcopal School",
+      "city": "Greenville",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in South Carolina (A+, 1,227 students, 10:1, via Stacker). K-12 Episcopal day school and IB World School offering the IB Diploma alongside 22 AP courses (Private School Review; average SAT 1256 / ACT 27 as listed there, year not stated). The school's own site blocked automated access, so National Merit and Harvard/Stanford/MIT figures were not found."
+    },
+    {
+      "name": "Hammond School",
+      "city": "Columbia",
+      "control": "private",
+      "why": "#3 on Niche's 2027 Best Private High Schools in South Carolina (A+, 1,059 students, via Stacker) and the top Columbia independent school on that list. College Transitions reports a mean SAT of 1278, 68 seniors, and a last-four-years acceptance list that includes Harvard, MIT, Princeton, Yale, Columbia, Cornell and Duke (acceptances, not matriculations; Stanford not listed). The school's own pages blocked automated access."
+    },
+    {
+      "name": "Charleston County School of the Arts",
+      "city": "North Charleston",
+      "control": "public",
+      "why": "Audition-admission arts magnet, grades 6-12. #2 public high school in South Carolina (#142 nationally) in the 2023-24 U.S. News ranking (The State); College Transitions (Sept 2025) quotes SC #4 / national #183 and a mean SAT of 1230. #8 on Niche's 2027 SC public list (A+, via Stacker). 3 National Merit semifinalists in the 2025 program (district release). The strongest arts-focused day option in the state on these lists."
+    },
+    {
+      "name": "South Carolina Governor's School for the Arts & Humanities",
+      "city": "Greenville",
+      "control": "public",
+      "why": "State residential pre-professional arts high school (236 students). #12 on Niche's 2027 Best Public High Schools in South Carolina (A, via Stacker). Included for the arts criterion and as the state's second residential public; the school's site blocked automated access, so its National Merit counts (a school news post reports recognitions in the 2025 program) and college placement were not verified in this pass."
+    },
+    {
+      "name": "Heathwood Hall Episcopal School",
+      "city": "Columbia",
+      "control": "private",
+      "why": "#4 on Niche's 2027 Best Private High Schools in South Carolina (A+, 952 students, 9:1, via Stacker). College Transitions reports 63 seniors, an SAT middle 50% of 1140-1390, and a five-year acceptance list including Princeton, Yale, Brown, Dartmouth, Cornell, Duke, Northwestern, Pomona and Swarthmore (acceptances; Harvard, Stanford and MIT do not appear)."
+    },
+    {
+      "name": "Riverside High School",
+      "city": "Greer",
+      "control": "public",
+      "why": "Strongest zoned district public found on combined evidence: 7 National Merit semifinalists in the 2025 program, the most of any Greenville County district school that year (district release via Greenville.com), and #18 on Niche's 2027 SC public list (A, via Stacker). Also the best boys' volleyball program among the candidates: MaxPreps shows the fall 2026 varsity boys team at 33-1, region champion (4-0), ranked #1 in South Carolina and #6 nationally, playing in the SCHSL Class 4A state championship bracket (final result not shown on the page opened). Harvard/Stanford/MIT counts not found."
+    },
+    {
+      "name": "Ashley Hall",
+      "city": "Charleston",
+      "control": "private",
+      "why": "The state's leading girls' school: #11 on Niche's 2027 Best Private High Schools in South Carolina (A, 685 students, 8:1, via Stacker). College Transitions (Sept 2025) lists a mean SAT of 1290, second among the Charleston privates it covers behind Porter-Gaud (1310). No Harvard/Stanford/MIT matriculation was found; a girls' school has no boys' volleyball."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "South Carolina High School League (SCHSL)",
+    "since": "2023-24 (SCHSL executive committee voted unanimously in April 2022 to sanction it; first official state championship Nov 2, 2023, after an unofficial 2022 title season)",
+    "season": "Fall (same season as girls' volleyball; state finals in early November)",
+    "note": "Boys' volleyball was a club sport in SC from 2019 (14 SCHSL schools then, 20 teams by 2021-22, with a Palmetto Volleyball Association postseason). The SCHSL sanctioned it in April 2022 and held the first official championship in 2023: Dorman beat Carolina Forest 3-1 for the inaugural Class AAAAA title (a Class AAAA bracket was also played). MaxPreps lists SCHSL brackets for 2023 (AAAA, AAAAA), 2024 and 2025 (AAAA, AAAAA Division 1, AAAAA Division 2) and 2026 (4A, 5A). It is concentrated in larger public schools; MaxPreps also lists a separate SCACS (Christian schools) fall boys' tournament. No boys' volleyball championship run by SCISA, the association most SC independent schools play in, was found.",
+    "source": "https://coachad.com/?p=39514"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in South Carolina (via Stacker, Sept 29, 2026)", "url": "https://stacker.com/stories/south-carolina/best-private-high-schools-south-carolina" },
+    { "label": "Niche 2027 Best Public High Schools in South Carolina (via Stacker, Oct 16, 2026)", "url": "https://stacker.com/stories/south-carolina/best-public-high-schools-south-carolina" },
+    { "label": "U.S. News 2023-24 South Carolina ranks (The State via Yahoo, Sept 7, 2023)", "url": "https://www.yahoo.com/news/south-carolina-schools-stack-newest-103000387.html" },
+    { "label": "Academic Magnet 2025-26 SIC community report (31 NMSF in 2026, SAT 1353, U.S. News #14)", "url": "https://sic.ed.sc.edu/network/reports/252_SchoolRpt_4292026122648.pdf" },
+    { "label": "Charleston County School District release: 25 National Merit semifinalists for 2025, by school (Sept 16, 2024)", "url": "https://files.constantcontact.com/4965685a001/6a25a6ef-af9e-4043-8dfb-03d08bfc08d9.pdf" },
+    { "label": "Greenville County Schools 2025 National Merit semifinalists by school (Greenville.com, Sept 25, 2024)", "url": "https://greenville.com/?p=4348029" },
+    { "label": "GSSM School Profile 2025-2026 (SAT/ACT, National Merit, math catalog, 2022-25 matriculation list)", "url": "https://www.scgssm.org/sites/default/files/2024-06/2025-2026%20School%20Profile%209.14.2025.pdf" },
+    { "label": "GSSM: 20 National Merit semifinalists, 2023 program", "url": "https://www.scgssm.org/news/twenty-gssm-seniors-recognized-semi-finalists-national-merit-scholarship-program" },
+    { "label": "Porter-Gaud School Profile 2026-2027 (test scores, courses, classes of 2023-26 matriculation list)", "url": "https://portergaud.static.amais.com/Profile_20262027__Public-3730.pdf" },
+    { "label": "College Transitions: Best Private Schools in Columbia, SC (Hammond, Heathwood Hall)", "url": "https://www.collegetransitions.com/blog/best-private-schools-in-columbia-sc/" },
+    { "label": "College Transitions: Top High Schools in Charleston, SC (Sept 3, 2025)", "url": "https://www.collegetransitions.com/blog/top-high-schools-charleston-sc/" },
+    { "label": "Private School Review: Christ Church Episcopal School", "url": "https://www.privateschoolreview.com/christ-church-episcopal-school-profile" },
+    { "label": "MaxPreps: Riverside (Greer) boys volleyball, fall 2026", "url": "https://www.maxpreps.com/sc/greer/riverside-warriors/volleyball/boys/fall" },
+    { "label": "Coach & A.D.: SCHSL approves boys volleyball (Apr 21, 2022)", "url": "https://coachad.com/?p=39514" },
+    { "label": "SC House resolution H.5317: Dorman, inaugural SCHSL AAAAA boys volleyball champion (Nov 2, 2023)", "url": "https://www.scstatehouse.gov/sess125_2023-2024/prever/5317_20240326.htm" },
+    { "label": "MaxPreps: South Carolina boys volleyball playoff brackets 2023-2026", "url": "https://www.maxpreps.com/sc/volleyball/boys/playoffs" }
+  ]
+}
