@@ -1,0 +1,1401 @@
+{
+ "state": "KS",
+ "part": 1,
+ "schools": [
+  {
+   "id": "ks-blue-valley-north-high-school",
+   "name": "Blue Valley North High School",
+   "state": "KS",
+   "city": "Overland Park",
+   "metro": "Kansas City",
+   "website": "https://bvn.bluevalleyk12.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Blue Valley USD 229 high school",
+   "enrollment": 1376,
+   "enrollmentHS": 1376,
+   "gradClassSize": 370,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT counts published by the school or district; no school profile with a matriculation list was found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school; no admit rate",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 23,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://www.bluevalleyk12.org/about/dept/communications/news/details/~board/news-media/post/blue-valley-leads-the-way-in-kansas-with-41-national-merit-semifinalists"
+    },
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Kansas (Niche 2027, via Stacker)",
+    "usNewsRank": "#856 National, #6 in Kansas (2026-27)",
+    "text": "Level 3 on Niche (#1 Best Public High School in Kansas, top 10 in the state). U.S. News 2026-27: #856 nationally and #6 in Kansas, 97% graduation rate, 52% of seniors took at least one AP exam and 43% passed one. 9 National Merit semifinalists in the 2027 program (district release) against a 12th grade of 370. School ACT composite 23 for 2024, the latest year in state education department data (district-wide 22.8); no SAT average was found. AP count is the number of AP-titled courses in the district-wide course catalog."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus, Honors Accelerated Pre-Calculus BC, AP Calculus AB, AP Calculus BC, AP Statistics, Honors Multivariable Calculus, Introduction to Data Science",
+    "via": null,
+    "source": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Not a KSHSAA sport in Kansas, so this is a school club team in the independent Kansas High School Boys Volleyball League (spring), not a sanctioned varsity program. League final varsity standings: 5th of 29 in 2026 (16-6) and 14th of 24 in 2025 (9-10); not in the 2024 standings. KSHB reported in 2026 that a Blue Valley North student started the club team. The school's own athletics page lists only girls' volleyball.",
+    "source": "https://kcboysvb.org/index.php/archive-final-standings/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District course catalog lists Concert and Symphonic Orchestra, Chamber Symphony, Freshman and Concert Band, Wind Ensemble, Jazz Ensemble II, Concert and Symphonic Choir, Repertory and Technical Theatre, Ceramics, AP Drawing and AP 2D Design; the school has its own performing arts center.",
+    "source": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+   },
+   "highlights": "Niche's #1 public high school in Kansas for 2027, with a district math sequence that runs through Honors Multivariable Calculus.",
+   "sources": [
+    {
+     "label": "U.S. News 2026-27 school page (rank, enrollment, ratio, 12th grade size, AP participation)",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/districts/blue-valley/blue-valley-north-high-school-8170"
+    },
+    {
+     "label": "U.S. News 2026-27 Best Kansas High Schools list",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Kansas via Stacker (Oct 16, 2026)",
+     "url": "https://stacker.com/kansas/best-public-high-schools-kansas"
+    },
+    {
+     "label": "Blue Valley 2027 National Merit semifinalists by school (district release)",
+     "url": "https://www.bluevalleyk12.org/about/dept/communications/news/details/~board/news-media/post/blue-valley-leads-the-way-in-kansas-with-41-national-merit-semifinalists"
+    },
+    {
+     "label": "Blue Valley high school course guide and catalog (math, AP, arts courses)",
+     "url": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+    },
+    {
+     "label": "Blue Valley district accolades (ACT composite, U.S. News, AP Scholars)",
+     "url": "https://www.bluevalleyk12.org/about/district-overview/accolades"
+    },
+    {
+     "label": "Blue Valley performing arts",
+     "url": "https://www.bluevalleyk12.org/programs/performingarts"
+    },
+    {
+     "label": "School athletics page (KSHSAA teams; only girls' volleyball listed)",
+     "url": "https://bvn.bluevalleyk12.org/activities-athletics/athletics"
+    },
+    {
+     "label": "School counseling page (no school profile posted)",
+     "url": "https://bvn.bluevalleyk12.org/health-and-well-being/counseling"
+    },
+    {
+     "label": "Kansas High School Boys Volleyball League archive of final standings",
+     "url": "https://kcboysvb.org/index.php/archive-final-standings/"
+    },
+    {
+     "label": "League 2026 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2026/05/2026-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2025 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/06/2025-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2024 final varsity ranking",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/01/2024-HS-Varsity-Ranking.png"
+    },
+    {
+     "label": "KSHB: boys volleyball remains a club sport in Kansas (not KSHSAA-sanctioned)",
+     "url": "https://www.kshb.com/sports/kansas-city-area-advocates-hope-to-convince-kansas-to-adopt-boys-volleyball"
+    },
+    {
+     "label": "ACT composite by school 2015-2024 (Kansas Department of Education data, Kansas Open Gov)",
+     "url": "https://kansasopengov.org/databank/act-scores-by-school/"
+    }
+   ],
+   "dated": [
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg filled: 23 (2024, KSDE data by school)",
+     "arts text corrected to course titles in the catalog"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "tuition",
+     "grades",
+     "gender",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts.level"
+    ]
+   }
+  },
+  {
+   "id": "ks-blue-valley-northwest-high-school",
+   "name": "Blue Valley Northwest High School",
+   "state": "KS",
+   "city": "Overland Park",
+   "metro": "Kansas City",
+   "website": "https://bvnw.bluevalleyk12.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Blue Valley USD 229 high school",
+   "enrollment": 1496,
+   "enrollmentHS": 1496,
+   "gradClassSize": 345,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT counts published by the school or district; no school profile with a matriculation list was found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school; no admit rate",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 22.8,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://www.bluevalleyk12.org/about/dept/communications/news/details/~board/news-media/post/blue-valley-leads-the-way-in-kansas-with-41-national-merit-semifinalists"
+    },
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Kansas (Niche 2027, via Stacker)",
+    "usNewsRank": "#321 National, #2 in Kansas (2026-27)",
+    "text": "Level 3 on Niche (#4 Best Public High School in Kansas, top 10 in the state). U.S. News 2026-27: #321 nationally and #2 in Kansas, 95% graduation rate, 57% of seniors took at least one AP exam and 41% passed one. 5 National Merit semifinalists in the 2027 program (district release) against a 12th grade of 345. School ACT composite 22.8 for 2024, the latest year in state education department data (district-wide 22.8); no SAT average was found. AP count is the number of AP-titled courses in the district-wide course catalog."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus, Honors Accelerated Pre-Calculus BC, AP Calculus AB, AP Calculus BC, AP Statistics, Honors Multivariable Calculus, Introduction to Data Science",
+    "via": null,
+    "source": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Not a KSHSAA sport in Kansas, so this is a school club team in the independent Kansas High School Boys Volleyball League (spring), not a sanctioned varsity program. League final varsity standings: 21st of 29 in 2026 (4-13), 21st of 24 in 2025 (2-10), 15th of 26 in 2024 (7-9). The school's own athletics page lists only girls' volleyball.",
+    "source": "https://kcboysvb.org/index.php/archive-final-standings/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District course catalog lists Concert and Symphonic Orchestra, Chamber Symphony, Freshman and Concert Band, Wind Ensemble, Jazz Ensemble II, Concert and Symphonic Choir, Repertory and Technical Theatre, Ceramics, AP Drawing and AP 2D Design; the school has its own performing arts center.",
+    "source": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+   },
+   "highlights": "Highest-ranked Blue Valley school in U.S. News 2026-27 (#2 in Kansas, #321 nationally).",
+   "sources": [
+    {
+     "label": "U.S. News 2026-27 school page (rank, enrollment, ratio, 12th grade size, AP participation)",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/districts/blue-valley/blue-valley-northwest-high-school-8168"
+    },
+    {
+     "label": "U.S. News 2026-27 Best Kansas High Schools list",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Kansas via Stacker (Oct 16, 2026)",
+     "url": "https://stacker.com/kansas/best-public-high-schools-kansas"
+    },
+    {
+     "label": "Blue Valley 2027 National Merit semifinalists by school (district release)",
+     "url": "https://www.bluevalleyk12.org/about/dept/communications/news/details/~board/news-media/post/blue-valley-leads-the-way-in-kansas-with-41-national-merit-semifinalists"
+    },
+    {
+     "label": "Blue Valley high school course guide and catalog (math, AP, arts courses)",
+     "url": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+    },
+    {
+     "label": "Blue Valley district accolades (ACT composite, U.S. News, AP Scholars)",
+     "url": "https://www.bluevalleyk12.org/about/district-overview/accolades"
+    },
+    {
+     "label": "Blue Valley performing arts",
+     "url": "https://www.bluevalleyk12.org/programs/performingarts"
+    },
+    {
+     "label": "School athletics page (KSHSAA teams; only girls' volleyball listed)",
+     "url": "https://bvnw.bluevalleyk12.org/activities-athletics/athletics"
+    },
+    {
+     "label": "School counseling page (no school profile posted)",
+     "url": "https://bvnw.bluevalleyk12.org/health-and-well-being/counseling"
+    },
+    {
+     "label": "Kansas High School Boys Volleyball League archive of final standings",
+     "url": "https://kcboysvb.org/index.php/archive-final-standings/"
+    },
+    {
+     "label": "League 2026 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2026/05/2026-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2025 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/06/2025-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2024 final varsity ranking",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/01/2024-HS-Varsity-Ranking.png"
+    },
+    {
+     "label": "KSHB: boys volleyball remains a club sport in Kansas (not KSHSAA-sanctioned)",
+     "url": "https://www.kshb.com/sports/kansas-city-area-advocates-hope-to-convince-kansas-to-adopt-boys-volleyball"
+    },
+    {
+     "label": "ACT composite by school 2015-2024 (Kansas Department of Education data, Kansas Open Gov)",
+     "url": "https://kansasopengov.org/databank/act-scores-by-school/"
+    }
+   ],
+   "dated": [
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg filled: 22.8 (2024, KSDE data by school)",
+     "arts text corrected to course titles in the catalog"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "tuition",
+     "grades",
+     "gender",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts.level"
+    ]
+   }
+  },
+  {
+   "id": "ks-blue-valley-west-high-school",
+   "name": "Blue Valley West High School",
+   "state": "KS",
+   "city": "Overland Park",
+   "metro": "Kansas City",
+   "website": "https://bvw.bluevalleyk12.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Blue Valley USD 229 high school",
+   "enrollment": 1534,
+   "enrollmentHS": 1534,
+   "gradClassSize": 348,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT counts published by the school or district; no school profile with a matriculation list was found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school; no admit rate",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 23,
+    "nationalMerit": {
+     "semifinalists": 16,
+     "year": 2027,
+     "source": "https://www.bluevalleyk12.org/about/dept/communications/news/details/~board/news-media/post/blue-valley-leads-the-way-in-kansas-with-41-national-merit-semifinalists"
+    },
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Kansas (Niche 2027, via Stacker)",
+    "usNewsRank": "#328 National, #3 in Kansas (2026-27)",
+    "text": "Level 3 on Niche (#2 Best Public High School in Kansas, top 10 in the state). U.S. News 2026-27: #328 nationally and #3 in Kansas, 98% graduation rate, 58% of seniors took at least one AP exam and 51% passed one. 16 National Merit semifinalists in the 2027 program (district release) against a 12th grade of 348. School ACT composite 23 for 2024, the latest year in state education department data (district-wide 22.8); no SAT average was found. AP count is the number of AP-titled courses in the district-wide course catalog."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus, Honors Accelerated Pre-Calculus BC, AP Calculus AB, AP Calculus BC, AP Statistics, Honors Multivariable Calculus, Introduction to Data Science",
+    "via": null,
+    "source": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Not a KSHSAA sport in Kansas, so this is a school club team in the independent Kansas High School Boys Volleyball League (spring), not a sanctioned varsity program. League final varsity standings: 6th of 29 in 2026 (12-5), 4th of 24 in 2025 (11-3), 2nd of 26 in 2024 (20-1). No league title or playoff result was found, so no higher level is claimed. The school's own athletics page lists only girls' volleyball.",
+    "source": "https://kcboysvb.org/index.php/archive-final-standings/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District course catalog lists Concert and Symphonic Orchestra, Chamber Symphony, Freshman and Concert Band, Wind Ensemble, Jazz Ensemble II, Concert and Symphonic Choir, Repertory and Technical Theatre, Ceramics, AP Drawing and AP 2D Design; the school has its own performing arts center.",
+    "source": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+   },
+   "highlights": "Most National Merit semifinalists of any Blue Valley school in the 2027 program (16 of the district's 40).",
+   "sources": [
+    {
+     "label": "U.S. News 2026-27 school page (rank, enrollment, ratio, 12th grade size, AP participation)",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/districts/blue-valley/blue-valley-west-high-school-8169"
+    },
+    {
+     "label": "U.S. News 2026-27 Best Kansas High Schools list",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Kansas via Stacker (Oct 16, 2026)",
+     "url": "https://stacker.com/kansas/best-public-high-schools-kansas"
+    },
+    {
+     "label": "Blue Valley 2027 National Merit semifinalists by school (district release)",
+     "url": "https://www.bluevalleyk12.org/about/dept/communications/news/details/~board/news-media/post/blue-valley-leads-the-way-in-kansas-with-41-national-merit-semifinalists"
+    },
+    {
+     "label": "Blue Valley high school course guide and catalog (math, AP, arts courses)",
+     "url": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+    },
+    {
+     "label": "Blue Valley district accolades (ACT composite, U.S. News, AP Scholars)",
+     "url": "https://www.bluevalleyk12.org/about/district-overview/accolades"
+    },
+    {
+     "label": "Blue Valley performing arts",
+     "url": "https://www.bluevalleyk12.org/programs/performingarts"
+    },
+    {
+     "label": "School athletics page (KSHSAA teams; only girls' volleyball listed)",
+     "url": "https://bvw.bluevalleyk12.org/activities-athletics-overview/athletics"
+    },
+    {
+     "label": "School counseling page (no school profile posted)",
+     "url": "https://bvw.bluevalleyk12.org/health-and-well-being/counseling"
+    },
+    {
+     "label": "Kansas High School Boys Volleyball League archive of final standings",
+     "url": "https://kcboysvb.org/index.php/archive-final-standings/"
+    },
+    {
+     "label": "League 2026 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2026/05/2026-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2025 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/06/2025-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2024 final varsity ranking",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/01/2024-HS-Varsity-Ranking.png"
+    },
+    {
+     "label": "KSHB: boys volleyball remains a club sport in Kansas (not KSHSAA-sanctioned)",
+     "url": "https://www.kshb.com/sports/kansas-city-area-advocates-hope-to-convince-kansas-to-adopt-boys-volleyball"
+    },
+    {
+     "label": "ACT composite by school 2015-2024 (Kansas Department of Education data, Kansas Open Gov)",
+     "url": "https://kansasopengov.org/databank/act-scores-by-school/"
+    }
+   ],
+   "dated": [
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg filled: 23 (2024, KSDE data by school)",
+     "arts text corrected to course titles in the catalog"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "tuition",
+     "grades",
+     "gender",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts.level"
+    ]
+   }
+  },
+  {
+   "id": "ks-wichita-collegiate-school",
+   "name": "Wichita Collegiate School",
+   "state": "KS",
+   "city": "Wichita",
+   "metro": "Wichita",
+   "website": "https://www.wcsks.com",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 980,
+   "enrollmentHS": 259,
+   "gradClassSize": 66,
+   "tuition": {
+    "day": 25350,
+    "boarding": null,
+    "lower": 15700,
+    "year": "2026-27",
+    "note": "Upper School (9-12) $25,350; Middle School (5-8) $24,250; Lower School (1-4) $19,700; full-day kindergarten $15,700 plus $1,370 required lunch and snack fee. Indexed (sliding-scale) tuition from $6,400 in Upper School."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school's Class of 2026 highlights sheet lists the colleges graduates were accepted to; Harvard, Stanford and MIT are not on it, but the list does not claim to be complete and gives no counts, so no zeros are recorded. The three-year acceptance and matriculation data the college counseling page mentions was not found online.",
+    "source": "https://www.wcsks.com/ams/CLASS_OF_2026_HIGHLIGHTS_V2_PG2-724.pdf"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published; rolling admission with an admissions assessment for grades 1-12",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1330,
+    "actAvg": 27,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://www.kmuw.org/local-news/2026-09-09/wichita-area-students-named-semifinalists-in-national-merit-scholarship-contest"
+    },
+    "apCount": 18,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Kansas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#1 private high school in Kansas, 2027). Private School Review lists an average SAT of 1330, average ACT of 27 and 18 AP courses, without saying which class the scores cover; the school itself publishes no averages. 3 National Merit semifinalists in the 2027 program (KMUW) and 66 graduates in the Class of 2026."
+   },
+   "math": {
+    "level": null,
+    "courses": "AP Calculus AB, AP Calculus BC and AP Statistics (Private School Review list). The school says it offers post-AP mathematics but names no course, and no course catalog was found, so no level is set.",
+    "via": null,
+    "source": "https://www.privateschoolreview.com/wichita-collegiate-school-profile"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement not found on the school's website.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The school's 2026-27 Bound registration list of teams and activities has a single (girls', KSHSAA fall) volleyball entry and no boys' volleyball, and the school does not appear in the Kansas High School Boys Volleyball League final varsity standings for 2024, 2025 or 2026.",
+    "source": "https://www.gobound.com/ks/schools/wcollegiate"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Jazz Ensemble, Drumline, choirs and chamber groups; theater productions and musicals from 4th grade through Upper School; Studio Art, Photography and AP art; takes part in KSHSAA festivals, Scholastic Art and Writing Awards and the ISAS Arts Festival.",
+    "source": "https://www.wcsks.com/fine-arts"
+   },
+   "highlights": "Kansas's top-ranked private school on Niche: an age 2 through grade 12 independent day school founded in 1963, with two full-time college counselors and an 8:1 student-teacher ratio.",
+   "sources": [
+    {
+     "label": "Tuition schedule 2026-27 (PDF linked from Affording Collegiate)",
+     "url": "https://drive.google.com/file/d/11Eacf2WSd3RXH6CHwidkCWsQgN8L13lw/view"
+    },
+    {
+     "label": "Affording Collegiate (indexed tuition ranges 2026-27)",
+     "url": "https://www.wcsks.com/affording-collegiate"
+    },
+    {
+     "label": "Admissions overview (8:1 ratio, post-AP coursework claim, grades served)",
+     "url": "https://www.wcsks.com/admissions-overview"
+    },
+    {
+     "label": "Class of 2026 highlights (66 seniors, Commended Scholars, acceptance list)",
+     "url": "https://www.wcsks.com/ams/CLASS_OF_2026_HIGHLIGHTS_V2_PG2-724.pdf"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.wcsks.com/college-counseling"
+    },
+    {
+     "label": "Upper School",
+     "url": "https://www.wcsks.com/upper-school"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://www.wcsks.com/fine-arts"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.wcsks.com/athletics"
+    },
+    {
+     "label": "Bound: Wichita Collegiate teams and activities 2026-27",
+     "url": "https://www.gobound.com/ks/schools/wcollegiate"
+    },
+    {
+     "label": "KMUW: Wichita-area National Merit semifinalists, 2027 program (Sept 9, 2026)",
+     "url": "https://www.kmuw.org/local-news/2026-09-09/wichita-area-students-named-semifinalists-in-national-merit-scholarship-contest"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Kansas via Stacker (Sept 29, 2026; enrollment 980)",
+     "url": "https://stacker.com/kansas/best-private-high-schools-kansas"
+    },
+    {
+     "label": "Kansas High School Boys Volleyball League archive of final standings",
+     "url": "https://kcboysvb.org/index.php/archive-final-standings/"
+    },
+    {
+     "label": "League 2026 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2026/05/2026-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2025 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/06/2025-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2024 final varsity ranking",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/01/2024-HS-Varsity-Ranking.png"
+    },
+    {
+     "label": "Private School Review 2026-27 (SAT, ACT, AP list, class size, enrollment by grade: 56+71+70+62 in grades 9-12)",
+     "url": "https://www.privateschoolreview.com/wichita-collegiate-school-profile"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.satAvg 1330, actAvg 27, apCount 18 filled from Private School Review (undated, third party)",
+     "classSize 15 and enrollmentHS 259 filled from the same page",
+     "math courses filled; level left null (no catalog)"
+    ],
+    "confirmed": [
+     "hsm (no counts published)",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "volleyball",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "ks-blue-valley-high-school",
+   "name": "Blue Valley High School",
+   "state": "KS",
+   "city": "Overland Park",
+   "metro": "Kansas City",
+   "website": "https://bvh.bluevalleyk12.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Blue Valley USD 229 high school",
+   "enrollment": 1396,
+   "enrollmentHS": 1396,
+   "gradClassSize": 305,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT counts published by the school or district; no school profile with a matriculation list was found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school; no admit rate",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 23.5,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2027,
+     "source": "https://www.bluevalleyk12.org/about/dept/communications/news/details/~board/news-media/post/blue-valley-leads-the-way-in-kansas-with-41-national-merit-semifinalists"
+    },
+    "apCount": 25,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Kansas (Niche 2027, via Stacker)",
+    "usNewsRank": "#598 National, #4 in Kansas (2026-27)",
+    "text": "Level 3 on Niche (#3 Best Public High School in Kansas, top 10 in the state). U.S. News 2026-27: #598 nationally and #4 in Kansas, 96% graduation rate, 61% of seniors took at least one AP exam and 53% passed one. 6 National Merit semifinalists in the 2027 program (district release) against a 12th grade of 305. School ACT composite 23.5 for 2024, the latest year in state education department data (district-wide 22.8); no SAT average was found. AP count is the number of AP-titled courses in the district-wide course catalog."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus, Honors Accelerated Pre-Calculus BC, AP Calculus AB, AP Calculus BC, AP Statistics, Honors Multivariable Calculus, Introduction to Data Science",
+    "via": null,
+    "source": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Not a KSHSAA sport in Kansas, so this is a school club team in the independent Kansas High School Boys Volleyball League (spring), not a sanctioned varsity program. League final varsity standings: 13th of 29 in 2026 (6-13) and 19th of 24 in 2025 (3-9); not in the 2024 standings. The school's own athletics page lists only girls' volleyball.",
+    "source": "https://kcboysvb.org/index.php/archive-final-standings/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District course catalog lists Concert and Symphonic Orchestra, Chamber Symphony, Freshman and Concert Band, Wind Ensemble, Jazz Ensemble II, Concert and Symphonic Choir, Repertory and Technical Theatre, Ceramics, AP Drawing and AP 2D Design; the school has its own performing arts center.",
+    "source": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+   },
+   "highlights": "The district's own site gives the address as 6001 W 159th Street, Overland Park; U.S. News lists the school in Stilwell.",
+   "sources": [
+    {
+     "label": "U.S. News 2026-27 school page (rank, enrollment, ratio, 12th grade size, AP participation)",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/districts/blue-valley/blue-valley-high-school-8167"
+    },
+    {
+     "label": "U.S. News 2026-27 Best Kansas High Schools list",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Kansas via Stacker (Oct 16, 2026)",
+     "url": "https://stacker.com/kansas/best-public-high-schools-kansas"
+    },
+    {
+     "label": "Blue Valley 2027 National Merit semifinalists by school (district release)",
+     "url": "https://www.bluevalleyk12.org/about/dept/communications/news/details/~board/news-media/post/blue-valley-leads-the-way-in-kansas-with-41-national-merit-semifinalists"
+    },
+    {
+     "label": "Blue Valley high school course guide and catalog (math, AP, arts courses)",
+     "url": "https://www.bluevalleyk12.org/academics/high/hs-course-guide"
+    },
+    {
+     "label": "Blue Valley district accolades (ACT composite, U.S. News, AP Scholars)",
+     "url": "https://www.bluevalleyk12.org/about/district-overview/accolades"
+    },
+    {
+     "label": "Blue Valley performing arts",
+     "url": "https://www.bluevalleyk12.org/programs/performingarts"
+    },
+    {
+     "label": "School athletics page (KSHSAA teams; only girls' volleyball listed)",
+     "url": "https://bvh.bluevalleyk12.org/activities-athletics/athletics"
+    },
+    {
+     "label": "School counseling page (no school profile posted)",
+     "url": "https://bvh.bluevalleyk12.org/health-and-well-being/counseling"
+    },
+    {
+     "label": "Kansas High School Boys Volleyball League archive of final standings",
+     "url": "https://kcboysvb.org/index.php/archive-final-standings/"
+    },
+    {
+     "label": "League 2026 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2026/05/2026-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2025 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/06/2025-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2024 final varsity ranking",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/01/2024-HS-Varsity-Ranking.png"
+    },
+    {
+     "label": "KSHB: boys volleyball remains a club sport in Kansas (not KSHSAA-sanctioned)",
+     "url": "https://www.kshb.com/sports/kansas-city-area-advocates-hope-to-convince-kansas-to-adopt-boys-volleyball"
+    },
+    {
+     "label": "ACT composite by school 2015-2024 (Kansas Department of Education data, Kansas Open Gov)",
+     "url": "https://kansasopengov.org/databank/act-scores-by-school/"
+    }
+   ],
+   "dated": [
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg filled: 23.5 (2024, KSDE data by school)",
+     "arts text corrected to course titles in the catalog",
+     "city changed from Stilwell to Overland Park per the school and district sites",
+     "unsourced \"original high school\" claim removed from highlights"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "tuition",
+     "grades",
+     "gender",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts.level"
+    ]
+   }
+  },
+  {
+   "id": "ks-sumner-academy-of-arts-and-science",
+   "name": "Sumner Academy of Arts and Science",
+   "state": "KS",
+   "city": "Kansas City",
+   "metro": "Kansas City",
+   "website": "https://sumner.kckschools.org",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "8-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Application magnet of Kansas City, Kansas Public Schools for current 7th-9th graders: 3.0 GPA with no F in core subjects, Fastbridge scores at or above the 75th national percentile in math or reading and the 50th in the other, plus attendance and behavior screens",
+   "enrollment": 1045,
+   "enrollmentHS": 873,
+   "gradClassSize": 176,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT counts published by the school or district; no school profile with a matriculation list was found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published; admission by published GPA and test-score criteria",
+    "source": "https://sumner.kckschools.org/admissions"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": 20.8,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#6 Best Public High School in Kansas (Niche 2027, via Stacker)",
+    "usNewsRank": "#101 National, #1 in Kansas (2026-27)",
+    "text": "Level 4 on U.S. News (#101 nationally, #1 in Kansas, 2026-27): 98% graduation rate, 99% of seniors took at least one IB exam and 72% passed one, college readiness index 76.7. IB World School since 1987; the upper-level program is IB rather than AP, so no AP count is recorded. School ACT composite 20.8 for 2024, the latest year in state education department data. No SAT average or National Merit count was found."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Math Analysis & Approaches SL and HL (two-year), IB Math Applications & Interpretation SL and HL; district catalog also lists AP Statistics and dual-credit Calculus and Calculus II through Kansas City Kansas Community College",
+    "via": null,
+    "source": "https://www.kckschools.org/high-school-course-catalog"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The district middle school catalog's top 8th grade course is Algebra 1+ (grade 8 only, after Math 7+). Placement at Sumner specifically was not confirmed.",
+    "source": "https://www.kckschools.org/middle-school-course-catalog"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball found. MaxPreps lists Sumner's boys' sports without volleyball (volleyball appears only under girls), the state association does not sanction boys' volleyball, and Sumner is not in the Kansas High School Boys Volleyball League final varsity standings for 2024, 2025 or 2026.",
+    "source": "https://www.maxpreps.com/ks/kansas-city/sumner-academy-sabres/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "IB Music and IB Art & Design are Sumner-only courses in the district catalog, alongside the district's band (marching, concert, symphonic, jazz), Concert Strings and Symphonic Orchestra, choirs, theatre and studio art courses. Which ensembles run at Sumner specifically was not confirmed.",
+    "source": "https://www.kckschools.org/high-school-course-catalog"
+   },
+   "highlights": "U.S. News's #1 public high school in Kansas (#101 nationally in 2026-27); a selective IB magnet in the historic Sumner High School building, an IB World School since 1987.",
+   "sources": [
+    {
+     "label": "U.S. News 2026-27 school page",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/districts/kansas-city-public-schools/sumner-academy-of-arts-and-science-8036"
+    },
+    {
+     "label": "U.S. News 2026-27 Best Kansas High Schools list",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Kansas via Stacker (total enrollment 1,045)",
+     "url": "https://stacker.com/kansas/best-public-high-schools-kansas"
+    },
+    {
+     "label": "Sumner admissions criteria",
+     "url": "https://sumner.kckschools.org/admissions"
+    },
+    {
+     "label": "Sumner: our school (IB since 1987)",
+     "url": "https://sumner.kckschools.org/our-school"
+    },
+    {
+     "label": "KCKPS high school course catalog (IB courses marked Sumner Academy only)",
+     "url": "https://www.kckschools.org/high-school-course-catalog"
+    },
+    {
+     "label": "MaxPreps: Sumner Academy sports",
+     "url": "https://www.maxpreps.com/ks/kansas-city/sumner-academy-sabres/"
+    },
+    {
+     "label": "Sumner athletics (Bound)",
+     "url": "https://www.gobound.com/ks/schools/sumneracademy"
+    },
+    {
+     "label": "Kansas High School Boys Volleyball League archive of final standings",
+     "url": "https://kcboysvb.org/index.php/archive-final-standings/"
+    },
+    {
+     "label": "League 2026 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2026/05/2026-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2025 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/06/2025-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2024 final varsity ranking",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/01/2024-HS-Varsity-Ranking.png"
+    },
+    {
+     "label": "KSHB: boys volleyball remains a club sport in Kansas (not KSHSAA-sanctioned)",
+     "url": "https://www.kshb.com/sports/kansas-city-area-advocates-hope-to-convince-kansas-to-adopt-boys-volleyball"
+    },
+    {
+     "label": "ACT composite by school 2015-2024 (Kansas Department of Education data, Kansas Open Gov)",
+     "url": "https://kansasopengov.org/databank/act-scores-by-school/"
+    },
+    {
+     "label": "KCKPS middle school course catalog (8th grade math)",
+     "url": "https://www.kckschools.org/middle-school-course-catalog"
+    }
+   ],
+   "dated": [
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg filled: 20.8 (2024, KSDE data by school)",
+     "math8 level 2 filled from the district middle school catalog",
+     "volleyball text clarified"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "math",
+     "volleyball",
+     "tuition",
+     "selective",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "ks-shawnee-mission-east-high-school",
+   "name": "Shawnee Mission East High School",
+   "state": "KS",
+   "city": "Prairie Village",
+   "metro": "Kansas City",
+   "website": "https://smeast.smsd.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Shawnee Mission School District high school; the IB program has its own admissions policy",
+   "enrollment": 1737,
+   "enrollmentHS": 1737,
+   "gradClassSize": 430,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard, Stanford or MIT counts published by the school or district; no school profile with a matriculation list was found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school; no admit rate",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 23.7,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2026,
+     "source": "https://web.archive.org/web/2025/https://www.smsd.org/about/news-archives/news-archive-details/~board/2025-2026-district-news/post/shawnee-mission-congratulates-national-merit-semifinalists"
+    },
+    "apCount": 22,
+    "nicheGrade": "A",
+    "nicheRank": "#8 Best Public High School in Kansas (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,436 National, #8 in Kansas (2026-27)",
+    "text": "Level 3 on Niche (#8 public high school in Kansas, 2027). U.S. News 2026-27: #1,436 nationally and #8 in Kansas, 94% graduation rate, 61% of seniors took at least one AP exam and 49% passed one. The school lists 22 AP courses and also runs an IB Diploma program. 2 National Merit semifinalists in the 2026 program (district release); no 2027 list was found. School ACT composite 23.7 for 2024, the latest year in state education department data; no SAT average was found."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Calculus 3 H (multivariable, with matrices and linear algebra), Differential Equations H; IB Mathematics Analysis and Approaches SL. Calculus 3 H and Differential Equations H are in the district's 2026-27 planning guide; whether both run at East each year was not confirmed",
+    "via": null,
+    "source": "https://smsd.instructure.com/courses/100431/pages/mathematics-2"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Not a KSHSAA sport in Kansas, so this is a school club team in the independent Kansas High School Boys Volleyball League (spring), not a sanctioned varsity program. League final varsity standings: 26th of 29 in 2026 (3-14), 11th of 24 in 2025 (9-9), 13th of 26 in 2024 (7-13). The school's Bound registration list has only the KSHSAA (girls') volleyball team.",
+    "source": "https://kcboysvb.org/index.php/archive-final-standings/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District performing arts courses include marching, concert and symphonic band, wind ensemble, two jazz ensembles, orchestra and string ensemble, several choirs including Chamber Singers, repertory and technical theater and Music Theory Honors; East has an SME Theatre program and offers AP 2-D Art, AP 3-D Art and AP Drawing.",
+    "source": "https://smsd.instructure.com/courses/100431/pages/fine-arts-performing-2"
+   },
+   "highlights": "A 1,700-student Prairie Village high school that offers both 22 AP courses and the IB Diploma, with district math running through Calculus 3 and Differential Equations.",
+   "sources": [
+    {
+     "label": "U.S. News 2026-27 school page",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/districts/shawnee-mission-public-schools/shawnee-mission-east-high-school-8153"
+    },
+    {
+     "label": "U.S. News 2026-27 Best Kansas High Schools list",
+     "url": "https://www.usnews.com/education/best-high-schools/kansas/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Kansas via Stacker",
+     "url": "https://stacker.com/kansas/best-public-high-schools-kansas"
+    },
+    {
+     "label": "About SME",
+     "url": "https://smeast.smsd.org/about"
+    },
+    {
+     "label": "AP classes offered at SME",
+     "url": "https://smeast.smsd.org/academics/advanced-placement-ap-classes"
+    },
+    {
+     "label": "IB curriculum at SME",
+     "url": "https://smeast.smsd.org/academics/ib-program/curriculum"
+    },
+    {
+     "label": "SMSD 2026-27 High School Program Planning Guide: Mathematics",
+     "url": "https://smsd.instructure.com/courses/100431/pages/mathematics-2"
+    },
+    {
+     "label": "SMSD 2026-27 High School Program Planning Guide: Fine Arts - Performing",
+     "url": "https://smsd.instructure.com/courses/100431/pages/fine-arts-performing-2"
+    },
+    {
+     "label": "SME athletics",
+     "url": "https://smeast.smsd.org/athletics"
+    },
+    {
+     "label": "SME Lancers athletics site (Bound sport registration list)",
+     "url": "https://smelancers.com/"
+    },
+    {
+     "label": "Kansas High School Boys Volleyball League archive of final standings",
+     "url": "https://kcboysvb.org/index.php/archive-final-standings/"
+    },
+    {
+     "label": "League 2026 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2026/05/2026-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2025 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/06/2025-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2024 final varsity ranking",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/01/2024-HS-Varsity-Ranking.png"
+    },
+    {
+     "label": "KSHB: boys volleyball remains a club sport in Kansas (not KSHSAA-sanctioned)",
+     "url": "https://www.kshb.com/sports/kansas-city-area-advocates-hope-to-convince-kansas-to-adopt-boys-volleyball"
+    },
+    {
+     "label": "ACT composite by school 2015-2024 (Kansas Department of Education data, Kansas Open Gov)",
+     "url": "https://kansasopengov.org/databank/act-scores-by-school/"
+    },
+    {
+     "label": "Shawnee Mission 2026 National Merit semifinalists by school (district release, archived)",
+     "url": "https://web.archive.org/web/2025/https://www.smsd.org/about/news-archives/news-archive-details/~board/2025-2026-district-news/post/shawnee-mission-congratulates-national-merit-semifinalists"
+    }
+   ],
+   "dated": [
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.nationalMerit filled: 2 semifinalists (2026 program)",
+     "academics.actAvg filled: 23.7 (2024, KSDE data by school)",
+     "math.via set to null (district-taught courses); caveat moved to courses"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "tuition",
+     "grades",
+     "gender",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ks-bishop-seabury-academy",
+   "name": "Bishop Seabury Academy",
+   "state": "KS",
+   "city": "Lawrence",
+   "metro": "Lawrence",
+   "website": "https://www.seaburyacademy.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 191,
+   "enrollmentHS": 93,
+   "gradClassSize": 27,
+   "tuition": {
+    "day": 18210,
+    "boarding": null,
+    "lower": 18210,
+    "year": "2026-27",
+    "note": "One tuition rate for grades 6-12, lunch not included. The 2026-27 rate is from an archived August 2026 copy of the school's tuition page; the live page now shows 2027-28 ($18,935). Fees: $525 book and technology, $200 per semester equipment and activity, $175 per semester supply. International students 2026-27: $26,509 on the live page, $25,495 on the archived copy."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts published. The newest list found (2020-21 school profile, classes of 2016-2020) does not include Harvard, Stanford or MIT, but it calls itself a representative sample and not a complete list, so no zeros are recorded.",
+    "source": "https://www.seaburyacademy.org/editoruploads/files/PDFs/Academic_Profile__College_Acceptances___Matriculations_2020-2021.pdf"
+   },
+   "classSize": 13,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1305,
+    "actAvg": 27.5,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2026,
+     "source": "https://www2.ljworld.com/news/schools/2025/sep/12/bishop-seabury-senior-among-national-merit-semifinalists-in-lawrence-area/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Kansas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3: average SAT 1305 and average ACT 27.5 per the school's upper school brochure (Fall 2024, described as historical averages), and #2 private high school in Kansas on Niche 2027. In 2024, 23 students took 38 AP exams in nine subjects with 83% scoring 3 or higher. The school runs honors courses that prepare for AP exams rather than AP-designated courses, so no AP count is recorded. 1 National Merit semifinalist in the 2026 program (Lawrence Journal-World); no 2027 list was found."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Calculus I / Calculus I Honors, Calculus II (Honors), Calculus III (Honors: vectors, functions of several variables, multiple integration), Statistics / Statistics Honors",
+    "via": null,
+    "source": "https://www.seaburyacademy.org/editoruploads/files/PDFs/2026-2027/Curriculum_Guide_2026-2027.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Algebra I is the standard 8th grade course (Prealgebra in 7th); the curriculum guide advises against accelerating beyond the sequence.",
+    "source": "https://www.seaburyacademy.org/editoruploads/files/PDFs/2026-2027/Curriculum_Guide_2026-2027.pdf"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Boys Volleyball is listed as a spring sport on the school's high school athletics page. Not a KSHSAA sport in Kansas, so the team plays in the independent Kansas High School Boys Volleyball League (spring), not a sanctioned varsity program. League final varsity standings: 12th of 29 in 2026 (7-5), 9th of 24 in 2025 (5-7), 17th of 26 in 2024 (3-8).",
+    "source": "https://www.seaburyacademy.org/student-life/high-school-athletics.cfm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School Choir and Chamber Choir, Instrumental Music, Theatre 9 and Advanced Theatre, Art 9 and Advanced Art, Forensics; two arts credits required for graduation.",
+    "source": "https://www.seaburyacademy.org/editoruploads/files/PDFs/2026-2027/Curriculum_Guide_2026-2027.pdf"
+   },
+   "highlights": "A 191-student Episcopal day school for grades 6-12 with average classes of 12-14, a math sequence through Calculus III, and one of the few school-listed boys' volleyball teams in Kansas.",
+   "sources": [
+    {
+     "label": "Tuition and affordability (2027-28 rate)",
+     "url": "https://www.seaburyacademy.org/admissions/tuition-affordability.cfm"
+    },
+    {
+     "label": "Admissions (grades 6-12, average class size 12-14)",
+     "url": "https://www.seaburyacademy.org/admissions/"
+    },
+    {
+     "label": "Curriculum Guide 2026-27 (math sequence, arts, 8th grade courses)",
+     "url": "https://www.seaburyacademy.org/editoruploads/files/PDFs/2026-2027/Curriculum_Guide_2026-2027.pdf"
+    },
+    {
+     "label": "Upper school brochure, Fall 2024 (ACT, SAT, AP exams, Class of 2024)",
+     "url": "https://www.seaburyacademy.org/editoruploads/files/PDFs/2025.2026/SEABURY_High%20School%20Booklet%20Fall%202024_5_Final_091524_X1A%20bleeds.pdf"
+    },
+    {
+     "label": "Upper School",
+     "url": "https://www.seaburyacademy.org/academics/upper-school.cfm"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.seaburyacademy.org/academics/college-counseling.cfm"
+    },
+    {
+     "label": "Mission and accreditation (Episcopal, ISACS)",
+     "url": "https://www.seaburyacademy.org/about-us/mission-accreditation.cfm"
+    },
+    {
+     "label": "High school athletics (Boys Volleyball listed)",
+     "url": "https://www.seaburyacademy.org/student-life/high-school-athletics.cfm"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Kansas via Stacker (enrollment 191, 6:1)",
+     "url": "https://stacker.com/kansas/best-private-high-schools-kansas"
+    },
+    {
+     "label": "Kansas High School Boys Volleyball League archive of final standings",
+     "url": "https://kcboysvb.org/index.php/archive-final-standings/"
+    },
+    {
+     "label": "League 2026 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2026/05/2026-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2025 final varsity standings",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/06/2025-Final-Varsity-Standings.png"
+    },
+    {
+     "label": "League 2024 final varsity ranking",
+     "url": "https://kcboysvb.org/wp-content/uploads/2025/01/2024-HS-Varsity-Ranking.png"
+    },
+    {
+     "label": "KSHB: boys volleyball remains a club sport in Kansas (not KSHSAA-sanctioned)",
+     "url": "https://www.kshb.com/sports/kansas-city-area-advocates-hope-to-convince-kansas-to-adopt-boys-volleyball"
+    },
+    {
+     "label": "Tuition 2026-27 (school page archived Aug 12, 2026)",
+     "url": "https://web.archive.org/web/20260812052853/https://www.seaburyacademy.org/admissions/tuition-affordability.cfm"
+    },
+    {
+     "label": "School profile 2020-21 (acceptances and matriculations 2016-2020)",
+     "url": "https://www.seaburyacademy.org/editoruploads/files/PDFs/Academic_Profile__College_Acceptances___Matriculations_2020-2021.pdf"
+    },
+    {
+     "label": "Lawrence Journal-World: 2026 National Merit semifinalists (Sept 12, 2025)",
+     "url": "https://www2.ljworld.com/news/schools/2025/sep/12/bishop-seabury-senior-among-national-merit-semifinalists-in-lawrence-area/"
+    },
+    {
+     "label": "Private School Review 2026-27 (enrollment by grade: 25+31+15+22 in grades 9-12)",
+     "url": "https://www.privateschoolreview.com/bishop-seabury-academy-profile"
+    }
+   ],
+   "dated": [
+    "academics.satAvg",
+    "academics.actAvg",
+    "gradClassSize",
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "tuition corrected from the 2027-28 rate ($18,935) to 2026-27 ($18,210)",
+     "academics.nationalMerit filled: 1 semifinalist (2026 program)",
+     "enrollmentHS 93 filled from Private School Review",
+     "hsm note and source updated from the 2020-21 school profile; counts stay null"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "math",
+     "math8",
+     "volleyball",
+     "classSize (12-14 published, midpoint shown)",
+     "enrollment",
+     "studentTeacherRatio",
+     "gradClassSize",
+     "grades",
+     "arts"
+    ]
+   }
+  }
+ ]
+}

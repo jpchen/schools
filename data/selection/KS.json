@@ -1,0 +1,108 @@
+{
+  "state": "KS",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Blue Valley North High School",
+      "city": "Overland Park",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Kansas (A+, 1,376 students, 14:1, via Stacker). 11 National Merit semifinalists in the 2023 program (Johnson County Post, Sept 2022; the district had 51 in the 2026 program but a per-school split was not found). U.S. News 2026-27 put all five Blue Valley high schools in the Kansas top six and national top 5% (exact rank not found); #4 in Kansas in the 2024 edition. Zoned district public. Harvard/Stanford/MIT counts not found."
+    },
+    {
+      "name": "Blue Valley Northwest High School",
+      "city": "Overland Park",
+      "control": "public",
+      "why": "Most National Merit semifinalists in the Blue Valley district in the last per-school breakdown found: 14 in the 2023 program (Johnson County Post, Sept 2022). #4 on Niche's 2027 Kansas public list (A+, 1,496 students, 15:1, via Stacker). In the U.S. News 2026-27 Kansas top six with the other Blue Valley schools (exact rank not found); #6 in Kansas in the 2024 edition. Zoned district public."
+    },
+    {
+      "name": "Blue Valley West High School",
+      "city": "Overland Park",
+      "control": "public",
+      "why": "#2 on Niche's 2027 Best Public High Schools in Kansas (A+, 1,534 students, 15:1, via Stacker). 10 National Merit semifinalists in the 2023 program (Johnson County Post, Sept 2022; newer per-school count not found). In the U.S. News 2026-27 Kansas top six (exact rank not found); #5 in Kansas in the 2024 edition. Zoned district public."
+    },
+    {
+      "name": "Wichita Collegiate School",
+      "city": "Wichita",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Kansas (A+, 980 students, 8:1, via Stacker); the state's leading independent day school. 3 National Merit semifinalists in the 2027 program (KMUW, Sept 2026). Harvard/Stanford/MIT counts not found in this pass (school site blocked automated access)."
+    },
+    {
+      "name": "Blue Valley High School",
+      "city": "Stilwell",
+      "control": "public",
+      "why": "#3 on Niche's 2027 Best Public High Schools in Kansas (A+, 1,396 students, 15:1, via Stacker). 11 National Merit semifinalists in the 2023 program (Johnson County Post, Sept 2022; newer per-school count not found). In the U.S. News 2026-27 Kansas top six (exact rank not found); #2 in Kansas in the 2024 edition (Kansas City Star via Yahoo). Zoned district public."
+    },
+    {
+      "name": "Sumner Academy of Arts and Science",
+      "city": "Kansas City",
+      "control": "public",
+      "why": "#1 public high school in Kansas for the 8th straight year and #101 nationally in U.S. News 2026-27 (score 99.44; KCTV5, Aug 2026). Magnet school of Kansas City, Kansas Public Schools; 873 students in grades 9-12; 99% of seniors take part in the International Baccalaureate program. #6 on Niche's 2027 Kansas public list (A, via Stacker). National Merit and Harvard/Stanford/MIT counts not found."
+    },
+    {
+      "name": "Shawnee Mission East High School",
+      "city": "Prairie Village",
+      "control": "public",
+      "why": "#8 on Niche's 2027 Best Public High Schools in Kansas (A, 1,737 students, 16:1, via Stacker), the top-ranked non-Blue Valley, non-magnet district school on that list; #3 in Kansas in U.S. News 2024 (Kansas City Star via Yahoo; 2026-27 rank not found). IB World School since 1994 (per search listing of ibo.org, page not opened). Recent National Merit counts not verified (district release blocked automated access; the only per-school count opened was 11 in 2013). Zoned district public."
+    },
+    {
+      "name": "Bishop Seabury Academy",
+      "city": "Lawrence",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Kansas (A+, 191 students, 6:1 student-teacher ratio, via Stacker); Episcopal day school, the smallest-class option among the state's top schools. Test scores, National Merit and Harvard/Stanford/MIT counts not verified in this pass. Chosen for the last spot over The Independent School, Wichita (Niche #3 private, A+, 1 semifinalist in the 2027 program), Wichita East High School (6 semifinalists in the 2027 program, the most in the Wichita area per KMUW) and Blue Valley Southwest (Niche #5 public, A+, 3 semifinalists in the 2023 program)."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Not sanctioned by the Kansas State High School Activities Association (KSHSAA); school club teams play in the independent Kansas High School Boys Volleyball League",
+    "since": "Club league started in 2019 as the Kansas City High School Boys Volleyball League; rebranded as the Kansas High School Boys Volleyball League in 2023",
+    "season": "Spring (late March to early May; 2026 league championship set for May 5 at Horejsi Family Volleyball Arena, University of Kansas)",
+    "note": "KSHB (undated page, apparently late March 2026) reports boys volleyball 'remains strictly a club sport in Kansas'; the club league had 32 teams and more than 500 athletes, and supporters were asking the Kansas Interscholastic Athletic Administrators Association to recommend sanctioning, which reaches KSHSAA only with a 70% vote. No report of a sanctioning decision after that was found, so status as of Dec 2026 is not sanctioned as far as could be verified. The Leaven (March 29, 2024) names St. James Academy, Bishop Miege and St. Thomas Aquinas among schools with club teams; a 2026 Kansas legislative audit lists 21 KSHSAA activities without boys volleyball (per search summary, report not opened). Any boys' volleyball at a Kansas school is therefore a school-run club at most (rubric level 1 ceiling unless league results are found).",
+    "source": "https://www.kshb.com/sports/kansas-city-area-advocates-hope-to-convince-kansas-to-adopt-boys-volleyball"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Kansas (via Stacker, Sept 29, 2026)",
+      "url": "https://stacker.com/kansas/best-private-high-schools-kansas"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Kansas (via Stacker, Oct 16, 2026)",
+      "url": "https://stacker.com/kansas/best-public-high-schools-kansas"
+    },
+    {
+      "label": "U.S. News 2026-27: Sumner Academy #1 in Kansas, #101 nationally (KCTV5, Aug 21, 2026)",
+      "url": "https://www.kctv5.com/2026/08/21/kansas-citys-sumner-academy-named-kansas-1-high-school-8th-year-row/"
+    },
+    {
+      "label": "U.S. News 2026-27: all five Blue Valley high schools in Kansas top six (Johnson County Post, Aug 28, 2026)",
+      "url": "https://johnsoncountypost.com/2026/08/28/blue-valley-school-buzz-u-s-news-names-blue-valley-high-schools-to-2026-27-best-high-schools-list-294968/"
+    },
+    {
+      "label": "U.S. News 2024 Kansas top eight (Kansas City Star via Yahoo, May 3, 2024; dated)",
+      "url": "https://ca.news.yahoo.com/kc-area-high-schools-among-202044173.html"
+    },
+    {
+      "label": "Wichita-area National Merit semifinalists by school, 2027 program (KMUW, Sept 9, 2026)",
+      "url": "https://www.kmuw.org/local-news/2026-09-09/wichita-area-students-named-semifinalists-in-national-merit-scholarship-contest"
+    },
+    {
+      "label": "Blue Valley: 51 National Merit semifinalists, 2026 program, district total only (Johnson County Post, Sept 12, 2025)",
+      "url": "https://johnsoncountypost.com/2025/09/12/blue-valley-school-buzz-blue-valley-leads-the-way-in-kansas-with-51-national-merit-semifinalists-268305"
+    },
+    {
+      "label": "Blue Valley National Merit semifinalists by school, 2023 program (Johnson County Post, Sept 20, 2022; dated)",
+      "url": "https://johnsoncountypost.com/2022/09/20/49-blue-valley-high-school-seniors-named-nation-merit-semifinalists-218850/"
+    },
+    {
+      "label": "Shawnee Mission East: 11 National Merit semifinalists in 2013 (SME Harbinger; dated)",
+      "url": "https://smeharbinger.net/eleven-students-named-national-merit-semifinalists"
+    },
+    {
+      "label": "Boys volleyball remains a club sport in Kansas (KSHB)",
+      "url": "https://www.kshb.com/sports/kansas-city-area-advocates-hope-to-convince-kansas-to-adopt-boys-volleyball"
+    },
+    {
+      "label": "Kansas club boys volleyball league and Catholic school teams (The Leaven, March 29, 2024)",
+      "url": "https://theleaven.org/power-play-boys-volleyball-growing-in-popularity/"
+    }
+  ]
+}
