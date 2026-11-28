@@ -1,0 +1,109 @@
+{
+  "state": "IA",
+  "target": 8,
+  "schools": [
+    {
+      "name": "West High School",
+      "city": "Iowa City",
+      "control": "public",
+      "why": "Most National Merit semifinalists of any Iowa high school in the 2027 program (16, counted from the NMSC Iowa list). US News #1 in Iowa: KTTC (Aug 2026) reports it topped the Iowa list for a fifth year; the 2024 edition had it #1 in Iowa, #626 nationally. Highest-placed public school (A+) on Stacker's Aug 2026 republication of Niche's best Iowa high schools. No published Harvard/Stanford/MIT counts found at selection stage."
+    },
+    {
+      "name": "Rivermont Collegiate",
+      "city": "Bettendorf",
+      "control": "private",
+      "why": "Niche 2027 #2 private high school in Iowa, grade A+ (via Stacker, Sep 2026). School profile (rev. 08-2025) gives a median SAT of 1477 for the class of 2025 and says it ranked #2 on the 2025 Iowa AP Index. 3 National Merit semifinalists in the 2027 program (NMSC list) from a PK-12 school of 191 students. The profile's 2012-2025 college admission list includes Stanford, Yale, Columbia, Caltech, Dartmouth, Brown, Cornell, Penn, Duke and Chicago; Harvard and MIT are not on it. Day and boarding. MaxPreps lists a spring 2026 boys' volleyball team (5-2), the only Iowa team in its rankings."
+    },
+    {
+      "name": "Ames High School",
+      "city": "Ames",
+      "control": "public",
+      "why": "13 National Merit semifinalists in the 2027 program (NMSC list), second-most in Iowa. Not in the top 25 of Stacker's Aug 2026 republication of Niche's best Iowa high schools. No published Harvard/Stanford/MIT counts found at selection stage."
+    },
+    {
+      "name": "Northwest High School",
+      "city": "Waukee",
+      "control": "public",
+      "why": "9 National Merit semifinalists in the 2027 program (NMSC list), third-most in Iowa. #25 (grade A-) on Stacker's Aug 2026 republication of Niche's best Iowa high schools, public and private combined."
+    },
+    {
+      "name": "City High School",
+      "city": "Iowa City",
+      "control": "public",
+      "why": "8 National Merit semifinalists in the 2027 program (NMSC list), fourth-most in Iowa. #22 (grade A-) on Stacker's Aug 2026 republication of Niche's best Iowa high schools. US News 2024 edition #10 in Iowa (dated)."
+    },
+    {
+      "name": "Valley High School",
+      "city": "West Des Moines",
+      "control": "public",
+      "why": "7 National Merit semifinalists in the 2027 program (NMSC list). #16 (grade A-) on Stacker's Aug 2026 republication of Niche's best Iowa high schools."
+    },
+    {
+      "name": "Pleasant Valley High School",
+      "city": "Riverdale",
+      "control": "public",
+      "why": "Second-highest public school (#5 overall, grade A) on Stacker's Aug 2026 republication of Niche's best Iowa high schools. 5 National Merit semifinalists in the 2027 program (NMSC list). US News 2024 edition #8 in Iowa (dated)."
+    },
+    {
+      "name": "Maharishi School",
+      "city": "Fairfield",
+      "control": "private",
+      "why": "Niche 2027 #1 private high school in Iowa, grade A+ (via Stacker, Sep 2026), and #1 on Stacker's combined best Iowa high schools list (Aug 2026). PK-12, 156 students, 3:1 student-teacher ratio per that listing. Included on ranking and small size; hard academic evidence is thin: no National Merit semifinalists in the 2027 program, no school-published test scores found, and no Harvard/Stanford/MIT admissions found (a 2023 university news item lists UC Berkeley, Purdue and Grinnell among acceptances)."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Iowa High School Athletic Association (IHSAA)",
+    "since": null,
+    "season": null,
+    "note": "Boys' volleyball is not an IHSAA sport. The IHSAA site lists 11 sports (baseball, basketball, bowling, cross country, football, golf, soccer, swimming, tennis, track and field, wrestling). A Sep 2026 report on the 2025-26 NFHS participation survey refers to the IHSAA's 11 sanctioned sports and shows no boys' volleyball participants in Iowa. Volleyball in Iowa is a girls' sport run by the separate Iowa Girls High School Athletic Union. MaxPreps' spring 2026 Iowa boys' volleyball rankings list a single team, Rivermont Collegiate (5-2). No statewide boys' club league or emerging-sport designation was found.",
+    "source": "https://www.iahsaa.org/sports/"
+  },
+  "listSources": [
+    {
+      "label": "NMSC 2027 National Merit semifinalists, Iowa (official press list, mirrored)",
+      "url": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+      "label": "Stacker: Best private high schools in Iowa (Niche 2027, published 2026-09-29)",
+      "url": "https://stacker.com/stories/iowa/best-private-high-schools-iowa"
+    },
+    {
+      "label": "Stacker: Best high schools in Iowa (Niche data, published 2026-08-31)",
+      "url": "https://stacker.com/stories/iowa/best-high-schools-iowa"
+    },
+    {
+      "label": "KTTC: US News Iowa rankings, Aug 2026 (West High #1, Decorah #2)",
+      "url": "https://www.kttc.com/2026/08/19/decorah-high-school-among-top-ranked-iowa-public-schools-latest-rankings/"
+    },
+    {
+      "label": "Pella schools: US News 2026-2027, Pella #8 in Iowa",
+      "url": "https://www.pellaschools.org/?p=1089313"
+    },
+    {
+      "label": "US News 2024 Iowa top 10 (Iowa City Press-Citizen via Yahoo; dated)",
+      "url": "https://www.yahoo.com/news/us-news-ranked-nations-high-110813771.html"
+    },
+    {
+      "label": "Rivermont Collegiate college profile (rev. 08-2025)",
+      "url": "https://www.rivermontcollegiate.org/wp-content/uploads/2026/05/college-profile.pdf"
+    },
+    {
+      "label": "MIU news: Maharishi School ranked #1 in Iowa (2023)",
+      "url": "https://news.miu.edu/uncategorized/maharishi-school-ranked-1-in-iowa-ends-year-on-wave-of-student-achievements"
+    },
+    {
+      "label": "IHSAA sports list",
+      "url": "https://www.iahsaa.org/sports/"
+    },
+    {
+      "label": "Western Iowa Today: IHSAA participation, 2025-26 NFHS survey",
+      "url": "https://westerniowatoday.com/2026/09/01/ihsaa-says-iowa-ranks-number-one-in-high-school-participation/"
+    },
+    {
+      "label": "MaxPreps Iowa boys volleyball rankings, spring 2026",
+      "url": "https://www.maxpreps.com/ia/association/iowa-high-school-athletic-association/volleyball/boys/25-26/rankings/1/"
+    }
+  ],
+  "notes": "Niche.com and usnews.com could not be opened directly (403 / timeout); Niche positions come from Stacker's republications and US News positions from local press, so the full 2026-27 US News Iowa top 10 was not seen. Near misses on National Merit 2027 counts: Johnston High School (6), Liberty High School, North Liberty (6), Ankeny Centennial (5), Bettendorf High School (4), Cedar Rapids Kennedy (4), Des Moines Roosevelt (4). Other privates considered: Scattergood Friends School (Niche 2027 #3 private, A+, 45 students, no 2027 semifinalists), Dowling Catholic (Niche 2027 #5 private, 2 semifinalists). Decorah High School is US News #2 in Iowa (Aug 2026) but has no 2027 semifinalists."
+}

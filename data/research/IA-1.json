@@ -1,0 +1,1219 @@
+{
+ "state": "IA",
+ "part": 1,
+ "schools": [
+  {
+   "id": "ia-west-high-school",
+   "name": "West High School",
+   "city": "Iowa City",
+   "metro": "Iowa City",
+   "website": "https://west.iowacityschools.org",
+   "state": "IA",
+   "religion": null,
+   "gender": "Coed",
+   "control": "public",
+   "kind": "District public",
+   "boarding": "day",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "math8": null,
+   "grades": "9-12",
+   "selective": "Zoned district high school (Iowa City Community School District)",
+   "enrollment": 1500,
+   "enrollmentHS": 1500,
+   "gradClassSize": 370,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile gives post-secondary plan percentages only; no college-by-college list is published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 16,
+     "year": 2027,
+     "source": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 30,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Iowa (Niche 2027, as republished by Stacker, Oct 2026)",
+    "usNewsRank": "#455 National, #1 Iowa (2026-27)",
+    "text": "Level from its Niche position as the top public high school in Iowa (Stacker republication, Oct 2026); US News 2026-27 ranks it #1 in Iowa and #455 nationally. The school profile reports 16 National Merit semifinalists in the class of 2027 (10 in the class of 2026) from a senior class of 370, 30 AP courses, and 88% of 1,304 AP exams scored 3 or higher. The profile publishes no SAT or ACT averages. Niche.com itself returned a bot wall and was not opened."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics; Art of Mathematical Problem Solving (AMPS). The district says dual enrollment through Kirkwood Community College and the University of Iowa is available, but names no post-BC math course.",
+    "via": null,
+    "source": "https://west.iowacityschools.org/school-counseling/school-profile"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's head-coaches page lists every sport by season; the only volleyball is the fall (girls') team. Boys' volleyball is not an IHSAA sport.",
+    "source": "https://west.iowacityschools.org/extracurricular/west-high-athletics/head-coaches"
+   },
+   "arts": {
+    "level": 3,
+    "text": "West High Symphony Strings was one of six high school orchestras nationwide selected to perform at the 80th Midwest Clinic in Chicago (December 2026), the first Iowa orchestra chosen in nearly 30 years. Band, choir, orchestra and Theatre West programs; AP Music Theory and AP Studio Art.",
+    "source": "https://www.iowacityschools.org/post-details/~board/district-news/post/west-high-symphony-strings-selected-to-perform-at-the-80th-annual-midwest-clinic"
+   },
+   "highlights": "Most National Merit semifinalists of any Iowa high school in the 2027 program (16) and US News #1 in Iowa for 2026-27.",
+   "sources": [
+    {
+     "label": "West High school profile (web, read Dec 2026)",
+     "url": "https://west.iowacityschools.org/school-counseling/school-profile"
+    },
+    {
+     "label": "West High head coaches (sports list)",
+     "url": "https://west.iowacityschools.org/extracurricular/west-high-athletics/head-coaches"
+    },
+    {
+     "label": "West High fine arts",
+     "url": "https://west.iowacityschools.org/extracurricular/fine-arts"
+    },
+    {
+     "label": "ICCSD: West High Symphony Strings at the Midwest Clinic",
+     "url": "https://www.iowacityschools.org/post-details/~board/district-news/post/west-high-symphony-strings-selected-to-perform-at-the-80th-annual-midwest-clinic"
+    },
+    {
+     "label": "ICCSD mathematics curriculum page",
+     "url": "https://www.iowacityschools.org/academics-programs/curriculum-areas/mathematics"
+    },
+    {
+     "label": "US News 2026-27: West Senior High School",
+     "url": "https://www.usnews.com/education/best-high-schools/iowa/districts/iowa-city-community-school-district/west-senior-high-school-7666"
+    },
+    {
+     "label": "Stacker: Best public high schools in Iowa (Niche data, Oct 2026)",
+     "url": "https://stacker.com/stories/iowa/best-public-high-schools-iowa"
+    },
+    {
+     "label": "NMSC 2027 semifinalists, Iowa",
+     "url": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "IHSAA sports list",
+     "url": "https://www.iahsaa.org/sports/"
+    },
+    {
+     "label": "ICCSD high school program of studies",
+     "url": "https://www.iowacityschools.org/academics-programs/programs-of-study-high-school"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "Labelled the Niche rank as the 2027 edition",
+     "Added the district program of studies, which confirms AP Calculus BC as the ceiling"
+    ],
+    "confirmed": [
+     "grades",
+     "gender",
+     "boarding",
+     "tuition",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "usNewsRank",
+     "academics.level",
+     "math"
+    ]
+   }
+  },
+  {
+   "id": "ia-rivermont-collegiate",
+   "name": "Rivermont Collegiate",
+   "city": "Bettendorf",
+   "metro": "Quad Cities",
+   "website": "https://www.rivermontcollegiate.org",
+   "state": "IA",
+   "religion": null,
+   "gender": "Coed",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 191,
+   "enrollmentHS": null,
+   "gradClassSize": 24,
+   "tuition": {
+    "day": 18596,
+    "boarding": 35000,
+    "lower": 18596,
+    "year": "2026-27",
+    "note": "One K-12 tuition figure ($18,596) taken from the school tuition calculator; the boarding page adds a $1,404 student services fee. Domestic boarding total $35,000 (tuition, housing $9,000, dining $6,000, fee); international boarding $45,000. The page was read in December 2026 and does not label the school year. Iowa families receive an $8,148 state ESA."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": null,
+    "window": "2012-26",
+    "years": 15,
+    "kind": "admit",
+    "floor": true,
+    "note": "The school publishes an alphabetical list of colleges that admitted members of the classes of 2012-2026, without counts. Stanford is on it (so at least one admit in 15 classes); Harvard and MIT are not on it, but the list does not claim to be complete.",
+    "source": "https://www.rivermontcollegiate.org/rivermont-academics/advisory-college-counseling/"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1477,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 16,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Iowa (Niche 2027, as republished by Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the SAT figure in the college profile (rev. 08-2025): class of 2025 median 1477 (747 reading/writing, 730 math); this is a median, not a mean, and no ACT data is reported. Three National Merit semifinalists in the 2027 program; the class of 2026 had 24 students. The 2026-27 catalog describes 16 AP courses; AP Human Geography and AP Biology are named as alternate-year swaps, and AP African American Studies runs as independent study this year. Enrollment (191) and the 7:1 ratio are Niche figures via Stacker. The school states an average class size of 12-15."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Geometry, Algebra II, AP Precalculus, AP Calculus AB, AP Calculus BC, Business Math. The boarding page also mentions college-credit Calculus I and II and Statistics.",
+    "via": null,
+    "source": "https://www.rivermontcollegiate.org/course-catalog/"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The 2026-27 catalog places Algebra I in grade 8 (Prealgebra in grade 7); no acceleration beyond that is described.",
+    "source": "https://www.rivermontcollegiate.org/course-catalog/"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "The school lists Varsity Boys Volleyball (grades 9-12, March-May). MaxPreps shows a 5-2 record in spring 2026 against three opponents, with no playoff matches. Boys' volleyball is not an IHSAA sport, so there is no state tournament.",
+    "source": "https://www.rivermontcollegiate.org/who-we-are/student-life/athletics/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Small program: a combined Band & Choir elective with winter and spring concerts, 2D Art and Advanced Art/AP Drawing, a required ninth-grade Great Works of Art sequence, middle school theater and a Theater/Drama Club; pottery studio and art classroom in the Carriage House.",
+    "source": "https://www.rivermontcollegiate.org/course-catalog/"
+   },
+   "highlights": "PK-12 day school with boarding for grades 8-12 on a bluff above the Mississippi; one of two teams in MaxPreps' spring 2026 Iowa boys' volleyball rankings.",
+   "sources": [
+    {
+     "label": "Tuition and financial aid (calculator)",
+     "url": "https://www.rivermontcollegiate.org/admissions/tuition/"
+    },
+    {
+     "label": "Boarding and boarding tuition",
+     "url": "https://www.rivermontcollegiate.org/boarding/"
+    },
+    {
+     "label": "College profile (rev. 08-2025)",
+     "url": "https://www.rivermontcollegiate.org/wp-content/uploads/2026/05/college-profile.pdf"
+    },
+    {
+     "label": "Advisory and college counseling (acceptances, classes of 2012-2026)",
+     "url": "https://www.rivermontcollegiate.org/rivermont-academics/advisory-college-counseling/"
+    },
+    {
+     "label": "Middle and Upper School course catalog 2026-27",
+     "url": "https://www.rivermontcollegiate.org/course-catalog/"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.rivermontcollegiate.org/who-we-are/student-life/athletics/"
+    },
+    {
+     "label": "Who We Are (class size, Niche standings)",
+     "url": "https://www.rivermontcollegiate.org/who-we-are/"
+    },
+    {
+     "label": "Clubs and activities",
+     "url": "https://www.rivermontcollegiate.org/who-we-are/student-life/clubs-activities/"
+    },
+    {
+     "label": "MaxPreps: Rivermont boys' volleyball 2025-26 schedule",
+     "url": "https://www.maxpreps.com/ia/bettendorf/rivermont-collegiate-lions/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "Stacker: Best private high schools in Iowa (Niche 2027)",
+     "url": "https://stacker.com/stories/iowa/best-private-high-schools-iowa"
+    },
+    {
+     "label": "NMSC 2027 semifinalists, Iowa",
+     "url": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "MaxPreps: Iowa boys' volleyball rankings, spring 2026",
+     "url": "https://www.maxpreps.com/ia/volleyball/boys/25-26/rankings/1/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "Highlight corrected: MaxPreps ranks two Iowa boys' volleyball teams for spring 2026, not one",
+     "Clarified AP count (16 described, plus two alternate-year titles)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "satAvg",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "boarding",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "ia-ames-high-school",
+   "name": "Ames High School",
+   "city": "Ames",
+   "metro": "Ames",
+   "website": "https://ahs.amescsd.org",
+   "state": "IA",
+   "religion": null,
+   "gender": "Coed",
+   "control": "public",
+   "kind": "District public",
+   "boarding": "day",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "math8": null,
+   "grades": "9-12",
+   "selective": "Zoned district high school (Ames Community School District)",
+   "enrollment": 1291,
+   "enrollmentHS": 1291,
+   "gradClassSize": 364,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No college-by-college matriculation list found on the school site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "academics": {
+    "level": null,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 13,
+     "year": 2027,
+     "source": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 10,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": "#2,981 National, #18 Iowa (2026-27)",
+    "text": "No level assigned: the school publishes no SAT or ACT averages, it is not in the top 25 of either Stacker republication of Niche Iowa lists, and its US News rank (#18 in Iowa) is outside the rubric bands. Evidence on hand: 13 National Merit semifinalists in the 2027 program (12 for 2026 per the school), second-most in Iowa, and 10 AP courses taught on campus. Enrollment is the school's October 1, 2026 count; the 18:1 ratio and the senior class size (12th-grade enrollment of 364) are US News figures."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB (dual credit, MAT 211) is the highest course described; the 2026-27 planning book lists \"Calculus 2\" as the class seniors take after AP Calculus AB but gives no description or location for it, so the level rests on that listing. Also Statistics and Pre-Calculus (dual credit). Iowa State University PSEO courses are available.",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1ftLRB5l9NS2YMYNtA2aIZKDEDxnXTu-Es33EWIEIrVo/edit?usp=sharing"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics site lists boys' teams (baseball, basketball, bowling, cross country, golf, soccer, swimming, tennis, wrestling, football); volleyball appears only under girls' teams.",
+    "source": "https://ameshighathletics.org/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Three concert bands (Wind Symphony, Symphonic Band, Concert Band) plus marching and jazz band, Concert Chorale, Concert Choir and Madrigal Singers, Symphony and Chamber Orchestras, drama and visual art courses. The school site cites 39 All-State musicians.",
+    "source": "https://docs.google.com/document/d/1ftLRB5l9NS2YMYNtA2aIZKDEDxnXTu-Es33EWIEIrVo/edit?usp=sharing"
+   },
+   "highlights": "Second-most National Merit semifinalists in Iowa in the 2027 program (13); the school counts 1,847 National Merit honorees over 65 years.",
+   "sources": [
+    {
+     "label": "Ames High fact sheet",
+     "url": "https://ahs.amescsd.org/resources/ames-high-fact-sheet/"
+    },
+    {
+     "label": "Our School",
+     "url": "https://ahs.amescsd.org/our-school"
+    },
+    {
+     "label": "AP courses and tests",
+     "url": "https://ahs.amescsd.org/course-information-planning/advanced-placement-ap-courses-tests/"
+    },
+    {
+     "label": "Courses offered",
+     "url": "https://ahs.amescsd.org/course-information-planning/courses-offered/"
+    },
+    {
+     "label": "2026-2027 Course Planning Book",
+     "url": "https://docs.google.com/document/d/1ftLRB5l9NS2YMYNtA2aIZKDEDxnXTu-Es33EWIEIrVo/edit?usp=sharing"
+    },
+    {
+     "label": "Ames athletics and activities",
+     "url": "https://ameshighathletics.org/"
+    },
+    {
+     "label": "US News 2026-27: Ames High School",
+     "url": "https://www.usnews.com/education/best-high-schools/iowa/districts/ames-community-school-district/ames-high-school-7498"
+    },
+    {
+     "label": "NMSC 2027 semifinalists, Iowa",
+     "url": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "IHSAA sports list",
+     "url": "https://www.iahsaa.org/sports/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "Enrollment 1,326 (2025 certified) replaced with 1,291 (October 1, 2026 fact sheet)",
+     "gradClassSize filled: 364 (US News 12th-grade enrollment)",
+     "math.via cleared: the planning book does not say where Calculus 2 is taught"
+    ],
+    "confirmed": [
+     "grades",
+     "gender",
+     "boarding",
+     "tuition",
+     "volleyball",
+     "arts",
+     "nationalMerit",
+     "apCount",
+     "usNewsRank",
+     "studentTeacherRatio",
+     "math.level"
+    ]
+   }
+  },
+  {
+   "id": "ia-northwest-high-school",
+   "name": "Northwest High School",
+   "city": "Waukee",
+   "metro": "Des Moines",
+   "website": "https://northwest.waukeeschools.org",
+   "state": "IA",
+   "religion": null,
+   "gender": "Coed",
+   "control": "public",
+   "kind": "District public",
+   "boarding": "day",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "math8": null,
+   "grades": "10-12",
+   "selective": "Zoned district high school (Waukee Community School District)",
+   "enrollment": 1574,
+   "enrollmentHS": 1574,
+   "gradClassSize": null,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list found on the school or district site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 22,
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 22,
+    "nicheGrade": "A",
+    "nicheRank": "#4 Best Public High School in Iowa (Niche 2027, as republished by Stacker, Oct 2026)",
+    "usNewsRank": "#3,518 National, #23 Iowa (2026-27)",
+    "text": "Level from its Niche position among Iowa public high schools (#4, Stacker republication, Oct 2026). Nine National Merit semifinalists in the 2027 program, third-most in Iowa. No school profile with SAT or ACT averages was found. Enrollment (1,574) and the 22:1 ratio are Niche figures via Stacker; the AP count is the number of AP titles in the Waukee district high school course descriptions."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC (Calculus 2), AP Statistics, Finite Math, Trigonometry, Probability and Statistics; several carry DMACC dual credit.",
+    "via": null,
+    "source": "https://www.waukeeschools.org/academics/course-descriptions/high-school-course-descriptions/high-school-mathematics/"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Northwest activities site lists every team by season; the only volleyball is the fall (girls') team. Boys' volleyball is not an IHSAA sport.",
+    "source": "https://wolves.waukeeschools.org/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band and Wind Symphony, five choirs including Concert Choir and A Cappella/Northwest Singers, theatre courses (Acting & Directing Styles, Theatre History), AP 2D and 3D Art and Design. No orchestra course is listed.",
+    "source": "https://www.waukeeschools.org/academics/course-descriptions/high-school-course-descriptions/high-school-music/"
+   },
+   "highlights": "Grades 10-12 school in a fast-growing Des Moines suburb with nine National Merit semifinalists in the 2027 program.",
+   "sources": [
+    {
+     "label": "Northwest High School site",
+     "url": "https://northwest.waukeeschools.org/"
+    },
+    {
+     "label": "Waukee high school course descriptions",
+     "url": "https://www.waukeeschools.org/academics/educational-philosophy/high-school-course-descriptions/"
+    },
+    {
+     "label": "Waukee high school mathematics courses",
+     "url": "https://www.waukeeschools.org/academics/course-descriptions/high-school-course-descriptions/high-school-mathematics/"
+    },
+    {
+     "label": "Waukee high school music courses",
+     "url": "https://www.waukeeschools.org/academics/course-descriptions/high-school-course-descriptions/high-school-music/"
+    },
+    {
+     "label": "Waukee high school theatre courses",
+     "url": "https://www.waukeeschools.org/academics/course-descriptions/high-school-course-descriptions/high-school-theatre/"
+    },
+    {
+     "label": "Northwest Wolves activities (sports list)",
+     "url": "https://wolves.waukeeschools.org/"
+    },
+    {
+     "label": "US News 2026-27: Northwest High School",
+     "url": "https://www.usnews.com/education/best-high-schools/iowa/districts/waukee-community-school-district/northwest-high-school-410021"
+    },
+    {
+     "label": "Stacker: Best public high schools in Iowa (Niche data, Oct 2026)",
+     "url": "https://stacker.com/stories/iowa/best-public-high-schools-iowa"
+    },
+    {
+     "label": "NMSC 2027 semifinalists, Iowa",
+     "url": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "IHSAA sports list",
+     "url": "https://www.iahsaa.org/sports/"
+    },
+    {
+     "label": "US News 2026-27 Iowa rankings, page 2 (Wayback, Oct 31, 2026)",
+     "url": "https://web.archive.org/web/20261031105130/https://www.usnews.com/education/best-high-schools/iowa/rankings?page=2"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "Student-teacher ratio 21 changed to 22 (current Niche figure; 21 was seen only on the 2025-26 US News page)",
+     "Removed unconfirmed 12th-grade enrollment of 514 from text",
+     "US News rank confirmed on the archived 2026-27 state ranking"
+    ],
+    "confirmed": [
+     "grades",
+     "gender",
+     "boarding",
+     "tuition",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "usNewsRank",
+     "academics.level",
+     "math"
+    ]
+   }
+  },
+  {
+   "id": "ia-city-high-school",
+   "name": "City High School",
+   "city": "Iowa City",
+   "metro": "Iowa City",
+   "website": "https://city.iowacityschools.org",
+   "state": "IA",
+   "religion": null,
+   "gender": "Coed",
+   "control": "public",
+   "kind": "District public",
+   "boarding": "day",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "math8": null,
+   "grades": "9-12",
+   "selective": "Zoned district high school (Iowa City Community School District)",
+   "enrollment": 1707,
+   "enrollmentHS": 1707,
+   "gradClassSize": 395,
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": null,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school profile lists \"Colleges Chosen by City High Class of 2026\" without counts. Harvard College and Stanford University are on the list (at least one student each); MIT is not on it, and the list does not state that it is complete.",
+    "source": "https://city.iowacityschools.org/school-counseling/applying-for-college/school-profile"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "academics": {
+    "level": 2,
+    "satAvg": null,
+    "actAvg": 26.5,
+    "nationalMerit": {
+     "semifinalists": 8,
+     "year": 2027,
+     "source": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 24,
+    "nicheGrade": "A-",
+    "nicheRank": "#22 on Best High Schools in Iowa, public and private combined (Niche data via Stacker, Aug 2026); not in the top 25 of the Oct 2026 public list",
+    "usNewsRank": "#1,800 National, #11 Iowa (2026-27)",
+    "text": "Level from the ACT composite of 26.5 on the school profile (the profile does not label the class year, and the composite is higher than all four section scores it prints: English 23.4, math 22.8, reading 25.9, science 24.2, so treat it with caution). The profile gives SAT percentiles rather than a mean: 1310 at the 75th, 1150 at the 50th, 990 at the 25th. Eight National Merit semifinalists in the 2027 program from a senior class of 395; 24 AP courses."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Statistics, AP Calculus AB, AP Calculus BC. Juniors and seniors may take University of Iowa courses not offered at City High through PSEO; no specific math course is named.",
+    "via": null,
+    "source": "https://city.iowacityschools.org/school-counseling/applying-for-college/school-profile"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's head-coaches page lists every sport by season; the only volleyball is the fall (girls') team. Boys' volleyball is not an IHSAA sport.",
+    "source": "https://city.iowacityschools.org/extracurricular/city-high-athletics/head-coaches"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, orchestra, vocal music and drama programs, each with its own site linked from the fine arts page; AP Music Theory and AP Art and Design.",
+    "source": "https://city.iowacityschools.org/extracurricular/fine-arts"
+   },
+   "highlights": "Class of 2026 college destinations include Harvard, Stanford, Columbia, Brown, Penn and Amherst.",
+   "sources": [
+    {
+     "label": "City High school profile (web, read Dec 2026)",
+     "url": "https://city.iowacityschools.org/school-counseling/applying-for-college/school-profile"
+    },
+    {
+     "label": "City High PSEO page",
+     "url": "https://city.iowacityschools.org/school-counseling/applying-for-college/postsecondary-enrollment-options-pseo"
+    },
+    {
+     "label": "City High head coaches (sports list)",
+     "url": "https://city.iowacityschools.org/extracurricular/city-high-athletics/head-coaches"
+    },
+    {
+     "label": "City High fine arts",
+     "url": "https://city.iowacityschools.org/extracurricular/fine-arts"
+    },
+    {
+     "label": "ICCSD mathematics curriculum page",
+     "url": "https://www.iowacityschools.org/academics-programs/curriculum-areas/mathematics"
+    },
+    {
+     "label": "Stacker: Best high schools in Iowa (Niche data, Aug 2026)",
+     "url": "https://stacker.com/stories/iowa/best-high-schools-iowa"
+    },
+    {
+     "label": "Stacker: Best public high schools in Iowa (Niche data, Oct 2026)",
+     "url": "https://stacker.com/stories/iowa/best-public-high-schools-iowa"
+    },
+    {
+     "label": "NMSC 2027 semifinalists, Iowa",
+     "url": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "IHSAA sports list",
+     "url": "https://www.iahsaa.org/sports/"
+    },
+    {
+     "label": "US News 2026-27 Iowa rankings (Wayback, Oct 31, 2026)",
+     "url": "https://web.archive.org/web/20261031105130/https://www.usnews.com/education/best-high-schools/iowa/rankings"
+    },
+    {
+     "label": "ICCSD high school program of studies",
+     "url": "https://www.iowacityschools.org/academics-programs/programs-of-study-high-school"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "US News national rank filled: #1,800; source replaced with the archived 2026-27 state ranking",
+     "Noted that the published ACT composite (26.5) is inconsistent with its section scores"
+    ],
+    "confirmed": [
+     "hsm",
+     "grades",
+     "gender",
+     "boarding",
+     "tuition",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "actAvg",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "usNewsRank",
+     "academics.level",
+     "math"
+    ]
+   }
+  },
+  {
+   "id": "ia-valley-high-school",
+   "name": "Valley High School",
+   "city": "West Des Moines",
+   "metro": "Des Moines",
+   "website": "https://valley.wdmcs.org",
+   "state": "IA",
+   "religion": null,
+   "gender": "Coed",
+   "control": "public",
+   "kind": "District public",
+   "boarding": "day",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "math8": null,
+   "grades": "10-12",
+   "selective": "Zoned district high school (West Des Moines Community Schools); ninth graders attend Valley Southwoods Freshman High School",
+   "enrollment": 2104,
+   "enrollmentHS": 2104,
+   "gradClassSize": null,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list found on the school site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "academics": {
+    "level": null,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2027,
+     "source": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 28,
+    "nicheGrade": "A-",
+    "nicheRank": "#16 on Best High Schools in Iowa, public and private combined (Niche data via Stacker, Aug 2026); not in the top 25 of the Oct 2026 public list",
+    "usNewsRank": "#3,911 National, #29 Iowa (2026-27)",
+    "text": "No level assigned: no SAT or ACT averages were found, the two Stacker republications of Niche data disagree (eighth public school on the Aug 2026 combined list, absent from the Oct 2026 public top 25), and its US News rank is outside the rubric bands. Evidence on hand: seven National Merit semifinalists in the 2027 program and 28 AP courses. Enrollment (2,104, grades 10-12) is from the school's quick facts; the 18:1 ratio is a Niche figure via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics, College Algebra; AP Calculus courses carry DMACC numbers (MAT 210/211, MAT 216/217).",
+    "via": null,
+    "source": "https://courses.wdmcs.org/courses-listed-by-department/mathematics"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Valley athletics site lists boys' and girls' teams separately for each sport; volleyball appears once, as the fall (girls') team. Boys' volleyball is not an IHSAA sport.",
+    "source": "https://tigers.wdmcs.org"
+   },
+   "arts": {
+    "level": 3,
+    "text": "First GRAMMY Signature School (1999, per the school); the 240-member Marchmasters marched in the 2004 Tournament of Roses Parade; three string orchestras, concert and jazz bands, more than 400 students in vocal music across Valley and Southwoods; the Staplin Performing Arts Center opened in 2014. The national honors cited are more than 20 years old.",
+    "source": "https://valley.wdmcs.org/activities/arts"
+   },
+   "highlights": "Large three-year high school (grades 10-12) with 28 AP courses and a long-recognized music program.",
+   "sources": [
+    {
+     "label": "About Valley",
+     "url": "https://valley.wdmcs.org/our-school/about-us"
+    },
+    {
+     "label": "Valley arts",
+     "url": "https://valley.wdmcs.org/activities/arts"
+    },
+    {
+     "label": "WDMCS courses: mathematics",
+     "url": "https://courses.wdmcs.org/courses-listed-by-department/mathematics"
+    },
+    {
+     "label": "WDMCS high school course listing",
+     "url": "https://courses.wdmcs.org/registration-resources/course-listing"
+    },
+    {
+     "label": "WDMCS Advanced Placement",
+     "url": "https://courses.wdmcs.org/more-academic-options/advanced-placement"
+    },
+    {
+     "label": "Valley Tigers athletics (sports list)",
+     "url": "https://tigers.wdmcs.org"
+    },
+    {
+     "label": "US News 2026-27: Valley High School",
+     "url": "https://www.usnews.com/education/best-high-schools/iowa/districts/west-des-moines-community-school-district/valley-high-school-7840"
+    },
+    {
+     "label": "Stacker: Best high schools in Iowa (Niche data, Aug 2026)",
+     "url": "https://stacker.com/stories/iowa/best-high-schools-iowa"
+    },
+    {
+     "label": "Stacker: Best public high schools in Iowa (Niche data, Oct 2026)",
+     "url": "https://stacker.com/stories/iowa/best-public-high-schools-iowa"
+    },
+    {
+     "label": "NMSC 2027 semifinalists, Iowa",
+     "url": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "IHSAA sports list",
+     "url": "https://www.iahsaa.org/sports/"
+    },
+    {
+     "label": "US News 2026-27 Iowa rankings, page 2 (Wayback, Oct 31, 2026)",
+     "url": "https://web.archive.org/web/20261031105130/https://www.usnews.com/education/best-high-schools/iowa/rankings?page=2"
+    }
+   ],
+   "dated": [
+    "arts"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "Enrollment 2,100 refined to 2,104 (school quick facts)",
+     "Removed unconfirmed 12th-grade enrollment of 736 from text; ratio now attributed to Niche via Stacker",
+     "US News rank confirmed on the archived 2026-27 state ranking"
+    ],
+    "confirmed": [
+     "grades",
+     "gender",
+     "boarding",
+     "tuition",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "usNewsRank",
+     "math"
+    ]
+   }
+  },
+  {
+   "id": "ia-pleasant-valley-high-school",
+   "name": "Pleasant Valley High School",
+   "city": "Riverdale",
+   "metro": "Quad Cities",
+   "website": "https://www.pleasval.org/schools/high-school/index",
+   "state": "IA",
+   "religion": null,
+   "gender": "Coed",
+   "control": "public",
+   "kind": "District public",
+   "boarding": "day",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "math8": null,
+   "grades": "9-12",
+   "selective": "Zoned district high school (Pleasant Valley Community School District)",
+   "enrollment": 1800,
+   "enrollmentHS": 1800,
+   "gradClassSize": 458,
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile lists only colleges with three or more matriculations in the previous two years (Iowa, Iowa State, UNI, Scott Community College, Augustana, St. Ambrose, Drake, Wartburg); Harvard, Stanford and MIT are not among them and no counts are given.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 24.1,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 20,
+    "nicheGrade": "A",
+    "nicheRank": "#2 Best Public High School in Iowa (Niche 2027, as republished by Stacker, Oct 2026)",
+    "usNewsRank": "#1,270 National, #6 Iowa (2026-27)",
+    "text": "Level from its Niche position among Iowa public high schools (#2, Stacker republication, Oct 2026). The 2026-27 school profile gives an ACT composite of 24.1 for 2025-26 (24.8 the year before) with about 80% of each class tested, 20 AP classes with 92% of spring 2026 exams scored 3 or higher, and five National Merit semifinalists. The profile says the school serves 1,800 students; the 18:1 ratio is from US News, as is the senior class size (12th-grade enrollment of 458). The school's mailing address is 604 Belmont Road, Bettendorf."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus (AB exam), AP Precalculus, honors Discrete Mathematics; Scott Community College dual-credit Calculus 1 (MAT:210), Calculus 2 (MAT:216), Calculus 3 (MAT:219), Differential Equations (MAT:227) and Statistics (MAT:156). The 2026-27 book describes Calculus 1 and 2 in the math section; Calculus 3 and Differential Equations appear only in the dual-credit course table.",
+    "via": "dual enrollment with Scott Community College",
+    "source": "https://drive.google.com/file/d/1pNGWVTUsGPBkvVW7zng23PVT3YkXBluf/view?usp=sharing"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school athletics page lists every sport by season; the only volleyball is the fall (girls') team. Boys' volleyball is not an IHSAA sport.",
+    "source": "https://www.pleasval.org/schools/high-school/athletics/index"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Four bands that combine into a marching band of more than 280 students, plus jazz band; orchestra; four curricular choirs and four jazz choirs serving over 200 students; a drama department staging several shows a year; AP Music Theory and AP Studio Art.",
+    "source": "https://www.pleasval.org/extracurricular-activities/music-program"
+   },
+   "highlights": "Dual-credit math through Scott Community College runs to Calculus 3 and Differential Equations, the deepest catalog of the Iowa public schools here.",
+   "sources": [
+    {
+     "label": "PVHS 2026-2027 school profile (PDF)",
+     "url": "https://drive.google.com/file/d/1x1EEoIaJUXGn_KBepxoo9tXNBBjRvHXQ/view?usp=sharing"
+    },
+    {
+     "label": "PVHS 2026-2027 Schedule of Courses (PDF)",
+     "url": "https://drive.google.com/file/d/1pNGWVTUsGPBkvVW7zng23PVT3YkXBluf/view?usp=sharing"
+    },
+    {
+     "label": "PVHS course selection page",
+     "url": "https://www.pleasval.org/schools/high-school/school-documents/course-selection"
+    },
+    {
+     "label": "PVHS athletics",
+     "url": "https://www.pleasval.org/schools/high-school/athletics/index"
+    },
+    {
+     "label": "PV music program",
+     "url": "https://www.pleasval.org/extracurricular-activities/music-program"
+    },
+    {
+     "label": "US News 2026-27: Pleasant Valley High School",
+     "url": "https://www.usnews.com/education/best-high-schools/iowa/districts/pleasant-valley-community-school-district/pleasant-valley-high-school-7757"
+    },
+    {
+     "label": "Stacker: Best public high schools in Iowa (Niche data, Oct 2026)",
+     "url": "https://stacker.com/stories/iowa/best-public-high-schools-iowa"
+    },
+    {
+     "label": "NMSC 2027 semifinalists, Iowa",
+     "url": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "IHSAA sports list",
+     "url": "https://www.iahsaa.org/sports/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "gradClassSize filled: 458 (US News 12th-grade enrollment)"
+    ],
+    "confirmed": [
+     "hsm",
+     "grades",
+     "gender",
+     "boarding",
+     "tuition",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "actAvg",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "usNewsRank",
+     "academics.level",
+     "math"
+    ]
+   }
+  },
+  {
+   "id": "ia-maharishi-school",
+   "name": "Maharishi School",
+   "city": "Fairfield",
+   "metro": null,
+   "website": "https://maharishischool.org",
+   "state": "IA",
+   "religion": null,
+   "gender": "Coed",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 175,
+   "enrollmentHS": 46,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 20475,
+    "boarding": 42000,
+    "lower": 8225,
+    "year": "2026-27",
+    "note": "High school day $20,475; middle school $12,875; grades 1-5 $9,925; kindergarten $8,225. Domestic boarding (grades 9-12) $42,000, international $47,000, with no required fees on top. Iowa families receive an $8,148 state ESA."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The college placement page says that \"across the years\" graduates have been admitted to Stanford and MIT among others, with no counts or years; Harvard is not named. The 2026-27 school profile list of recent acceptances includes Princeton and Duke but none of the three.",
+    "source": "https://maharishischool.org/academics/college-placement/"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 3,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1236,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2027,
+     "source": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 8,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Iowa; #142 of 4,672 Best Private High Schools in America (Niche 2027, per the school)",
+    "usNewsRank": null,
+    "text": "Level from its Niche 2027 national rank of #142 among private high schools, as reported in the school's September 2026 release (Niche.com itself was not opened). Test evidence is much weaker than the rank: the 2026-27 school profile gives an average SAT of 1236 (612 EBRW, 624 math) for the classes of 2024-2026, which alone would be level 2, and the school has no semifinalists on the NMSC 2027 Iowa list. The profile names eight AP offerings, some taken online through the University of Iowa Belin-Blank Center. About 175 students PK-12, 46 in the upper school; the 3:1 ratio is a Niche figure via Stacker."
+   },
+   "math": {
+    "level": null,
+    "courses": "The school profile lists AP Precalculus, AP Calculus (AB or BC not specified) and AP Statistics; no course catalog was found on the school site.",
+    "via": null,
+    "source": null
+   },
+   "math8": {
+    "level": null,
+    "text": "The middle school page describes mastery-based pacing but names no courses.",
+    "source": "https://maharishischool.org/academics/middle-school/"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Interscholastic sports are offered through a partnership with the local public school district; the school's season-by-season list includes girls' volleyball only, and no boys' volleyball.",
+    "source": "https://maharishischool.org/programs/athletics/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Pre-professional dance program with the Iowa Dance Collective, a conservatory ballet school in Fairfield: grades 9-12 dancers train three to five hours a day for school credit and attend competitions such as Youth America Grand Prix. Theatre, visual art and music run through a daily Project Period; 18 Iowa High School Speech Association Critics' Choice awards since 1988. No band, orchestra or choir ensemble is listed.",
+    "source": "https://maharishischool.org/programs/dance/"
+   },
+   "highlights": "Small Consciousness-Based Education school where students practice Transcendental Meditation twice a day; its tennis program has won 21 state championships.",
+   "sources": [
+    {
+     "label": "Tuition and financial aid",
+     "url": "https://maharishischool.org/admissions/tuition-and-financial-aid/"
+    },
+    {
+     "label": "Boarding",
+     "url": "https://maharishischool.org/boarding/"
+    },
+    {
+     "label": "2026-27 tuition comparison post",
+     "url": "https://maharishischool.org/americas-top-private-schools-cost-comparison-for-2026-27/"
+    },
+    {
+     "label": "School profile 2026-27 (PDF, updated 09.02.26)",
+     "url": "https://maharishischool.org/wp-content/uploads/2026/09/Maharishi-School-Profile-26_27.pdf"
+    },
+    {
+     "label": "College placement",
+     "url": "https://maharishischool.org/academics/college-placement/"
+    },
+    {
+     "label": "High school",
+     "url": "https://maharishischool.org/academics/high-school/"
+    },
+    {
+     "label": "Middle school",
+     "url": "https://maharishischool.org/academics/middle-school/"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://maharishischool.org/programs/athletics/"
+    },
+    {
+     "label": "Arts and performance",
+     "url": "https://maharishischool.org/student-life/arts-and-performance/"
+    },
+    {
+     "label": "Niche 2027 rankings release (Sept. 30, 2026)",
+     "url": "https://maharishischool.org/iowa-top-private-high-school-ninth-year/"
+    },
+    {
+     "label": "Stacker: Best private high schools in Iowa (Niche 2027)",
+     "url": "https://stacker.com/stories/iowa/best-private-high-schools-iowa"
+    },
+    {
+     "label": "NMSC 2027 semifinalists, Iowa",
+     "url": "https://digitalpsat.org/pdf/27-IA-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Dance program",
+     "url": "https://maharishischool.org/programs/dance/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "Arts level raised from 2 to 3: the dance page documents a pre-professional conservatory ballet program for school credit"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "satAvg",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "academics.level",
+     "volleyball",
+     "arts",
+     "classSize",
+     "enrollment",
+     "enrollmentHS",
+     "studentTeacherRatio",
+     "grades",
+     "boarding",
+     "gender"
+    ]
+   }
+  }
+ ]
+}
