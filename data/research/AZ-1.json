@@ -1,0 +1,1468 @@
+{
+ "state": "AZ",
+ "part": 1,
+ "schools": [
+  {
+   "id": "az-basis-scottsdale",
+   "name": "BASIS Scottsdale",
+   "state": "AZ",
+   "city": "Scottsdale",
+   "metro": "Phoenix",
+   "website": "https://enrollbasis.com/scottsdale/",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "5-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Tuition-free open-enrollment public charter; families apply through the BASIS Charter Schools open-enrollment application (no entrance exam is described on the campus page).",
+   "enrollment": 1118,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Tuition-free public charter school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school or the BASIS network pages opened; none found elsewhere.",
+    "source": null
+   },
+   "classSize": 30,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 18,
+     "year": 2026,
+     "source": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Arizona (Niche 2027, via Stacker)",
+    "usNewsRank": "#51 National, #7 Arizona (U.S. News 2026-27, via AZFamily)",
+    "text": "Level 4 on the U.S. News 2026-27 national rank of #51 (#7 in Arizona), as reported by AZFamily. 18 National Merit semifinalists in the 2026 program (class of 2026), counted from the BASIS campus list. Campus-level SAT/ACT averages, AP course count and senior class size were not found. Enrollment and student-teacher ratio are Niche figures via Stacker (all grades the campus serves). The campus says a typical class is 28-32 students (30 recorded as the midpoint). An older count: 30 semifinalists in the 2023 program (Scottsdale Independent)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus (grade 9), AP Calculus AB (grade 10), AP Calculus BC (grade 11), post-AP Capstone Math (grade 12; the campus's specific capstone title is not published)",
+    "via": null,
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The BASIS grade 8 course is 'Algebra II & Geometry' (network curriculum page), ahead of AP Precalculus or Honors Geometry/Intro to Precalculus in grade 9.",
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Fields varsity boys' volleyball in the Canyon Athletic Association (CAA Region 2), not the AIA. Spring 2024: 5-3, second in the region, won two CAA playoff matches before a playoff loss to Heritage Academy Maricopa on May 11. Spring 2025: 0-2. No 2026 results posted on MaxPreps.",
+    "source": "https://www.maxpreps.com/az/scottsdale/basis-scottsdale-bulldogs/volleyball/boys/23-24/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Campus lists Chamber Ensemble, Musical Theatre, Rock Band, Music Improvisation, Visual Arts Club, and Tri-M Music and National Art Honor Society chapters among recent offerings; the class-day arts course list was not found.",
+    "source": "https://enrollbasis.com/scottsdale/"
+   },
+   "highlights": "Niche's #1 public high school in Arizona for 2027, with 18 National Merit semifinalists in the 2026 program.",
+   "sources": [
+    {
+     "label": "BASIS Scottsdale campus page (grades, class size, extracurriculars)",
+     "url": "https://enrollbasis.com/scottsdale/"
+    },
+    {
+     "label": "BASIS Charter Schools grades 8-12 curriculum (math sequence, capstone year)",
+     "url": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+    },
+    {
+     "label": "BASIS 2026 National Merit semifinalists by campus",
+     "url": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    {
+     "label": "U.S. News 2026-27 ranks of Arizona schools (AZFamily, Aug 18 2026)",
+     "url": "https://www.azfamily.com/2026/08/18/report-13-arizona-charter-public-high-schools-rank-among-top-100-nationwide/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Arizona via Stacker (rank, grade, ratio, enrollment)",
+     "url": "https://stacker.com/arizona/best-public-high-schools-arizona"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2023-24 schedule and results",
+     "url": "https://www.maxpreps.com/az/scottsdale/basis-scottsdale-bulldogs/volleyball/boys/23-24/schedule/"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2024-25 schedule and results",
+     "url": "https://www.maxpreps.com/az/scottsdale/basis-scottsdale-bulldogs/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "Scottsdale Independent, Sept 14 2022: 30 semifinalists in the 2023 program",
+     "url": "https://yourvalley.net/stories/over-50-northeast-valley-students-qualify-as-national-merit-semifinalists,326618"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: the May 11 2024 playoff opponent was Heritage Academy Maricopa (MaxPreps), not Heritage Academy Mesa"
+    ],
+    "confirmed": [
+     "grades",
+     "hasHS/hasMS/hasES",
+     "tuition",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.level",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "math8",
+     "hsm (confirmed nothing published)",
+     "classSize (28-32 range on campus page; 30 is the midpoint)",
+     "volleyball (2024: 5-3, 2nd CAA Region 2, two playoff wins; 2025: 0-2; 2026: no results)",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "az-basis-chandler",
+   "name": "BASIS Chandler",
+   "state": "AZ",
+   "city": "Chandler",
+   "metro": "Phoenix",
+   "website": "https://enrollbasis.com/chandler/",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "5-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Tuition-free open-enrollment public charter; families apply through the BASIS Charter Schools open-enrollment application (no entrance exam is described on the campus page).",
+   "enrollment": 1227,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Tuition-free public charter school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school or the BASIS network pages opened; none found elsewhere.",
+    "source": null
+   },
+   "classSize": 31,
+   "studentTeacherRatio": 20,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 24,
+     "year": 2026,
+     "source": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#14 Best Public High School in Arizona (Niche 2027, via Stacker)",
+    "usNewsRank": "#38 National, #4 Arizona (U.S. News 2026-27, via AZFamily)",
+    "text": "Level 5 on the U.S. News 2026-27 national rank of #38 (#4 in Arizona), as reported by AZFamily. 24 National Merit semifinalists in the 2026 program (class of 2026), counted from the BASIS campus list. Campus-level SAT/ACT averages, AP course count and senior class size were not found. Enrollment and student-teacher ratio are Niche figures via Stacker (all grades the campus serves). The campus says a typical class is 30-32 students (31 recorded as the midpoint)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus (grade 9), AP Calculus AB (grade 10), AP Calculus BC (grade 11), post-AP Capstone Math (grade 12; the campus's specific capstone title is not published)",
+    "via": null,
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The BASIS grade 8 course is 'Algebra II & Geometry' (network curriculum page), ahead of AP Precalculus or Honors Geometry/Intro to Precalculus in grade 9.",
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "volleyball": {
+    "level": null,
+    "text": "Could not determine. The campus lists 'Varsity Volleyball' and 'Junior High Volleyball' without saying boys or girls. MaxPreps has a BASIS Chandler varsity boys' volleyball page but shows no games for 2023-24, 2024-25 or 2025-26. The school is not on the AIA's 2026-27 boys' volleyball team lists.",
+    "source": "https://www.maxpreps.com/az/chandler/basis-chandler-bobcats/volleyball/boys/25-26/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Campus describes 'a robust fine arts program with large Orchestra and Symphony ensembles'; also Glee Club, Drama Club, International Thespian Society, Art Club and Tri-M Music Honor Society.",
+    "source": "https://enrollbasis.com/chandler/"
+   },
+   "highlights": "Most National Merit semifinalists of any BASIS campus in the 2026 program (24) and #38 nationally in U.S. News 2026-27.",
+   "sources": [
+    {
+     "label": "BASIS Chandler campus page (grades, class size, extracurriculars)",
+     "url": "https://enrollbasis.com/chandler/"
+    },
+    {
+     "label": "BASIS Charter Schools grades 8-12 curriculum (math sequence, capstone year)",
+     "url": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+    },
+    {
+     "label": "BASIS 2026 National Merit semifinalists by campus",
+     "url": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    {
+     "label": "U.S. News 2026-27 ranks of Arizona schools (AZFamily, Aug 18 2026)",
+     "url": "https://www.azfamily.com/2026/08/18/report-13-arizona-charter-public-high-schools-rank-among-top-100-nationwide/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Arizona via Stacker (rank, grade, ratio, enrollment)",
+     "url": "https://stacker.com/arizona/best-public-high-schools-arizona"
+    },
+    {
+     "label": "MaxPreps BASIS Chandler boys' volleyball page (no games listed)",
+     "url": "https://www.maxpreps.com/az/chandler/basis-chandler-bobcats/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "AIA 2026-27 boys' volleyball teams, 3A (azpreps365)",
+     "url": "https://azpreps365.com/teams/volleyball-boys/3a"
+    },
+    {
+     "label": "AIA 2026-27 boys' volleyball teams, 6A and conference index (azpreps365)",
+     "url": "https://azpreps365.com/teams/volleyball-boys"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "grades",
+     "hasHS/hasMS/hasES",
+     "tuition",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.level",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "math8",
+     "hsm (confirmed nothing published)",
+     "classSize (30-32 range on campus page; 31 is the midpoint)",
+     "volleyball (null: MaxPreps boys page has no games 2024-2026; campus list does not say boys)",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "az-phoenix-country-day-school",
+   "name": "Phoenix Country Day School",
+   "state": "AZ",
+   "city": "Paradise Valley",
+   "metro": "Phoenix",
+   "website": "https://www.pcds.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 760,
+   "enrollmentHS": 300,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 37300,
+    "boarding": null,
+    "lower": 31000,
+    "year": "2026-27",
+    "note": "Grades 9-12 $37,300 plus $600 activities fee; grades 5-8 $36,700 plus $500; grades 2-4 $34,400; K-1 $32,900; Pre-K $31,000. Textbooks extra in grades 5-12."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 3,
+    "mit": null,
+    "window": "2021-25",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's Destinations page lists matriculations with counts. Its heading says 'Classes of 2021-25' but the text says 'over the last four years' (290 graduates, 110 colleges), so years is recorded as 4. MIT is not among the 107 institutions listed; the list is not stated to be complete, so MIT is null rather than 0.",
+    "source": "https://web.archive.org/web/20260819143959/https://www.pcds.org/academics/college-counseling/destinations"
+   },
+   "classSize": 16,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2023,
+     "source": "https://yourvalley.net/stories/over-50-northeast-valley-students-qualify-as-national-merit-semifinalists,326618"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Arizona (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on National Merit: 9 semifinalists in the 2023 program (newest count found) against roughly 72 seniors a year (the school reports 290 graduates over four years), about 12%. No school profile, SAT or ACT averages were found. The Upper School no longer teaches AP-designated courses (its catalog has a 'Beyond Advanced Placement' section), so apCount is 0; AP exams are still administered. 8:1 ratio and class size of 16 are the school's own figures."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Calculus I, Calculus II (mapped by the school to AP Calculus AB and BC exams), Linear Algebra, Discrete Mathematics, Introduction to Probability, Statistics Plus",
+    "via": null,
+    "source": "https://web.archive.org/web/20260615180816/https://www.pcds.org/academics/upper-school/course-catalog"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: the Middle School Curriculum Guide could not be opened.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The school's full Upper School sports list has girls' varsity and JV volleyball only, and middle school volleyball is girls only.",
+    "source": "https://web.archive.org/web/20260819153411/https://www.pcds.org/athletics/upper-school"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Jazz bands, strings ensembles and choirs in Middle and Upper School; three Upper School theater productions a year (fall play, spring musical, student-written one-acts); 40 Upper School arts electives; visual arts.",
+    "source": "https://web.archive.org/web/20260817195458/https://www.pcds.org/arts"
+   },
+   "highlights": "Pre-K to 12 independent day school with 16-student classes that has moved beyond the AP curriculum; 3 Stanford and 1 Harvard matriculants in its latest four-year list.",
+   "sources": [
+    {
+     "label": "PCDS at a Glance (enrollment, ratio, class size), archived June 15 2026",
+     "url": "https://web.archive.org/web/20260615173606/https://www.pcds.org/admissions/pcds-at-a-glance"
+    },
+    {
+     "label": "Tuition 2026-27, archived Oct 15 2026",
+     "url": "https://web.archive.org/web/20261015193605/https://www.pcds.org/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "College matriculations, archived Aug 19 2026",
+     "url": "https://web.archive.org/web/20260819143959/https://www.pcds.org/academics/college-counseling/destinations"
+    },
+    {
+     "label": "Upper School course catalog 2026-27, archived June 15 2026",
+     "url": "https://web.archive.org/web/20260615180816/https://www.pcds.org/academics/upper-school/course-catalog"
+    },
+    {
+     "label": "Upper School at a glance (300 students), archived Aug 19 2026",
+     "url": "https://web.archive.org/web/20260819145028/https://www.pcds.org/academics/upper-school"
+    },
+    {
+     "label": "Upper School athletics (sports list), archived Aug 19 2026",
+     "url": "https://web.archive.org/web/20260819153411/https://www.pcds.org/athletics/upper-school"
+    },
+    {
+     "label": "Arts overview, archived Aug 17 2026",
+     "url": "https://web.archive.org/web/20260817195458/https://www.pcds.org/arts"
+    },
+    {
+     "label": "Music, archived Aug 19 2026",
+     "url": "https://web.archive.org/web/20260819145403/https://www.pcds.org/arts/music"
+    },
+    {
+     "label": "Scottsdale Independent, Sept 14 2022: National Merit semifinalists by school (2023 program)",
+     "url": "https://yourvalley.net/stories/over-50-northeast-valley-students-qualify-as-national-merit-semifinalists,326618"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Arizona via Stacker",
+     "url": "https://stacker.com/stories/arizona/best-private-high-schools-arizona"
+    }
+   ],
+   "dated": [
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (Harvard 1, Stanford 3, MIT not listed; matriculation, archived Destinations page)",
+     "tuition",
+     "math (course list; prerequisites of Linear Algebra and Discrete Mathematics are not shown on the page)",
+     "volleyball (girls only on the full sports list)",
+     "enrollment",
+     "enrollmentHS",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.nationalMerit (9, 2023 program)",
+     "academics.nicheRank",
+     "academics.apCount (no AP-designated courses)",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "az-basis-oro-valley",
+   "name": "BASIS Oro Valley",
+   "state": "AZ",
+   "city": "Oro Valley",
+   "metro": "Tucson",
+   "website": "https://enrollbasis.com/oro-valley/",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Tuition-free open-enrollment public charter; families apply through the BASIS Charter Schools open-enrollment application (no entrance exam is described on the campus page).",
+   "enrollment": 521,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Tuition-free public charter school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school or the BASIS network pages opened; none found elsewhere.",
+    "source": null
+   },
+   "classSize": 20,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "source": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Arizona (Niche 2027, via Stacker)",
+    "usNewsRank": "#15 National, #1 Arizona (U.S. News 2026-27, via AZFamily)",
+    "text": "Level 5 on the U.S. News 2026-27 national rank of #15 (#1 in Arizona), as reported by AZFamily. 5 National Merit semifinalists in the 2026 program (class of 2026), counted from the BASIS campus list. Campus-level SAT/ACT averages, AP course count and senior class size were not found. Enrollment and student-teacher ratio are Niche figures via Stacker (all grades the campus serves). The campus says a typical class is 28 students in middle school and 20 in high school (20 recorded)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus (grade 9), AP Calculus AB (grade 10), AP Calculus BC (grade 11), post-AP Capstone Math (grade 12; the campus's specific capstone title is not published)",
+    "via": null,
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The BASIS grade 8 course is 'Algebra II & Geometry' (network curriculum page), ahead of AP Precalculus or Honors Geometry/Intro to Precalculus in grade 9.",
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "volleyball": {
+    "level": null,
+    "text": "Could not determine. The school is not on the AIA's 2026-27 boys' volleyball team lists (3A-6A); the campus page lists clubs only; no school sports list naming boys' volleyball and no results were found.",
+    "source": null
+   },
+   "arts": {
+    "level": 1,
+    "text": "The only arts offerings named on the campus page are Choir and Guitar (extracurricular list); the class-day arts course list was not found.",
+    "source": "https://enrollbasis.com/oro-valley/"
+   },
+   "highlights": "Ranked #1 in Arizona and #15 nationally by U.S. News for 2026-27; high school classes of about 20.",
+   "sources": [
+    {
+     "label": "BASIS Oro Valley campus page (grades, class size, extracurriculars)",
+     "url": "https://enrollbasis.com/oro-valley/"
+    },
+    {
+     "label": "BASIS Charter Schools grades 8-12 curriculum (math sequence, capstone year)",
+     "url": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+    },
+    {
+     "label": "BASIS 2026 National Merit semifinalists by campus",
+     "url": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    {
+     "label": "U.S. News 2026-27 ranks of Arizona schools (AZFamily, Aug 18 2026)",
+     "url": "https://www.azfamily.com/2026/08/18/report-13-arizona-charter-public-high-schools-rank-among-top-100-nationwide/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Arizona via Stacker (rank, grade, ratio, enrollment)",
+     "url": "https://stacker.com/arizona/best-public-high-schools-arizona"
+    },
+    {
+     "label": "AIA 2026-27 boys' volleyball teams, 3A (azpreps365)",
+     "url": "https://azpreps365.com/teams/volleyball-boys/3a"
+    },
+    {
+     "label": "AIA 2026-27 boys' volleyball teams, 6A and conference index (azpreps365)",
+     "url": "https://azpreps365.com/teams/volleyball-boys"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "grades",
+     "hasHS/hasMS/hasES",
+     "tuition",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.level",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "math8",
+     "hsm (confirmed nothing published)",
+     "classSize (20 in high school, 28 in middle school)",
+     "arts",
+     "volleyball (null: no AIA listing, no MaxPreps boys volleyball page found)"
+    ]
+   }
+  },
+  {
+   "id": "az-university-high-school",
+   "name": "University High School",
+   "state": "AZ",
+   "city": "Tucson",
+   "metro": "Tucson",
+   "website": "https://uhs.tusd1.org",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Tucson Unified selective school: admission by Cognitive Abilities entrance exam score plus GPA from the prior two semesters; offers go to all students at the 95th percentile with a 3.0 GPA or higher.",
+   "enrollment": 982,
+   "enrollmentHS": 982,
+   "gradClassSize": 242,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tucson Unified public school; a $65 participation fee applies to athletics."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 1,
+    "mit": 2,
+    "window": "2020-24",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school profile lists colleges students matriculated to over the classes of 2020-2024 without counts, and says names in bold mean more than one student matriculated. Harvard and MIT are in bold, so each is recorded as 2+ (a floor); Stanford is not in bold, so exactly 1. Read from the Oct 3 2026 archive snapshot (the live page returned an error on 2026-12-30).",
+    "source": "https://web.archive.org/web/20261003034220/https://uhs.tusd1.org/aboutourschool"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 23,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published; admission is by qualifying exam score and GPA, not a capped lottery.",
+    "source": "https://uhs.tusd1.org/aboutourschool"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1283,
+    "actAvg": 28,
+    "nationalMerit": {
+     "semifinalists": 17,
+     "year": 2025,
+     "source": "https://uhs.tusd1.org/aboutourschool"
+    },
+    "apCount": 29,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Arizona (Niche 2027, via Stacker)",
+    "usNewsRank": "#50 National, #6 Arizona (U.S. News 2026-27, via AZFamily)",
+    "text": "Level 5 on the U.S. News 2026-27 national rank of #50 (AZFamily). The school's own profile (2024-25) gives class of 2024 averages of SAT 1283 and ACT 28, which alone would be level 2, and 17 National Merit semifinalists in a class of 2025 of 204. The school states 29 AP courses. Class sizes on the 2024-25 profile: 2025=204, 2026=242, 2027=265, 2028=271; 242 is recorded. Ratio is Niche's figure via Stacker."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC, AP Statistics, Vector Calculus [MATH 223] (dual credit; multivariable calculus through Green's, Stokes' and the Divergence theorems)",
+    "via": "dual credit (college course number MATH 223; partner institution not named on the course list)",
+    "source": "https://web.archive.org/web/20260815101405/https://uhs.tusd1.org/courses-26-27"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Plays as the combined Rincon/University Rangers (UHS shares a campus and athletics with Rincon High). AIA 6A South region champion in 2025 and 2026 (6-0 both years); lost the 6A conference play-in match in 2024, 2025 and 2026. Moved to 5A for 2026-27. Varsity, JV and freshman/sophomore teams.",
+    "source": "https://azpreps365.com/2025/teams/volleyball-boys/849-rinconuni"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (three levels), jazz band, orchestra and chamber orchestra, vocal ensembles, theater arts, dance, piano, percussion, visual art through AP Studio Art and AP Art History, shared with Rincon High. The profile says the jazz band has been rated Superior with Distinction in Arizona for 10+ years and that the 2023 U.S. Presidential Scholar in the Arts for Arizona came from UHS.",
+    "source": "https://uhs.tusd1.org/aboutourschool"
+   },
+   "highlights": "Tucson's exam-admission public high school: every core course is honors or AP, with dual-credit vector calculus beyond AP Calculus BC.",
+   "sources": [
+    {
+     "label": "About Our School / school profile 2024-25 (admission, enrollment, test scores, National Merit, matriculation list)",
+     "url": "https://uhs.tusd1.org/aboutourschool"
+    },
+    {
+     "label": "UHS home page (29 AP courses)",
+     "url": "https://uhs.tusd1.org/"
+    },
+    {
+     "label": "UHS courses 2026-27, archived Aug 15 2026 (full course table)",
+     "url": "https://web.archive.org/web/20260815101405/https://uhs.tusd1.org/courses-26-27"
+    },
+    {
+     "label": "UHS athletics (how to join; AIA; $65 fee)",
+     "url": "https://uhs.tusd1.org/athletics"
+    },
+    {
+     "label": "AIA Rincon/University boys' volleyball, 2025-26 season",
+     "url": "https://azpreps365.com/2025/teams/volleyball-boys/849-rinconuni"
+    },
+    {
+     "label": "AIA Rincon/University boys' volleyball, 2024-25 season",
+     "url": "https://azpreps365.com/2024/teams/volleyball-boys/849-rinconuni"
+    },
+    {
+     "label": "AIA Rincon/University boys' volleyball, 2023-24 season",
+     "url": "https://azpreps365.com/2023/teams/volleyball-boys/849-rinconuni"
+    },
+    {
+     "label": "AIA 2026-27 boys' volleyball teams, 5A",
+     "url": "https://azpreps365.com/teams/volleyball-boys/5a"
+    },
+    {
+     "label": "U.S. News 2026-27 ranks of Arizona schools (AZFamily, Aug 18 2026)",
+     "url": "https://www.azfamily.com/2026/08/18/report-13-arizona-charter-public-high-schools-rank-among-top-100-nationwide/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Arizona via Stacker",
+     "url": "https://stacker.com/arizona/best-public-high-schools-arizona"
+    },
+    {
+     "label": "About Our School / school profile, archived Oct 3 2026 (matriculation list with bold = more than one)",
+     "url": "https://web.archive.org/web/20261003034220/https://uhs.tusd1.org/aboutourschool"
+    },
+    {
+     "label": "UHS home page, archived Feb 24 2026 (29 AP courses)",
+     "url": "https://web.archive.org/web/20260224202507/https://uhs.tusd1.org/"
+    }
+   ],
+   "dated": [
+    "hsm",
+    "academics",
+    "enrollment",
+    "gradClassSize"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.harvard 1 -> 2 and hsm.mit 1 -> 2: both are in bold on the profile's list, which the school says means more than one matriculant (floor values); Stanford is not bold and stays 1",
+     "hsm.source and note: now cite the archived page actually read (live page returned HTTP 520)"
+    ],
+    "confirmed": [
+     "hsm.window/years/kind",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "enrollment",
+     "gradClassSize",
+     "selective",
+     "math (Vector Calculus MATH 223 dual credit, offered at UHS only)",
+     "volleyball (Rincon/University: region champion 2025 and 2026, play-in losses 2024-2026)",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "az-basis-ahwatukee",
+   "name": "BASIS Ahwatukee",
+   "state": "AZ",
+   "city": "Phoenix",
+   "metro": "Phoenix",
+   "website": "https://enrollbasis.com/ahwatukee/",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "4-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Tuition-free open-enrollment public charter; families apply through the BASIS Charter Schools open-enrollment application (no entrance exam is described on the campus page).",
+   "enrollment": 759,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Tuition-free public charter school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school or the BASIS network pages opened; none found elsewhere.",
+    "source": null
+   },
+   "classSize": 29,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 14,
+     "year": 2026,
+     "source": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Arizona (Niche 2027, via Stacker)",
+    "usNewsRank": "#61 National, #10 Arizona (U.S. News 2026-27, via AZFamily)",
+    "text": "Level 4 on the U.S. News 2026-27 national rank of #61 (#10 in Arizona), as reported by AZFamily. 14 National Merit semifinalists in the 2026 program (class of 2026), counted from the BASIS campus list. Campus-level SAT/ACT averages, AP course count and senior class size were not found. Enrollment and student-teacher ratio are Niche figures via Stacker (all grades the campus serves). The campus says a typical class is 28-30 students (29 recorded as the midpoint)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus (grade 9), AP Calculus AB (grade 10), AP Calculus BC (grade 11), post-AP Capstone Math (grade 12; the campus's specific capstone title is not published)",
+    "via": null,
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The BASIS grade 8 course is 'Algebra II & Geometry' (network curriculum page), ahead of AP Precalculus or Honors Geometry/Intro to Precalculus in grade 9.",
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "MaxPreps lists a varsity boys' volleyball team. Spring 2024: 3-1, with two playoff wins (Sequoia Charter, Tri City Prep) and a playoff loss on May 11. No 2025 or 2026 results posted. Not an AIA boys' volleyball member; the campus page lists 'Volleyball' among junior high and high school athletics without naming boys or girls.",
+    "source": "https://www.maxpreps.com/az/phoenix/basis-ahwatukee/volleyball/boys/23-24/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Campus says it is 'well known for' its theatre program; Art, Chamber Orchestra and Drama are on its activities list. Choir or band not confirmed.",
+    "source": "https://enrollbasis.com/ahwatukee/"
+   },
+   "highlights": "Niche's #2 public high school in Arizona for 2027; the campus's own page cites a U.S. News #2 STEM high school ranking.",
+   "sources": [
+    {
+     "label": "BASIS Ahwatukee campus page (grades, class size, extracurriculars)",
+     "url": "https://enrollbasis.com/ahwatukee/"
+    },
+    {
+     "label": "BASIS Charter Schools grades 8-12 curriculum (math sequence, capstone year)",
+     "url": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+    },
+    {
+     "label": "BASIS 2026 National Merit semifinalists by campus",
+     "url": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    {
+     "label": "U.S. News 2026-27 ranks of Arizona schools (AZFamily, Aug 18 2026)",
+     "url": "https://www.azfamily.com/2026/08/18/report-13-arizona-charter-public-high-schools-rank-among-top-100-nationwide/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Arizona via Stacker (rank, grade, ratio, enrollment)",
+     "url": "https://stacker.com/arizona/best-public-high-schools-arizona"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2023-24 schedule and results",
+     "url": "https://www.maxpreps.com/az/phoenix/basis-ahwatukee/volleyball/boys/23-24/schedule/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "grades",
+     "hasHS/hasMS/hasES",
+     "tuition",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.level",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "math8",
+     "hsm (confirmed nothing published)",
+     "classSize (28-30 range on campus page; 29 is the midpoint)",
+     "volleyball (2024: 3-1 with two playoff wins; no 2025 or 2026 results)",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "az-basis-tucson-north",
+   "name": "BASIS Tucson North",
+   "state": "AZ",
+   "city": "Tucson",
+   "metro": "Tucson",
+   "website": "https://enrollbasis.com/tucson-north/",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "5-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Tuition-free open-enrollment public charter; families apply through the BASIS Charter Schools open-enrollment application (no entrance exam is described on the campus page).",
+   "enrollment": 755,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Tuition-free public charter school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school or the BASIS network pages opened; none found elsewhere.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2026,
+     "source": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Public High School in Arizona (Niche 2027, via Stacker)",
+    "usNewsRank": "#58 National, #9 Arizona (U.S. News 2026-27, via AZFamily)",
+    "text": "Level 4 on the U.S. News 2026-27 national rank of #58 (#9 in Arizona), as reported by AZFamily. 10 National Merit semifinalists in the 2026 program (class of 2026), counted from the BASIS campus list. Campus-level SAT/ACT averages, AP course count and senior class size were not found. Enrollment and student-teacher ratio are Niche figures via Stacker (all grades the campus serves). Class size is not stated on the campus page."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus (grade 9), AP Calculus AB (grade 10), AP Calculus BC (grade 11), post-AP Capstone Math (grade 12; the campus's specific capstone title is not published)",
+    "via": null,
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The BASIS grade 8 course is 'Algebra II & Geometry' (network curriculum page), ahead of AP Precalculus or Honors Geometry/Intro to Precalculus in grade 9.",
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "volleyball": {
+    "level": null,
+    "text": "Could not determine. The school is not on the AIA's 2026-27 boys' volleyball team lists (3A-6A); no school sports list naming boys' volleyball and no results were found.",
+    "source": null
+   },
+   "arts": {
+    "level": null,
+    "text": "Not found: the campus page names no arts courses or ensembles.",
+    "source": null
+   },
+   "highlights": "The original BASIS campus (opened 1998) and flagship of the network.",
+   "sources": [
+    {
+     "label": "BASIS Tucson North campus page (grades, class size, extracurriculars)",
+     "url": "https://enrollbasis.com/tucson-north/"
+    },
+    {
+     "label": "BASIS Charter Schools grades 8-12 curriculum (math sequence, capstone year)",
+     "url": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+    },
+    {
+     "label": "BASIS 2026 National Merit semifinalists by campus",
+     "url": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    {
+     "label": "U.S. News 2026-27 ranks of Arizona schools (AZFamily, Aug 18 2026)",
+     "url": "https://www.azfamily.com/2026/08/18/report-13-arizona-charter-public-high-schools-rank-among-top-100-nationwide/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Arizona via Stacker (rank, grade, ratio, enrollment)",
+     "url": "https://stacker.com/arizona/best-public-high-schools-arizona"
+    },
+    {
+     "label": "AIA 2026-27 boys' volleyball teams, 3A (azpreps365)",
+     "url": "https://azpreps365.com/teams/volleyball-boys/3a"
+    },
+    {
+     "label": "AIA 2026-27 boys' volleyball teams, 6A and conference index (azpreps365)",
+     "url": "https://azpreps365.com/teams/volleyball-boys"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "grades",
+     "hasHS/hasMS/hasES",
+     "tuition",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.level",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "math8",
+     "hsm (confirmed nothing published)",
+     "classSize (null: not stated)",
+     "arts (null: none named)",
+     "volleyball (null: no AIA listing, no MaxPreps boys volleyball page found)"
+    ]
+   }
+  },
+  {
+   "id": "az-brophy-college-preparatory",
+   "name": "Brophy College Preparatory",
+   "state": "AZ",
+   "city": "Phoenix",
+   "metro": "Phoenix",
+   "website": "https://www.brophyprep.org",
+   "control": "private",
+   "kind": "Jesuit",
+   "religion": "Catholic (Jesuit)",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1407,
+   "enrollmentHS": 1350,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 22750,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Grades 9-12 tuition $22,750; $80 new-student fee and a $500 deposit credited to tuition. Loyola Academy (grades 6-8) is tuition-free for boys with demonstrated financial need."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": null,
+    "window": "2026",
+    "years": 1,
+    "kind": "admit",
+    "floor": true,
+    "note": "The 2026 viewbook lists colleges the Class of 2026 'was accepted into' without counts. Harvard and Stanford are on it (recorded as 1+). MIT is not on the list; the list does not claim to be complete, so MIT is null rather than 0. No matriculation counts are published.",
+    "source": "https://www.brophyprep.org/ams/2026_Viewbook_WEB-530.pdf?version=639249340114930000"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 13,
+     "year": 2023,
+     "source": "https://yourvalley.net/stories/brophy-preparatory-records-13-national-merit-semifinalists,334863"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Arizona (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 as Niche's #3 private high school in Arizona for 2027; no SAT/ACT averages or school profile were found. The viewbook reports 49 National Merit Finalists and 59 Commended Scholars over the past three graduating classes, and 'over 70 AP and honors courses' (AP count alone not stated). Newest semifinalist count found is 13 in the 2023 program. About 1,350 students in grades 9-12 at 13:1 (viewbook); 1,407 is Niche's total."
+   },
+   "math": {
+    "level": 5,
+    "courses": "AP Calculus BC, then Discrete Mathematics (logic, methods of proof) and Abstract Algebra (groups, homomorphisms, quotient groups, fields); Multivariable Calculus and Linear Algebra offered in 2026-27; Differential Equations listed among advanced courses",
+    "via": null,
+    "source": "https://sites.google.com/brophyprep.org/coursedescriptions/home/mathematics"
+   },
+   "math8": {
+    "level": null,
+    "text": "Not found: no math course list for Loyola Academy (grades 6-8) was located.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 4,
+    "text": "AIA 6A state champion in 2024 (beat Sandra Day O'Connor 3-1; 42-3-2). 6A Central region champion in 2025 and 2026, losing in the second round of the 6A state tournament both years (to Casteel, then Chandler). Varsity, JV and freshman/sophomore teams.",
+    "source": "https://www.aiaonline.org/files/5240/volleyball-team-champs-boys.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Honors Chamber Winds, Honors Jazz Band, Orchestra and Honors Orchestra, Freshman Choir, Concert Choir and audition-based Honor Chorale, theatre and production design, visual arts through AP Studio Art, AP Art History and AP Music Theory.",
+    "source": "https://www.brophyprep.org/curriculum"
+   },
+   "highlights": "Jesuit boys' school whose math runs past AP Calculus BC into proof-based discrete math and abstract algebra, and whose boys' volleyball team won the 2024 6A state title.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.brophyprep.org/tuition-financial-assistance"
+    },
+    {
+     "label": "2026 Admissions Viewbook (enrollment, ratio, National Merit, Class of 2026 acceptances, sports list)",
+     "url": "https://www.brophyprep.org/ams/2026_Viewbook_WEB-530.pdf?version=639249340114930000"
+    },
+    {
+     "label": "Curriculum (advanced courses by department)",
+     "url": "https://www.brophyprep.org/curriculum"
+    },
+    {
+     "label": "Mathematics course descriptions",
+     "url": "https://sites.google.com/brophyprep.org/coursedescriptions/home/mathematics"
+    },
+    {
+     "label": "Loyola Academy (grades 6-8, tuition-free)",
+     "url": "https://www.brophyprep.org/loyola-academy"
+    },
+    {
+     "label": "Brophy state championships list",
+     "url": "https://www.brophyprep.org/championships"
+    },
+    {
+     "label": "AIA boys' volleyball champions and runners-up by year",
+     "url": "https://www.aiaonline.org/files/5240/volleyball-team-champs-boys.pdf"
+    },
+    {
+     "label": "AIA team page, 2023-24 season (2024 title run)",
+     "url": "https://azpreps365.com/2023/teams/volleyball-boys/3837-brophy"
+    },
+    {
+     "label": "AIA team page, 2024-25 season",
+     "url": "https://azpreps365.com/2024/teams/volleyball-boys/3837-brophy"
+    },
+    {
+     "label": "AIA team page, 2025-26 season",
+     "url": "https://azpreps365.com/2025/teams/volleyball-boys/3837-brophy"
+    },
+    {
+     "label": "YourValley, Oct 14 2022: 13 National Merit semifinalists (2023 program)",
+     "url": "https://yourvalley.net/stories/brophy-preparatory-records-13-national-merit-semifinalists,334863"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Arizona via Stacker",
+     "url": "https://stacker.com/stories/arizona/best-private-high-schools-arizona"
+    }
+   ],
+   "dated": [
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.mit 0 -> null: MIT is absent from a one-year acceptance list that does not claim to be complete, so the brief requires null"
+    ],
+    "confirmed": [
+     "hsm.harvard",
+     "hsm.stanford",
+     "hsm.kind (admit, Class of 2026)",
+     "tuition",
+     "enrollmentHS",
+     "enrollment",
+     "studentTeacherRatio",
+     "academics.nationalMerit (13, 2023 program)",
+     "academics.nicheRank",
+     "academics.level",
+     "math",
+     "volleyball (6A champion 2024; region champion 2025 and 2026 with second-round state losses to Casteel and Chandler)",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "az-basis-phoenix",
+   "name": "BASIS Phoenix",
+   "state": "AZ",
+   "city": "Phoenix",
+   "metro": "Phoenix",
+   "website": "https://enrollbasis.com/phoenix/",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Tuition-free open-enrollment public charter; families apply through the BASIS Charter Schools open-enrollment application (no entrance exam is described on the campus page).",
+   "enrollment": 854,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Tuition-free public charter school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published by the school or the BASIS network pages opened; none found elsewhere.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 21,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 15,
+     "year": 2026,
+     "source": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#10 Best Public High School in Arizona (Niche 2027, via Stacker)",
+    "usNewsRank": "#74 National, #12 Arizona (U.S. News 2026-27, via AZFamily)",
+    "text": "Level 4 on the U.S. News 2026-27 national rank of #74 (#12 in Arizona), as reported by AZFamily. 15 National Merit semifinalists in the 2026 program (class of 2026), counted from the BASIS campus list. Campus-level SAT/ACT averages, AP course count and senior class size were not found. Enrollment and student-teacher ratio are Niche figures via Stacker (all grades the campus serves). Class size is not stated on the campus page."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus (grade 9), AP Calculus AB (grade 10), AP Calculus BC (grade 11), post-AP Capstone Math (grade 12; the campus's specific capstone title is not published)",
+    "via": null,
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The BASIS grade 8 course is 'Algebra II & Geometry' (network curriculum page), ahead of AP Precalculus or Honors Geometry/Intro to Precalculus in grade 9.",
+    "source": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Fielded a varsity boys' team in AIA Conference 3A. 2025: 6-8 overall, 3-4 in the 3A Metro region, lost 3-1 to Seton Catholic in a playoff match on May 9. 2024: 4-19 in Conference 4A. 2026: MaxPreps shows only two matches, one of them a reported loss. The school is not on the AIA's 2026-27 boys' volleyball team lists, so the program may not be running this year.",
+    "source": "https://www.maxpreps.com/az/phoenix/basis-phoenix-firebirds/volleyball/boys/24-25/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Campus describes a 'comprehensive fine arts program, with Choir, Band, Orchestra and Theatre all offered as electives' and a 'state-of-the-art theatre'.",
+    "source": "https://enrollbasis.com/phoenix/"
+   },
+   "highlights": "15 National Merit semifinalists in the 2026 program; choir, band, orchestra and theatre electives with an on-campus theatre.",
+   "sources": [
+    {
+     "label": "BASIS Phoenix campus page (grades, class size, extracurriculars)",
+     "url": "https://enrollbasis.com/phoenix/"
+    },
+    {
+     "label": "BASIS Charter Schools grades 8-12 curriculum (math sequence, capstone year)",
+     "url": "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+    },
+    {
+     "label": "BASIS 2026 National Merit semifinalists by campus",
+     "url": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    {
+     "label": "U.S. News 2026-27 ranks of Arizona schools (AZFamily, Aug 18 2026)",
+     "url": "https://www.azfamily.com/2026/08/18/report-13-arizona-charter-public-high-schools-rank-among-top-100-nationwide/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Arizona via Stacker (rank, grade, ratio, enrollment)",
+     "url": "https://stacker.com/arizona/best-public-high-schools-arizona"
+    },
+    {
+     "label": "AIA 2026-27 boys' volleyball teams, 3A (azpreps365)",
+     "url": "https://azpreps365.com/teams/volleyball-boys/3a"
+    },
+    {
+     "label": "AIA 2026-27 boys' volleyball teams, 6A and conference index (azpreps365)",
+     "url": "https://azpreps365.com/teams/volleyball-boys"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2024-25 schedule",
+     "url": "https://www.maxpreps.com/az/phoenix/basis-phoenix-firebirds/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys' volleyball history by season",
+     "url": "https://www.maxpreps.com/az/phoenix/basis-phoenix-firebirds/volleyball/boys/history"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2025-26 schedule",
+     "url": "https://www.maxpreps.com/az/phoenix/basis-phoenix-firebirds/volleyball/boys/25-26/schedule/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: volleyball.level null -> 2: MaxPreps has a boys' varsity page (as BASIS Phoenix Firebirds) that was missed, with a 2025 playoff match"
+    ],
+    "confirmed": [
+     "grades",
+     "hasHS/hasMS/hasES",
+     "tuition",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.level",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "math8",
+     "hsm (confirmed nothing published)",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "az-arizona-college-prep-high-school",
+   "name": "Arizona College Prep High School",
+   "state": "AZ",
+   "city": "Chandler",
+   "metro": "Phoenix",
+   "website": "https://acphs.cusd80.com",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Chandler Unified 'school of choice' (the district's first secondary one); students enroll by choice rather than by attendance zone. No admission exam is described on the pages opened.",
+   "enrollment": 2290,
+   "enrollmentHS": 2290,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Chandler Unified public school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No Harvard/Stanford/MIT counts are published; the school profile has no matriculation list.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 22,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1276,
+    "actAvg": 26,
+    "nationalMerit": {
+     "semifinalists": 21,
+     "year": 2025,
+     "source": "https://www.yourvalley.net/chandler-independent/stories/chandler-unified-has-60-national-merit-semifinalists-this-year,540488"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#11 Best Public High School in Arizona (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 2 on the class of 2024 averages in the school's 2026-27 profile: SAT 1276 (639 math, 637 reading/writing) and ACT 26.0. 21 National Merit semifinalists in the 2024-25 program, the most in Chandler Unified, but well under 10% of a class at a school of 2,290 (2024-25 enrollment). Niche ranks it #11 among Arizona publics for 2027, just outside the top 10. AP course count and a U.S. News rank were not found. Ratio is Niche's figure."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus BC, then 'Linear Algebra and Advanced Math Topics' (MAT 225 Elementary Linear Algebra) and 'Multivariable Calculus and Differential Equations' (MAT 241 Calculus III, MAT 276 Modern Differential Equations)",
+    "via": "taught at the high school with dual enrollment credit through Chandler-Gilbert Community College",
+    "source": "https://docs.google.com/spreadsheets/d/1-cXeMNi-AWNoqpfN1HQDrePuqubm9FOZcu_3q6LktD0/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "AIA 4A state champion in 2024 (beat Northwest Christian 3-2); 5A state runner-up in 2025 (lost to Campo Verde 2-3) and 2026 (lost to Cienega 0-3). Moved up to 6A for 2026-27. Varsity, JV and freshman/sophomore teams.",
+    "source": "https://www.aiaonline.org/files/5240/volleyball-team-champs-boys.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "The school's staff list has a fine arts department with band, orchestra, drama, dance and two art teachers, plus a digital photography teacher; the club directory adds the Knights Theatre Company and an Orchestra Club. No choir teacher is listed.",
+    "source": "https://acphs.cusd80.com/about/our-staff"
+   },
+   "highlights": "District school of choice where linear algebra, multivariable calculus and differential equations are taught on campus for college credit, and the boys' volleyball team reached three straight state finals (2024-2026).",
+   "sources": [
+    {
+     "label": "School Profile 2026-2027 (enrollment, test scores)",
+     "url": "https://acphs.cusd80.com/about/school-profile"
+    },
+    {
+     "label": "ACP High School Dual Enrollment Courses 2026-2027 (Chandler-Gilbert CC class list)",
+     "url": "https://docs.google.com/spreadsheets/d/1-cXeMNi-AWNoqpfN1HQDrePuqubm9FOZcu_3q6LktD0/edit?usp=sharing"
+    },
+    {
+     "label": "Chandler-Gilbert CC dual enrollment high school class lists",
+     "url": "https://www.cgc.edu/admissions/high-school-students/dual-enrollment/high-school-class-lists"
+    },
+    {
+     "label": "ACP athletics (sports by season)",
+     "url": "https://acphs.cusd80.com/athletics"
+    },
+    {
+     "label": "AIA boys' volleyball champions and runners-up by year",
+     "url": "https://www.aiaonline.org/files/5240/volleyball-team-champs-boys.pdf"
+    },
+    {
+     "label": "AIA team page, 2023-24 season (4A title)",
+     "url": "https://azpreps365.com/2023/teams/volleyball-boys/7489-az-prep"
+    },
+    {
+     "label": "AIA team page, 2024-25 season (5A final)",
+     "url": "https://azpreps365.com/2024/teams/volleyball-boys/7489-az-prep"
+    },
+    {
+     "label": "AIA team page, 2025-26 season (5A final)",
+     "url": "https://azpreps365.com/2025/teams/volleyball-boys/7489-az-prep"
+    },
+    {
+     "label": "Chandler Independent, Oct 16 2024: National Merit semifinalists by school (2024-25 program)",
+     "url": "https://www.yourvalley.net/chandler-independent/stories/chandler-unified-has-60-national-merit-semifinalists-this-year,540488"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Arizona via Stacker",
+     "url": "https://stacker.com/arizona/best-public-high-schools-arizona"
+    },
+    {
+     "label": "Staff list (fine arts department)",
+     "url": "https://acphs.cusd80.com/about/our-staff"
+    },
+    {
+     "label": "Activities and clubs directory",
+     "url": "https://acphs.cusd80.com/fs/pages/9539"
+    }
+   ],
+   "dated": [
+    "academics",
+    "enrollment"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: arts.level null -> 2 from the staff list and club directory"
+    ],
+    "confirmed": [
+     "hsm (confirmed nothing published on the profile)",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.level",
+     "enrollment",
+     "studentTeacherRatio",
+     "tuition",
+     "math (MAT 225, MAT 241, MAT 276 on the 2026-27 dual enrollment list)",
+     "volleyball (4A champion 2024; 5A runner-up 2025 and 2026; boys' volleyball on the school's sports list)",
+     "selective",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

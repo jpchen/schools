@@ -1,0 +1,120 @@
+{
+  "state": "AZ",
+  "target": 10,
+  "schools": [
+    {
+      "name": "BASIS Scottsdale",
+      "city": "Scottsdale",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Arizona (via Stacker). U.S. News 2026-27: #51 nationally, #7 in Arizona (AZFamily). 18 National Merit semifinalists in the 2026 program (BASIS campus list) and 30 in the 2023 program (Scottsdale Independent). Open-enrollment charter, lottery."
+    },
+    {
+      "name": "BASIS Chandler",
+      "city": "Chandler",
+      "control": "public",
+      "why": "Most National Merit semifinalists of any Arizona BASIS campus in the 2026 program: 24 (BASIS campus list). U.S. News 2026-27: #38 nationally, #4 in Arizona. #14 on Niche's 2027 Arizona public list (via Stacker)."
+    },
+    {
+      "name": "Phoenix Country Day School",
+      "city": "Paradise Valley",
+      "control": "private",
+      "why": "Leading independent PK-12 day school in the state: #4 on Niche's 2027 Best Private High Schools in Arizona (A+, 7:1 student-teacher ratio, 769 students, via Stacker). 9 National Merit semifinalists in the 2023 program (Scottsdale Independent, Sept 2022; newer count not found). Harvard/Stanford/MIT counts not found in this pass (school matriculation page blocked automated access)."
+    },
+    {
+      "name": "BASIS Oro Valley",
+      "city": "Oro Valley",
+      "control": "public",
+      "why": "#1 public high school in Arizona and #15 nationally in U.S. News 2026-27 (AZFamily). #3 on Niche's 2027 Arizona public list (via Stacker). 5 National Merit semifinalists in the 2026 program (BASIS campus list)."
+    },
+    {
+      "name": "University High School",
+      "city": "Tucson",
+      "control": "public",
+      "why": "Tucson Unified's selective-admission high school: #50 nationally and #6 in Arizona in U.S. News 2026-27 (highest non-BASIS school in the state); #4 on Niche's 2027 Arizona public list (via Stacker). Recent National Merit count not verified."
+    },
+    {
+      "name": "BASIS Ahwatukee",
+      "city": "Phoenix",
+      "control": "public",
+      "why": "#2 on Niche's 2027 Best Public High Schools in Arizona (via Stacker). U.S. News 2026-27: #61 nationally, #10 in Arizona. 14 National Merit semifinalists in the 2026 program (BASIS campus list)."
+    },
+    {
+      "name": "BASIS Tucson North",
+      "city": "Tucson",
+      "control": "public",
+      "why": "#5 on Niche's 2027 Arizona public list (via Stacker). U.S. News 2026-27: #58 nationally, #9 in Arizona. 10 National Merit semifinalists in the 2026 program (BASIS campus list)."
+    },
+    {
+      "name": "Brophy College Preparatory",
+      "city": "Phoenix",
+      "control": "private",
+      "why": "Jesuit boys' school (grades 6-12): #3 on Niche's 2027 Best Private High Schools in Arizona (A+, via Stacker). 13 National Merit semifinalists in the 2023 program (YourValley, Oct 2022; newer count not found). Strongest verified boys' volleyball among the candidates: 2024 AIA 6A state champion (beat Sandra Day O'Connor 3-1); lost in the 2026 6A quarterfinals. Harvard/Stanford/MIT counts not found."
+    },
+    {
+      "name": "BASIS Phoenix",
+      "city": "Phoenix",
+      "control": "public",
+      "why": "15 National Merit semifinalists in the 2026 program (BASIS campus list), third among Arizona BASIS campuses. U.S. News 2026-27: #74 nationally, #12 in Arizona. #10 on Niche's 2027 Arizona public list (via Stacker)."
+    },
+    {
+      "name": "Arizona College Prep High School",
+      "city": "Chandler",
+      "control": "public",
+      "why": "Chandler Unified's college-prep district high school: 21 National Merit semifinalists in the 2024-25 program, the most in the district (Hamilton had 17) per Chandler Independent, Oct 2024. #11 on Niche's 2027 Arizona public list (via Stacker). Best-evidenced non-charter, non-exam district public in the state; newer National Merit count not found."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Arizona Interscholastic Association (AIA)",
+    "since": "1995 (per AllSportsTucson: 'Championships have only been handed out since 1995'; its champion list starts in 1996; AIA's own page gives no start year)",
+    "season": "Spring (state finals in May)",
+    "note": "AIA lists boys volleyball as a spring sport and runs conference state tournaments (e.g. 5A and 6A finals on May 11, 2024 at Skyline High School, Mesa: Williams Field and Brophy Prep won). AIA also sanctioned boys beach volleyball as a separate fall sport starting 2025-26 (first team title Nov 13, 2025, Perry).",
+    "source": "https://aiaonline.org/sports/volleyball-boys"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Arizona (via Stacker)",
+      "url": "https://stacker.com/stories/arizona/best-private-high-schools-arizona"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Arizona (via Stacker)",
+      "url": "https://stacker.com/arizona/best-public-high-schools-arizona"
+    },
+    {
+      "label": "U.S. News 2026-27 Best High Schools, Arizona schools in national top 100 (AZFamily)",
+      "url": "https://www.azfamily.com/2026/08/18/report-13-arizona-charter-public-high-schools-rank-among-top-100-nationwide/"
+    },
+    {
+      "label": "BASIS Charter Schools 2026 National Merit semifinalists by campus",
+      "url": "https://enrollbasis.com/2026-national-merit-semifinalists/"
+    },
+    {
+      "label": "Chandler Unified 2024-25 National Merit semifinalists by school (Chandler Independent)",
+      "url": "https://www.yourvalley.net/chandler-independent/stories/chandler-unified-has-60-national-merit-semifinalists-this-year,540488"
+    },
+    {
+      "label": "Northeast Valley 2023-program National Merit semifinalists by school (Scottsdale Independent, Sept 2022)",
+      "url": "https://yourvalley.net/stories/over-50-northeast-valley-students-qualify-as-national-merit-semifinalists,326618"
+    },
+    {
+      "label": "Brophy 13 National Merit semifinalists, 2023 program (YourValley)",
+      "url": "https://yourvalley.net/stories/brophy-preparatory-records-13-national-merit-semifinalists,334863"
+    },
+    {
+      "label": "AIA boys volleyball (spring sport)",
+      "url": "https://aiaonline.org/sports/volleyball-boys"
+    },
+    {
+      "label": "AllSportsTucson: boys volleyball championships since 1995",
+      "url": "https://allsportstucson.com/2014/07/25/arizona-centennial-plus-1912-2014-boys-volleyball/"
+    },
+    {
+      "label": "2024 AIA 5A/6A boys volleyball finals (Arizona Republic via Yahoo)",
+      "url": "https://sports.yahoo.com/boys-high-school-volleyball-williams-054200871.html"
+    },
+    {
+      "label": "AIA boys beach volleyball sanctioned 2025-26 (azpreps365)",
+      "url": "https://appext.azpreps365.com/articles/19103-perry-wins-inaugural-team-boys-beach-crown-mann-makes-history"
+    }
+  ]
+}
