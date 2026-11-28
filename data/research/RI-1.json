@@ -1,0 +1,1586 @@
+{
+ "state": "RI",
+ "part": 1,
+ "schools": [
+  {
+   "id": "ri-wheeler-school",
+   "name": "The Wheeler School",
+   "state": "RI",
+   "city": "Providence",
+   "metro": "Providence",
+   "website": "https://www.wheelerschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "N-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 795,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 52000,
+    "boarding": null,
+    "lower": 43800,
+    "year": "2026-27",
+    "note": "Grades 9-12 $52,000 plus a $650 activity fee; grades 6-8 $50,200; grades 3-5 $46,000; K-2 $43,800 (plus $350 activity fee). The Hamilton School at Wheeler (language-based learning differences, grades 1-8) is $63,000 and the Polaris program (grades 9-12) $58,100."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 1,
+    "window": "2022-25",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "The school's list of every college the classes of 2022-25 \"have decided to attend\", with a count beside each, shows MIT 1 and no Harvard or Stanford (Princeton 4, Yale 2, Brown 17). No 2023-26 matriculation list was found. Separately, the class of 2026 acceptance list (admits, not enrollments) shows Stanford 2 and MIT, no Harvard. PolarisList (via Providence Journal) also reports Harvard 0 and MIT 0 for the class of 2024.",
+    "source": "https://www.wheelerschool.org/news/whats-after-wheeler-college-matriculation-for-the-classes-of-2022-25/"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2024,
+     "source": "https://www.wheelerschool.org/news/ten-wheeler-students-named-2024-national-merit-scholarship-program-semifinalists/"
+    },
+    "apCount": 11,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Rhode Island (Niche 2027, via Stacker; also #1 in Niche 2026, via Patch)",
+    "usNewsRank": null,
+    "text": "Level 4 on two criteria. Niche ranks Wheeler #1 among Rhode Island private high schools in 2026 and 2027; its own national rank was not found, but the #2 school in the same 2026 list (Moses Brown) is 147th nationally, which places Wheeler inside the national top 250 (whether it is inside the top 50 could not be verified). Ten National Merit semifinalists in the 2024 program (dated) against roughly 89 graduates a year (356 matriculations listed for the four classes of 2022-25) is about 11% of a class. The school publishes no average SAT or ACT. Eleven AP-designated courses were counted in the 2026-27 Course Book."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus BC, then Honors Discrete Math (proof-writing, logic, induction, number theory, combinatorics, graph theory; open to students who have completed or are taking BC). Multivariable Calculus was a for-credit Aerie supplemental course in 2025-26 (arranged tutorial/seminar, not a standing catalog course). No linear algebra listed.",
+    "via": null,
+    "source": "https://www.wheelerschool.org/wp-content/uploads/2026/03/Course-Book-2026-2027.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle School uses the College Preparatory Mathematics (CPM) curriculum; the curriculum page does not name the 8th-grade course or an acceleration path.",
+    "source": "https://www.wheelerschool.org/academics/middle-school-at-wheeler-grades-6-8/curriculum-for-middle-school/"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The 2026-27 Course Book lists boys' teams by season (fall: cross country, golf, soccer; winter: basketball, squash, indoor track, swimming & diving, wrestling; spring: baseball, lacrosse, sailing, tennis, track & field); volleyball appears only under girls' fall teams.",
+    "source": "https://www.wheelerschool.org/wp-content/uploads/2026/03/Course-Book-2026-2027.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Visual and performing arts in every division: Gilder Center for the Arts, Chazan Gallery (student exhibitions each spring), dance, music and theatre courses, chorus and instrumental ensembles, the 18 Wheelers a cappella group, AP Art History.",
+    "source": "https://www.wheelerschool.org/arts/"
+   },
+   "highlights": "N-12 day school on College Hill with a 120-acre farm campus in Seekonk, MA and the Aerie program of for-credit tutorials and enrichment courses; top-ranked private high school in Rhode Island on Niche.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.wheelerschool.org/enrollment/enrollment-tuition/"
+    },
+    {
+     "label": "Upper School Course Book 2026-27 (math, AP courses, athletic teams by season)",
+     "url": "https://www.wheelerschool.org/wp-content/uploads/2026/03/Course-Book-2026-2027.pdf"
+    },
+    {
+     "label": "College matriculation, classes of 2022-25",
+     "url": "https://www.wheelerschool.org/news/whats-after-wheeler-college-matriculation-for-the-classes-of-2022-25/"
+    },
+    {
+     "label": "Class of 2026 college destinations and acceptances (2026-05-18)",
+     "url": "https://www.wheelerschool.org/news/where-the-class-of-2026-is-headed-next/"
+    },
+    {
+     "label": "Ten 2024 National Merit semifinalists (school news)",
+     "url": "https://www.wheelerschool.org/news/ten-wheeler-students-named-2024-national-merit-scholarship-program-semifinalists/"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.wheelerschool.org/academics/upper-school-at-wheeler/college-counseling/"
+    },
+    {
+     "label": "Athletics overview (NEPSAC / Eastern Independent League member)",
+     "url": "https://www.wheelerschool.org/athletics/"
+    },
+    {
+     "label": "Active teams list on ArbiterLive",
+     "url": "https://arbiterlive.com/Teams?entityId=23285"
+    },
+    {
+     "label": "Arts at Wheeler",
+     "url": "https://www.wheelerschool.org/arts/"
+    },
+    {
+     "label": "Middle School curriculum overview",
+     "url": "https://www.wheelerschool.org/academics/middle-school-at-wheeler-grades-6-8/curriculum-for-middle-school/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Rhode Island (rank, Niche grade, enrollment, ratio) via Stacker; Niche itself blocks automated access",
+     "url": "https://stacker.com/stories/rhode-island/best-private-high-schools-rhode-island"
+    },
+    {
+     "label": "Niche 2026 RI private high schools with national ranks, via Patch (2025-09-30)",
+     "url": "https://patch.com/rhode-island/across-ri/top-10-private-high-schools-ri-revealed-new-ranking"
+    },
+    {
+     "label": "PolarisList class of 2024 Harvard/Princeton/MIT counts for RI (Providence Journal via Yahoo)",
+     "url": "https://www.yahoo.com/news/whats-best-rhode-island-high-090827972.html"
+    },
+    {
+     "label": "Wheeler Farm (120-acre Seekonk campus)",
+     "url": "https://www.wheelerschool.org/experience/on-the-farm/"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "arts.text: removed the 'nationally renowned' visual-arts claim, which is not on the arts or visual-arts pages opened (level 2 unchanged)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts.level",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ri-moses-brown-school",
+   "name": "Moses Brown School",
+   "state": "RI",
+   "city": "Providence",
+   "metro": "Providence",
+   "website": "https://www.mosesbrown.org",
+   "control": "private",
+   "kind": "Quaker",
+   "religion": "Quaker (Friends)",
+   "grades": "N-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 755,
+   "enrollmentHS": 397,
+   "gradClassSize": 100,
+   "tuition": {
+    "day": 51750,
+    "boarding": null,
+    "lower": 45480,
+    "year": "2026-27",
+    "note": "Grades 9-12 $51,750; grades 5-8 $50,610; K-4 $45,480; nursery and pre-primary full day $33,770."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Minimums, not totals. The 2026-27 School Profile lists Harvard, Stanford and MIT on its three-year matriculation list (classes of 2024-26) without counts. PolarisList (via Providence Journal) reports Harvard 2 and MIT 1 for the class of 2024 alone; Stanford is recorded as 1 because it is on the list.",
+    "source": "https://resources.finalsite.net/images/v1789672493/mosesbrownorg/ozwhip9bkllh6inizkbn/SchoolProfile26-27.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2021,
+     "source": "https://www.eastbayri.com/stories/barrington-has-eight-national-merit-semifinalists,84503"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Rhode Island (Niche 2027, via Stacker); #147 Best Private High School in America (Niche 2026, via Patch)",
+    "usNewsRank": null,
+    "text": "Level 4 on Niche's national ranking: 147th among private high schools nationally in the 2026 edition (via Patch). The school profile gives no SAT or ACT averages (mean weighted GPA 3.69). From fall 2026 the school dropped the AP label in favour of its own Advanced Seminars. The newest per-school National Merit count found is 5 semifinalists in the 2021 program (dated)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Advanced Seminar in Calculus (formerly the AP course; AB or BC not stated), Advanced Seminar in Statistics, and semester Advanced Seminars in Discrete Mathematics and in 3D and Non-Euclidean Geometry. No course descriptions or prerequisites are published, so the discrete math and geometry seminars could not be confirmed as post-BC work; no multivariable calculus or linear algebra is listed.",
+    "via": null,
+    "source": "https://www.mosesbrown.org/academics/upper-school/academic-departments/math"
+   },
+   "math8": {
+    "level": null,
+    "text": "The middle school page describes the program in general terms and does not name the 8th-grade math course.",
+    "source": "https://www.mosesbrown.org/academics/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The athletics site lists every spring team (baseball, boys' and girls' lacrosse, boys' and girls' outdoor track, boys' tennis, golf, sailing, softball) and volleyball is not among them, nor on the fall list.",
+    "source": "https://www.mosesbrown.org/athletics/spring-sports"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Music, theatre and visual arts in all three divisions, with instrumental and choral ensembles from lower school; Advanced Seminars in Chamber Music, Jazz, Music Theory II and Studio Art; performances in the Woodman Center. School news reports 21 RIMEA All-State musicians for the March 2027 festival and 12 students selected for the All-New England Band Festival.",
+    "source": "https://www.mosesbrown.org/arts"
+   },
+   "highlights": "Quaker day school founded in 1784 on a 33-acre campus beside Brown University; replaced AP courses with its own Advanced Seminars in fall 2026.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.mosesbrown.org/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "School Profile 2026-27 (upper school enrollment, class of 2027, advanced courses, three-year matriculation list)",
+     "url": "https://resources.finalsite.net/images/v1789672493/mosesbrownorg/ozwhip9bkllh6inizkbn/SchoolProfile26-27.pdf"
+    },
+    {
+     "label": "Three-year college matriculation list",
+     "url": "https://www.mosesbrown.org/academics/college-counseling/college-matriculation"
+    },
+    {
+     "label": "Class of 2025 college acceptances",
+     "url": "https://www.mosesbrown.org/academics/college-counseling/college-acceptances"
+    },
+    {
+     "label": "Math department course list",
+     "url": "https://www.mosesbrown.org/academics/upper-school/academic-departments/math"
+    },
+    {
+     "label": "Spring sports (full team list)",
+     "url": "https://www.mosesbrown.org/athletics/spring-sports"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.mosesbrown.org/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.mosesbrown.org/arts"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.mosesbrown.org/arts/music"
+    },
+    {
+     "label": "About (news items on All-State and All-New England musicians)",
+     "url": "https://www.mosesbrown.org/about"
+    },
+    {
+     "label": "Middle school",
+     "url": "https://www.mosesbrown.org/academics/middle-school"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Rhode Island (rank, Niche grade, enrollment, ratio) via Stacker; Niche itself blocks automated access",
+     "url": "https://stacker.com/stories/rhode-island/best-private-high-schools-rhode-island"
+    },
+    {
+     "label": "Niche 2026 RI private high schools with national ranks, via Patch (2025-09-30)",
+     "url": "https://patch.com/rhode-island/across-ri/top-10-private-high-schools-ri-revealed-new-ranking"
+    },
+    {
+     "label": "PolarisList class of 2024 Harvard/Princeton/MIT counts for RI (Providence Journal via Yahoo)",
+     "url": "https://www.yahoo.com/news/whats-best-rhode-island-high-090827972.html"
+    },
+    {
+     "label": "RI National Merit semifinalists by school, 2021 program (EastBayRI)",
+     "url": "https://www.eastbayri.com/stories/barrington-has-eight-national-merit-semifinalists,84503"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ri-st-georges-school",
+   "name": "St. George's School",
+   "state": "RI",
+   "city": "Middletown",
+   "metro": "Newport",
+   "website": "https://www.stgeorges.edu",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 402,
+   "enrollmentHS": 402,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 55470,
+    "boarding": 79900,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Plus a $270 technology fee; $1,100 fee for international students needing an I-20."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": 3,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's pooled matriculation list for the classes of 2022-26. The school prints a number only beside colleges with two or more enrollees; MIT is listed without a number and is recorded as 1. Checked 2026-12-30: the smallest number printed on the list is 2, and Harvard (3) and Stanford (3) carry numbers while MIT has none.",
+    "source": "https://www.stgeorges.edu/aftersg"
+   },
+   "classSize": 10,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": 20,
+    "note": "Acceptance rate shown in the \"Students by the numbers\" panel on the school's About page (no year given).",
+    "source": "https://www.stgeorges.edu/about"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2021,
+     "source": "https://www.eastbayri.com/stories/barrington-has-eight-national-merit-semifinalists,84503"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Rhode Island (Niche 2027, via Stacker); #296 Best Private High School in America (Niche 2026, via Patch)",
+    "usNewsRank": null,
+    "text": "Level 3: top 10 in Rhode Island on Niche (#3 private in 2026 and 2027); its 2026 national rank of 296th is outside the top 250. The 2026-27 profile publishes no SAT or ACT figures. No AP-labelled courses: 300-level Honors/Advanced courses are described as taught at or beyond AP level. The newest per-school National Merit count found is 1 semifinalist in the 2021 program (dated)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AB Calculus (A), BC Calculus (A), Linear Algebra (A), Multivariable Calculus (A), Statistics (A)",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1790806805/stgeorgesnewport/uo0at48qw0aolyeq365c/CCOSchoolProfile.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The teams page lists one volleyball team, in the fall (the girls' season), and the spring list is baseball, golf, boys' and girls' lacrosse, sailing, boys' and girls' tennis, and boys' and girls' track & field.",
+    "source": "https://www.stgeorges.edu/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra, Jazz Band, Chorus/Vocal Ensemble, Advanced Vocal Ensemble, Chapel Choir and two a cappella groups (Hilltoppers, Snapdragons); fall play and musical; visual arts with the Hunter Gallery; Advanced courses in 3D Design, Drawing and 2D Design, and Music Theory.",
+    "source": "https://www.stgeorges.edu/arts/music"
+   },
+   "highlights": "Episcopal boarding school (81% boarding) on a 125-acre hilltop campus above the ocean, with the 70-foot sailing school vessel Geronimo; the only Rhode Island school found with several Stanford matriculants.",
+   "sources": [
+    {
+     "label": "Tuition and fees 2026-27",
+     "url": "https://www.stgeorges.edu/admission/affording-sg"
+    },
+    {
+     "label": "College Counseling School Profile 2026-27 (enrollment, class size, most advanced coursework)",
+     "url": "https://resources.finalsite.net/images/v1790806805/stgeorgesnewport/uo0at48qw0aolyeq365c/CCOSchoolProfile.pdf"
+    },
+    {
+     "label": "School profile landing page",
+     "url": "https://www.stgeorges.edu/academics/collegecounseling/admissionsofficers/schoolprofile"
+    },
+    {
+     "label": "After SG: matriculation list, classes of 2022-26",
+     "url": "https://www.stgeorges.edu/aftersg"
+    },
+    {
+     "label": "College Transitions count of the 2022-26 list (cross-check)",
+     "url": "https://www.collegetransitions.com/blog/st-georges-school-college-matriculation-2022-2026/"
+    },
+    {
+     "label": "About: students by the numbers (402 students, 7:1, 81% boarding, 20% acceptance rate)",
+     "url": "https://www.stgeorges.edu/about"
+    },
+    {
+     "label": "Athletic teams by season",
+     "url": "https://www.stgeorges.edu/athletics/teams"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.stgeorges.edu/arts/music"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.stgeorges.edu/arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Rhode Island (rank, Niche grade, enrollment, ratio) via Stacker; Niche itself blocks automated access",
+     "url": "https://stacker.com/stories/rhode-island/best-private-high-schools-rhode-island"
+    },
+    {
+     "label": "Niche 2026 RI private high schools with national ranks, via Patch (2025-09-30)",
+     "url": "https://patch.com/rhode-island/across-ri/top-10-private-high-schools-ri-revealed-new-ranking"
+    },
+    {
+     "label": "RI National Merit semifinalists by school, 2021 program (EastBayRI)",
+     "url": "https://www.eastbayri.com/stories/barrington-has-eight-national-merit-semifinalists,84503"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "classSize",
+     "enrollment",
+     "studentTeacherRatio",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ri-barrington-high-school",
+   "name": "Barrington High School",
+   "state": "RI",
+   "city": "Barrington",
+   "metro": "Providence",
+   "website": "https://www.barringtonhigh.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned: Barrington residents",
+   "enrollment": 1055,
+   "enrollmentHS": 1055,
+   "gradClassSize": 259,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": 2,
+    "window": "2024",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Class of 2024 only, from PolarisList as reported by the Providence Journal (Harvard 1, Princeton 2, MIT 2; #1 in Rhode Island). PolarisList does not cover Stanford. The school's own profile does not list college destinations.",
+    "source": "https://www.yahoo.com/news/whats-best-rhode-island-high-090827972.html"
+   },
+   "classSize": 21,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1239,
+    "actAvg": 28,
+    "nationalMerit": {
+     "semifinalists": 14,
+     "year": 2026,
+     "source": "https://drive.google.com/file/d/1u8qua5ChwgyM91RnUKM5aG0-qDdytKkY/view?usp=sharing"
+    },
+    "apCount": 21,
+    "nicheGrade": "A",
+    "nicheRank": "#2 Best Public High School in Rhode Island (Niche 2027, via Stacker)",
+    "usNewsRank": "#159 National, #2 in Rhode Island (2026-27)",
+    "text": "Level 4 on US News: #159 nationally in the 2026-27 Best High Schools ranking. Class of 2026 profile: SAT means 619 ERW and 620 math (1239), ACT composite 28.0, 14 National Merit semifinalists and 16 commended in a class of 259; 446 students took 1,258 AP exams with 92% scoring 3 or higher. The 2026-27 Program of Studies lists 21 AP courses."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC (taken after AB), AP Statistics",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1uZPIwDG3oRXDzP1OmA17rUjGoATRZgm9DE9a-ArqQRQ/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "RIIL Division II champion in 2024 (beat Cranston West 3-1 in the final). Absent from the 2025 postseason brackets. In 2026 played in Division I, the state championship division, and lost the quarterfinal to North Kingstown 3-0 as the #5 seed (13-6).",
+    "source": "https://www.rihssports.com/POSTSEASON/RESULTS/PAST/BOYS/BOYS%20VOLLEYBALL/2024%20Boys%20Volleyball%20Postseason%20Results.html"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, select Jazz Ensemble, Chorus and Concert Choir, music theory, theatre courses and visual arts including AP 2D Art & Design and AP Art History.",
+    "source": "https://docs.google.com/document/d/1uZPIwDG3oRXDzP1OmA17rUjGoATRZgm9DE9a-ArqQRQ/edit?usp=sharing"
+   },
+   "highlights": "Suburban district high school that led Rhode Island in Harvard/Princeton/MIT enrollment for the class of 2024 and has the most National Merit semifinalists of any school found in the state (14 in the class of 2026).",
+   "sources": [
+    {
+     "label": "School Profile, Class of 2026 (SAT/ACT means, National Merit, AP results, class size, enrollment)",
+     "url": "https://drive.google.com/file/d/1u8qua5ChwgyM91RnUKM5aG0-qDdytKkY/view?usp=sharing"
+    },
+    {
+     "label": "2026-27 Program of Studies",
+     "url": "https://docs.google.com/document/d/1uZPIwDG3oRXDzP1OmA17rUjGoATRZgm9DE9a-ArqQRQ/edit?usp=sharing"
+    },
+    {
+     "label": "BHS counseling page with profile and Program of Studies links (Wayback snapshot 2026-11-22; live site sits behind a bot challenge)",
+     "url": "https://web.archive.org/web/20261122182846/https://www.barringtonhigh.org/o/high-school/page/bhs-counseling-support-services/"
+    },
+    {
+     "label": "US News 2026-27 Best High Schools: Barrington High School",
+     "url": "https://www.usnews.com/education/best-high-schools/rhode-island/districts/barrington/barrington-high-school-17469"
+    },
+    {
+     "label": "US News 2026-27 Rhode Island ranks (Boston Globe)",
+     "url": "https://www.bostonglobe.com/2026/08/19/metro/best-public-high-schools-ranked-us-news-ri/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Rhode Island (rank, Niche grade) via Stacker; Niche itself blocks automated access",
+     "url": "https://stacker.com/stories/rhode-island/best-public-high-schools-rhode-island"
+    },
+    {
+     "label": "PolarisList class of 2024 Harvard/Princeton/MIT counts for RI (Providence Journal via Yahoo)",
+     "url": "https://www.yahoo.com/news/whats-best-rhode-island-high-090827972.html"
+    },
+    {
+     "label": "RIHSS 2026 boys' volleyball postseason results (independent RI high school sports history site)",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/CURRENT/BOYS/BOY%27S%20VOLLEYBALL.htm"
+    },
+    {
+     "label": "RIHSS 2025 boys' volleyball postseason results",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/PAST/BOYS/BOYS%20VOLLEYBALL/2025%20Boys%20Volleyball%20Postseason%20Results.html"
+    },
+    {
+     "label": "RIHSS 2024 boys' volleyball postseason results",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/PAST/BOYS/BOYS%20VOLLEYBALL/2024%20Boys%20Volleyball%20Postseason%20Results.html"
+    },
+    {
+     "label": "RIIL Boys Volleyball Sport Handbook, Spring 2026 (division alignment)",
+     "url": "https://www.riil.org/resources/Tournament%20Info/Volleyball%20Boys/RIIL%20Sport%20Handbook%20-%20Spring%202026%20-%20Volleyball%20Boys.pdf"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: reworded; the 2025 results page only shows Barrington absent from every bracket, so the unverified statement that it had moved to Division I by 2025 and missed that division's playoffs was dropped (level 3 unchanged)"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "volleyball.level",
+     "arts",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ri-classical-high-school",
+   "name": "Classical High School",
+   "state": "RI",
+   "city": "Providence",
+   "metro": "Providence",
+   "website": "https://classical.providenceschools.org",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Entrance exam (High School Placement Test and Naglieri Nonverbal test) plus academic record, reviewed by an admissions committee; Providence residents only.",
+   "enrollment": 1100,
+   "enrollmentHS": 1100,
+   "gradClassSize": 287,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile does not list college destinations and Classical is not among the schools with counts in the PolarisList class of 2024 article that was opened.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": 30,
+    "note": "Approximate: the admissions page says about 1,000 students apply each year and about 300 are accepted.",
+    "source": "https://classical.providenceschools.org/admissions"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1146,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1790103059/providenceschoolsorg/pz9utpec8izq44ibp55q/PROFILE2027.pdf"
+    },
+    "apCount": 25,
+    "nicheGrade": "A",
+    "nicheRank": "#1 Best Public High School in Rhode Island (Niche 2027, via Stacker)",
+    "usNewsRank": "#133 National, #1 in Rhode Island (2026-27)",
+    "text": "Level 4 on US News: #133 nationally in the 2026-27 Best High Schools ranking (AP participation 91%). The 2026-27 profile reports class of 2026 SAT means of 582 ERW and 564 math (1146) for 250 test takers, 3 National Merit semifinalists in the class of 2026 and 25 AP courses; 651 students sat 1,471 AP exams with 73% of AP students scoring 3 or higher."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1790103059/providenceschoolsorg/pz9utpec8izq44ibp55q/PROFILE2027.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "RIIL Division I (state championship division) playoff team in each of 2024-2026: lost the 2024 quarterfinal as #5 seed, the 2025 quarterfinal as #3 seed (14-5) and the 2026 preliminary round as #8 seed (9-9).",
+    "source": "https://www.rihssports.com/POSTSEASON/RESULTS/PAST/BOYS/BOYS%20VOLLEYBALL/2025%20Boys%20Volleyball%20Postseason%20Results.html"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra (school profile); Band, Jazz Band, a Theater Company staging two plays a year, and Art Club (2025-26 after-school activity list); visual arts through AP Studio Art, with AP Art History, Jewelry Design and Calligraphy listed as Classical-only courses in the district's 2026-27 Program of Studies. No choir was found.",
+    "source": "https://docs.google.com/document/d/1niMyJuWLR8i9yHhJuk4MR54SajKInhK0JO8wL1RC9PA/edit"
+   },
+   "highlights": "Providence's exam school, founded in 1843; a charter member of the Cum Laude Society and the top-ranked Rhode Island public high school on both US News and Niche.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (enrollment, SAT means, AP list, National Merit)",
+     "url": "https://resources.finalsite.net/images/v1790103059/providenceschoolsorg/pz9utpec8izq44ibp55q/PROFILE2027.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://classical.providenceschools.org/about-us/school-profile"
+    },
+    {
+     "label": "Admissions",
+     "url": "https://classical.providenceschools.org/admissions"
+    },
+    {
+     "label": "Providence Public Schools High School Program of Studies 2026-27",
+     "url": "https://resources.finalsite.net/images/v1787933465/providenceschoolsorg/phxbmujl6obgsffwbb6o/PPSDHSProgramofStudiesSY26-27.pdf"
+    },
+    {
+     "label": "US News 2026-27 Best High Schools: Classical High School",
+     "url": "https://www.usnews.com/education/best-high-schools/rhode-island/districts/providence-public-schools/classical-high-school-17505"
+    },
+    {
+     "label": "US News 2026-27 Rhode Island ranks (Boston Globe)",
+     "url": "https://www.bostonglobe.com/2026/08/19/metro/best-public-high-schools-ranked-us-news-ri/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Rhode Island (rank, Niche grade) via Stacker; Niche itself blocks automated access",
+     "url": "https://stacker.com/stories/rhode-island/best-public-high-schools-rhode-island"
+    },
+    {
+     "label": "RIHSS 2026 boys' volleyball postseason results (independent RI high school sports history site)",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/CURRENT/BOYS/BOY%27S%20VOLLEYBALL.htm"
+    },
+    {
+     "label": "RIHSS 2025 boys' volleyball postseason results",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/PAST/BOYS/BOYS%20VOLLEYBALL/2025%20Boys%20Volleyball%20Postseason%20Results.html"
+    },
+    {
+     "label": "RIHSS 2024 boys' volleyball postseason results",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/PAST/BOYS/BOYS%20VOLLEYBALL/2024%20Boys%20Volleyball%20Postseason%20Results.html"
+    },
+    {
+     "label": "RIIL Boys Volleyball Sport Handbook, Spring 2026 (division alignment)",
+     "url": "https://www.riil.org/resources/Tournament%20Info/Volleyball%20Boys/RIIL%20Sport%20Handbook%20-%20Spring%202026%20-%20Volleyball%20Boys.pdf"
+    },
+    {
+     "label": "PolarisList class of 2024 article (Classical not among schools with counts)",
+     "url": "https://www.yahoo.com/news/whats-best-rhode-island-high-090827972.html"
+    },
+    {
+     "label": "US News page as read via Wayback snapshot 2026-12-09 (#133 national, 17:1, AP participation 91%)",
+     "url": "https://web.archive.org/web/20261209123552/https://www.usnews.com/education/best-high-schools/rhode-island/districts/providence-public-schools/classical-high-school-17505"
+    },
+    {
+     "label": "2025-26 After-School Activity List",
+     "url": "https://docs.google.com/document/d/1niMyJuWLR8i9yHhJuk4MR54SajKInhK0JO8wL1RC9PA/edit"
+    },
+    {
+     "label": "After School Activities page (Wayback snapshot 2026-07-14, links the activity list)",
+     "url": "https://web.archive.org/web/20260714160634/https://classical.providenceschools.org/students/after-school-activities"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: added arts level from the after-school activity list and district Program of Studies"
+    ],
+    "confirmed": [
+     "hsm (confirmed nothing published in profile; not in PolarisList article)",
+     "tuition",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "volleyball",
+     "admitRate",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "selective",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ri-portsmouth-abbey-school",
+   "name": "Portsmouth Abbey School",
+   "state": "RI",
+   "city": "Portsmouth",
+   "metro": "Newport",
+   "website": "https://www.portsmouthabbey.org",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Benedictine)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 350,
+   "enrollmentHS": 350,
+   "gradClassSize": 85,
+   "tuition": {
+    "day": 50600,
+    "boarding": 81330,
+    "lower": null,
+    "year": "2026-27",
+    "note": "About $1,500 a year in additional costs for books, fees and trips; $875 fee for international students."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": null,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The matriculation page lists colleges \"our graduates have chosen to attend since 2023\" (\"over the past four years\") without counts. Stanford is on it (recorded as at least 1); Harvard and MIT are not, but the page does not claim to be complete (Princeton, Columbia, Cornell, Brown, Caltech and Duke are listed). The older 2022-24 list in the school profile also has no Harvard, Stanford or MIT.",
+    "source": "https://www.portsmouthabbey.org/matriculation"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 15,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Rhode Island (Niche 2027, via Stacker); #532 Best Private High School in America (Niche 2026, via Patch)",
+    "usNewsRank": null,
+    "text": "Level 3: top 10 in Rhode Island on Niche (#4 private in 2026 and 2027; 532nd nationally in 2026). The school publishes no SAT or ACT averages. The profile linked from the By the Numbers page is still the 2024-25 edition: 15 AP courses, 17 honors courses, 2 post-AP courses, 85 Sixth Form students."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, and Advanced Topics in Math for students who finish AP Calculus before senior year: this year Differential Equations and Linear Algebra (Strang); earlier years covered Real Analysis, Multivariable Calculus and Number Theory.",
+    "via": null,
+    "source": "https://www.portsmouthabbey.org/departments-and-curriculum"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. On the athletics site's team list every boys' team is labelled Boys and none is volleyball; the only volleyball teams (Varsity and JV Volleyball) play in the fall in the Eastern Independent League and NEPSAC Class C, and the award winners named on the team page for 2021-2023 all have girls' names.",
+    "source": "https://www.portsmouthabbey.org/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Music, visual arts, theater and dance: Abbey Singers concert choir, Sinfonia (the main instrumental ensemble, mixing band and orchestral instruments), Jazz Ensemble, annual winter musical and two plays a year, AP Music Theory and AP Art History. The Abbey Singers sang at Carnegie Hall in April 2024 as part of a National Concerts chorus.",
+    "source": "https://www.portsmouthabbey.org/music"
+   },
+   "highlights": "Benedictine boarding school (75% boarding) on a 525-acre campus on Narragansett Bay, with a Great Books humanities course for all sophomores and a post-AP math course that rotates through college-level topics.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.portsmouthabbey.org/tuition-and-financial-aid"
+    },
+    {
+     "label": "By the Numbers (350 students, 7:1, 21% international)",
+     "url": "https://www.portsmouthabbey.org/by-the-numbers"
+    },
+    {
+     "label": "School Profile 2024-25 (latest posted: Sixth Form size, AP count, 2022-24 matriculation)",
+     "url": "https://www.portsmouthabbey.org/ams/School_Profile_20242025Diane_Edits-860.pdf?version=638646120590170000"
+    },
+    {
+     "label": "Matriculation since 2023",
+     "url": "https://www.portsmouthabbey.org/matriculation"
+    },
+    {
+     "label": "Departments and curriculum (course descriptions)",
+     "url": "https://www.portsmouthabbey.org/departments-and-curriculum"
+    },
+    {
+     "label": "Athletics (team list)",
+     "url": "https://www.portsmouthabbey.org/athletics"
+    },
+    {
+     "label": "Varsity volleyball team page",
+     "url": "https://www.portsmouthabbey.org/varsity-volleyball"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.portsmouthabbey.org/music"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.portsmouthabbey.org/arts"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Rhode Island (rank, Niche grade, enrollment, ratio) via Stacker; Niche itself blocks automated access",
+     "url": "https://stacker.com/stories/rhode-island/best-private-high-schools-rhode-island"
+    },
+    {
+     "label": "Niche 2026 RI private high schools with national ranks, via Patch (2025-09-30)",
+     "url": "https://patch.com/rhode-island/across-ri/top-10-private-high-schools-ri-revealed-new-ranking"
+    }
+   ],
+   "dated": [
+    "gradClassSize",
+    "apCount"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "volleyball.text: removed the statement that the Eastern Independent League is a girls' league (not stated on any page opened); the level-0 finding now rests on the school's own team list and the volleyball team page"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "volleyball.level",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ri-east-greenwich-high-school",
+   "name": "East Greenwich High School",
+   "state": "RI",
+   "city": "East Greenwich",
+   "metro": "Providence",
+   "website": "https://eghs.egsd.net",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned: East Greenwich residents",
+   "enrollment": 729,
+   "enrollmentHS": 729,
+   "gradClassSize": 206,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile does not list college destinations.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1189,
+    "actAvg": 28.4,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1792514286/egsdnet/pjegczu6cxzpepda0rrz/EGHSSchoolProfile26-271.pdf"
+    },
+    "apCount": 22,
+    "nicheGrade": "A",
+    "nicheRank": "#4 Best Public High School in Rhode Island (Niche 2027, via Stacker)",
+    "usNewsRank": "#551 National, #3 in Rhode Island (2026-27)",
+    "text": "Level 3: top 10 in Rhode Island on Niche (#4 public, 2027) and #3 in the state on US News (#551 nationally). 2026-27 profile, class of 2026: SAT means 595 ERW and 594 math (1189) for 165 test takers; ACT composite 28.4 from only 9 test takers; 4 National Merit semifinalists and 4 finalists; 218 students took 576 AP exams with 94% scoring 3 or higher. The profile lists 22 AP courses. The profile prints '4 National Merit Finalists (2026)' directly above '4 National Merit Semifinalists' without a year on the second line, so the semifinalist count is taken as the class of 2026."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus AB is the only AP calculus course (students may choose to sit the BC exam); also Calculus Honors, AP Precalculus, AP Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1749750269/egsdnet/sozv0yprkrb6s859g0oi/EGHSProgramofStudiesWorkingCopySY25-26.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "RIIL Division I (state championship division) semifinalist in 2026: as the #6 seed beat #3 Cranston East 3-2 in the quarterfinal, then lost to Bishop Hendricken 3-1. Lost the 2025 preliminary round and the 2024 quarterfinal.",
+    "source": "https://www.rihssports.com/POSTSEASON/RESULTS/CURRENT/BOYS/BOY%27S%20VOLLEYBALL.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Wind Ensemble, Jazz Band, four levels of Orchestra and of Concert Chorus, theater courses, and visual arts through AP 2D Art & Design, AP 3D Art & Design and AP Drawing.",
+    "source": "https://resources.finalsite.net/images/v1749750269/egsdnet/sozv0yprkrb6s859g0oi/EGHSProgramofStudiesWorkingCopySY25-26.pdf"
+   },
+   "highlights": "Small district high school (about 730 students) in the Rhode Island town with the highest per capita income; 94% of 2026 AP exams scored 3 or higher.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (enrollment, SAT/ACT, National Merit, AP results and course list)",
+     "url": "https://resources.finalsite.net/images/v1792514286/egsdnet/pjegczu6cxzpepda0rrz/EGHSSchoolProfile26-271.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://eghs.egsd.net/supports-and-services/school-counseling/school-profile"
+    },
+    {
+     "label": "Program of Studies 2025-26 (latest posted)",
+     "url": "https://resources.finalsite.net/images/v1749750269/egsdnet/sozv0yprkrb6s859g0oi/EGHSProgramofStudiesWorkingCopySY25-26.pdf"
+    },
+    {
+     "label": "Policies page linking the Program of Studies",
+     "url": "https://eghs.egsd.net/about-our-school/policies"
+    },
+    {
+     "label": "US News 2026-27 Best High Schools: East Greenwich High School",
+     "url": "https://www.usnews.com/education/best-high-schools/rhode-island/districts/east-greenwich/east-greenwich-high-school-17481"
+    },
+    {
+     "label": "US News 2026-27 Rhode Island ranks (Boston Globe)",
+     "url": "https://www.bostonglobe.com/2026/08/19/metro/best-public-high-schools-ranked-us-news-ri/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Rhode Island (rank, Niche grade) via Stacker; Niche itself blocks automated access",
+     "url": "https://stacker.com/stories/rhode-island/best-public-high-schools-rhode-island"
+    },
+    {
+     "label": "RIHSS 2026 boys' volleyball postseason results (independent RI high school sports history site)",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/CURRENT/BOYS/BOY%27S%20VOLLEYBALL.htm"
+    },
+    {
+     "label": "RIHSS 2025 boys' volleyball postseason results",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/PAST/BOYS/BOYS%20VOLLEYBALL/2025%20Boys%20Volleyball%20Postseason%20Results.html"
+    },
+    {
+     "label": "RIHSS 2024 boys' volleyball postseason results",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/PAST/BOYS/BOYS%20VOLLEYBALL/2024%20Boys%20Volleyball%20Postseason%20Results.html"
+    },
+    {
+     "label": "RIIL Boys Volleyball Sport Handbook, Spring 2026 (division alignment)",
+     "url": "https://www.riil.org/resources/Tournament%20Info/Volleyball%20Boys/RIIL%20Sport%20Handbook%20-%20Spring%202026%20-%20Volleyball%20Boys.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "academics.text: added a note that the profile gives no explicit year on its semifinalist line (count 4 confirmed)"
+    ],
+    "confirmed": [
+     "hsm (profile lists no college destinations)",
+     "tuition",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit.semifinalists",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ri-providence-country-day-school",
+   "name": "Providence Country Day School",
+   "state": "RI",
+   "city": "East Providence",
+   "metro": "Providence",
+   "website": "https://www.providencecountryday.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 446,
+   "enrollmentHS": 179,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 28900,
+    "boarding": null,
+    "lower": 19600,
+    "year": "2026-27",
+    "note": "Includes the meal plan. Grades 9-12 $28,900 (international $33,900); grades 5-8 $25,500; Pre-K and kindergarten $19,600; grades 1-4 $18,600."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": null,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school profile's list of acceptances and matriculations for 2024-26 marks Harvard with an asterisk (at least one matriculation; no counts are given). Stanford and MIT do not appear on the list at all, but it is not stated to be complete.",
+    "source": "https://www.providencecountryday.org/ftpimages/2069/download/download_3116054.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 13,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in Rhode Island (Niche 2027, via Stacker); #757 Best Private High School in America (Niche 2026, via Patch)",
+    "usNewsRank": null,
+    "text": "Level 3: top 10 in Rhode Island on Niche (#5 private in 2027, #6 in 2026; 757th nationally in 2026). No test scores are published; the profile says standardized tests are not emphasized and many students do not take them. 13 AP courses and 6 honors courses; the average student takes 3 APs."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB & BC, AP Statistics, Calculus, senior math trimester electives. Online courses through Virtual High School are allowed, but none is named.",
+    "via": null,
+    "source": "https://www.providencecountryday.org/ftpimages/2069/download/download_3116054.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle School math runs from 5th-7th grade math through Pre-Algebra, Algebra I and Algebra II Honors. In PCD's sequence Algebra II precedes Geometry, so the most advanced 8th graders are two years ahead (Algebra II Honors) rather than in Geometry.",
+    "source": "https://www.providencecountryday.org/program/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The Upper School sports offerings list spring sports as boys' and girls' lacrosse, softball, baseball, golf and boys' tennis; volleyball is a fall sport with JV and varsity girls' teams only. PCD is absent from the RIIL's 2026 boys' volleyball alignment.",
+    "source": "https://www.providencecountryday.org/life-at-pcd/athletics-program"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Chorus, Band and Jazz Ensemble, annual musical theater productions, and 15+ visual and performing arts classes (painting, drawing, sculpture, photography, printmaking, digital). The 12,000 sq ft Suzanne Young Murray Arts Center (six classrooms, a 2,100 sq ft theater, gallery) opened in fall 2026.",
+    "source": "https://www.providencecountryday.org/life-at-pcd/arts-at-pcd"
+   },
+   "highlights": "Small PreK-12 day school with record enrollment of 446 and tuition roughly half that of the Providence East Side day schools; a required senior project with a three-week internship.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.providencecountryday.org/admissions/affording-pcd"
+    },
+    {
+     "label": "School Profile (enrollment, class size, AP count, program of studies, 2024-26 acceptances and matriculations)",
+     "url": "https://www.providencecountryday.org/ftpimages/2069/download/download_3116054.pdf"
+    },
+    {
+     "label": "College counseling (profile link)",
+     "url": "https://www.providencecountryday.org/program/college-counseling"
+    },
+    {
+     "label": "College matriculation page",
+     "url": "https://www.providencecountryday.org/program/college-counseling/college-matriculation"
+    },
+    {
+     "label": "Athletics program (sports offerings by season)",
+     "url": "https://www.providencecountryday.org/life-at-pcd/athletics-program"
+    },
+    {
+     "label": "Arts at PCD",
+     "url": "https://www.providencecountryday.org/life-at-pcd/arts-at-pcd"
+    },
+    {
+     "label": "News: record enrollment and new arts center, 2026-27",
+     "url": "https://www.providencecountryday.org/page/news-detail?pk=954434&fromId=236617"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://www.providencecountryday.org/program/middle-school"
+    },
+    {
+     "label": "Upper School",
+     "url": "https://www.providencecountryday.org/program/upper-school"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Rhode Island (rank, Niche grade, enrollment, ratio) via Stacker; Niche itself blocks automated access",
+     "url": "https://stacker.com/stories/rhode-island/best-private-high-schools-rhode-island"
+    },
+    {
+     "label": "Niche 2026 RI private high schools with national ranks, via Patch (2025-09-30)",
+     "url": "https://patch.com/rhode-island/across-ri/top-10-private-high-schools-ri-revealed-new-ranking"
+    },
+    {
+     "label": "RIIL Boys Volleyball Sport Handbook, Spring 2026 (division alignment)",
+     "url": "https://www.riil.org/resources/Tournament%20Info/Volleyball%20Boys/RIIL%20Sport%20Handbook%20-%20Spring%202026%20-%20Volleyball%20Boys.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "classSize",
+     "enrollment",
+     "enrollmentHS",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ri-st-andrews-school",
+   "name": "St. Andrew's School",
+   "state": "RI",
+   "city": "Barrington",
+   "metro": "Providence",
+   "website": "https://www.standrews-ri.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "6-12, PG",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 240,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 49500,
+    "boarding": 75750,
+    "lower": 26750,
+    "year": "2026-27",
+    "note": "Upper School base tuition $49,500 plus a $26,250 boarding fee ($75,750). Middle School base tuition $26,750. Learning Services tiers add $13,500-$29,500 and ESL $8,850 for students who use them."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Harvard, Stanford and MIT do not appear on the \"College Matriculation 2021-2025\" list in the 2026-27 School Profile. The list gives no counts and is not stated to be complete, so the three are left null rather than 0.",
+    "source": null
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Private High School in Rhode Island (Niche 2027, via Stacker); #614 Best Private High School in America (Niche 2026, via Patch)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche alone: top 10 in Rhode Island (#6 private in 2027, #5 in 2026; 614th nationally in 2026). No test scores or National Merit results are published. International Baccalaureate school (MYP in grades 6-10, IB Diploma Programme courses in 11-12) with no AP courses; it also runs a tiered Learning Support program."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Math Analysis & Approaches HL and SL; also Statistics & Probability, Algebra II, Financial Math",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1790083013/standrewsriorg/sthcxgjvjajrexccojjb/2026-2027SASSchoolProfile.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Grades 6-8 follow the IB Middle Years Programme; the 8th-grade math course is not named on the pages opened.",
+    "source": "https://www.standrews-ri.org/academics/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The athletics page lists every team by season; the only volleyball team is Girls Varsity Volleyball in the fall, and the spring teams are track & field, golf, tennis and girls' lacrosse.",
+    "source": "https://www.standrews-ri.org/the-st-andrews-experience/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Visual arts (drawing, painting, ceramics, fiber arts, printmaking, digital design; IB Visual Arts HL/SL), theatre including technical theatre, dance, and music built around a Contemporary Music Ensemble and music and sound production rather than a traditional band or choir; National Art Honor Society chapter.",
+    "source": "https://www.standrews-ri.org/the-st-andrews-experience/arts"
+   },
+   "highlights": "Small IB school (240 students, half boarding, 5:1 ratio) with a tiered learning-support program and prep-level basketball teams.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.standrews-ri.org/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "School Profile 2026-27 (enrollment, class size, ratio, course offerings, 2021-25 matriculation)",
+     "url": "https://resources.finalsite.net/images/v1790083013/standrewsriorg/sthcxgjvjajrexccojjb/2026-2027SASSchoolProfile.pdf"
+    },
+    {
+     "label": "College counseling page (profile link)",
+     "url": "https://www.standrews-ri.org/academics/college-counseling"
+    },
+    {
+     "label": "Athletics (teams by season)",
+     "url": "https://www.standrews-ri.org/the-st-andrews-experience/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.standrews-ri.org/the-st-andrews-experience/arts"
+    },
+    {
+     "label": "Upper School",
+     "url": "https://www.standrews-ri.org/academics/upper-school"
+    },
+    {
+     "label": "Middle School",
+     "url": "https://www.standrews-ri.org/academics/middle-school"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Rhode Island (rank, Niche grade, enrollment, ratio) via Stacker; Niche itself blocks automated access",
+     "url": "https://stacker.com/stories/rhode-island/best-private-high-schools-rhode-island"
+    },
+    {
+     "label": "Niche 2026 RI private high schools with national ranks, via Patch (2025-09-30)",
+     "url": "https://patch.com/rhode-island/across-ri/top-10-private-high-schools-ri-revealed-new-ranking"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (H/S/M absent from the 2021-25 list)",
+     "tuition",
+     "academics.nicheRank",
+     "academics.nicheGrade",
+     "academics.level",
+     "math",
+     "volleyball",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "id": "ri-north-kingstown-high-school",
+   "name": "North Kingstown High School",
+   "state": "RI",
+   "city": "North Kingstown",
+   "metro": "Providence",
+   "website": "https://nkhs.nksd.net",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned: North Kingstown and Jamestown residents",
+   "enrollment": 1278,
+   "enrollmentHS": 1278,
+   "gradClassSize": 331,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school; no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile does not list college destinations.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (zoned public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1078,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2021,
+     "source": "https://www.eastbayri.com/stories/barrington-has-eight-national-merit-semifinalists,84503"
+    },
+    "apCount": 22,
+    "nicheGrade": "A",
+    "nicheRank": "#3 Best Public High School in Rhode Island (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,107 National, #5 in Rhode Island (2026-27)",
+    "text": "Level 3: top 10 in Rhode Island on Niche (#3 public, 2027); #5 in the state and #1,107 nationally on US News. The school profile (2025-26 edition, the latest posted) reports class of 2026 SAT means of 524 math and 554 ERW (1078), 22 AP courses, and 303 students taking 576 AP exams in 2025 with 87% scoring 3 or better. Enrollment (1,278) and 12th-grade size (331) are from US News. The newest per-school National Merit count found is 5 semifinalists in the 2021 program (dated)."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus AB (no BC course listed), Calculus CP, AP Precalculus, AP Statistics",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1L2pT_Pmp3d_xWIBvlYElRjTa52nF0oou/view?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "RIIL Division I (state championship division) finalist in 2024 (17-1, lost to La Salle 3-2) and 2025 (18-0 regular season, lost to Cranston East 3-2), and semifinalist in 2026; Division I champion in 2021 and 2022.",
+    "source": "https://www.rihssports.com/RUNNERS%20UP/BOYS/BOY%27S%20VOLLEYBALL/BOY%27S%20VOLLEYBALL%20I.htm"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band and a select Symphonic Band (grades 10-12), Treble Choir and Concert Choir, auditioned Orchestra, AP Music Theory, a theatre program, visual art through AP Art, and a music pathway requiring four years in band, chorus or orchestra.",
+    "source": "https://drive.google.com/file/d/1L2pT_Pmp3d_xWIBvlYElRjTa52nF0oou/view?usp=sharing"
+   },
+   "highlights": "The strongest boys' volleyball program among Rhode Island's top academic schools: Division I champion in 2021 and 2022, finalist in 2024 and 2025, semifinalist in 2026.",
+   "sources": [
+    {
+     "label": "School Profile 2025-26 (SAT means, AP list and results; Google Doc linked from the school site)",
+     "url": "https://docs.google.com/document/d/1ln7y4PIS74j9V91meh_4PpjRpbNrPnt4LvlP_JS77Hc/edit?tab=t.0"
+    },
+    {
+     "label": "NKHS Program of Studies 2026-27",
+     "url": "https://drive.google.com/file/d/1L2pT_Pmp3d_xWIBvlYElRjTa52nF0oou/view?usp=sharing"
+    },
+    {
+     "label": "NKHS site (Wayback snapshot 2026-08-19; live site sits behind a bot challenge)",
+     "url": "https://web.archive.org/web/20260819145719/https://nkhs.nksd.net/"
+    },
+    {
+     "label": "US News 2026-27 Best High Schools: North Kingstown Sr. High School",
+     "url": "https://www.usnews.com/education/best-high-schools/rhode-island/districts/north-kingstown/north-kingstown-sr-high-school-17491"
+    },
+    {
+     "label": "US News 2026-27 Rhode Island ranks (Boston Globe)",
+     "url": "https://www.bostonglobe.com/2026/08/19/metro/best-public-high-schools-ranked-us-news-ri/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Rhode Island (rank, Niche grade) via Stacker; Niche itself blocks automated access",
+     "url": "https://stacker.com/stories/rhode-island/best-public-high-schools-rhode-island"
+    },
+    {
+     "label": "RIHSS Division I boys' volleyball runners-up (finals scores by year)",
+     "url": "https://www.rihssports.com/RUNNERS%20UP/BOYS/BOY%27S%20VOLLEYBALL/BOY%27S%20VOLLEYBALL%20I.htm"
+    },
+    {
+     "label": "RIHSS Division I boys' volleyball champions, 1987-2026",
+     "url": "https://rihssports.com/CHAMPIONS/BOYS/BOY%27S%20VOLLEYBALL/BOY%27S%20VOLLEYBALL%20I.htm"
+    },
+    {
+     "label": "RIHSS 2026 boys' volleyball postseason results (independent RI high school sports history site)",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/CURRENT/BOYS/BOY%27S%20VOLLEYBALL.htm"
+    },
+    {
+     "label": "RIHSS 2025 boys' volleyball postseason results",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/PAST/BOYS/BOYS%20VOLLEYBALL/2025%20Boys%20Volleyball%20Postseason%20Results.html"
+    },
+    {
+     "label": "RIHSS 2024 boys' volleyball postseason results",
+     "url": "https://www.rihssports.com/POSTSEASON/RESULTS/PAST/BOYS/BOYS%20VOLLEYBALL/2024%20Boys%20Volleyball%20Postseason%20Results.html"
+    },
+    {
+     "label": "RIIL Boys Volleyball Sport Handbook, Spring 2026 (division alignment)",
+     "url": "https://www.riil.org/resources/Tournament%20Info/Volleyball%20Boys/RIIL%20Sport%20Handbook%20-%20Spring%202026%20-%20Volleyball%20Boys.pdf"
+    },
+    {
+     "label": "RI National Merit semifinalists by school, 2021 program (EastBayRI)",
+     "url": "https://www.eastbayri.com/stories/barrington-has-eight-national-merit-semifinalists,84503"
+    },
+    {
+     "label": "US News page as read via Wayback snapshot 2026-12-03 (#1,107 national, enrollment 1,278, 12:1, 12th grade 331)",
+     "url": "https://web.archive.org/web/20261203233748/https://www.usnews.com/education/best-high-schools/rhode-island/districts/north-kingstown/north-kingstown-sr-high-school-17491"
+    }
+   ],
+   "dated": [
+    "nationalMerit"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm (profile lists no college destinations)",
+     "tuition",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.usNewsRank",
+     "academics.nicheRank",
+     "academics.apCount",
+     "academics.level",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+  "state": "RI",
+  "target": 10,
+  "schools": [
+    {
+      "name": "The Wheeler School",
+      "city": "Providence",
+      "control": "private",
+      "why": "Niche #1 private high school in RI in both the 2026 and 2027 editions (A+); the most National Merit semifinalists of any RI school in every year found: 10 in each of the 2022, 2023 and 2024 programs (school news, Patch) and 7 in 2021 (dated; no 2026 or 2027 RI list was found). School matriculation list for the classes of 2022-25 shows Princeton 4, Yale 2, MIT 1, Brown 17 (Harvard and Stanford not listed)."
+    },
+    {
+      "name": "Moses Brown School",
+      "city": "Providence",
+      "control": "private",
+      "why": "Niche #2 private high school in RI in both 2026 (#147 nationally) and 2027 (A+); PolarisList for the class of 2024 (via Providence Journal) ranks it #2 in RI with Harvard 2, Princeton 1, MIT 1; 5 National Merit semifinalists in the 2021 program (dated)."
+    },
+    {
+      "name": "St. George's School",
+      "city": "Middletown",
+      "control": "private",
+      "why": "Niche #3 private high school in RI in both 2026 (#296 nationally) and 2027 (A+); College Transitions' count of the school's pooled matriculation list for the classes of 2022-26 shows Harvard 3, Stanford 3, Yale 3, Brown 5, MIT 1, Princeton 1, the only RI school found with published Stanford placements."
+    },
+    {
+      "name": "Barrington High School",
+      "city": "Barrington",
+      "control": "public",
+      "why": "US News 2026-27 #2 in RI (#159 nationally); Niche 2027 #2 public in RI (Niche 2026 #1); PolarisList class of 2024 #1 in RI for Harvard/Princeton/MIT enrollment (Harvard 1, Princeton 2, MIT 2); most National Merit semifinalists in RI in the 2021 program (8; dated). Boys' volleyball plays in RIIL Division I."
+    },
+    {
+      "name": "Classical High School",
+      "city": "Providence",
+      "control": "public",
+      "why": "US News 2026-27 #1 in RI (#133 nationally) and Niche 2027 #1 public high school in RI (A); 2 National Merit semifinalists in each of the 2021 and 2023 programs (dated). Boys' volleyball plays in RIIL Division I."
+    },
+    {
+      "name": "Portsmouth Abbey School",
+      "city": "Portsmouth",
+      "control": "private",
+      "why": "Niche #4 private high school in RI in both 2026 (#532 nationally) and 2027 (A+). No Harvard/Stanford/MIT counts were found at selection stage (the school publishes a matriculation page that was not opened)."
+    },
+    {
+      "name": "East Greenwich High School",
+      "city": "East Greenwich",
+      "control": "public",
+      "why": "US News 2026-27 #3 in RI (#551 nationally); Niche 2027 #4 public in RI (A); 3 National Merit semifinalists in the 2021 program (dated). Boys' volleyball: 2026 RIIL Division I semifinalist."
+    },
+    {
+      "name": "Providence Country Day School",
+      "city": "East Providence",
+      "control": "private",
+      "why": "Niche 2027 #5 private high school in RI (A+); Niche 2026 #6 in RI (#757 nationally)."
+    },
+    {
+      "name": "St. Andrew's School",
+      "city": "Barrington",
+      "control": "private",
+      "why": "Niche 2026 #5 private high school in RI (#614 nationally) and Niche 2027 #6 (A+). No test-score, National Merit or Harvard/Stanford/MIT evidence was opened at selection stage; placed on Niche rank alone."
+    },
+    {
+      "name": "North Kingstown High School",
+      "city": "North Kingstown",
+      "control": "public",
+      "why": "Niche 2027 #3 public in RI (A); US News 2026-27 #5 in RI (#1,107 nationally); 5 National Merit semifinalists in the 2021 program (dated). Boys' volleyball: RIIL Division I champion 2021 and 2022, Division I semifinalist 2026."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Rhode Island Interscholastic League (RIIL)",
+    "since": "1987 per RIHSS (an independent RI high school sports history site, not affiliated with the RIIL): first state championship 1987 (Coventry def. Toll Gate 3-0). Not confirmed on an RIIL page.",
+    "season": "Spring (2026: practice from March 16, games from March 26, regular season through May 22, championships June 6 at Rhode Island College). Per RIHSS the sport was played in the fall until 2003; there was no 2004 season because of the move to spring.",
+    "note": "RIIL runs a sanctioned boys' volleyball championship in three divisions for 2026: Division I, the 'State Championship Division' (12 teams: Barrington, Bishop Hendricken, Chariho, Coventry, Classical, Cranston East, Cranston West, East Greenwich, East Providence, La Salle, North Kingstown, North Smithfield/Ponaganset/Smithfield co-op), Division II (12 teams) and Division III (11 teams). 2026 finals per RIHSS: Division I La Salle def. Bishop Hendricken 3-0 (semifinalists North Kingstown, East Greenwich); Division II West Warwick def. Westerly 3-0; Division III Mt. Hope def. Exeter-West Greenwich 3-0. Recent Division I champions per RIHSS: 2021 and 2022 North Kingstown, 2023 and 2024 La Salle, 2025 Cranston East, 2026 La Salle. The Wheeler School, Moses Brown, St. George's, Portsmouth Abbey, Providence Country Day and St. Andrew's are not in the RIIL's 2026 boys' volleyball alignment (a Providence Country Day coach sits on the RIIL sport committee, but the school is not listed in a division), so any boys' volleyball at those schools must be checked school by school.",
+    "source": "https://www.riil.org/resources/Tournament%20Info/Volleyball%20Boys/RIIL%20Sport%20Handbook%20-%20Spring%202026%20-%20Volleyball%20Boys.pdf"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Rhode Island, top 25 (via Stacker, 2026-09-29)",
+      "url": "https://stacker.com/stories/rhode-island/best-private-high-schools-rhode-island"
+    },
+    {
+      "label": "Niche 2026 Best Private High Schools in Rhode Island, top 10 with national ranks (via Patch, 2025-09-30)",
+      "url": "https://patch.com/rhode-island/across-ri/top-10-private-high-schools-ri-revealed-new-ranking"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Rhode Island, top 25 (via Stacker, 2026-10-16)",
+      "url": "https://stacker.com/stories/rhode-island/best-public-high-schools-rhode-island"
+    },
+    {
+      "label": "US News 2026-27 Best High Schools, all 57 ranked RI schools (via Boston Globe, 2026-08-19)",
+      "url": "https://www.bostonglobe.com/2026/08/19/metro/best-public-high-schools-ranked-us-news-ri/"
+    },
+    {
+      "label": "PolarisList class of 2024 Harvard/Princeton/MIT enrollment, RI top 5 (Providence Journal via Yahoo, 2025-04-04)",
+      "url": "https://www.yahoo.com/news/whats-best-rhode-island-high-090827972.html"
+    },
+    {
+      "label": "RI National Merit semifinalists by school, 2021 program, all 51 (EastBayRI, 2020-09-11; dated)",
+      "url": "https://www.eastbayri.com/stories/barrington-has-eight-national-merit-semifinalists,84503"
+    },
+    {
+      "label": "Providence National Merit semifinalists by school, 2023 program (Patch, 2022-09-14; dated)",
+      "url": "https://patch.com/rhode-island/providence/providence-students-named-2023-national-merit-semifinalists"
+    },
+    {
+      "label": "Wheeler: ten 2024 National Merit semifinalists (school news, 2023-09-13; seen as a search result, page not opened)",
+      "url": "https://www.wheelerschool.org/news/ten-wheeler-students-named-2024-national-merit-scholarship-program-semifinalists/"
+    },
+    {
+      "label": "Wheeler college matriculation, classes of 2022-25 (school news, 2025-09-24)",
+      "url": "https://www.wheelerschool.org/?p=12758"
+    },
+    {
+      "label": "St. George's School matriculation 2022-26, counted by College Transitions from the school's list",
+      "url": "https://www.collegetransitions.com/blog/st-georges-school-college-matriculation-2022-2026/"
+    },
+    {
+      "label": "RIIL Boys Volleyball Sport Handbook, Spring 2026 (dates, divisions, playoff format)",
+      "url": "https://www.riil.org/resources/Tournament%20Info/Volleyball%20Boys/RIIL%20Sport%20Handbook%20-%20Spring%202026%20-%20Volleyball%20Boys.pdf"
+    },
+    {
+      "label": "RIHSS 2026 boys' volleyball postseason results, all divisions",
+      "url": "https://www.rihssports.com/POSTSEASON/RESULTS/CURRENT/BOYS/BOY'S%20VOLLEYBALL.htm"
+    },
+    {
+      "label": "RIHSS Division I boys' volleyball champions, 1987-2026",
+      "url": "https://rihssports.com/CHAMPIONS/BOYS/BOY%27S%20VOLLEYBALL/BOY%27S%20VOLLEYBALL%20I.htm"
+    }
+  ],
+  "selectionNote": "Order blends Niche (2026 and 2027), US News 2026-27, PolarisList class-of-2024 Harvard/Princeton/MIT counts, school matriculation lists and National Merit semifinalist counts. No per-school RI semifinalist list for the 2026 or 2027 programs could be found (the digitalpsat.org NMSC press PDF used for other states returns 404 for RI), so National Merit counts are from the 2021-2024 programs and are dated. Boarding/day, gender and grade-span attributes were not verified at selection stage. Rhode Island has few nationally ranked schools: only Moses Brown (#147) has a verified Niche national rank inside the top 250 and no public is in the US News top 100, so slots 6-10 are the best available rather than nationally elite. Near misses: Lincoln School, Providence (Niche #7 private in both years, #872 nationally in 2026); La Salle Academy, Providence (Niche 2027 #9 private; RIIL Division I boys' volleyball champion 2023, 2024 and 2026); Bishop Hendricken High School, Warwick (Niche 2027 #12 private; 2026 Division I boys' volleyball finalist); Portsmouth High School (US News 2026-27 #4 in RI, #816 nationally; Niche 2027 #6 public); Rocky Hill Country Day School, East Greenwich (Niche 2026 #8, 2027 #11). Middlebridge School (Niche 2027 #8 private) and School One (#10) were passed over without their profiles being opened; the research stage should confirm that was right."
+}
