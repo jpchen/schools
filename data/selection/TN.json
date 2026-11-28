@@ -1,0 +1,101 @@
+{
+  "state": "TN",
+  "target": 10,
+  "schools": [
+    {
+      "name": "Montgomery Bell Academy",
+      "city": "Nashville",
+      "control": "private",
+      "why": "Boys' day school, grades 7-12. MBA's own 2026-27 profile: 142 seniors, Class of 2026 middle-50% SAT 1280-1490 and ACT 28-33, and the claim that MBA has had the most National Merit semifinalists in Tennessee over the past 10 years. School news headline (read from search listing; page returned 403): 14 semifinalists in the 2026 competition. Profile's 2022-2026 matriculation table: Harvard 7, Stanford 2, MIT 1, Princeton 7, Yale 5 (Class of 2026 alone: Harvard 3, Stanford 1). PolarisList (Tennessean, May 2025) ranked it first in Tennessee for Harvard/Princeton/MIT placement. Niche 2027 #6 private high school in Tennessee (Stacker, Sep 29, 2026)."
+    },
+    {
+      "name": "University School of Nashville",
+      "city": "Nashville",
+      "control": "private",
+      "why": "Coed K-12 day school. Niche 2027 #3 private high school in Tennessee (Stacker). School's 2026-27 profile: Class of 2026 median ACT 31.5 (middle 50% 27-34), median SAT 1380 (1310-1470); National Merit semifinalists 11 of 105 (class of 2025), 5 of 98 (2026), 5 anticipated of 104 (2027). College enrollment 2023-2026: Stanford 3, Yale 3, Columbia 4, University of Chicago 5; Harvard and MIT are not on the 3-or-more list. Profile lists Differential Equations through the Malone Schools Online Network."
+    },
+    {
+      "name": "Memphis University School",
+      "city": "Memphis",
+      "control": "private",
+      "why": "Boys' day school, grades 6-12. School's 2026-27 profile: 13 National Merit semifinalists and 13 commended in a Class of 2026 of 106 (12% semifinalists, the highest rate verified in the state this cycle); ACT middle 50% 28-33; Multivariate Calculus in the course list; Harvard and Stanford both appear on its 2023-26 college admittance list (counts not published). Niche 2027 #9 private high school in Tennessee (Stacker)."
+    },
+    {
+      "name": "Central Magnet School",
+      "city": "Murfreesboro",
+      "control": "public",
+      "why": "Rutherford County academic magnet, grades 6-12. Ranked #1 public high school in the nation by US News in the 2026-27 edition (WSMV, Aug 2026; Rutherford County Schools headline), up from #3 nationally and #1 in Tennessee in 2025-26. Niche 2025 #2 public high school in Tennessee (Tennessean). School site reports Class of 2025 ACT average 31.4 and 15 National Merit semifinalists (read from search-result summary; the site itself is behind a JavaScript challenge)."
+    },
+    {
+      "name": "Hume-Fogg Academic Magnet High School",
+      "city": "Nashville",
+      "control": "public",
+      "why": "Metro Nashville academic magnet, grades 9-12. US News 2025-26: #2 in Tennessee and #35 nationally (Tennessean / WSMV). Niche 2025 #1 public high school in Tennessee (Tennessean). MNPS release on the 2026 National Merit program lists 7 Hume-Fogg semifinalists, the most of any Metro school (read from search-result summary; page returned 403)."
+    },
+    {
+      "name": "McCallie School",
+      "city": "Chattanooga",
+      "control": "private",
+      "why": "Boys' day and boarding school, grades 6-12. Niche 2027 #1 private high school in Tennessee (Stacker, Sep 29, 2026). PolarisList (Tennessean, May 2025) ranked it second in Tennessee for classes 2021-24: Harvard 1, Princeton 7, MIT 0. College Transitions lists average class size 14 and names Stanford among recent destinations (no count). Test-score ranges reported by third parties are modest (mid-50% SAT 1130-1410), so the academic case rests on the Niche rank and placement record."
+    },
+    {
+      "name": "Harpeth Hall School",
+      "city": "Nashville",
+      "control": "private",
+      "why": "Girls' day school, grades 5-12. Niche 2027 #8 private high school in Tennessee (Stacker). School news reports eight National Merit semifinalists in a recent fall and seven in other recent classes (read from search-result listings; school pages returned 403, exact class year not confirmed). No published Harvard/Stanford/MIT counts found. Girls' school, so no boys' volleyball."
+    },
+    {
+      "name": "Merrol Hyde Magnet School",
+      "city": "Hendersonville",
+      "control": "public",
+      "why": "Sumner County K-12 academic magnet. US News 2025-26: #3 in Tennessee and #39 nationally (Tennessean / WSMV); US News #1 in Tennessee in the 2023-24 edition (search-result summary). Niche 2025 #15 public high school in Tennessee (Tennessean)."
+    },
+    {
+      "name": "St. Mary's Episcopal School",
+      "city": "Memphis",
+      "control": "private",
+      "why": "Girls' day school, PK-12. Niche 2027 #5 private high school in Tennessee (Stacker). College Transitions summary of the school's own 2022-2025 matriculation list and 2026-27 profile: 70 graduates in the Class of 2026; Harvard and Yale appear as colleges where graduates enrolled (no counts published); Stanford, MIT and Princeton do not appear. Girls' school, so no boys' volleyball."
+    },
+    {
+      "name": "The Ensworth School",
+      "city": "Nashville",
+      "control": "private",
+      "why": "Coed K-12 day school. Niche 2027 #4 private high school in Tennessee (Stacker). School news: three members of the Class of 2026 named National Merit semifinalists (read from search listing; page returned 403). PolarisList (Tennessean, May 2025): Princeton 5, Harvard 0, MIT 0 for classes 2021-24, fifth in Tennessee."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Not sanctioned by the Tennessee Secondary School Athletic Association (TSSAA); school teams play as clubs under the Tennessee Boys Volleyball Association (TBVA)",
+    "since": null,
+    "season": "Spring (TBVA state tournament held in May: May 10, 2025 in Franklin)",
+    "note": "Club/emerging only. A Page High School proposal to make boys' volleyball a TSSAA emerging sport was on the June 9-10, 2026 summer-meeting agenda (emerging 2026-27, sanctioned 2027-28). It was not adopted: at its Dec 10, 2026 meeting the TSSAA Legislative Council 'voted to table until April the proposal to add Boys Volleyball as an emerging sport in Spring 2027, with the goal of sanctioning it for Spring 2028'. So as of Dec 30, 2026 the sport has neither emerging nor sanctioned status and the next vote is April 2027. TBVA (nonprofit, founded 2023) states on its site that 'Boys volleyball is not yet a sanctioned TSSAA sport in Tennessee' and counts 35 established school teams against a 68-school threshold for sanctioning. TSSAA bylaws (April 2024) require 15% of member schools to participate or commit, then a one-year trial before a state championship. Any 'state title' here is a TBVA club title, not a TSSAA championship.",
+    "source": "https://tssaa.org/article/legislative-council-makes-changes-to-at-december-meeting-26-12"
+  },
+  "listSources": [
+    { "label": "Stacker: Best private high schools in Tennessee (Niche 2027 rankings, Sep 29, 2026)", "url": "https://stacker.com/tennessee/best-private-high-schools-tennessee" },
+    { "label": "Tennessean via Yahoo: Top 20 public high schools in Tennessee, Niche 2025 (Aug 5, 2025)", "url": "https://www.yahoo.com/news/articles/top-20-public-high-schools-100256399.html" },
+    { "label": "Tennessean via Yahoo: US News 2025-26 top Tennessee public high schools with national ranks", "url": "https://www.yahoo.com/news/articles/u-news-ranks-top-tennessee-100335153.html" },
+    { "label": "WSMV: US News top high schools in Tennessee (Aug 21, 2025)", "url": "https://www.wsmv.com/2025/08/21/report-these-are-top-high-schools-tn/" },
+    { "label": "WSMV: Central Magnet named #1 high school in the US by US News (Aug 2026)", "url": "https://www.wsmv.com/2026/08/20/middle-tennessee-high-school-named-best-us/" },
+    { "label": "Tennessean via Yahoo: PolarisList top Tennessee schools for Harvard/Princeton/MIT, classes 2021-24 (May 2025)", "url": "https://www.yahoo.com/news/top-five-tennessee-high-schools-100210116.html" },
+    { "label": "Montgomery Bell Academy 2026-27 school profile and 2022-2026 matriculations (PDF)", "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/175/misc/misc_298844.pdf" },
+    { "label": "Montgomery Bell Academy Class of 2026 college list (PDF)", "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/175/misc/misc_298452.pdf" },
+    { "label": "College Transitions: Montgomery Bell Academy matriculation 2026", "url": "https://www.collegetransitions.com/blog/montgomery-bell-academy-college-matriculation-2026/" },
+    { "label": "University School of Nashville 2026-27 profile (PDF)", "url": "https://www.usn.org/ftpimages/392/download/download_8030984.pdf" },
+    { "label": "USN: 5 students named National Merit Semifinalists (Sep 11, 2025)", "url": "https://www.usn.org/news-detail?pk=1390848" },
+    { "label": "USN: 11 students named National Merit Semifinalists (Sep 13, 2024)", "url": "https://www.usn.org/news-detail?pk=1346045" },
+    { "label": "Memphis University School 2026-27 school profile (PDF)", "url": "https://musowls.myschoolapp.com/ftpimages/940/download/download_6569821.pdf" },
+    { "label": "College Transitions: St. Mary's Episcopal School (Memphis) matriculation 2022-2025", "url": "https://www.collegetransitions.com/blog/st-marys-episcopal-school-memphis-college-matriculation-2022-2025/" },
+    { "label": "College Transitions: McCallie School", "url": "https://www.collegetransitions.com/blog/boarding-schools/mccallie-school/" },
+    { "label": "MBA: Fourteen seniors earn National Merit Semifinalist status (403 on fetch; headline from search listing)", "url": "https://www.montgomerybell.edu/news-detail?pk=1644178" },
+    { "label": "MNPS: seniors in the 2026 National Merit program (403 on fetch; from search listing)", "url": "https://www.mnps.org/about/news/news-details/~board/mnps-homepage-news/post/mnps-seniors-shine-in-national-merit-scholarship-program" },
+    { "label": "Ensworth: three seniors named National Merit Semifinalists (403 on fetch; from search listing)", "url": "https://www.ensworth.com/post-details-dbpp/~board/high-school-academics/post/three-ensworth-seniors-named-national-merit-semifinalists" },
+    { "label": "Harpeth Hall: National Merit distinction (403 on fetch; from search listing)", "url": "https://www.harpethhall.org/news/details/~board/news/post/from-boundless-curiosity-to-achievement-harpeth-hall-students-earn-national-merit-distinction" },
+    { "label": "TSSAA: Legislative Council December 10, 2026 meeting (boys volleyball tabled until April)", "url": "https://tssaa.org/article/legislative-council-makes-changes-to-at-december-meeting-26-12" },
+    { "label": "TSSAA: June 2026 summer meeting agenda (Page HS boys volleyball proposal)", "url": "https://tssaa.org/article/board-of-control-to-hold-annual-summer-meeting" },
+    { "label": "TSSAA: emerging-sport bylaw, April 9, 2024", "url": "https://tssaa.org/article/legislative-council-votes-on-numerous-changes-to-bylaws" },
+    { "label": "Tennessee Boys Volleyball Association", "url": "https://www.tennesseeboysvolleyballassociation.com" },
+    { "label": "Smith County Insider: second annual TBVA state tournament (May 20, 2025)", "url": "https://smithcountyinsider.com/home-page-featured/second-annual-tennessee-boys-volleyball-association-state-tournament-showcases-top-talent/" }
+  ],
+  "selectionNotes": "Niche pages return 403, so Niche ranks come from Stacker (private, Niche 2027) and the Tennessean (public, Niche 2025, dated). The US News 2026-27 Tennessee list beyond Central Magnet's #1 was not found; other US News ranks are the 2025-26 edition (dated). Near misses, in rough order: Lausanne Collegiate School, Memphis (Niche 2027 #2 private, but no National Merit or matriculation data could be verified); Martin Luther King Jr. Magnet, Nashville (US News 2025-26 #93 nationally, Niche 2025 #4 public); Baylor School, Chattanooga (Niche 2027 #7 private; four semifinalists in the 71st program per search listing); Ravenwood and Brentwood high schools (top district publics on Niche and US News); Hutchison School, Memphis (Niche 2027 #12). The ordering of the private schools leans on verified National Merit rates and published Harvard/Stanford/MIT counts where they exist; McCallie, Harpeth Hall, St. Mary's and Ensworth publish no such counts that could be opened."
+}

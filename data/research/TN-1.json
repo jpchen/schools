@@ -1,0 +1,1499 @@
+{
+  "state": "TN",
+  "part": 1,
+  "schools": [
+    {
+      "state": "TN",
+      "id": "tn-montgomery-bell-academy",
+      "name": "Montgomery Bell Academy",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "website": "https://www.montgomerybell.edu",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "7-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Boys",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 867,
+      "enrollmentHS": 579,
+      "gradClassSize": 142,
+      "tuition": {
+        "day": 40627,
+        "boarding": null,
+        "lower": 40627,
+        "year": "2026-27",
+        "note": "Single tuition for grades 7-12; includes lunch, lab and activity fees. Books and trips are extra."
+      },
+      "hsm": {
+        "harvard": 7,
+        "stanford": 2,
+        "mit": 1,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Counts read from the 'College Matriculations 2022-2026' table in the school's 2026-27 profile.",
+        "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/175/misc/misc_298844.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 15,
+          "year": 2027,
+          "source": "https://www.montgomerybell.edu/fifteen-seniors-named-2027-national-merit-semifinalists"
+        },
+        "apCount": 29,
+        "nicheGrade": "A+",
+        "nicheRank": "#6 Best Private High School in Tennessee (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 4 on National Merit: the school's news list carries the headline 'Fifteen Seniors Named 2027 National Merit Semifinalists' (Sep 10, 2026), against 142 seniors in the 2026-27 profile, about 10.6%. The school publishes no averages; the profile gives Class of 2026 middle-50% ranges of SAT 1280-1490 and ACT 28-33. AP count is a count of AP courses in the profile's course grid."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multivariable Calculus",
+        "via": null,
+        "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/175/misc/misc_298844.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Junior School (grades 7-8) math placement is not described on the pages that could be opened.",
+        "source": "https://www.montgomerybell.edu/junior-school"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the school lists its 17 varsity sports and three club teams (climbing, mountain biking, ultimate) and volleyball is not among them. MBA is also absent from the Tennessee Boys Volleyball Association directory of schools with teams.",
+        "source": "https://www.montgomerybell.edu/sports-teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Choir, band and orchestra with 150+ boys in grades 7-12 (Basie and Ellington jazz bands, Sinfonia and chamber orchestra, select chamber choir), multiple theater productions a year, studio art through AP. Profile reports 25 Gold Keys plus one national gold and two national silver medals in the Scholastic Art Awards over three years.",
+        "source": "https://www.montgomerybell.edu/arts-at-mba"
+      },
+      "highlights": "Boys' day school whose profile states it has had the most National Merit semifinalists in Tennessee over the past 10 years; national champion policy debate program (Tournament of Champions 2025 and 2026).",
+      "sources": [
+        {
+          "label": "MBA 2026-27 school profile with 2022-2026 matriculations (PDF)",
+          "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/175/misc/misc_298844.pdf"
+        },
+        {
+          "label": "MBA tuition 2026-27",
+          "url": "https://www.montgomerybell.edu/tuition-and-financial-aid"
+        },
+        {
+          "label": "MBA sports teams (17 varsity sports)",
+          "url": "https://www.montgomerybell.edu/sports-teams"
+        },
+        {
+          "label": "MBA club teams",
+          "url": "https://www.montgomerybell.edu/club-teams"
+        },
+        {
+          "label": "MBA arts",
+          "url": "https://www.montgomerybell.edu/arts-at-mba"
+        },
+        {
+          "label": "MBA college counseling (Class of 2026 by the numbers)",
+          "url": "https://www.montgomerybell.edu/college-counseling"
+        },
+        {
+          "label": "MBA news list showing the 2027 National Merit headlines (opened at this URL)",
+          "url": "https://www.montgomerybell.edu/news-detail?pk=1644178"
+        },
+        {
+          "label": "MBA Junior School",
+          "url": "https://www.montgomerybell.edu/junior-school"
+        },
+        {
+          "label": "Stacker: Best private high schools in Tennessee (Niche 2027 rankings, Sep 29, 2026)",
+          "url": "https://stacker.com/tennessee/best-private-high-schools-tennessee"
+        },
+        {
+          "label": "Tennessee Boys Volleyball Association: directory of high schools with established boys volleyball teams (35 schools)",
+          "url": "https://www.tennesseeboysvolleyballassociation.com/programs/high-school"
+        },
+        {
+          "label": "Tennessean via Yahoo: PolarisList Harvard/Princeton/MIT counts, classes 2021-24",
+          "url": "https://www.yahoo.com/news/top-five-tennessee-high-schools-100210116.html"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "arts.text: removed 'five theater productions a year' (the arts page opened says only 'multiple performances a year')"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "academics.nationalMerit",
+          "academics.level",
+          "academics.apCount",
+          "academics.nicheRank",
+          "studentTeacherRatio",
+          "math",
+          "volleyball",
+          "arts",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "state": "TN",
+      "id": "tn-university-school-of-nashville",
+      "name": "University School of Nashville",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "website": "https://www.usn.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "K-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1075,
+      "enrollmentHS": 400,
+      "gradClassSize": 104,
+      "tuition": {
+        "day": 36280,
+        "boarding": null,
+        "lower": 29235,
+        "year": "2026-27",
+        "note": "High School $36,280; Middle School $33,300; Lower School $29,235. Trips, technology and book fees are extra."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": 3,
+        "mit": null,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "The 2026-27 profile lists only the 50 colleges where three or more graduates enrolled in 2023-2026. Stanford is listed with 3. Harvard and MIT are not on the list, which means fewer than three each (0-2), so they are left null.",
+        "source": "https://www.usn.org/ftpimages/392/download/download_8030984.pdf"
+      },
+      "classSize": 14,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1380,
+        "actAvg": 31.5,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2026,
+          "source": "https://www.usn.org/ftpimages/392/download/download_8030984.pdf"
+        },
+        "apCount": 11,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Private High School in Tennessee (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 4 on ACT: the 2026-27 profile gives the Class of 2026 a median ACT composite of 31.5 (middle 50% 27-34) and median SAT of 1380 (1310-1470). These are medians, not means; satAvg and actAvg hold the medians. National Merit semifinalists: 5 of 98 (class of 2026), 11 of 105 (2025), 5 anticipated of 104 (2027). 11 AP courses appear in the profile's curriculum list; the school added its own Advanced Topics (AT) courses this year."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AT Multivariable Calculus, AT Linear Algebra, Game Theory; Differential Equations through the Malone Schools Online Network",
+        "via": null,
+        "source": "https://www.usn.org/ftpimages/392/download/download_8030984.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Middle School math placement not found on the pages opened.",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the school's full team list has HS Volleyball only as a fall (girls' season) sport and no boys' volleyball in spring, when Tennessee boys' club volleyball is played. USN is absent from the Tennessee Boys Volleyball Association directory.",
+        "source": "https://www.usn.org/athletics/teams-and-coaches"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Dance, instrumental music (concert band, jazz band, chamber ensemble), vocal music, theater with technical theater, and a wide visual arts catalog (ceramics, glass, printmaking, photography, filmmaking).",
+        "source": "https://www.usn.org/arts/performing-arts"
+      },
+      "highlights": "Progressive K-12 day school next to Vanderbilt (successor to Peabody Demonstration School); founding member of the Malone Schools Online Network.",
+      "sources": [
+        {
+          "label": "USN 2026-27 Profile for College & University Admission (PDF)",
+          "url": "https://www.usn.org/ftpimages/392/download/download_8030984.pdf"
+        },
+        {
+          "label": "USN tuition 2026-27",
+          "url": "https://www.usn.org/admission/tuition-and-financial-aid"
+        },
+        {
+          "label": "USN teams and coaches (full team list)",
+          "url": "https://www.usn.org/athletics/teams-and-coaches"
+        },
+        {
+          "label": "USN performing arts",
+          "url": "https://www.usn.org/arts/performing-arts"
+        },
+        {
+          "label": "Stacker: Best private high schools in Tennessee (Niche 2027 rankings, Sep 29, 2026)",
+          "url": "https://stacker.com/tennessee/best-private-high-schools-tennessee"
+        },
+        {
+          "label": "Tennessee Boys Volleyball Association: directory of high schools with established boys volleyball teams (35 schools)",
+          "url": "https://www.tennesseeboysvolleyballassociation.com/programs/high-school"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "arts.text: removed '1.5 arts credits required' (not found in the profile or arts page opened)"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.satAvg (median)",
+          "academics.actAvg (median)",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "state": "TN",
+      "id": "tn-memphis-university-school",
+      "name": "Memphis University School",
+      "city": "Memphis",
+      "metro": "Memphis",
+      "website": "https://www.musowls.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": "Nondenominational (Christian tradition)",
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Boys",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 604,
+      "enrollmentHS": 376,
+      "gradClassSize": 106,
+      "tuition": {
+        "day": 26800,
+        "boarding": null,
+        "lower": 26800,
+        "year": "2026-27",
+        "note": "One tuition for all grades (6-12). Book rental $100; lunch plan about $1,500 optional."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": null,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Floors only. The 2026-27 profile's 'College Admittance 2023-26' list bolds colleges of matriculation and gives no counts. Harvard and Stanford are both in bold (at least one matriculant each). MIT does not appear on the admittance list at all; the list is not stated to be complete, so it is left null.",
+        "source": "https://musowls.myschoolapp.com/ftpimages/940/download/download_6569821.pdf"
+      },
+      "classSize": 15,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 13,
+          "year": 2026,
+          "source": "https://musowls.myschoolapp.com/ftpimages/940/download/download_6569821.pdf"
+        },
+        "apCount": 23,
+        "nicheGrade": "A+",
+        "nicheRank": "#9 Best Private High School in Tennessee (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 4 on National Merit: 13 semifinalists in a Class of 2026 of 106 (12.3%), plus 13 commended, per the 2026-27 profile. No averages published; Class of 2026 middle 50% ACT 28-33 (78 testers), SAT EBRW 630-740 and Math 620-780 (28 testers). 23 AP courses."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Honors Accelerated Advanced Topics with Multivariate Calculus",
+        "via": null,
+        "source": "https://musowls.myschoolapp.com/ftpimages/940/download/download_6569821.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Lower School (grades 6-8) math sequence not published on the pages opened.",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the athletics site lists 14 varsity sports (baseball, basketball, bowling, cross country, fencing, football, golf, lacrosse, soccer, swimming, tennis, track, trapshooting, wrestling) and no volleyball at any level. Not in the Tennessee Boys Volleyball Association directory.",
+        "source": "https://www.musowls.org/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "A cappella choir, studio band, orchestra, jazz band, percussion ensemble and drumline; two major theater productions, two choral/band concerts and two orchestra concerts a year; visual arts, and a recording arts program with its own recording studio.",
+        "source": "https://www.musowls.org/arts"
+      },
+      "highlights": "Memphis boys' day school with the highest verified National Merit semifinalist rate in this Tennessee group (13 of 106 in the Class of 2026).",
+      "sources": [
+        {
+          "label": "MUS 2026-27 school profile (PDF)",
+          "url": "https://musowls.myschoolapp.com/ftpimages/940/download/download_6569821.pdf"
+        },
+        {
+          "label": "MUS tuition and fees 2026-27",
+          "url": "https://www.musowls.org/tuition-affordability"
+        },
+        {
+          "label": "MUS athletics (sports list)",
+          "url": "https://www.musowls.org/athletics"
+        },
+        {
+          "label": "MUS arts",
+          "url": "https://www.musowls.org/arts"
+        },
+        {
+          "label": "MUS Lower School",
+          "url": "https://www.musowls.org/lower-school"
+        },
+        {
+          "label": "Stacker: Best private high schools in Tennessee (Niche 2027 rankings, Sep 29, 2026)",
+          "url": "https://stacker.com/tennessee/best-private-high-schools-tennessee"
+        },
+        {
+          "label": "Tennessee Boys Volleyball Association: directory of high schools with established boys volleyball teams (35 schools)",
+          "url": "https://www.tennesseeboysvolleyballassociation.com/programs/high-school"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "arts.text: removed 'Beg To Differ', 'wind ensemble' and 'studio art, photography' details that are not on the arts page opened"
+        ],
+        "confirmed": [
+          "hsm (Harvard and Stanford bold = matriculation; MIT absent)",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "religion",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "state": "TN",
+      "id": "tn-central-magnet-school",
+      "name": "Central Magnet School",
+      "city": "Murfreesboro",
+      "metro": "Nashville",
+      "website": "https://central.rcschools.net",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Academic magnet of Rutherford County Schools; open to county students based on academic performance (Fox 17, Aug 2026). Exact criteria not read: the school site would not load.",
+      "enrollment": 1222,
+      "enrollmentHS": 781,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": 0,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No published Harvard / Stanford / MIT counts found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16.9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 31,
+        "nicheGrade": null,
+        "nicheRank": "#2 Best Public High School in Tennessee (Niche 2025, via the Tennessean)",
+        "usNewsRank": "#1 National (2026-27)",
+        "text": "Level 5 on US News: ranked #1 public high school in the nation in the 2026-27 edition (WSMV and Fox 17, Aug 2026), up from #3 in 2025-26. The school's own site (ACT average, National Merit counts, profile) could not be opened: it timed out in the headless browser and returned only a page title to the fetch tool, so those fields are null. AP count (31) and the 16.88 student-teacher ratio are from Wikipedia."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus. Taken from GreatSchools' AP course list (school-reported and College Board data), not a full course catalog, so the level is the confirmed floor; the subjects of the school's dual enrollment courses were not found.",
+        "via": null,
+        "source": "https://www.greatschools.org/tennessee/murfreesboro/5264-Central-Magnet-School/"
+      },
+      "math8": {
+        "level": null,
+        "text": "Not found (school site unreachable).",
+        "source": null
+      },
+      "volleyball": {
+        "level": null,
+        "text": "Could not determine: the school's sports list could not be opened. Central Magnet is not in the Tennessee Boys Volleyball Association directory of schools with established boys' teams.",
+        "source": "https://www.tennesseeboysvolleyballassociation.com/programs/high-school"
+      },
+      "arts": {
+        "level": 2,
+        "text": "AP Music Theory, AP Drawing, AP 2-D and AP 3-D Art and Design (GreatSchools AP list); International Thespian Society troupe and Musical Theatre Club (Wikipedia); 22 students named to the Mid-State choirs in November 2015 (WGNS). Band or orchestra was not confirmed on a page that could be opened.",
+        "source": "https://www.greatschools.org/tennessee/murfreesboro/5264-Central-Magnet-School/"
+      },
+      "highlights": "Ranked the #1 public high school in the United States by US News in 2026-27; students need four AP courses and a senior thesis for the Central Magnet diploma (Wikipedia).",
+      "sources": [
+        {
+          "label": "WSMV: Central Magnet named #1 high school in the US by US News (Aug 20, 2026)",
+          "url": "https://www.wsmv.com/2026/08/20/middle-tennessee-high-school-named-best-us/"
+        },
+        {
+          "label": "Fox 17: Murfreesboro high school ranked No. 1 by US News (Aug 19, 2026)",
+          "url": "https://fox17.com/news/local/murfreesboro-high-school-ranked-no-1-in-the-country-by-us-news-and-world-report-central-magnet"
+        },
+        {
+          "label": "Tennessean via Yahoo: US News 2025-26 Tennessee ranks",
+          "url": "https://www.yahoo.com/news/articles/u-news-ranks-top-tennessee-100335153.html"
+        },
+        {
+          "label": "Tennessean via Yahoo: Niche 2025 top public high schools in Tennessee",
+          "url": "https://www.yahoo.com/news/articles/top-20-public-high-schools-100256399.html"
+        },
+        {
+          "label": "Wikipedia: Central Magnet School (enrollment 2025-26, ratio, AP count, diploma requirements)",
+          "url": "https://en.wikipedia.org/wiki/Central_Magnet_School"
+        },
+        {
+          "label": "Public School Review: Central Magnet School (enrollment 1,222)",
+          "url": "https://www.publicschoolreview.com/central-magnet-school-profile"
+        },
+        {
+          "label": "TSSAA school directory: Murfreesboro Central Magnet (grades 9-12 enrollment 781)",
+          "url": "https://portal.tssaa.org/common/directory/?id=355"
+        },
+        {
+          "label": "Central Magnet School site (would not load; Wayback snapshot showed only the page shell)",
+          "url": "https://web.archive.org/web/2026/https://central.rcschools.net/"
+        },
+        {
+          "label": "Tennessee Boys Volleyball Association: directory of high schools with established boys volleyball teams (35 schools)",
+          "url": "https://www.tennesseeboysvolleyballassociation.com/programs/high-school"
+        },
+        {
+          "label": "GreatSchools: Central Magnet School (AP course list)",
+          "url": "https://www.greatschools.org/tennessee/murfreesboro/5264-Central-Magnet-School/"
+        },
+        {
+          "label": "WGNS: Mid-State choir selections (Nov 18, 2015)",
+          "url": "https://www.wgnsradio.com/amp/article/26494/rutherford-county-school-students-excel-at-mid-state-choir-event"
+        }
+      ],
+      "dated": [
+        "nicheRank",
+        "enrollment",
+        "arts"
+      ],
+      "confidence": "low",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "2026-12-31: math level null -> 2 (confirmed floor) and arts level null -> 2 from the GreatSchools AP list, Wikipedia clubs and a 2015 choir report; volleyball stays null"
+        ],
+        "confirmed": [
+          "academics.usNewsRank",
+          "academics.nicheRank",
+          "academics.level",
+          "academics.apCount (Wikipedia)",
+          "enrollment",
+          "enrollmentHS",
+          "studentTeacherRatio (Wikipedia)",
+          "selective",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES",
+          "volleyball null (school site still blocked by a bot challenge; Wayback unreachable; TSSAA directory lists only girls' volleyball but boys' volleyball is not a TSSAA sport)"
+        ]
+      }
+    },
+    {
+      "state": "TN",
+      "id": "tn-hume-fogg-academic-magnet-high-school",
+      "name": "Hume-Fogg Academic Magnet High School",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "website": "https://humefogg.mnps.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Metro Nashville academic magnet with academic requirements to enroll (Tennessean); serves academically advanced students from across the county. Exact criteria not read.",
+      "enrollment": 885,
+      "enrollmentHS": 885,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No published Harvard / Stanford / MIT counts found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 7,
+          "year": 2026,
+          "source": "https://www.mnps.org/about/news/news-details/~board/mnps-homepage-news/post/mnps-seniors-shine-in-national-merit-scholarship-program"
+        },
+        "apCount": 27,
+        "nicheGrade": null,
+        "nicheRank": "#1 Best Public High School in Tennessee (Niche 2025, via the Tennessean)",
+        "usNewsRank": "#35 National, #2 in Tennessee (2025-26)",
+        "text": "Level 5 on US News: #35 nationally in the 2025-26 edition (Tennessean); the 2026-27 rank was not found. MNPS named 7 Hume-Fogg semifinalists in the 2026 National Merit program (Sep 15, 2025), the most of any Metro school. All academic courses are honors or AP and three AP credits are required to graduate; 27 AP courses are listed on the school's advanced academics page. No school-published ACT average was found."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Advanced Calculus (post-AP)",
+        "via": null,
+        "source": "https://humefogg.mnps.org/our_school"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball found: the school's athletics page lists its teams and coaches under 'TSSAA Athletic Coach Information' (one Volleyball program, which in TSSAA is the girls' fall sport; other sports are split boys/girls) with no boys' volleyball, and Hume-Fogg is absent from the Tennessee Boys Volleyball Association directory, which says it lists every school with an established boys' program. Boys' volleyball is a non-TSSAA club sport in Tennessee, so the level rests on the two sources together.",
+        "source": "https://humefogg.mnps.org/athletics-activities/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Jazz band, symphonic band, orchestra, choir, theater and visual arts; AP Music Theory and three AP Studio Art courses. The school describes the program as nationally recognized; no specific award was verified.",
+        "source": "https://humefogg.mnps.org/our_school"
+      },
+      "highlights": "Describes itself as Nashville's first public school; an academic magnet since 1983; offers a post-AP Advanced Calculus course and the two-year AP Capstone sequence.",
+      "sources": [
+        {
+          "label": "Hume-Fogg: Our School",
+          "url": "https://humefogg.mnps.org/our_school"
+        },
+        {
+          "label": "Hume-Fogg: Academics (AP course list)",
+          "url": "https://humefogg.mnps.org/academics"
+        },
+        {
+          "label": "Hume-Fogg: Athletics (teams and coaches)",
+          "url": "https://humefogg.mnps.org/athletics-activities/athletics"
+        },
+        {
+          "label": "MNPS: seniors named semifinalists in the 2026 National Merit program (Sep 15, 2025)",
+          "url": "https://www.mnps.org/about/news/news-details/~board/mnps-homepage-news/post/mnps-seniors-shine-in-national-merit-scholarship-program"
+        },
+        {
+          "label": "Tennessean via Yahoo: US News 2025-26 Tennessee ranks",
+          "url": "https://www.yahoo.com/news/articles/u-news-ranks-top-tennessee-100335153.html"
+        },
+        {
+          "label": "Tennessean via Yahoo: Niche 2025 top public high schools in Tennessee",
+          "url": "https://www.yahoo.com/news/articles/top-20-public-high-schools-100256399.html"
+        },
+        {
+          "label": "Public School Review: Hume-Fogg (enrollment 885)",
+          "url": "https://www.publicschoolreview.com/hume-fogg-high-school-profile"
+        },
+        {
+          "label": "Tennessee Boys Volleyball Association: directory of high schools with established boys volleyball teams (35 schools)",
+          "url": "https://www.tennesseeboysvolleyballassociation.com/programs/high-school"
+        }
+      ],
+      "dated": [
+        "usNewsRank",
+        "nicheRank"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "volleyball.text: reworded to state that the school's list is a TSSAA coach list and the level 0 rests on it plus the TBVA directory",
+          "highlights: 'first public high school' changed to the school's own wording ('Nashville's first public school')"
+        ],
+        "confirmed": [
+          "academics.usNewsRank (2025-26)",
+          "academics.nicheRank",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.level",
+          "math",
+          "enrollment",
+          "tuition",
+          "arts",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "state": "TN",
+      "id": "tn-mccallie-school",
+      "name": "McCallie School",
+      "city": "Chattanooga",
+      "metro": "Chattanooga",
+      "website": "https://www.mccallie.org",
+      "control": "private",
+      "kind": "Christian",
+      "religion": "Christian (nondenominational)",
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Boys",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 1009,
+      "enrollmentHS": 726,
+      "gradClassSize": 199,
+      "tuition": {
+        "day": 38800,
+        "boarding": 74600,
+        "lower": 37340,
+        "year": "2026-27",
+        "note": "Upper School day $38,800; Middle School day $37,340; domestic boarding $74,600; international boarding $81,050. Boarding is grades 9-12 and postgraduate."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": null,
+        "mit": 0,
+        "window": "2021-24",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "From PolarisList as reported by the Tennessean (May 2025): Harvard 1, Princeton 7, MIT 0 for the classes of 2021-24. Stanford is not covered by PolarisList. The school's own 2026-27 profile publishes no per-college counts.",
+        "source": "https://www.yahoo.com/news/top-five-tennessee-high-schools-100210116.html"
+      },
+      "classSize": 14,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": null,
+          "year": 2024,
+          "source": "https://www.mccallie.org/about/fast-facts"
+        },
+        "apCount": 24,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Private High School in Tennessee (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche: #1 private high school in Tennessee in the 2027 rankings (state top 10; the national rank could not be opened). Test ranges are broad: the 2026-27 profile gives Class of 2027 middle-50% SAT EBRW 560-710, SAT Math 520-710 and ACT 23-31. The Fast Facts page says 5 students were recognized in the National Merit program in 2024 plus 8 commended, without saying how many were semifinalists. 24 AP courses plus post-AP work."
+      },
+      "math": {
+        "level": 5,
+        "courses": "AP Calculus AB/BC, AP Statistics; beyond AP: Multivariable Calculus, Differential Equations, Linear Algebra, Advanced Mathematical Proofs, Graph Theory, Numerical Analysis",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1794002077/mccallieorg/ipee58kjk2irbwxscecd/SchoolProfile.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Middle School catalog lists 8th Grade Geometry (Math 830), with Algebra 1 Accelerated available in 7th grade.",
+        "source": "https://www.mccallie.org/academics/middle-school/curriculum-guide/mathematics"
+      },
+      "volleyball": {
+        "level": 1,
+        "text": "Fields a boys' volleyball team outside the 17 varsity sports on its athletics site: listed by the Tennessee Boys Volleyball Association among schools with established teams, has a MaxPreps varsity boys' volleyball page with 2025-26 game recaps (losses), and was named as competing in East Tennessee by the Knoxville Focus (Apr 19, 2026). No playoff result found. The sport is not TSSAA-sanctioned.",
+        "source": "https://www.tennesseeboysvolleyballassociation.com/programs/high-school"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Wind ensemble, string ensemble/orchestra, handbells, guitar program and more than half a dozen choirs; three stage productions a year with Girls Preparatory School; studio art, photography and a film center (CAVE). About 300 boys perform in the annual Candlelight concert.",
+        "source": "https://www.mccallie.org/arts/music"
+      },
+      "highlights": "Boys' day and boarding school (about half of upper schoolers board) with six post-AP math courses including Advanced Mathematical Proofs and Graph Theory.",
+      "sources": [
+        {
+          "label": "McCallie 2026-27 Profile (PDF)",
+          "url": "https://resources.finalsite.net/images/v1794002077/mccallieorg/ipee58kjk2irbwxscecd/SchoolProfile.pdf"
+        },
+        {
+          "label": "McCallie tuition 2026-27",
+          "url": "https://www.mccallie.org/admission/tuition"
+        },
+        {
+          "label": "McCallie Fast Facts (2024-25 figures)",
+          "url": "https://www.mccallie.org/about/fast-facts"
+        },
+        {
+          "label": "McCallie Upper School mathematics course list",
+          "url": "https://www.mccallie.org/academics/upper-school/curriculum-guide/mathematics"
+        },
+        {
+          "label": "McCallie Middle School mathematics course list",
+          "url": "https://www.mccallie.org/academics/middle-school/curriculum-guide/mathematics"
+        },
+        {
+          "label": "McCallie athletics site (sports list)",
+          "url": "https://mccallieathletics.com/"
+        },
+        {
+          "label": "McCallie music",
+          "url": "https://www.mccallie.org/arts/music"
+        },
+        {
+          "label": "McCallie arts",
+          "url": "https://www.mccallie.org/arts"
+        },
+        {
+          "label": "McCallie college counseling",
+          "url": "https://www.mccallie.org/academics/college-counseling"
+        },
+        {
+          "label": "MaxPreps: McCallie varsity boys' volleyball",
+          "url": "https://www.maxpreps.com/tn/chattanooga/mccallie-blue-tornado/volleyball/boys/"
+        },
+        {
+          "label": "Knoxville Focus: West High now competing in boys volleyball (Apr 19, 2026)",
+          "url": "https://www.knoxfocus.com/?p=64701"
+        },
+        {
+          "label": "Tennessean via Yahoo: PolarisList Harvard/Princeton/MIT counts, classes 2021-24",
+          "url": "https://www.yahoo.com/news/top-five-tennessee-high-schools-100210116.html"
+        },
+        {
+          "label": "Stacker: Best private high schools in Tennessee (Niche 2027 rankings, Sep 29, 2026)",
+          "url": "https://stacker.com/tennessee/best-private-high-schools-tennessee"
+        },
+        {
+          "label": "Tennessee Boys Volleyball Association: directory of high schools with established boys volleyball teams (35 schools)",
+          "url": "https://www.tennesseeboysvolleyballassociation.com/programs/high-school"
+        }
+      ],
+      "dated": [
+        "hsm",
+        "nationalMerit"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [],
+        "confirmed": [
+          "hsm (PolarisList via Tennessean, classes 2021-24, enrollments)",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "academics.nationalMerit (count of semifinalists not published)",
+          "math",
+          "math8",
+          "volleyball (TBVA directory and MaxPreps boys' varsity page with May 2026 results; boys' results only)",
+          "arts",
+          "boarding",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "state": "TN",
+      "id": "tn-harpeth-hall-school",
+      "name": "Harpeth Hall School",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "website": "https://www.harpethhall.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "5-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Girls",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 734,
+      "enrollmentHS": 419,
+      "gradClassSize": 104,
+      "tuition": {
+        "day": 40350,
+        "boarding": null,
+        "lower": 40350,
+        "year": "2026-27",
+        "note": "The school posts a single 2026-27 tuition figure; it includes lunch, laptop, retreats and field trips."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": null,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Floors only. The school's 'Classes 2023-2026 College Acceptances' page bolds matriculations and gives no counts. Harvard and Stanford are both bold (at least one matriculant each). MIT does not appear on the acceptance list; the list is not stated to be complete, so it is left null.",
+        "source": "https://www.harpethhall.org/fs/pages/5356"
+      },
+      "classSize": 15,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 8,
+          "year": 2026,
+          "source": "https://www.harpethhall.org/news/details/~board/news/post/from-boundless-curiosity-to-achievement-harpeth-hall-students-earn-national-merit-distinction"
+        },
+        "apCount": 23,
+        "nicheGrade": "A+",
+        "nicheRank": "#8 Best Private High School in Tennessee (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (state top 10, #8 private in Tennessee, 2027). The 2026-27 profile gives Class of 2026 middle-50% ACT 27-32 and SAT 1240-1480, no averages. The school announced 8 National Merit Semifinalists and 7 Commended scholars in the Class of 2026 (news post, Oct 14, 2025), in a senior class of 104; the profile lists 8 Finalists. 98% of 673 AP exams in May 2026 scored 3 or higher."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Honors Multivariable Calculus on campus; Multivariable Calculus and Differential Equations also through One Schoolhouse",
+        "via": "Differential Equations through One Schoolhouse (online consortium); Honors Multivariable Calculus is taught on campus",
+        "source": "https://www.harpethhall.org/academics/upper-school/p/~board/upper-school/post/additional-online-courses"
+      },
+      "math8": {
+        "level": null,
+        "text": "Middle School math sequence is in a flipbook curriculum guide that could not be read as text.",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Girls' school; no boys' teams.",
+        "source": "https://www.harpethhall.org/athletics/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Choir, orchestra, modern band, dance (ballet, jazz, modern, tap, hip-hop), mainstage theater plus a musical staged with Montgomery Bell Academy, and visual arts through AP Art & Design. Scholastic 2025-26: 25 regional art awards with two national gold medals; 58 regional writing awards.",
+        "source": "https://www.harpethhall.org/arts"
+      },
+      "highlights": "Girls' day school (grades 5-12) with a three-week January Winterim term and an Honors STEM research course run with Vanderbilt.",
+      "sources": [
+        {
+          "label": "Harpeth Hall School Profile 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1787244708/harpeth/imac2qzoo4akswnmveh5/2026-2027HarpethHallSchoolProfile.pdf"
+        },
+        {
+          "label": "Harpeth Hall college enrollment 2023-2026 (acceptances, matriculations in bold)",
+          "url": "https://www.harpethhall.org/fs/pages/5356"
+        },
+        {
+          "label": "Harpeth Hall tuition 2026-27",
+          "url": "https://www.harpethhall.org/admission/tuition-and-financial-aid"
+        },
+        {
+          "label": "Harpeth Hall About (class size, ratio)",
+          "url": "https://www.harpethhall.org/about"
+        },
+        {
+          "label": "Harpeth Hall teams",
+          "url": "https://www.harpethhall.org/athletics/teams"
+        },
+        {
+          "label": "Harpeth Hall arts",
+          "url": "https://www.harpethhall.org/arts"
+        },
+        {
+          "label": "Harpeth Hall: additional online courses (One Schoolhouse)",
+          "url": "https://www.harpethhall.org/academics/upper-school/p/~board/upper-school/post/additional-online-courses"
+        },
+        {
+          "label": "Harpeth Hall Upper School academics",
+          "url": "https://www.harpethhall.org/academics/upper-school"
+        },
+        {
+          "label": "Stacker: Best private high schools in Tennessee (Niche 2027 rankings, Sep 29, 2026)",
+          "url": "https://stacker.com/tennessee/best-private-high-schools-tennessee"
+        },
+        {
+          "label": "Harpeth Hall: eight National Merit Semifinalists, seven Commended (Oct 14, 2025)",
+          "url": "https://www.harpethhall.org/news/details/~board/news/post/from-boundless-curiosity-to-achievement-harpeth-hall-students-earn-national-merit-distinction"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.nationalMerit: count 8 kept but re-sourced to the school's semifinalist announcement (the researcher had inferred it from the profile's Finalists line); text updated"
+        ],
+        "confirmed": [
+          "hsm (Harvard and Stanford bold = matriculation; MIT absent)",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "math (Differential Equations and Multivariable via One Schoolhouse named on the school's page; Honors Multivariable in profile)",
+          "volleyball",
+          "arts",
+          "grades",
+          "gender",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "state": "TN",
+      "id": "tn-merrol-hyde-magnet-school",
+      "name": "Merrol Hyde Magnet School",
+      "city": "Hendersonville",
+      "metro": "Nashville",
+      "website": "https://mhm.sumnerschools.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "K-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Sumner County academic magnet with academic requirements to enroll (Tennessean). Exact criteria not read.",
+      "enrollment": 670,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": 0,
+        "year": "2026-27",
+        "note": "Public school; no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No published Harvard / Stanford / MIT counts found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": null,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": null,
+        "actAvg": 30.2,
+        "nationalMerit": null,
+        "apCount": 21,
+        "nicheGrade": null,
+        "nicheRank": "#15 Best Public High School in Tennessee (Niche 2025, via the Tennessean)",
+        "usNewsRank": "#39 National, #3 in Tennessee (2025-26)",
+        "text": "Level 5 on US News: #39 nationally in the 2025-26 edition (Tennessean); the 2026-27 rank was not found. The newest ACT figure on the school's site is an average of 30.2 for the class of 2021, which is dated. 21 AP courses are listed, five of them through the state's online AP Access for All program."
+      },
+      "math": {
+        "level": 2,
+        "courses": "Honors Calculus, AP Calculus AB, AP Calculus BC, plus statistics including Dual Enrollment Statistics (MTSU Math 1530). AP Calculus BC is the highest course in the 2026-27 catalog.",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1773755710/sumnerschoolsorg/sumnerschoolsorg/jw5jm30dqihuodvj08jc/MHMS_26-27_Course_Catalog.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "The school says middle school students earn high school credit in Algebra. Whether geometry is available in 8th grade was not found.",
+        "source": "https://mhm.sumnerschools.org/academics"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the school's sanctioned-sports and club-team pages list volleyball for girls only (middle and high school) and no boys' team. Not in the Tennessee Boys Volleyball Association directory.",
+        "source": "https://mhm.sumnerschools.org/athletics/sports-teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "2026-27 catalog: Visual Art I-IV, Theatre Arts I-IV (with required productions), Instrumental Music (Concert Band, with Mid-State and Concert Performance Assessment), guitar, Music Theory and AP Music Theory. Jazz Band and Wind Ensemble are listed among student organizations. No choir course appears in the catalog.",
+        "source": "https://resources.finalsite.net/images/v1773755710/sumnerschoolsorg/sumnerschoolsorg/jw5jm30dqihuodvj08jc/MHMS_26-27_Course_Catalog.pdf"
+      },
+      "highlights": "Small K-12 public magnet built on the Paideia seminar method; every high school student takes at least one AP course.",
+      "sources": [
+        {
+          "label": "Merrol Hyde: Academics",
+          "url": "https://mhm.sumnerschools.org/academics"
+        },
+        {
+          "label": "Merrol Hyde: AP programs",
+          "url": "https://mhm.sumnerschools.org/academics/ap-programs"
+        },
+        {
+          "label": "Merrol Hyde: sports teams",
+          "url": "https://mhm.sumnerschools.org/athletics/sports-teams"
+        },
+        {
+          "label": "Merrol Hyde: club teams",
+          "url": "https://mhm.sumnerschools.org/athletics/club-teams"
+        },
+        {
+          "label": "Tennessean via Yahoo: US News 2025-26 Tennessee ranks",
+          "url": "https://www.yahoo.com/news/articles/u-news-ranks-top-tennessee-100335153.html"
+        },
+        {
+          "label": "Tennessean via Yahoo: Niche 2025 top public high schools in Tennessee",
+          "url": "https://www.yahoo.com/news/articles/top-20-public-high-schools-100256399.html"
+        },
+        {
+          "label": "Public School Review: Merrol Hyde Magnet School (enrollment 670)",
+          "url": "https://www.publicschoolreview.com/merrol-hyde-magnet-school-profile"
+        },
+        {
+          "label": "Tennessee Boys Volleyball Association: directory of high schools with established boys volleyball teams (35 schools)",
+          "url": "https://www.tennesseeboysvolleyballassociation.com/programs/high-school"
+        },
+        {
+          "label": "Merrol Hyde: Course Catalog 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1773755710/sumnerschoolsorg/sumnerschoolsorg/jw5jm30dqihuodvj08jc/MHMS_26-27_Course_Catalog.pdf"
+        },
+        {
+          "label": "Merrol Hyde: clubs and organizations",
+          "url": "https://mhm.sumnerschools.org/student-life/clubs-and-organizations"
+        }
+      ],
+      "dated": [
+        "usNewsRank",
+        "nicheRank",
+        "actAvg"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "math.courses: noted that level 2 comes from the AP list (AP Calculus BC confirmed), no full catalog was found",
+          "2026-12-31: arts level null -> 2 from the 2026-27 course catalog; math level 2 now confirmed as the ceiling by the same catalog"
+        ],
+        "confirmed": [
+          "academics.usNewsRank (2025-26)",
+          "academics.nicheRank",
+          "academics.actAvg (class of 2021, dated)",
+          "academics.apCount",
+          "academics.level",
+          "math8",
+          "volleyball",
+          "enrollment",
+          "tuition",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "state": "TN",
+      "id": "tn-st-marys-episcopal-school",
+      "name": "St. Mary's Episcopal School",
+      "city": "Memphis",
+      "metro": "Memphis",
+      "website": "https://www.stmarysschool.org",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Girls",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 783,
+      "enrollmentHS": 252,
+      "gradClassSize": 70,
+      "tuition": {
+        "day": 28800,
+        "boarding": null,
+        "lower": 21500,
+        "year": "2026-27",
+        "note": "Grades 9-12 $28,800; grades 6-8 $28,400; Senior Kindergarten $21,500. Required meal plan ($1,265-$1,500) and activity fees are extra. Enrollment starts at age 2."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": null,
+        "window": "2023-26",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Floors only. The 2026-27 profile's 'College Acceptances - Classes of 2023-2026' list bolds colleges with at least one matriculated student and gives no counts. Harvard and Stanford are both bold. MIT does not appear on the acceptance list; the list is not stated to be complete, so it is left null.",
+        "source": "https://resources.finalsite.net/images/v1787151229/stmaryses/mxs8gkcueaiuggjmiiy8/2026-27CollegeProfile.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": null,
+          "year": 2026,
+          "source": "https://resources.finalsite.net/images/v1787151229/stmaryses/mxs8gkcueaiuggjmiiy8/2026-27CollegeProfile.pdf"
+        },
+        "apCount": 22,
+        "nicheGrade": "A+",
+        "nicheRank": "#5 Best Private High School in Tennessee (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (state top 10, #5 private in Tennessee, 2027). The 2026-27 profile gives the Class of 2026 (70 graduates) a middle-50% ACT composite of 27-32, no averages, and 5 National Merit Finalists plus 7 Commended; the number of semifinalists is not published, so it is left null. 494 AP exams in 22 subjects, 90% scored 3 or higher; 22 AP courses appear in the profile's course list. The 6:1 ratio is the Upper School figure."
+      },
+      "math": {
+        "level": 5,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Introduction to Proof Based Math (grade 12, after or alongside AP Calculus; proof methods in the first semester, then group theory through quotient groups and the Fundamental Homomorphism Theorem; receives AP quality points). No multivariable calculus or linear algebra course is listed.",
+        "via": null,
+        "source": "https://cdnm.heyzine.com/files/uploaded/v3/82932969652973534940cb1e93b957fe8ea0d949.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Middle School math sequence not found on the pages opened.",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Girls' school; no boys' teams.",
+        "source": "https://www.stmarysschool.org/athletics/sports"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert choir, concert band, auditioned chamber ensemble, musical theater practicum, acting, studio art through AP Art and Design, photography; a Fine Arts Scholars diploma distinction with a capstone.",
+        "source": "https://resources.finalsite.net/images/v1787151229/stmaryses/mxs8gkcueaiuggjmiiy8/2026-27CollegeProfile.pdf"
+      },
+      "highlights": "Memphis girls' school (age 2 through grade 12) and charter member of the Online School for Girls / One Schoolhouse; offers a year-long proof-based math course covering introductory group theory beyond AP Calculus.",
+      "sources": [
+        {
+          "label": "St. Mary's 2026-27 College Profile (PDF)",
+          "url": "https://resources.finalsite.net/images/v1787151229/stmaryses/mxs8gkcueaiuggjmiiy8/2026-27CollegeProfile.pdf"
+        },
+        {
+          "label": "St. Mary's 2026-27 tuition schedule (PDF)",
+          "url": "https://resources.finalsite.net/images/v1768400575/stmaryses/stmaryses/bknhn9wmtphaplieryrc/2026-2027Tuition.pdf"
+        },
+        {
+          "label": "St. Mary's college counseling",
+          "url": "https://www.stmarysschool.org/academics/college-counseling"
+        },
+        {
+          "label": "St. Mary's sports",
+          "url": "https://www.stmarysschool.org/athletics/sports"
+        },
+        {
+          "label": "St. Mary's Upper School",
+          "url": "https://www.stmarysschool.org/academics/upper-school"
+        },
+        {
+          "label": "St. Mary's signature programs (arts)",
+          "url": "https://www.stmarysschool.org/academics/signature-programs"
+        },
+        {
+          "label": "Stacker: Best private high schools in Tennessee (Niche 2027 rankings, Sep 29, 2026)",
+          "url": "https://stacker.com/tennessee/best-private-high-schools-tennessee"
+        },
+        {
+          "label": "St. Mary's Upper School Course Guide (PDF behind the flipbook on the Course Guide page; lists 2026-2027 One Schoolhouse courses)",
+          "url": "https://cdnm.heyzine.com/files/uploaded/v3/82932969652973534940cb1e93b957fe8ea0d949.pdf"
+        },
+        {
+          "label": "St. Mary's Upper School Course Guide page",
+          "url": "https://www.stmarysschool.org/fs/pages/1931"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "academics.nationalMerit.semifinalists: 5 -> null (the profile publishes 5 Finalists; no semifinalist count was found)",
+          "math.level: 3 -> 5 and source changed to the course guide: Introduction to Proof Based Math is a proof-based course whose second semester is group theory (abstract algebra), which the rubric names under level 5; note the school lists no multivariable or linear algebra course"
+        ],
+        "confirmed": [
+          "hsm (Harvard and Stanford bold = matriculation; MIT absent)",
+          "tuition",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.level",
+          "volleyball",
+          "arts",
+          "grades",
+          "gender",
+          "hasHS/hasMS/hasES",
+          "highlights"
+        ]
+      }
+    },
+    {
+      "state": "TN",
+      "id": "tn-ensworth-school",
+      "name": "The Ensworth School",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "website": "https://www.ensworth.com",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "K-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1258,
+      "enrollmentHS": null,
+      "gradClassSize": 123,
+      "tuition": {
+        "day": 39100,
+        "boarding": null,
+        "lower": 30680,
+        "year": "2026-27",
+        "note": "High School $39,100 plus $4,840 required ancillary fees; Middle School $36,040 plus $4,240; Lower School (K-5) $30,680 plus $2,430."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": 1,
+        "mit": null,
+        "window": "2022-25",
+        "years": 4,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Floor only. The school's 'College Matriculation 2022-2025' map names colleges without counts: Stanford is on it (at least 1). Harvard and MIT are not on the map, but the map does not claim to be complete, so they are null rather than 0. For reference, PolarisList (Tennessean, May 2025) reports Harvard 0, MIT 0 and Princeton 5 enrollments for the classes of 2021-24, a different window. Class of 2026 destinations are not yet on the page.",
+        "source": "https://resources.finalsite.net/images/v1757426606/ensworthcom/usb8s9cnd6d6ks02qrkf/CollegeMaptvad2025.png"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 3,
+          "year": 2026,
+          "source": "https://www.ensworth.com/post-details-dbpp/~board/high-school-academics/post/three-ensworth-seniors-named-national-merit-semifinalists"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Private High School in Tennessee (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (state top 10, #4 private in Tennessee, 2027). The school publishes test scores only for students in its 'most demanding' curriculum (Class of 2027 ACT median 33, quartiles 31-34), not for the whole class, so no average is recorded. Three National Merit semifinalists in the Class of 2026 of 123. 99% of AP scores were 3 or higher. Total enrollment (1,258) and the 8:1 ratio are the school's own At a Glance figures (Niche via Stacker lists 1,280 and 5:1)."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Computer Science A, Advanced Topics in Mathematics (post-AP; content not specified)",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1789482899/ensworthcom/cb7f0zvinwfneiyjn2df/CollegeProfile_2026.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Middle School math has multiple levels placed by readiness; the specific 8th-grade courses were not found.",
+        "source": "https://www.ensworth.com/academics/middleschool"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the school's high school team list has Volleyball Varsity only in the fall (girls' season) and no boys' volleyball among spring teams. Not in the Tennessee Boys Volleyball Association directory.",
+        "source": "https://www.ensworth.com/athletics/teams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Theater, instrumental and vocal ensembles, dance including a Dance Company and School of Dance, and visual arts (studio art, ceramics, sculpture).",
+        "source": "https://www.ensworth.com/arts"
+      },
+      "highlights": "Coed K-12 day school on two Nashville campuses that teaches high school classes by the Harkness method and requires a senior Capstone.",
+      "sources": [
+        {
+          "label": "Ensworth College Profile 2026-27 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1789482899/ensworthcom/cb7f0zvinwfneiyjn2df/CollegeProfile_2026.pdf"
+        },
+        {
+          "label": "Ensworth College Matriculation 2022-2025 map (image)",
+          "url": "https://resources.finalsite.net/images/v1757426606/ensworthcom/usb8s9cnd6d6ks02qrkf/CollegeMaptvad2025.png"
+        },
+        {
+          "label": "Ensworth acceptances and matriculations page",
+          "url": "https://www.ensworth.com/fs/pages/506"
+        },
+        {
+          "label": "Ensworth tuition 2026-27",
+          "url": "https://www.ensworth.com/admission/tuition-financial-aid"
+        },
+        {
+          "label": "Ensworth teams",
+          "url": "https://www.ensworth.com/athletics/teams"
+        },
+        {
+          "label": "Ensworth arts",
+          "url": "https://www.ensworth.com/arts"
+        },
+        {
+          "label": "Ensworth high school mathematics",
+          "url": "https://www.ensworth.com/academics/highschool/curriculum/math"
+        },
+        {
+          "label": "Ensworth About (8:1 ratio)",
+          "url": "https://www.ensworth.com/about"
+        },
+        {
+          "label": "Ensworth: three seniors named National Merit semifinalists (Class of 2026)",
+          "url": "https://www.ensworth.com/post-details-dbpp/~board/high-school-academics/post/three-ensworth-seniors-named-national-merit-semifinalists"
+        },
+        {
+          "label": "Tennessean via Yahoo: PolarisList Harvard/Princeton/MIT counts, classes 2021-24",
+          "url": "https://www.yahoo.com/news/top-five-tennessee-high-schools-100210116.html"
+        },
+        {
+          "label": "Stacker: Best private high schools in Tennessee (Niche 2027 rankings, Sep 29, 2026)",
+          "url": "https://stacker.com/tennessee/best-private-high-schools-tennessee"
+        },
+        {
+          "label": "Tennessee Boys Volleyball Association: directory of high schools with established boys volleyball teams (35 schools)",
+          "url": "https://www.tennesseeboysvolleyballassociation.com/programs/high-school"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-30",
+        "changes": [
+          "enrollment: 1280 (Niche via Stacker) -> 1258 (school's own About page)",
+          "hsm.harvard: 0 -> null and hsm.mit: 0 -> null (absent from a 2022-25 map that does not claim to be complete; the PolarisList zeros cover a different window, 2021-24, and are kept in the note)",
+          "arts.text: trimmed to items seen on the arts page and profile"
+        ],
+        "confirmed": [
+          "hsm.stanford (on the 2022-2025 matriculation map, floor)",
+          "tuition",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "volleyball",
+          "grades",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    }
+  ]
+}
