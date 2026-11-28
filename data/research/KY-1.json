@@ -1,0 +1,1578 @@
+{
+ "state": "KY",
+ "part": 1,
+ "schools": [
+  {
+   "id": "ky-gatton-academy",
+   "name": "The Gatton Academy of Mathematics and Science in Kentucky",
+   "state": "KY",
+   "city": "Bowling Green",
+   "metro": "Bowling Green",
+   "website": "https://www.wku.edu/academy",
+   "control": "public",
+   "kind": "State residential",
+   "religion": null,
+   "grades": "11-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "boarding",
+   "selective": "Statewide application in 10th grade (ACT/SAT, grades, essays, recommendations, interview); about 30% of applicants who start the application are accepted, roughly 95 students a year.",
+   "enrollment": 191,
+   "enrollmentHS": 191,
+   "gradClassSize": 94,
+   "tuition": {
+    "day": 0,
+    "boarding": 0,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public state academy. The academy's FAQ says the Commonwealth of Kentucky pays tuition, fees, housing and meal plans; books, study abroad and travel are not covered."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": null,
+    "mit": 3,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList (third-party data source, not the school) 'Last 4 Years': Harvard 0, Princeton 2, MIT 3. It organizes data by college graduation year, so college classes 2023-2026 are roughly high school classes of 2019-2022. It does not track Stanford and says its dataset is about 87% complete, so these may be undercounts. The academy's own \"By the Numbers 2008-2025\" sheet gives no counts, but lists colleges attended by all alumni in order of frequency (MIT 6th, Stanford 18th, Harvard 41st) and its applicants' five-year acceptance rates (MIT 19.54%, Stanford 6.02%, Harvard 2.15%).",
+    "source": "https://www.polarislist.com/schools/ky/carol-martin-gatton-academy-178101"
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": 30,
+    "note": "School profile 2026-27: \"approximately 30% of applicants who start the application process are accepted\".",
+    "source": "https://www.wku.edu/academy/about/26_27_school_profile.pdf"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 16,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Kentucky (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from National Merit: 16 semifinalists in the 2027 program (official NMSC Kentucky list) out of 94 seniors, 17%. The 2026-27 profile reports 21 semifinalists in 2025-26 and a class of 2027 ACT average of 30 (middle 50% 28-32, SAT scores converted to ACT). No AP courses: all coursework is WKU college courses. US News rank not found; Niche pages were not reachable, so the state rank is from Stacker's list of Niche 2027 rankings."
+   },
+   "math": {
+    "level": 4,
+    "courses": "WKU MATH 136 Calculus I, MATH 137 Calculus II, MATH 237 Multivariable Calculus, MATH 307 Introduction to Linear Algebra (core sequence; math is also listed as a STEM elective area, specific upper-level courses not listed in the profile).",
+    "via": "Western Kentucky University courses taught by university faculty (the whole Gatton curriculum)",
+    "source": "https://www.wku.edu/academy/about/26_27_school_profile.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No interscholastic teams: the school profile states \"Gatton students may not participate in KHSAA sports.\"",
+    "source": "https://www.wku.edu/academy/about/26_27_school_profile.pdf"
+   },
+   "arts": {
+    "level": null,
+    "text": "No arts program description found on the academy pages opened; students take WKU courses.",
+    "source": null
+   },
+   "highlights": "Two-year residential STEM academy on the Western Kentucky University campus; students graduate with a high school diploma and an associate degree.",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://www.wku.edu/academy/about/26_27_school_profile.pdf"
+    },
+    {
+     "label": "College profile 2024-25 (PDF)",
+     "url": "https://wku.edu/academy/about/college_profile_20242025.pdf"
+    },
+    {
+     "label": "By the Numbers 2008-2025 (PDF, updated Oct 1, 2025)",
+     "url": "https://www.wku.edu/academy/alumni/bythenumbers2026.pdf"
+    },
+    {
+     "label": "About The Gatton Academy",
+     "url": "https://www.wku.edu/academy/about/"
+    },
+    {
+     "label": "NMSC 2027 Kentucky semifinalists (PDF mirror)",
+     "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Stacker: best public high schools in Kentucky (Niche 2027)",
+     "url": "https://stacker.com/stories/kentucky/best-public-high-schools-kentucky"
+    },
+    {
+     "label": "PolarisList school page",
+     "url": "https://www.polarislist.com/schools/ky/carol-martin-gatton-academy-178101"
+    },
+    {
+     "label": "PolarisList methodology",
+     "url": "https://www.polarislist.com/methodology"
+    },
+    {
+     "label": "Gatton FAQ: cost",
+     "url": "https://www.wku.edu/academy/admissions/faq.php"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm: filled Harvard 0 and MIT 3 from PolarisList (college classes 2023-26); Stanford stays null",
+     "tuition.boarding: null to 0, FAQ says the state pays housing and meals"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "admitRate",
+     "academics.level",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "gender",
+     "boarding",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "ky-dupont-manual-high-school",
+   "name": "duPont Manual High School",
+   "state": "KY",
+   "city": "Louisville",
+   "metro": "Louisville",
+   "website": "https://www.dupontmanual.com",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "All-magnet school (five magnets, including the Youth Performing Arts School); competitive admission on grades, test scores, essays, recommendations, portfolios and auditions. Admit rate 28% per the school profile.",
+   "enrollment": 1921,
+   "enrollmentHS": 1921,
+   "gradClassSize": 468,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public magnet school, no tuition."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": 6,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList (third-party data source, not the school) 'Last 4 Years': Harvard 1, Princeton 0, MIT 6. It organizes data by college graduation year, so college classes 2023-2026 are roughly high school classes of 2019-2022. It does not track Stanford and says its dataset is about 87% complete, so these may be undercounts. The school's 2025-26 profile lists Harvard, Stanford and MIT under \"College Placement\" without counts or years.",
+    "source": "https://www.polarislist.com/schools/ky/dupont-manual-high-school-157998"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": 28,
+    "note": "School profile 2025-26: \"Admit rate: 28%\". The JCPS data book shows 946 magnet applications for 2025-26.",
+    "source": "https://drive.google.com/file/d/1fjHM3A4v34G1bSawqKiFzRF19_M8i5Ok/view"
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1289,
+    "actAvg": 26.1,
+    "nationalMerit": {
+     "semifinalists": 43,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 30,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Kentucky (Niche 2027, via Stacker)",
+    "usNewsRank": "#65 National, #1 in Kentucky (2026-27)",
+    "text": "Level from US News 2026-27: #65 nationally and #1 in Kentucky (archived US News page). School profile, class of 2025: ACT composite 26.1, SAT 1289; 30 AP courses, and in 2025 1,173 students took 2,492 AP exams with 92% scoring 3 or higher. 43 National Merit semifinalists in the 2027 program (NMSC list), the most in Kentucky; 26 in the class of 2025. Niche pages were not reachable; the state rank is from Stacker. The JCPS data book gives different averages for 2024-25: SAT 1349, grade 12 ACT 25.6."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Honors Calculus, MST Discrete Math (MST magnet students only; set theory, induction, graph theory; prerequisite calculus, may be concurrent; described as a course for students who have exhausted the school's math offerings). Selected seniors can also take courses on the University of Louisville campus (courses not specified).",
+    "via": null,
+    "source": "https://docs.google.com/document/d/e/2PACX-1vTQnThwbPHMpmS1wDaH_kv7n1TrLjf32wgVojuJEAJVLqqmk1UUdpLg1_apUXaYbJ2lUQDlS5YJfmed/pub"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Fields boys varsity and junior varsity volleyball teams (school teams list on ArbiterLive). Did not appear in the 16-team KHSAA state tournament brackets of 2025 or 2026.",
+    "source": "https://www.arbiterlive.com/Teams?entityId=6224"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Houses the Youth Performing Arts School (audition magnet with nine majors: band, dance, design and production, guitar, musical theatre, orchestra, piano, theatre, vocal music; 886-seat proscenium theater plus an experimental theater) and a Visual Arts magnet with an exhibition gallery and nine studio areas.",
+    "source": "https://drive.google.com/file/d/1fjHM3A4v34G1bSawqKiFzRF19_M8i5Ok/view"
+   },
+   "highlights": "Louisville's all-magnet public high school with five selective magnets, including Math/Science/Technology and the Youth Performing Arts School.",
+   "sources": [
+    {
+     "label": "School profile 2025-26 (PDF, linked as \"School Profile 2026\")",
+     "url": "https://drive.google.com/file/d/1fjHM3A4v34G1bSawqKiFzRF19_M8i5Ok/view"
+    },
+    {
+     "label": "Manual counseling site",
+     "url": "https://sites.google.com/jefferson.kyschools.us/dupontmanualcounseling/home"
+    },
+    {
+     "label": "Mathematics course descriptions 2026-27",
+     "url": "https://docs.google.com/document/d/e/2PACX-1vTQnThwbPHMpmS1wDaH_kv7n1TrLjf32wgVojuJEAJVLqqmk1UUdpLg1_apUXaYbJ2lUQDlS5YJfmed/pub"
+    },
+    {
+     "label": "Class scheduling for 2026-27",
+     "url": "https://sites.google.com/jefferson.kyschools.us/dupontmanualcounseling/class-scheduling-for-26-27"
+    },
+    {
+     "label": "Magnet programs",
+     "url": "https://www.dupontmanual.com/magnets.html"
+    },
+    {
+     "label": "JCPS 2025-26 data book: duPont Manual (PDF)",
+     "url": "https://assessment.jefferson.kyschools.us/publicdatasets/IDB/2026/Data%20Book_Dupont%20Manual%20High.pdf"
+    },
+    {
+     "label": "US News 2026-27 school page (archived Dec 6, 2026)",
+     "url": "https://web.archive.org/web/20261206093502/https://www.usnews.com/education/best-high-schools/kentucky/districts/jefferson-county-public-schools/dupont-manual-high-school-8332"
+    },
+    {
+     "label": "US News 2026-27 Kentucky rankings (archived Dec 1, 2026)",
+     "url": "https://web.archive.org/web/20261201032306/https://www.usnews.com/education/best-high-schools/kentucky/rankings"
+    },
+    {
+     "label": "ArbiterLive teams list",
+     "url": "https://www.arbiterlive.com/Teams?entityId=6224"
+    },
+    {
+     "label": "KHSAA 2025 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2025/statebracketboys.pdf"
+    },
+    {
+     "label": "KHSAA 2026 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2026/statebracketboys.pdf"
+    },
+    {
+     "label": "NMSC 2027 Kentucky semifinalists (PDF mirror)",
+     "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Stacker: best public high schools in Kentucky (Niche 2027)",
+     "url": "https://stacker.com/stories/kentucky/best-public-high-schools-kentucky"
+    },
+    {
+     "label": "PolarisList school page",
+     "url": "https://www.polarislist.com/schools/ky/dupont-manual-high-school-157998"
+    },
+    {
+     "label": "PolarisList methodology",
+     "url": "https://www.polarislist.com/methodology"
+    }
+   ],
+   "dated": [
+    "hsm",
+    "gradClassSize"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm: filled Harvard 1 and MIT 6 from PolarisList (college classes 2023-26)",
+     "gradClassSize: filled 468 (12th grade enrollment on the archived US News 2026-27 page, prior-year data)",
+     "math: clarified the Discrete Math prerequisite; level 3 kept",
+     "academics: noted that JCPS reports a different SAT average (1349)"
+    ],
+    "confirmed": [
+     "enrollment",
+     "studentTeacherRatio",
+     "admitRate",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "ky-paul-laurence-dunbar-high-school",
+   "name": "Paul Laurence Dunbar High School",
+   "state": "KY",
+   "city": "Lexington",
+   "metro": "Lexington",
+   "website": "https://pld.fcps.net",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Fayette County high school. Also houses the Math, Science and Technology Center (MSTC), a selective districtwide gifted program admitting 60-75 students a year by application.",
+   "enrollment": 1702,
+   "enrollmentHS": 1702,
+   "gradClassSize": 400,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": 3,
+    "stanford": null,
+    "mit": 4,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList (third-party data source, not the school) 'Last 4 Years': Harvard 3, Princeton 2, MIT 4. It organizes data by college graduation year, so college classes 2023-2026 are roughly high school classes of 2019-2022. It does not track Stanford and says its dataset is about 87% complete, so these may be undercounts. The 2026-27 school profile's \"Class of 2026 Matriculation\" list, without counts, does not include Harvard, Stanford or MIT; it does not state that it is complete.",
+    "source": "https://www.polarislist.com/schools/ky/paul-laurence-dunbar-high-school-167152"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned school; MSTC admits 60-75 students a year, rate not published.",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 29,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 29,
+    "nicheGrade": "A",
+    "nicheRank": "#4 Best Public High School in Kentucky (Niche 2027, via Stacker)",
+    "usNewsRank": "#21 in Kentucky (2025-26, via Lexington Herald-Leader; 2026-27 rank not found)",
+    "text": "Level from Niche: #4 public high school in Kentucky (2027, via Stacker). 29 National Merit semifinalists in the 2027 program (NMSC list), about 7% of the 400 seniors; the 2026-27 profile reports 23 semifinalists and 22 finalists in the class of 2026 (450 graduates). In May 2026, 541 students took 1,463 AP exams in 29 subjects and 84% scored 3 or higher. No school-wide SAT or ACT average is published in the profile."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics school-wide; MSTC Multivariable Calculus/Differential Equations and MSTC Linear Algebra/Discrete Math (open to students in the selective MSTC program only).",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1XLLNJ4DuZwMBSZvBLOt-k3Gn703OweW8/view"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Qualified for the 16-team 2026 KHSAA state tournament (13-10 entering; lost 3-0 at St. Xavier in the first round). Boys volleyball is listed among the school's sports.",
+    "source": "https://khsaa.org/volleyball/boys/2026/statebracketboys.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Scheduling booklet lists Concert, Symphonic and Jazz Band, four orchestras, four choirs, theatre and musical theatre courses, and AP 2-D Art/Drawing and AP Music Theory; the profile cites programs in visual arts, theatre and music.",
+    "source": "https://drive.google.com/file/d/1FL4betorrd4UKizY3K7Dr0PVRtnG71fE/view"
+   },
+   "highlights": "Home of the Math, Science and Technology Center, whose students complete a 360-hour mentored research project.",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://drive.google.com/file/d/1XLLNJ4DuZwMBSZvBLOt-k3Gn703OweW8/view"
+    },
+    {
+     "label": "Counseling site: school profile page",
+     "url": "https://sites.google.com/fayette.kyschools.us/pldguidance/school-profile"
+    },
+    {
+     "label": "The MSTC Experience",
+     "url": "https://sites.google.com/fayette.kyschools.us/mstc/the-mstc-experience"
+    },
+    {
+     "label": "MSTC page",
+     "url": "https://pld.fcps.net/mstc"
+    },
+    {
+     "label": "2027-28 scheduling booklet (PDF)",
+     "url": "https://drive.google.com/file/d/1FL4betorrd4UKizY3K7Dr0PVRtnG71fE/view"
+    },
+    {
+     "label": "Scheduling 2027-2028",
+     "url": "https://sites.google.com/fayette.kyschools.us/pldguidance/scheduling-2027-2028"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://pld.fcps.net/athletics"
+    },
+    {
+     "label": "KHSAA 2026 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2026/statebracketboys.pdf"
+    },
+    {
+     "label": "NMSC 2027 Kentucky semifinalists (PDF mirror)",
+     "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Stacker: best public high schools in Kentucky (Niche 2027)",
+     "url": "https://stacker.com/stories/kentucky/best-public-high-schools-kentucky"
+    },
+    {
+     "label": "Herald-Leader via Yahoo: US News 2025-26 Kentucky top 25",
+     "url": "https://www.yahoo.com/news/articles/fcps-ranks-among-us-news-143902996.html"
+    },
+    {
+     "label": "PolarisList school page",
+     "url": "https://www.polarislist.com/schools/ky/paul-laurence-dunbar-high-school-167152"
+    },
+    {
+     "label": "PolarisList methodology",
+     "url": "https://www.polarislist.com/methodology"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm: replaced 0/0/0 (one class, inferred from absence on a list not stated to be complete) with PolarisList Harvard 3, MIT 4; Stanford null"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "ky-kentucky-country-day-school",
+   "name": "Kentucky Country Day School",
+   "state": "KY",
+   "city": "Louisville",
+   "metro": "Louisville",
+   "website": "https://www.kcd.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "JK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 871,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 31500,
+    "boarding": null,
+    "lower": 21500,
+    "year": "2026-27",
+    "note": "Grades 9-12 $31,500; grades 5-8 $30,600; grades 1-4 $27,400; kindergarten $21,500; junior kindergarten $17,500. Includes lunch and laptops; books (grades 5-12) and transportation are extra."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2021-25",
+    "years": 5,
+    "kind": "admit",
+    "floor": false,
+    "note": "The school's list of colleges that accepted members of the classes of 2021-2025 (matriculations in bold) does not include Harvard, Stanford or MIT. The list has 323 entries, matching the 323 colleges the 2025-26 profile says accepted those classes, so it is complete.",
+    "source": "https://www.kcd.org/academics/upper-school-grades-9-12/acceptance-and-matriculation"
+   },
+   "classSize": 16,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 19,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Kentucky (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from Niche: #1 private high school in Kentucky (2027, via Stacker). The school publishes no SAT or ACT averages in its profile. 19 AP courses; in 2025-26, 175 students took 369 AP exams and 89% scored 3 or higher. 3 National Merit semifinalists in the 2027 program (NMSC list) and 7 in the 2026 program (school news)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multivariable Calculus (after AP Calculus BC).",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1KmLmYvanUElQRFexgc6NZnsYVDYrdh8465b6UUiSg8k/edit?usp=sharing"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The school's curriculum maps list \"Algebra 8\" and \"Algebra 8, Advanced\" (plus \"8th Grade Math\") as grade 8 math courses.",
+    "source": "http://kcd-public.rubiconatlas.org/all-public-curriculum/all-courses"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's teams page lists volleyball for girls only (varsity, JV, 7/8, 5/6, fall); no boys volleyball among the teams listed.",
+    "source": "https://www.kcd.org/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School Orchestra and Advanced Orchestra, Chorale and Select Choir, AP Music Theory, drama and KCD Theater, and visual arts including ceramics, photography, AP Studio Art and AP Art History.",
+    "source": "https://www.kcd.org/arts/music"
+   },
+   "highlights": "JK-12 day school on an 80-acre campus with a two-year Honors Program and a student-run philanthropy course.",
+   "sources": [
+    {
+     "label": "By the Numbers (2026-27)",
+     "url": "https://www.kcd.org/about/by-the-numbers"
+    },
+    {
+     "label": "Tuition & Financial Aid 2026-27",
+     "url": "https://www.kcd.org/admission/tuition--financial-aid"
+    },
+    {
+     "label": "Acceptance & Matriculation, classes of 2021-2025",
+     "url": "https://www.kcd.org/academics/upper-school-grades-9-12/acceptance-and-matriculation"
+    },
+    {
+     "label": "2025-26 Upper School profile (PDF)",
+     "url": "https://drive.google.com/file/d/1ZpUIhU1tPUjf8vs8B8OH6XPWdZElpX63/view"
+    },
+    {
+     "label": "2026-27 Upper School curriculum guide",
+     "url": "https://docs.google.com/document/d/1KmLmYvanUElQRFexgc6NZnsYVDYrdh8465b6UUiSg8k/edit?usp=sharing"
+    },
+    {
+     "label": "Curriculum maps: all courses",
+     "url": "http://kcd-public.rubiconatlas.org/all-public-curriculum/all-courses"
+    },
+    {
+     "label": "Athletics teams",
+     "url": "https://www.kcd.org/athletics/teams"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.kcd.org/arts/music"
+    },
+    {
+     "label": "Seven seniors named National Merit semifinalists (2026 program)",
+     "url": "https://www.kcd.org/news-detail?pk=1391100"
+    },
+    {
+     "label": "NMSC 2027 Kentucky semifinalists (PDF mirror)",
+     "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Stacker: best private high schools in Kentucky (Niche 2027)",
+     "url": "https://stacker.com/stories/kentucky/best-private-high-schools-kentucky"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm: zeros confirmed; list has 323 entries, equal to the profile's stated total, noted as complete"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "ky-louisville-collegiate-school",
+   "name": "Louisville Collegiate School",
+   "state": "KY",
+   "city": "Louisville",
+   "metro": "Louisville",
+   "website": "https://louisvillecollegiate.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "JK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 787,
+   "enrollmentHS": 261,
+   "gradClassSize": 74,
+   "tuition": {
+    "day": 30500,
+    "boarding": null,
+    "lower": 19725,
+    "year": "2026-27",
+    "note": "Grades 6-12 $30,500; grade 5 $29,525; grades 1-4 $26,650; kindergarten $19,725; junior kindergarten $15,800. Includes daily lunch and most fees."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "admit",
+    "floor": false,
+    "note": "The 2026-27 school profile lists the colleges that accepted graduates from 2022-2026; Harvard, Stanford and MIT are not on it (Yale, Brown, Cornell and Dartmouth are). They are also absent from the 2021-2025 list in the previous profile. The school's separate class of 2026 matriculation list does not include them either.",
+    "source": "http://louisvillecollegiate.org/wp-content/uploads/2026/10/LCS-School-Profile-26-27.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1303,
+    "actAvg": 28,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://louisvillecollegiate.org/students-recognized-as-national-merit-semifinalists/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Kentucky (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the SAT average: 672 EBRW + 631 Math = 1303, with ACT composite 28, shown for the class of 2026 in the 2026-27 profile (the same figures appear for the class of 2025 in the 2025-26 profile, so the year label may not have been refreshed). Also #3 private high school in Kentucky on Niche 2027 (via Stacker). National Merit 2022-2026: 28 semifinalists among 332 graduates. The school does not use the AP label; its AP Courses page lists 22 \"Advanced (AP-level) and college-level\" courses; in 2026, 125 students took 285 AP exams and 91% scored 3 or higher."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: Advanced Calculus AB, Advanced Calculus BC, Advanced Statistics, Multivariable Calculus. Through Global Online Academy, for credit: Linear Algebra, Number Theory, Game Theory.",
+    "via": "Multivariable Calculus taught on campus; Linear Algebra via Global Online Academy (online consortium)",
+    "source": "https://docs.google.com/document/d/1GtAeVLkyKQKQv5Fk1NxvbbOgP4WmlCT5XcIOGvejokc/edit?usp=sharing"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement not described on the pages found; the profile says the upper school sequence is \"based on placement from Middle School\".",
+    "source": "http://louisvillecollegiate.org/wp-content/uploads/2026/10/LCS-School-Profile-26-27.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's athletic programs page lists upper school volleyball only as a fall sport (the KHSAA girls season); the spring list, when KHSAA boys volleyball is played, is crew, lacrosse, tennis and track and field. The page does not label teams by gender.",
+    "source": "https://louisvillecollegiate.org/athletics/athletic-programs/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Strings Ensemble, Contemporary Instrumental Ensemble, Vocal Chorale Ensemble, theatre and musical productions, and studio art, photography, graphic design and digital art; more than 25 performances and shows a year. Two fine arts credits required.",
+    "source": "https://louisvillecollegiate.org/arts/"
+   },
+   "highlights": "JK-12 day school in Louisville's Highlands with a Global Citizens Program and membership in Global Online Academy.",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "http://louisvillecollegiate.org/wp-content/uploads/2026/10/LCS-School-Profile-26-27.pdf"
+    },
+    {
+     "label": "School profile 2025-26 (PDF)",
+     "url": "https://louisvillecollegiate.org/wp-content/uploads/2025/10/2025-26-School-Profile.pdf"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://louisvillecollegiate.org/admission/tuition/"
+    },
+    {
+     "label": "College Counseling (2026 matriculations)",
+     "url": "https://louisvillecollegiate.org/academics/upper-school/college-counseling/"
+    },
+    {
+     "label": "Athletic Programs",
+     "url": "https://louisvillecollegiate.org/athletics/athletic-programs/"
+    },
+    {
+     "label": "Arts",
+     "url": "https://louisvillecollegiate.org/arts/"
+    },
+    {
+     "label": "Music",
+     "url": "https://louisvillecollegiate.org/arts/music/"
+    },
+    {
+     "label": "National Merit semifinalists, Sept 11, 2026",
+     "url": "https://louisvillecollegiate.org/students-recognized-as-national-merit-semifinalists/"
+    },
+    {
+     "label": "NMSC 2027 Kentucky semifinalists (PDF mirror)",
+     "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Stacker: best private high schools in Kentucky (Niche 2027)",
+     "url": "https://stacker.com/stories/kentucky/best-private-high-schools-kentucky"
+    },
+    {
+     "label": "Upper School Course Catalog 2026-27",
+     "url": "https://docs.google.com/document/d/1GtAeVLkyKQKQv5Fk1NxvbbOgP4WmlCT5XcIOGvejokc/edit?usp=sharing"
+    },
+    {
+     "label": "AP Courses page",
+     "url": "https://louisvillecollegiate.org/ap-courses/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math: level 3 to 4; the 2026-27 course catalog offers Linear Algebra for credit through Global Online Academy on top of on-campus Multivariable Calculus",
+     "academics: added the published count of 22 Advanced courses to the text"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "ky-st-xavier-high-school",
+   "name": "St. Xavier High School",
+   "state": "KY",
+   "city": "Louisville",
+   "metro": "Louisville",
+   "website": "https://www.saintx.com",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Xaverian Brothers)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1116,
+   "enrollmentHS": 1116,
+   "gradClassSize": 272,
+   "tuition": {
+    "day": 17000,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition $17,000 plus $650 in annual fees ($400 technology, $250 activity); one-time and graduation fees and books are extra."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile and the class of 2026 summary give no college-by-college list; no Harvard, Stanford or MIT counts found.",
+    "source": null
+   },
+   "classSize": 18,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published; admission uses the STS placement exam.",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1145,
+    "actAvg": 24.5,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 32,
+    "nicheGrade": "A",
+    "nicheRank": "#9 Best Private High School in Kentucky (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from Niche: #9 private high school in Kentucky (2027, via Stacker). The 2026-27 profile reports 2025-26 averages of ACT 24.5 and SAT 578 EBRW + 567 Math (1145) across a non-selective range of programs (honors, academic and Excel tracks). 2025-26 AP: 290 candidates, 718 exams, 91% pass rate. 10 National Merit semifinalists in the 2027 program (NMSC list); the class of 2026 (235 graduates) had 6 finalists."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Calculus 3 (multivariable calculus, after BC), Linear Algebra (after BC).",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1768578323/saintxavier/tdtex5efppxjbuclxscp/StXCourseOfferingBook2026-271.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "KHSAA state champion in both seasons of the sanctioned sport: 2025 (3-0 over Henry Clay) and 2026 (3-0 over West Jessamine, finishing 30-0). The team page says it ranked No. 5 nationally in 2026. The school also lists 21 state titles from the pre-KHSAA club era, the last in 2024.",
+    "source": "https://khsaa.org/volleyball/boys/2026/statebracketboys.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Men's Choir, instrumental music, guitar/bass, percussion/keyboard and digital music courses, AP Music Theory; Lumen Theatre Company (plays, musicals, speech, improv); visual arts including ceramics, drawing/painting, sculpture, AP Studio Art and AP Art History; film and broadcasting.",
+    "source": "https://www.saintx.com/experience/arts"
+   },
+   "highlights": "Xaverian Brothers boys' school founded in 1864, five-time National Blue Ribbon School, and winner of both KHSAA boys' volleyball championships played so far.",
+   "sources": [
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787170344/saintxavier/zdruujasbnlamrzacbfh/2026-2027Profile2.pdf"
+    },
+    {
+     "label": "Course Offering Book 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1768578323/saintxavier/tdtex5efppxjbuclxscp/StXCourseOfferingBook2026-271.pdf"
+    },
+    {
+     "label": "Tuition & Value 2026-27",
+     "url": "https://www.saintx.com/admissions/tuition"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.saintx.com/experience/academics/college"
+    },
+    {
+     "label": "The Class of 2026 by the Numbers",
+     "url": "https://www.saintx.com/news/news-detail/~board/news/post/the-class-of-2026-by-the-numbers"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.saintx.com/experience/arts"
+    },
+    {
+     "label": "Champions & Legends",
+     "url": "https://www.saintx.com/experience/athletics/champions"
+    },
+    {
+     "label": "Varsity volleyball team page",
+     "url": "https://www.saintx.com/experience/athletics/teams-detail/~athletics-team-id/43"
+    },
+    {
+     "label": "KHSAA 2025 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2025/statebracketboys.pdf"
+    },
+    {
+     "label": "KHSAA 2026 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2026/statebracketboys.pdf"
+    },
+    {
+     "label": "NMSC 2027 Kentucky semifinalists (PDF mirror)",
+     "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Stacker: best private high schools in Kentucky (Niche 2027)",
+     "url": "https://stacker.com/stories/kentucky/best-private-high-schools-kentucky"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.apCount: 30 to 32, counted from the 2026-27 profile's AP list",
+     "volleyball: final record 30-0 and the school's stated No. 5 national rank added; unconfirmed freshman/JV team claim removed"
+    ],
+    "confirmed": [
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts",
+     "gender",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "ky-henry-clay-high-school",
+   "name": "Henry Clay High School",
+   "state": "KY",
+   "city": "Lexington",
+   "metro": "Lexington",
+   "website": "https://henryclay.fcps.net",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Fayette County high school. Also hosts the district's Liberal Arts Academy, a gifted program entered by application or by continuing from the middle school accelerated program.",
+   "enrollment": 1933,
+   "enrollmentHS": 1933,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": 1,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList (third-party data source, not the school) 'Last 4 Years': Harvard 1, Princeton 2, MIT 1. It organizes data by college graduation year, so college classes 2023-2026 are roughly high school classes of 2019-2022. It does not track Stanford and says its dataset is about 87% complete, so these may be undercounts. The school publishes no matriculation list that could be found.",
+    "source": "https://www.polarislist.com/schools/ky/henry-clay-high-school-160825"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned school.",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 29,
+    "nicheGrade": "A",
+    "nicheRank": "#8 Best Public High School in Kentucky (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,553 National, #13 in Kentucky (2026-27)",
+    "text": "Level from Niche: #8 public high school in Kentucky (2027, via Stacker). US News 2026-27 ranks it #13 in Kentucky and #1,553 nationally (archived US News page: graduation rate 94%, college readiness 33.2). 10 National Merit semifinalists in the 2027 program (NMSC list). 29 AP courses listed in the 2026-27 Program of Studies. No SAT/ACT averages found on the school site."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, Calculus I, AP Calculus AB, AP Calculus BC, AP Statistics; dual-credit math (courses not specified). Nothing beyond AP Calculus BC in the course directory.",
+    "via": null,
+    "source": "https://docs.google.com/document/d/10-XWhoT_8BUqRjPkzHW1RQii_reWONlh13GLwjx9zO8/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "KHSAA state runner-up in the inaugural 2025 season (single class): beat Powell County, Lafayette and South Warren before losing the final 3-0 to St. Xavier. Did not appear in the 2026 state bracket.",
+    "source": "https://khsaa.org/volleyball/boys/2025/statebracketboys.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Marching, concert and symphonic bands (KMEA district and state festivals), orchestra and chorus programs with their own sites, and an art department.",
+    "source": "https://henryclay.fcps.net/students/academics/band"
+   },
+   "highlights": "Lexington's oldest public high school, home of the district's Liberal Arts Academy gifted program and its only Army JROTC program.",
+   "sources": [
+    {
+     "label": "About the school",
+     "url": "https://henryclay.fcps.net/about-us/our-school/about-the-school"
+    },
+    {
+     "label": "Liberal Arts Academy",
+     "url": "https://henryclay.fcps.net/students/liberal-arts-academy"
+    },
+    {
+     "label": "Math department page",
+     "url": "https://henryclay.fcps.net/students/academics/math"
+    },
+    {
+     "label": "Band",
+     "url": "https://henryclay.fcps.net/students/academics/band"
+    },
+    {
+     "label": "HCHS Athletics",
+     "url": "https://www.hchsathletics.com/"
+    },
+    {
+     "label": "Henry Clay boys volleyball",
+     "url": "https://www.hchsathletics.com/boys-volleyball"
+    },
+    {
+     "label": "KHSAA 2025 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2025/statebracketboys.pdf"
+    },
+    {
+     "label": "KHSAA 2026 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2026/statebracketboys.pdf"
+    },
+    {
+     "label": "US News 2026-27 Kentucky rankings (archived Dec 1, 2026)",
+     "url": "https://web.archive.org/web/20261201032306/https://www.usnews.com/education/best-high-schools/kentucky/rankings"
+    },
+    {
+     "label": "NMSC 2027 Kentucky semifinalists (PDF mirror)",
+     "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Stacker: best public high schools in Kentucky (Niche 2027)",
+     "url": "https://stacker.com/stories/kentucky/best-public-high-schools-kentucky"
+    },
+    {
+     "label": "PolarisList school page",
+     "url": "https://www.polarislist.com/schools/ky/henry-clay-high-school-160825"
+    },
+    {
+     "label": "PolarisList methodology",
+     "url": "https://www.polarislist.com/methodology"
+    },
+    {
+     "label": "Student Support: Scheduling 2026-27",
+     "url": "https://sites.google.com/fayette.kyschools.us/hcstudentsupport/scheduling-2026-2027"
+    },
+    {
+     "label": "Course Directory",
+     "url": "https://docs.google.com/document/d/10-XWhoT_8BUqRjPkzHW1RQii_reWONlh13GLwjx9zO8/edit?usp=sharing"
+    },
+    {
+     "label": "Program of Studies 2026-27 (PDF)",
+     "url": "https://drive.google.com/file/d/1OgMcKVL1zNZ90apU5UvWXNzfTFQVdfu6/view?usp=sharing"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm: filled Harvard 1 and MIT 1 from PolarisList (college classes 2023-26)",
+     "math: null to level 2; course directory found, ceiling is AP Calculus BC",
+     "academics.apCount: filled 29 from the 2026-27 Program of Studies"
+    ],
+    "confirmed": [
+     "enrollment",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "volleyball",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ky-lafayette-high-school",
+   "name": "Lafayette High School",
+   "state": "KY",
+   "city": "Lexington",
+   "metro": "Lexington",
+   "website": "https://lafayette.fcps.net",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Fayette County high school. Also hosts the School for the Creative and Performing Arts (SCAPA, by districtwide audition) and a Pre-Engineering program.",
+   "enrollment": 2367,
+   "enrollmentHS": 2367,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No matriculation list found on the school or guidance sites; no Harvard, Stanford or MIT counts published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned school; SCAPA by audition.",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 11,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 30,
+    "nicheGrade": "A",
+    "nicheRank": "#7 Best Public High School in Kentucky (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,105 National, #9 in Kentucky (2026-27)",
+    "text": "Level from Niche: #7 public high school in Kentucky (2027, via Stacker). US News 2026-27 ranks it #9 in Kentucky and #1,105 nationally (archived US News page: graduation rate 97%, college readiness 42.1). 11 National Merit semifinalists in the 2027 program (NMSC list). 30 AP courses counted in the 2026-27 course directory. No SAT/ACT averages found on the school site."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, Adv Calculus 1, AP Calculus AB, AP Calculus BC, AP Statistics; dual-credit Math 150 and Math 170 (applied calculus) through Bluegrass Community & Technical College. Nothing beyond AP Calculus BC in the 2026-27 course directory.",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1zks6BRihipDVOmlNQAUdW65BtGJh9O5fn1z3oH6OwDQ/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 2,
+    "text": "Qualified for the 16-team 2025 KHSAA state tournament and reached the quarterfinals (won 3-1 at Pikeville, lost 3-1 to Henry Clay). Boys volleyball is listed among the school's spring sports. Did not appear in the 2026 state bracket.",
+    "source": "https://khsaa.org/volleyball/boys/2025/statebracketboys.pdf"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Home of SCAPA at Lafayette, the district's audition-based gifted arts program since 1992, with advanced classes in 10 areas: art, ballet, band, contemporary dance, guitar, theatre, technical theatre, literary arts, strings and voice. Course directory lists band, jazz band, four orchestras, four choirs and four levels of theatre.",
+    "source": "https://lafayette.fcps.net/about-us/scapa"
+   },
+   "highlights": "Large Lexington high school that houses the district's high school arts program (SCAPA) and a Pre-Engineering program.",
+   "sources": [
+    {
+     "label": "Course Directory 2026-27",
+     "url": "https://docs.google.com/document/d/1zks6BRihipDVOmlNQAUdW65BtGJh9O5fn1z3oH6OwDQ/edit?usp=sharing"
+    },
+    {
+     "label": "AP & Dual Credit course information",
+     "url": "https://docs.google.com/document/d/107xq1IM4sWGS829tM-F39f8_xzhflCmnv0l2dzTFntk/edit?usp=sharing"
+    },
+    {
+     "label": "SCAPA at Lafayette",
+     "url": "https://lafayette.fcps.net/about-us/scapa"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://lafayette.fcps.net/athletics/athletics-2023-2024"
+    },
+    {
+     "label": "Guidance: courses and programs",
+     "url": "https://sites.google.com/fayette.kyschools.us/lhs-guidance-office/home/courses-programs"
+    },
+    {
+     "label": "KHSAA 2025 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2025/statebracketboys.pdf"
+    },
+    {
+     "label": "KHSAA 2026 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2026/statebracketboys.pdf"
+    },
+    {
+     "label": "US News 2026-27 Kentucky rankings (archived Dec 1, 2026)",
+     "url": "https://web.archive.org/web/20261201032306/https://www.usnews.com/education/best-high-schools/kentucky/rankings"
+    },
+    {
+     "label": "NMSC 2027 Kentucky semifinalists (PDF mirror)",
+     "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Stacker: best public high schools in Kentucky (Niche 2027)",
+     "url": "https://stacker.com/stories/kentucky/best-public-high-schools-kentucky"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.apCount: filled 30, counted from the 2026-27 course directory"
+    ],
+    "confirmed": [
+     "enrollment",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "ky-north-oldham-high-school",
+   "name": "North Oldham High School",
+   "state": "KY",
+   "city": "Goshen",
+   "metro": "Louisville",
+   "website": "https://nohs.oldham.kyschools.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Oldham County high school.",
+   "enrollment": 963,
+   "enrollmentHS": 963,
+   "gradClassSize": 235,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": null,
+    "mit": 1,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList (third-party data source, not the school) 'Last 4 Years': Harvard 2, Princeton 0, MIT 1. It organizes data by college graduation year, so college classes 2023-2026 are roughly high school classes of 2019-2022. It does not track Stanford and says its dataset is about 87% complete, so these may be undercounts. The school profile's class of 2025 matriculation list, without counts, does not include Harvard, Stanford or MIT; it does not state that it is complete.",
+    "source": "https://www.polarislist.com/schools/ky/north-oldham-high-school-166038"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 21,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned school.",
+    "source": null
+   },
+   "academics": {
+    "level": 1,
+    "satAvg": null,
+    "actAvg": 23.2,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 29,
+    "nicheGrade": "A",
+    "nicheRank": "#14 Best Public High School in Kentucky (Niche 2027, via Stacker)",
+    "usNewsRank": "#528 National, #6 in Kentucky (2026-27)",
+    "text": "Level applied literally from the ACT mean composite of 23.2 for 2025 in the school profile (Kentucky average 18.6 in 2024); the school is outside the Niche state top 10 (#14) and the US News national top 250 (#528 nationally, #6 in Kentucky, 2026-27). In 2024-25, 482 students (51%) took 878 AP exams in 29 courses and 83% scored 3 or higher. 5 National Merit semifinalists in the 2027 program (NMSC list); 2 in the class of 2025."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Honors Pre Calculus, AP Calculus AB, AP Calculus BC, Math Independent Study (per the Academies of Excellence course sequences; the full course catalog is a Canva document that could not be read).",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1eS7CU7JiQAayBB1KitxGQipf0D3NBnVDZKpRwGfyfHU/edit?tab=t.0"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Fields boys varsity, junior varsity and freshman volleyball teams (school teams list on ArbiterLive). Did not appear in the KHSAA state tournament brackets of 2025 or 2026.",
+    "source": "https://www.arbiterlive.com/Teams?entityId=29190"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert and symphonic bands, marching and jazz band, choirs, string orchestra, musical theatre, technical theatre and visual arts programs (NOHS Creative Arts academy pathway).",
+    "source": "https://docs.google.com/document/d/1eS7CU7JiQAayBB1KitxGQipf0D3NBnVDZKpRwGfyfHU/edit?tab=t.0"
+   },
+   "highlights": "Small suburban Louisville high school ranked #6 in Kentucky by US News for 2026-27.",
+   "sources": [
+    {
+     "label": "School profile (data as of August 2025, PDF)",
+     "url": "https://resources.finalsite.net/images/v1757088157/oldhamkyschoolsus/c1sywszwnxqv93pnsrpw/SchoolProfileNOHS.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://nohs.oldham.kyschools.us/guidance/school-profile"
+    },
+    {
+     "label": "Academies of Excellence",
+     "url": "https://docs.google.com/document/d/1eS7CU7JiQAayBB1KitxGQipf0D3NBnVDZKpRwGfyfHU/edit?tab=t.0"
+    },
+    {
+     "label": "Scheduling resources",
+     "url": "https://nohs.oldham.kyschools.us/guidance/scheduling-resources"
+    },
+    {
+     "label": "ArbiterLive teams list",
+     "url": "https://www.arbiterlive.com/Teams?entityId=29190"
+    },
+    {
+     "label": "NOHS Bands",
+     "url": "https://nohsbands.weebly.com/"
+    },
+    {
+     "label": "KHSAA 2025 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2025/statebracketboys.pdf"
+    },
+    {
+     "label": "KHSAA 2026 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2026/statebracketboys.pdf"
+    },
+    {
+     "label": "US News 2026-27 Kentucky rankings (archived Dec 1, 2026)",
+     "url": "https://web.archive.org/web/20261201032306/https://www.usnews.com/education/best-high-schools/kentucky/rankings"
+    },
+    {
+     "label": "NMSC 2027 Kentucky semifinalists (PDF mirror)",
+     "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Stacker: best public high schools in Kentucky (Niche 2027)",
+     "url": "https://stacker.com/stories/kentucky/best-public-high-schools-kentucky"
+    },
+    {
+     "label": "PolarisList school page",
+     "url": "https://www.polarislist.com/schools/ky/north-oldham-high-school-166038"
+    },
+    {
+     "label": "PolarisList methodology",
+     "url": "https://www.polarislist.com/methodology"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm: replaced 0/0/0 (one class, inferred from absence on a list not stated to be complete) with PolarisList Harvard 2, MIT 1; Stanford null"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "ky-sayre-school",
+   "name": "Sayre School",
+   "state": "KY",
+   "city": "Lexington",
+   "metro": "Lexington",
+   "website": "https://www.sayreschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 610,
+   "enrollmentHS": 253,
+   "gradClassSize": 61,
+   "tuition": {
+    "day": 30785,
+    "boarding": null,
+    "lower": 22500,
+    "year": "2026-27",
+    "note": "Upper School $30,785; Middle School (5-8) $29,650; Lower School (1-4) $26,500; kindergarten $22,500; preschool from $9,500. Deposit $1,000 for K-12 ($500 for preschool). Tuition includes lunch and textbooks."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "admit",
+    "floor": false,
+    "note": "Neither the 2025-26 profile's list of 2022-2025 college acceptances and matriculations nor the fast-facts list of class of 2026 acceptances includes Harvard, Stanford or MIT (Brown, Columbia, Dartmouth, Duke and Penn appear). The class of 2026 list is complete for enrollments: it marks 34 colleges in bold, matching the 34 the school says its seniors enrolled in.",
+    "source": "https://resources.finalsite.net/images/v1758829753/sayre/ps2nsfznqjyr0jv4100z/Profile2025-2026bbmfinal.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 26,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 21,
+    "nicheGrade": "A",
+    "nicheRank": "#5 Best Private High School in Kentucky (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from Niche: #5 private high school in Kentucky (2027, via Stacker). Class of 2025 ACT composite average 26 (middle 50% 22-30) per the 2025-26 profile; for the class of 2026 the school reports 46% scoring 28 or above. 21 AP courses; 2026 AP pass rate 80%. The class of 2026 (61 seniors) had 1 National Merit finalist; no Sayre students are on the 2027 NMSC semifinalist list."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Calculus, AP Statistics, AP Calculus AB, AP Calculus BC. Students may also take courses at Transylvania University or the University of Kentucky (no specific math courses listed).",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1758829753/sayre/ps2nsfznqjyr0jv4100z/Profile2025-2026bbmfinal.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle School curriculum lists Algebra I for qualified 7th graders and Geometry for qualified 8th graders (\"specific criteria must be met\"); Algebra I is the standard 8th grade course.",
+    "source": "https://www.sayreschool.org/academics/middle-school"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "The school's athletics pages list a Boys Varsity Volleyball team with a head coach. Did not appear in the KHSAA state tournament brackets of 2025 or 2026.",
+    "source": "https://www.sayreschool.org/athletics/why-sayre-athletics/team-details/~athletics-team-id/57"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Sayre Players Band, two choruses, piano, Honors and AP Music Theory; theatre courses with two upper school productions a year; studio art through AP Drawing. Two years of visual and performing arts required; students regularly accepted to the Governor's School for the Arts.",
+    "source": "https://www.sayreschool.org/arts"
+   },
+   "highlights": "Founded in 1854; downtown Lexington's only independent coed school, serving age two through grade 12.",
+   "sources": [
+    {
+     "label": "Fast Facts (class of 2026 results and acceptances)",
+     "url": "https://www.sayreschool.org/about/fast-facts"
+    },
+    {
+     "label": "Upper School profile 2025-26 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1758829753/sayre/ps2nsfznqjyr0jv4100z/Profile2025-2026bbmfinal.pdf"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.sayreschool.org/admission/affordabilitywithease"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.sayreschool.org/academics/college-counseling"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://www.sayreschool.org/academics/middle-school"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.sayreschool.org/athletics"
+    },
+    {
+     "label": "Boys Varsity Volleyball team page",
+     "url": "https://www.sayreschool.org/athletics/why-sayre-athletics/team-details/~athletics-team-id/57"
+    },
+    {
+     "label": "The Arts",
+     "url": "https://www.sayreschool.org/arts"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.sayreschool.org/arts/music"
+    },
+    {
+     "label": "Theatre",
+     "url": "https://www.sayreschool.org/arts/theatre"
+    },
+    {
+     "label": "KHSAA 2025 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2025/statebracketboys.pdf"
+    },
+    {
+     "label": "KHSAA 2026 boys volleyball state bracket",
+     "url": "https://khsaa.org/volleyball/boys/2026/statebracketboys.pdf"
+    },
+    {
+     "label": "NMSC 2027 Kentucky semifinalists (PDF mirror)",
+     "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Stacker: best private high schools in Kentucky (Niche 2027)",
+     "url": "https://stacker.com/stories/kentucky/best-private-high-schools-kentucky"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm: zeros confirmed; class of 2026 bold entries (34) match the school's stated number of colleges"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  }
+ ]
+}

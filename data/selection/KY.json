@@ -1,0 +1,157 @@
+{
+  "state": "KY",
+  "target": 10,
+  "schools": [
+    {
+      "name": "The Gatton Academy of Mathematics and Science in Kentucky",
+      "city": "Bowling Green",
+      "control": "public",
+      "why": "State residential STEM academy for juniors and seniors on the Western Kentucky University campus (181 students, 86 seniors, about 30% of applicants accepted, per its 2024-25 college profile). 16 National Merit semifinalists in the 2027 program (official NMSC Kentucky list) and 21 in the 2026 program (WKU release, seen in search-result listing), roughly a fifth of each senior class. Class of 2025 ACT average 31, middle 50% 29-34 (college profile). Its 'By the Numbers 2008-2025' sheet lists colleges attended in order of frequency with MIT sixth overall, and Stanford and Harvard also on the list (no per-college counts published). Students take WKU courses; the profile's core math sequence runs through Multivariable Calculus and Introduction to Linear Algebra. Niche 2027 #2 public high school in Kentucky, grade A+ (Stacker). Not ranked by US News. Grades 11-12 only."
+    },
+    {
+      "name": "duPont Manual High School",
+      "city": "Louisville",
+      "control": "public",
+      "why": "JCPS all-magnet high school (1,918 students in 2025-26, 946 magnet applications, per the JCPS data book). 43 National Merit semifinalists in the 2027 program, by far the most of any Kentucky school (official NMSC Kentucky list). Niche 2027 #1 public high school in Kentucky, grade A+ (Stacker); US News 2025-26 #1 in Kentucky, score 99.24 (Herald-Leader via Yahoo), reported as #48 nationally by On3 (seen in search-result listing only). JCPS data book 2024-25: SAT overall 1349, grade-12 ACT composite 25.6, AP pass rate 88.6% with 1,206 students in at least one AP course. No published Harvard/Stanford/MIT counts found in this pass."
+    },
+    {
+      "name": "Paul Laurence Dunbar High School",
+      "city": "Lexington",
+      "control": "public",
+      "why": "Fayette County district high school that houses the district's Math, Science and Technology Center magnet (magnet not verified from a school page in this pass). 29 National Merit semifinalists counted in the official NMSC 2027 Kentucky list (the FCPS release headline says 30), second in the state behind Manual. Niche 2027 #4 public high school in Kentucky, grade A (Stacker); US News 2025-26 #21 in Kentucky. Niche average ACT 27 (search-result listing). No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Kentucky Country Day School",
+      "city": "Louisville",
+      "control": "private",
+      "why": "Independent coed day school, JK-12, 871 students in 2026-27, average class size 16, 19 AP courses; in 2025-26, 175 students took 369 AP exams with 89% scoring 3 or higher (school By the Numbers page). Niche 2027 #1 private high school in Kentucky, grade A+ (Stacker). 7 National Merit semifinalists in the 2026 program (school news, Sept 12, 2025) and 3 in the 2027 program (NMSC list). The school's acceptance and matriculation list for the classes of 2021-2025 does not include Harvard, Stanford or MIT. Aggregator test averages disagree (SAT 1340-1370, ACT 27-30) and were not verified against a school profile."
+    },
+    {
+      "name": "Louisville Collegiate School",
+      "city": "Louisville",
+      "control": "private",
+      "why": "Independent coed day school, JK-12; 277 upper school students, 75 seniors, average class size 15 (2025-26 school profile). Niche 2027 #3 private high school in Kentucky, grade A+ (Stacker). National Merit, classes of 2021-2025: 22 semifinalists and 21 finalists out of 308 graduates (about 7%); 3 semifinalists in the 2027 program (NMSC list). Class of 2025 average ACT 28, SAT 672 EBRW / 631 math; 2025 AP: 108 students, 247 exams, 84% scored 3 or higher. Math catalog runs through Calculus BC and Multivariable Calculus. The profile's 2021-2025 acceptance list includes Yale, Brown, Cornell, Dartmouth and Johns Hopkins but not Harvard, Stanford or MIT."
+    },
+    {
+      "name": "St. Xavier High School",
+      "city": "Louisville",
+      "control": "private",
+      "why": "Catholic (Xaverian) boys' day school, grades 9-12, about 1,118 students (Stacker/Niche). 10 National Merit semifinalists in the 2027 program, the most of any Kentucky private school (NMSC list), and 15 in the 2025 program (The Record, Sept 2024). Niche 2027 #9 private high school in Kentucky, grade A. Boys' volleyball: won both KHSAA state championships played so far, 2025 (3-0 over Henry Clay) and 2026 (3-0 over West Jessamine, finishing 30-0) per the KHSAA brackets. Class of 2026: 235 graduates (school news, seen in search-result listing; page returned 403). No Harvard/Stanford/MIT counts found; average ACT figures conflict across sources (25.3 on the school site per search listing, 29 on Niche)."
+    },
+    {
+      "name": "Henry Clay High School",
+      "city": "Lexington",
+      "control": "public",
+      "why": "Fayette County district high school, 1,939 students. 10 National Merit semifinalists in the 2027 program (NMSC list). Niche 2027 #8 public high school in Kentucky, grade A (Stacker); US News 2025-26 #30 in Kentucky. Boys' volleyball: KHSAA state runner-up in the inaugural 2025 tournament (KHSAA bracket). No test averages or Harvard/Stanford/MIT counts found in this pass."
+    },
+    {
+      "name": "Lafayette High School",
+      "city": "Lexington",
+      "control": "public",
+      "why": "Fayette County district high school, 2,370 students. 11 National Merit semifinalists in the 2027 program (NMSC list), fourth-highest count in the state. Niche 2027 #7 public high school in Kentucky, grade A (Stacker); US News 2025-26 #15 in Kentucky. Boys' volleyball: KHSAA state quarterfinalist in 2025 (KHSAA bracket). No test averages or Harvard/Stanford/MIT counts found in this pass."
+    },
+    {
+      "name": "North Oldham High School",
+      "city": "Goshen",
+      "control": "public",
+      "why": "Oldham County district high school, 948 students. US News 2025-26 #2 in Kentucky, score 98.37, the top-ranked non-magnet school in the state (Herald-Leader via Yahoo). 5 National Merit semifinalists in the 2027 program (NMSC list). Niche 2027 #14 public high school in Kentucky, grade A (Stacker). No test averages or Harvard/Stanford/MIT counts found in this pass."
+    },
+    {
+      "name": "Sayre School",
+      "city": "Lexington",
+      "control": "private",
+      "why": "Independent coed day school, 610 students, 10:1 student-teacher ratio; Niche 2027 #5 private high school in Kentucky, grade A, and the top-ranked private school outside Louisville (Stacker). Class of 2025: 71 seniors, 3 National Merit finalists and 1 US Presidential Scholars semifinalist (school fast-facts page, seen in search-result listing; page returned 403). No semifinalists in the 2027 NMSC Kentucky list. Aggregator test averages (ACT 29-31, SAT 1290-1340) were not verified against a school profile. No Harvard/Stanford/MIT counts found."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Kentucky High School Athletic Association (KHSAA)",
+    "since": "Spring 2025 (2024-25 school year)",
+    "season": "Spring (2025: first practice Feb 3, regular season Mar 3 to May 7, region tournaments May 9-12, state tournament May 14-20; 2026 state tournament May 11-16)",
+    "note": "Boys' volleyball is a KHSAA championship sport. The Board of Control adopted the alignment, postseason format and dates for the inaugural season at its November 14, 2024 meeting: eight regions, 25 regular-season matches, and a single-class state tournament with first rounds at campus sites and the semifinals and final at George Rogers Clark High School in Winchester. The alignment listed 71 schools as of January 31, 2025. St. Xavier won the first title on May 20, 2025 (3-0 over Henry Clay; DeSales and South Warren were semifinalists) and repeated on May 16, 2026 (3-0 over West Jessamine; Trinity and North Bullitt were semifinalists), finishing 30-0. Before 2025 it was a club sport run by the coaches' association with its own state tournament.",
+    "source": "https://khsaa.org/11-15-24-board-adopts-boys-volleyball-alignment-postseason-format"
+  },
+  "listSources": [
+    {
+      "label": "Stacker (Sep 29, 2026): Niche 2027 best private high schools in Kentucky, top 25",
+      "url": "https://stacker.com/stories/kentucky/best-private-high-schools-kentucky"
+    },
+    {
+      "label": "Stacker (Oct 16, 2026): Niche 2027 best public high schools in Kentucky, top 25",
+      "url": "https://stacker.com/stories/kentucky/best-public-high-schools-kentucky"
+    },
+    {
+      "label": "Lexington Herald-Leader via Yahoo (Aug 21, 2025): US News 2025-26 top 25 Kentucky public high schools (newest US News list found; 2026-27 edition not located)",
+      "url": "https://www.yahoo.com/news/articles/fcps-ranks-among-us-news-143902996.html"
+    },
+    {
+      "label": "On3: US News Kentucky public high school rankings, Manual #48 nationally (seen in search-result listing only)",
+      "url": "https://www.on3.com/teams/kentucky-wildcats/news/u-s-news-releases-updated-kentucky-high-school-rankings"
+    },
+    {
+      "label": "NMSC official list of Kentucky semifinalists, 2027 National Merit program (PDF mirror; counted by school from page images)",
+      "url": "https://www.digitalpsat.org/pdf/27-KY-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+      "label": "FCPS: 51 National Merit semifinalists for 2027 (headline and per-school counts seen in search-result listing; page returned 403)",
+      "url": "https://www.fcps.net/post-details/~board/fayette-county-public-schools-news/post/fcps-boasts-51-national-merit-semifinalists-for-2027"
+    },
+    {
+      "label": "The Record (Sep 19, 2024): Archdiocese of Louisville semifinalists, 2025 National Merit program",
+      "url": "https://therecordnewspaper.org/twenty-two-students-named-national-merit-semifinalists"
+    },
+    {
+      "label": "Kentucky Country Day (Sep 12, 2025): seven semifinalists, 2026 National Merit program",
+      "url": "https://www.kcd.org/news-detail?pk=1391100"
+    },
+    {
+      "label": "Kentucky Country Day: By the Numbers (2026-27)",
+      "url": "https://www.kcd.org/about/by-the-numbers"
+    },
+    {
+      "label": "Kentucky Country Day: acceptance and matriculation, classes of 2021-2025",
+      "url": "https://www.kcd.org/academics/upper-school-grades-9-12/acceptance-and-matriculation"
+    },
+    {
+      "label": "Louisville Collegiate School: 2025-26 school profile (PDF)",
+      "url": "https://louisvillecollegiate.org/wp-content/uploads/2025/10/2025-26-School-Profile.pdf"
+    },
+    {
+      "label": "Gatton Academy: college profile 2024-25, class of 2025 (PDF)",
+      "url": "https://wku.edu/academy/about/college_profile_20242025.pdf"
+    },
+    {
+      "label": "Gatton Academy: By the Numbers 2008-2025, colleges attended by frequency (PDF, updated Oct 1, 2025)",
+      "url": "https://www.wku.edu/academy/alumni/bythenumbers2026.pdf"
+    },
+    {
+      "label": "JCPS 2025-26 individual school data book: duPont Manual High (PDF)",
+      "url": "https://assessment.jefferson.kyschools.us/publicdatasets/IDB/2026/Data%20Book_Dupont%20Manual%20High.pdf"
+    },
+    {
+      "label": "St. Xavier: the class of 2026 by the numbers (seen in search-result listing; page returned 403)",
+      "url": "https://www.saintx.com/news/news-detail/~board/news/post/the-class-of-2026-by-the-numbers"
+    },
+    {
+      "label": "Sayre School: fast facts (seen in search-result listing; page returned 403)",
+      "url": "https://www.sayreschool.org/about/fast-facts"
+    },
+    {
+      "label": "KHSAA (Nov 15, 2024): board adopts boys' volleyball alignment and postseason format",
+      "url": "https://khsaa.org/11-15-24-board-adopts-boys-volleyball-alignment-postseason-format"
+    },
+    {
+      "label": "KHSAA: 2025 boys' volleyball state tournament bracket (PDF)",
+      "url": "https://khsaa.org/volleyball/boys/2025/statebracketboys.pdf"
+    },
+    {
+      "label": "KHSAA: 2026 boys' volleyball state tournament bracket (PDF)",
+      "url": "https://khsaa.org/volleyball/boys/2026/statebracketboys.pdf"
+    },
+    {
+      "label": "KVCA (May 20, 2026): final 2026 boys' poll, St. Xavier named 2026 KHSAA state champion",
+      "url": "https://www.avca.org/blog/2026-kvca-boys-final-poll/"
+    }
+  ],
+  "note": "Near misses, not selected: Francis Parker School of Louisville (Goshen; Niche 2027 #2 private, A+, but no current test, National Merit or matriculation evidence found), J. Graham Brown School (Louisville; Niche #3 public, US News #3 in KY, no 2027 semifinalists), Lexington Catholic High School (5 semifinalists in 2027), South Oldham High School (5 semifinalists; US News #4, Niche #9), Highlands Latin School (Louisville; 4 semifinalists), Trinity High School (Louisville; 4 semifinalists, Niche #6 private, 2026 boys' volleyball state semifinalist), Assumption High School and Ballard High School (4 semifinalists each), Lexington Christian Academy and Larry A. Ryle High School (3 each), Beechwood High School (US News #5), Highlands High School (US News #6), Murray High School (4 semifinalists in the 2026 program, 1 in 2027), Craft Academy at Morehead State (state residential; no current data found). Caveats: niche.com and usnews.com were not fetched directly; ranks come from Stacker, Herald-Leader and On3 reprints. Harvard/Stanford/MIT evidence was found only for Gatton (on its attended list, no counts) and, as confirmed absences from 2021-2025 lists, for Kentucky Country Day and Louisville Collegiate. The 2027 NMSC list was read from page images; Dunbar counted as 29 there against 30 in the FCPS headline. Dunbar's MSTC magnet, Sayre's and St. Xavier's school-page figures, and Gatton's 2026 semifinalist count should be confirmed in the per-school research pass."
+}
