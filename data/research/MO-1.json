@@ -1,0 +1,1514 @@
+{
+ "state": "MO",
+ "part": 1,
+ "schools": [
+  {
+   "state": "MO",
+   "metro": "St. Louis",
+   "religion": null,
+   "selective": null,
+   "enrollmentHS": null,
+   "gradClassSize": 114,
+   "classSize": null,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": 44.5,
+    "note": "School profile: accepted 142 of 319 candidates in 2026 for grades 7-11.",
+    "source": "https://resources.finalsite.net/images/v1791387491/jburroughsorg/fplmsn7uwtrbsbff4scz/2026_2027Profile.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Grade 8 courses are Algebra 1 and Algebra 1 Accelerated; the curriculum guide says requests to accelerate beyond grade level are discouraged.",
+    "source": "https://resources.finalsite.net/images/v1775403858/jburroughsorg/ortcvkswalocmjx1xfzs/2026-2027CurriculumGuide.pdf"
+   },
+   "highlights": "Grades 7-12 day school whose 2026-27 profile reports a median ACT of 35 and 22 National Merit semifinalists in a class of 114.",
+   "dated": [],
+   "confidence": "high",
+   "id": "mo-john-burroughs-school",
+   "name": "John Burroughs School",
+   "city": "St. Louis",
+   "website": "https://jburroughs.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 660,
+   "tuition": {
+    "day": 39810,
+    "boarding": null,
+    "lower": 39810,
+    "year": "2026-27",
+    "note": "Single tuition for grades 7-12; books, athletic gear and fees are about $1,000 a year."
+   },
+   "hsm": {
+    "harvard": 4,
+    "stanford": 5,
+    "mit": 2,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School profile 2026-27, 'College choices in the past five years (2022-2026), number matriculated'.",
+    "source": "https://resources.finalsite.net/images/v1791387491/jburroughsorg/fplmsn7uwtrbsbff4scz/2026_2027Profile.pdf"
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1470,
+    "actAvg": 35,
+    "nationalMerit": {
+     "semifinalists": 22,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1791387491/jburroughsorg/fplmsn7uwtrbsbff4scz/2026_2027Profile.pdf"
+    },
+    "apCount": 11,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Missouri (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the class of 2026 ACT median of 35 (middle 50% 33-35; 42 tested). The profile gives medians, not means: SAT ERW 730 and Math 740 (41 tested), recorded here as 1470. 22 National Merit semifinalists in the class of 2027 (114 seniors, 19%). The school offers 11 AP courses and says it does not emphasize AP. Niche's own pages were not reachable; the state rank is from Stacker's list of Niche 2027 rankings."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, Statistics, Multivariable Calculus (grade 12, after AP Calculus; also introduces set theory, topology and group theory). No linear algebra course.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1775403858/jburroughsorg/ortcvkswalocmjx1xfzs/2026-2027CurriculumGuide.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The 2026-27 curriculum guide's list of boys' sports for grades 9-12 has no volleyball (volleyball appears only on the girls' fall list), and the school's team pages list only girls' volleyball teams. Not among the schools in MSHSAA's 2025-26 boys volleyball Class 1 or Class 2 district assignments.",
+    "source": "https://resources.finalsite.net/images/v1775403858/jburroughsorg/ortcvkswalocmjx1xfzs/2026-2027CurriculumGuide.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Curriculum guide lists High School Orchestra, Jazz Band, choral ensembles, songwriting, acting and theater production, dance, video production and studio arts; theatre and dance productions each season.",
+    "source": "https://resources.finalsite.net/images/v1775403858/jburroughsorg/ortcvkswalocmjx1xfzs/2026-2027CurriculumGuide.pdf"
+   },
+   "sources": [
+    {
+     "label": "School profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1791387491/jburroughsorg/fplmsn7uwtrbsbff4scz/2026_2027Profile.pdf"
+    },
+    {
+     "label": "Burroughs Profile page",
+     "url": "https://jburroughs.org/academics/college-counseling/burroughs-profile"
+    },
+    {
+     "label": "Curriculum Guide 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1775403858/jburroughsorg/ortcvkswalocmjx1xfzs/2026-2027CurriculumGuide.pdf"
+    },
+    {
+     "label": "Tuition & Affordability 2026-27",
+     "url": "https://jburroughs.org/admissions/tuition-affordability"
+    },
+    {
+     "label": "Athletics team pages",
+     "url": "https://jburroughs.org/athletics/team-pages"
+    },
+    {
+     "label": "Stacker: best private high schools in Missouri (Niche 2027)",
+     "url": "https://stacker.com/stories/missouri/best-private-high-schools-missouri"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 1 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 2 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=2&year=2025"
+    }
+   ],
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "tuition",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "MO",
+   "metro": "St. Louis",
+   "religion": null,
+   "selective": null,
+   "enrollmentHS": null,
+   "gradClassSize": 10,
+   "classSize": 12,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": {
+    "level": null,
+    "text": "The course list does not say which math course 8th graders take.",
+    "source": "https://www.tjs.org/academic-departments"
+   },
+   "highlights": "Very small day and boarding school (88 students maximum in grades 7-12) with an average class of 12.",
+   "dated": [],
+   "confidence": "medium",
+   "id": "mo-thomas-jefferson-school",
+   "name": "Thomas Jefferson School",
+   "city": "St. Louis",
+   "website": "https://www.tjs.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "enrollment": 61,
+   "tuition": {
+    "day": 40750,
+    "boarding": 72500,
+    "lower": 40750,
+    "year": "2026-27",
+    "note": "Five-day boarding $66,750; seven-day boarding $72,500; international seven-day boarding $74,500. Books about $350-$500."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2021-25",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "The school's 'Matriculations to Colleges and Universities (2021-2025)' list, also printed in its 2025-26 profile, names every college with counts and has no Harvard, Stanford or MIT. With graduating classes of about 10 the list reads as the full five-year list, but it does not say in words that it is complete.",
+    "source": "https://www.tjs.org/ams/TJS_Matriculations_202125-668.pdf?version=639222100957900000"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 12,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Missouri (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the Niche 2027 state rank (#2 private, via Stacker). The school's 2025-26 profile and home page give an SAT middle-50% range of 1390-1530 (class of 2025, 94% tested) and 12 AP courses but no average, so no SAT-based level is assigned. The 2025-26 profile reports 61 students and a graduating class of 10 (Stacker's Niche figure is 72; the school says 88 students maximum)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Academic Departments page lists Pre Algebra, Algebra 1, Geometry and Introduction to Statistics, Algebra 2, Advanced Algebra and Trigonometry, Pre Calculus, AP Calculus BC, AP Statistics. Nothing beyond AP Calculus BC. The 2025-26 profile shows AP Calculus BC or AP Statistics as the required senior course.",
+    "via": null,
+    "source": "https://www.tjs.org/academic-departments"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "The athletics page says the school fields basketball, volleyball and soccer teams 'for both men and women', open to grades 7-12. The school is not in MSHSAA's 2025-26 boys volleyball district assignments, and no results were found.",
+    "source": "https://www.tjs.org/athletics"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Course list shows drama, Introduction to Musicianship, Music Appreciation, Music Ensemble, Music Performance, Music Theory and several drawing, painting and illustration courses. No band, orchestra or choir program is listed.",
+    "source": "https://www.tjs.org/academic-departments"
+   },
+   "sources": [
+    {
+     "label": "Home page (key figures)",
+     "url": "https://www.tjs.org/"
+    },
+    {
+     "label": "Tuition and Financial Aid 2026-27",
+     "url": "https://www.tjs.org/tuition-and-financial-aid"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.tjs.org/college-counseling"
+    },
+    {
+     "label": "Matriculations 2021-2025 (PDF)",
+     "url": "https://www.tjs.org/ams/TJS_Matriculations_202125-668.pdf?version=639222100957900000"
+    },
+    {
+     "label": "Academic Departments (course list)",
+     "url": "https://www.tjs.org/academic-departments"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.tjs.org/athletics"
+    },
+    {
+     "label": "Stacker: best private high schools in Missouri (Niche 2027)",
+     "url": "https://stacker.com/stories/missouri/best-private-high-schools-missouri"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 1 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 2 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=2&year=2025"
+    },
+    {
+     "label": "TJS Profile 2025-26 (Flipsnack flipbook, read as page images)",
+     "url": "https://www.flipsnack.com/tjsdeclaration/tjs-profile-2025-26"
+    }
+   ],
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "enrollment 72 (Niche via Stacker) -> 61, the school's own 2025-26 profile",
+     "gradClassSize null -> 10 from the 2025-26 profile, which the researcher could not read",
+     "academics.text rewritten to cite the profile"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "nicheRank",
+     "apCount",
+     "classSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "MO",
+   "metro": "St. Louis",
+   "religion": null,
+   "selective": null,
+   "enrollmentHS": 612,
+   "gradClassSize": 160,
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math placement was not found.",
+    "source": null
+   },
+   "highlights": "JK-12 day school on a 100-acre campus with 29 upper school interscholastic sports.",
+   "dated": [],
+   "confidence": "medium",
+   "id": "mo-micds",
+   "name": "MICDS (Mary Institute and St. Louis Country Day School)",
+   "city": "St. Louis",
+   "website": "https://www.micds.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "JK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 1242,
+   "tuition": {
+    "day": 38570,
+    "boarding": null,
+    "lower": 28120,
+    "year": "2026-27",
+    "note": "JK-4 $28,120; grades 5-6 $32,560; grades 7-12 $38,570. Lunch included; books and fees for grades 5-12 average $300-$1,500."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": null,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Floor values, not counts: the 2026-27 profile names Harvard and Stanford in a 'sampling of institutions our graduates have matriculated to over the past five years', so each is at least 1; no counts are published. MIT is not in that sampling (unknown, not zero). The school's Class of 2026 matriculation list names each college once without counts and has Stanford but not Harvard or MIT.",
+    "source": "https://micdsweb.s3.us-east-2.amazonaws.com/micdsweb/wp-content/uploads/2026/09/School-Profile-2026-2027.pdf"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1340,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 11,
+     "year": 2026,
+     "source": "https://www.micds.org/news/article/national-merit-semifinalists-recognized-at-assembly/"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Missouri (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the class of 2026 medians in the 2026-27 profile: ACT composite 30 and SAT composite 1340 (medians, not means). 11 National Merit semifinalists in the class of 2026. In 2026, 356 students took 826 AP exams and 89% scored 3 or higher. Class size is given as a 12-18 range, so no average is recorded. Graduating class of 160 is from the school's Class of 2026 matriculation page; student-teacher ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Upper School curriculum grid: Integrated Math 1-3, Precalculus, Calculus with Applications, AP Statistics, AP Calculus AB, AP Calculus BC, Vector Calculus. No linear algebra listed.",
+    "via": null,
+    "source": "https://micdsweb.s3.us-east-2.amazonaws.com/micdsweb/wp-content/uploads/2026/08/Curriculum-Grid-US-.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The upper school athletics site splits its sports into boys' and girls' teams but lists a single Volleyball team, whose 2026 recap describes a fall season. Not among the schools in MSHSAA's 2025-26 boys volleyball Class 1 or Class 2 district assignments.",
+    "source": "https://www.micdsathletics.com/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, choir and orchestra in middle and upper school, theatre, dance and studio arts with more than 20 arts faculty; five performance venues including the 315-seat Orthwein Theatre, a black box and the 800-seat Brauer Auditorium.",
+    "source": "https://www.micds.org/arts/"
+   },
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (PDF)",
+     "url": "https://micdsweb.s3.us-east-2.amazonaws.com/micdsweb/wp-content/uploads/2026/09/School-Profile-2026-2027.pdf"
+    },
+    {
+     "label": "Quick Facts",
+     "url": "https://www.micds.org/our-school/quick-facts/"
+    },
+    {
+     "label": "Tuition and Affordability 2026-27",
+     "url": "https://www.micds.org/admission/tuition-and-affordability/"
+    },
+    {
+     "label": "Matriculation Information",
+     "url": "https://www.micds.org/academics/matriculation-information/"
+    },
+    {
+     "label": "College Transitions: MICDS Class of 2026 matriculation (18 Dec 2026)",
+     "url": "https://www.collegetransitions.com/blog/micds-college-matriculation-160-graduates-at-94-colleges-in-2026/"
+    },
+    {
+     "label": "National Merit semifinalists, class of 2026 (13 Oct 2025)",
+     "url": "https://www.micds.org/news/article/national-merit-semifinalists-recognized-at-assembly/"
+    },
+    {
+     "label": "Upper School Curriculum Grid (PDF)",
+     "url": "https://micdsweb.s3.us-east-2.amazonaws.com/micdsweb/wp-content/uploads/2026/08/Curriculum-Grid-US-.pdf"
+    },
+    {
+     "label": "Upper school athletics",
+     "url": "https://www.micdsathletics.com/"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.micds.org/arts/"
+    },
+    {
+     "label": "Stacker: best private high schools in Missouri (Niche 2027)",
+     "url": "https://stacker.com/stories/missouri/best-private-high-schools-missouri"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 1 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 2 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=2&year=2025"
+    }
+   ],
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: harvard null -> 1 and stanford null -> 1 as floors (floor=true), window 2022-26, from the profile's five-year matriculation sampling; mit stays null",
+     "academics.text: the 160-graduate figure is on the school's own matriculation page, not only College Transitions"
+    ],
+    "confirmed": [
+     "tuition",
+     "academics",
+     "satAvg",
+     "actAvg",
+     "nationalMerit",
+     "nicheRank",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "MO",
+   "metro": "Kansas City",
+   "religion": null,
+   "selective": null,
+   "enrollmentHS": null,
+   "gradClassSize": 107,
+   "classSize": 15,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": {
+    "level": null,
+    "text": "The Program of Studies pages loaded without course content.",
+    "source": null
+   },
+   "highlights": "Kansas City independent day school on two campuses; its 2026-27 profile calls its speech and debate team a top 20 NSDA program and the 2025-26 MSHSAA Class 2 debate champion.",
+   "dated": [],
+   "confidence": "medium",
+   "id": "mo-pembroke-hill-school",
+   "name": "The Pembroke Hill School",
+   "city": "Kansas City",
+   "website": "https://www.pembrokehill.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 1196,
+   "tuition": {
+    "day": 33015,
+    "boarding": null,
+    "lower": 24760,
+    "year": "2026-27",
+    "note": "Kindergarten $24,760; grades 1-5 $26,580; grades 6-8 $31,225; grades 9-12 $33,015. Early childhood $20,225 (to 1 p.m.) or $23,345 (to 3:10 p.m.). Includes lunch and supplies."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 3,
+    "mit": null,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "School's 2026-27 college counseling profile, 'Where Pembroke Hill graduates are enrolled', classes of 2022-2026: Stanford 3, Harvard 2. The list only includes colleges with two or more enrolled graduates; MIT is not on it, so MIT is 0 or 1 and left null.",
+    "source": "https://resources.finalsite.net/images/v1796058752/pembrokehillorg/bfylqetwlpiz7quffjf2/CollegeCounselingProfile2026-27.pdf"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1796058752/pembrokehillorg/bfylqetwlpiz7quffjf2/CollegeCounselingProfile2026-27.pdf"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Private High School in Missouri (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the Niche 2027 state rank (#4 private, via Stacker). The school's 2026-27 profile publishes no test averages, only middle-50% ranges: SAT 1250-1510 (61% tested) and ACT 26-32 (59% tested). It lists 20 AP courses and 9 National Merit semifinalists in the class of 2027 (under 10% of a class of about 103-112). The profile gives 1,196 students; student-teacher ratio is Niche's via Stacker; average middle and upper school class of 15 is from the school's At a Glance page."
+   },
+   "math": {
+    "level": 3,
+    "courses": "2026-27 profile lists AP Calculus AB, AP Calculus BC, AP Statistics and one advanced post-BC course titled 'Introduction to Multivariable Calculus, Differential Equations, and Linear Algebra'. Scored 3 because it is a single introductory course beyond BC, not separate multivariable and linear algebra courses; the full Program of Studies could not be read.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1796058752/pembrokehillorg/bfylqetwlpiz7quffjf2/CollegeCounselingProfile2026-27.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's spring sports list is baseball, boys golf, boys lacrosse, boys tennis, girls lacrosse, girls soccer and track and field; volleyball is listed only as a fall sport. Not among the schools in MSHSAA's 2025-26 boys volleyball Class 1 or Class 2 district assignments.",
+    "source": "https://www.pembrokehill.org/athletics/spring-sports"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Choir, Chorale, Madrigal Singers and a vocal jazz ensemble, band from the lower school on, theatre and dance with a 788-seat auditorium and 108-seat black box, visual arts; five recent Blue Star Awards nominations.",
+    "source": "https://www.pembrokehill.org/arts/performing-arts"
+   },
+   "sources": [
+    {
+     "label": "PHS at a Glance",
+     "url": "https://www.pembrokehill.org/about-us/phs-at-a-glance"
+    },
+    {
+     "label": "School Profile page",
+     "url": "https://www.pembrokehill.org/about-us/school-profile"
+    },
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.pembrokehill.org/admissions/affording-phs"
+    },
+    {
+     "label": "College Choices, Class of 2026",
+     "url": "https://www.pembrokehill.org/academics/college-counseling/college-choices"
+    },
+    {
+     "label": "College Transitions: Pembroke Hill matriculation 2022-2026 (21 Dec 2026)",
+     "url": "https://www.collegetransitions.com/blog/pembroke-hill-school-college-matriculation-kansas-leads/"
+    },
+    {
+     "label": "Spring sports",
+     "url": "https://www.pembrokehill.org/athletics/spring-sports"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://www.pembrokehill.org/arts/performing-arts"
+    },
+    {
+     "label": "Stacker: best private high schools in Missouri (Niche 2027)",
+     "url": "https://stacker.com/stories/missouri/best-private-high-schools-missouri"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 1 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 2 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=2&year=2025"
+    },
+    {
+     "label": "College Counseling Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1796058752/pembrokehillorg/bfylqetwlpiz7quffjf2/CollegeCounselingProfile2026-27.pdf"
+    }
+   ],
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm.source changed from College Transitions to the school's own 2026-27 profile PDF, which was found and read; counts (Harvard 2, Stanford 3) confirmed",
+     "nationalMerit null -> 9 semifinalists, class of 2027 (profile)",
+     "math null -> level 3 with the post-BC course named in the profile",
+     "enrollment 1195 (Niche) -> 1196 (profile)",
+     "highlights reworded to remove the unsupported 'leading'"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "apCount",
+     "nicheRank",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "volleyball",
+     "arts",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "MO",
+   "metro": "St. Louis",
+   "religion": null,
+   "selective": "Zoned (Ladue School District)",
+   "enrollmentHS": 1406,
+   "gradClassSize": 340,
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": null,
+   "highlights": "Suburban St. Louis public school that sent 7 graduates to Stanford and 4 to MIT over four classes, with 21 National Merit semifinalists in the class of 2026.",
+   "dated": [],
+   "confidence": "high",
+   "id": "mo-ladue-horton-watkins-high-school",
+   "name": "Ladue Horton Watkins High School",
+   "city": "St. Louis (Ladue)",
+   "website": "https://lhwhs.ladueschools.net",
+   "control": "public",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 1406,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 7,
+    "mit": 4,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "2026-27 profile lists acceptances and, in parentheses, matriculants 'over the last four years': Harvard 1 (1), Stanford 7 (7), MIT 4 (4). The window is taken as the classes of 2023-2026.",
+    "source": "https://drive.google.com/file/d/0B8FMrswJET_NS25aYllZT0I0SW8/view?usp=drive_link&resourcekey=0-la6R3KV0wi3fjrsiQMVQoQ"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1327,
+    "actAvg": 27.0,
+    "nationalMerit": {
+     "semifinalists": 21,
+     "year": 2026,
+     "source": "https://www.ladueschools.net/post-details/~board/district-news/post/a-tradition-of-excellence-20-lhwhs-seniors-advance-as-national-merit-semifinalists"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Missouri (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,156 National, #16 Missouri (2026-27)",
+    "text": "Level from the class of 2026 SAT means in the 2026-27 profile (ERW 662 + Math 665 = 1327, but only 20% of the class took the SAT) and the Niche 2027 state rank (#2 public, via Stacker). ACT composite mean 27.0 with 66% tested. 21 National Merit semifinalists in the 2026 program. In 2026, 687 students took 1,278 AP exams, 91% scoring 3 or higher. Student-teacher ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": 3,
+    "courses": "District high school math page lists Algebra I through Advanced Pre-Calculus, Calculus, AP Calculus AB, AP Calculus BC, AP Statistics and Calculus III (after AP Calculus BC). No linear algebra or differential equations listed.",
+    "via": null,
+    "source": "https://www.ladueschools.net/departments/curriculum-instruction/content-areas/math/high-school"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Fields varsity and JV boys volleyball. In 2026 it was the 3 seed in MSHSAA Class 2 District 2 with a 22-1 regular-season record and lost 3-0 to SLUH in the district tournament. No league or district title found for 2024-2026.",
+    "source": "https://www.mshsaa.org/Activities/DistrictTournaments.aspx?alg=56&class=2&district=2&year=2025"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Symphonic, concert, jazz and pep bands, percussion ensemble and symphonic orchestra; choir and theater (grades 9-12) on the district performing arts pages; students sit AP 2D Art and Design. The district names LHWHS students selected for the Missouri All-State band, orchestra and choir performing in January 2027.",
+    "source": "https://aaron-lehde.squarespace.com"
+   },
+   "sources": [
+    {
+     "label": "LHWHS Profile page",
+     "url": "https://lhwhs.ladueschools.net/counseling/college-career-advising/profile"
+    },
+    {
+     "label": "High School Profile 2026-27 (PDF)",
+     "url": "https://drive.google.com/file/d/0B8FMrswJET_NS25aYllZT0I0SW8/view?usp=drive_link&resourcekey=0-la6R3KV0wi3fjrsiQMVQoQ"
+    },
+    {
+     "label": "21 National Merit semifinalists, 2026 program",
+     "url": "https://www.ladueschools.net/post-details/~board/district-news/post/a-tradition-of-excellence-20-lhwhs-seniors-advance-as-national-merit-semifinalists"
+    },
+    {
+     "label": "Ladue high school math courses",
+     "url": "https://www.ladueschools.net/departments/curriculum-instruction/content-areas/math/high-school"
+    },
+    {
+     "label": "Ladue performing arts",
+     "url": "https://www.ladueschools.net/departments/curriculum-instruction/content-areas/performing-arts"
+    },
+    {
+     "label": "Ladue activities: teams (boys volleyball V and JV)",
+     "url": "https://www.ladueactivities.com/teams"
+    },
+    {
+     "label": "MSHSAA 2026 Class 2 District 2 boys volleyball",
+     "url": "https://www.mshsaa.org/Activities/DistrictTournaments.aspx?alg=56&class=2&district=2&year=2025"
+    },
+    {
+     "label": "US News Best High Schools in Missouri 2026-27 (Wayback snapshot 24 Dec 2026)",
+     "url": "https://web.archive.org/web/20261224110637/https://www.usnews.com/education/best-high-schools/missouri/rankings"
+    },
+    {
+     "label": "Stacker: best public high schools in Missouri (Niche 2027)",
+     "url": "https://stacker.com/stories/missouri/best-public-high-schools-missouri"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 1 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 2 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=2&year=2025"
+    },
+    {
+     "label": "Ladue Bands (high school ensembles)",
+     "url": "https://aaron-lehde.squarespace.com"
+    },
+    {
+     "label": "All-State band, orchestra and choir selections",
+     "url": "https://www.ladueschools.net/post-details/~board/district-news/post/musical-excellence-continues-to-shine-across-ladue-schools"
+    }
+   ],
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "US News source URL replaced with the Wayback snapshot of 24 Dec 2026 actually read (live usnews.com did not load); rank #1,156 national / #16 Missouri confirmed",
+     "2026-12-31: added arts level 2 from the Ladue Bands site and district all-state news"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "satAvg",
+     "actAvg",
+     "nationalMerit",
+     "nicheRank",
+     "usNewsRank",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "MO",
+   "metro": "St. Louis",
+   "religion": null,
+   "selective": "Selective St. Louis Public Schools magnet: SLPS application plus essay, two recommendations, grade 6-8 transcripts and standardized test scores",
+   "enrollmentHS": 317,
+   "gradClassSize": null,
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": null,
+   "highlights": "Small selective St. Louis magnet and IB World School ranked #22 in the nation by US News.",
+   "dated": [],
+   "confidence": "low",
+   "id": "mo-metro-academic-and-classical-high-school",
+   "name": "Metro Academic and Classical High School",
+   "city": "St. Louis",
+   "website": "https://metro.slps.org",
+   "control": "public",
+   "kind": "Magnet",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 317,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list found; the school's new website has almost no content.",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Missouri (Niche 2027, via Stacker)",
+    "usNewsRank": "#22 National, #1 Missouri (2026-27)",
+    "text": "Level from the US News 2026-27 national rank of #22 (99% graduation rate, college readiness index 91.2, enrollment 317). IB World School that also teaches AP courses. No test averages, National Merit counts or AP course count were found. Student-teacher ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": null,
+    "courses": null,
+    "via": null,
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Not among the schools in MSHSAA's 2025-26 boys volleyball Class 1 or Class 2 district assignments, and not part of any co-op in Class 1 District 2, where the other St. Louis Public Schools teams play. The archived school site lists only fall and winter sports pages.",
+    "source": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Choir with a winter concert (school home page), plus IB Visual Arts and IB Film (ibo.org subject list). The archived staff list shows one music teacher and one art teacher; no band, orchestra or theater program was found.",
+    "source": "https://metro.slps.org/"
+   },
+   "sources": [
+    {
+     "label": "US News Best High Schools in Missouri 2026-27 (Wayback snapshot 24 Dec 2026)",
+     "url": "https://web.archive.org/web/20261224110637/https://www.usnews.com/education/best-high-schools/missouri/rankings"
+    },
+    {
+     "label": "Metro website (admission steps)",
+     "url": "https://metro.slps.org/"
+    },
+    {
+     "label": "Archived Metro home page (Wayback Machine, nearest 2026)",
+     "url": "https://web.archive.org/web/2026/https://www.slps.org/metro"
+    },
+    {
+     "label": "Archived About Metro page",
+     "url": "https://web.archive.org/web/2026/https://www.slps.org/domain/2487"
+    },
+    {
+     "label": "Archived Metro athletics page",
+     "url": "https://web.archive.org/web/2026/https://www.slps.org/domain/2520"
+    },
+    {
+     "label": "Stacker: best public high schools in Missouri (Niche 2027)",
+     "url": "https://stacker.com/stories/missouri/best-public-high-schools-missouri"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 1 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 2 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=2&year=2025"
+    },
+    {
+     "label": "MSHSAA 2026 Class 1 District 2 boys volleyball (seeds and co-ops)",
+     "url": "https://www.mshsaa.org/Activities/DistrictTournaments.aspx?alg=56&class=1&district=2&year=2025"
+    },
+    {
+     "label": "IB subjects offered (IBO)",
+     "url": "https://www.ibo.org/school/001323/"
+    }
+   ],
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "US News source URL replaced with the Wayback snapshot of 24 Dec 2026 actually read; #22 national / #1 Missouri confirmed",
+     "volleyball.text extended with the District 2 co-op check",
+     "2026-12-31: added arts level 1 from the school home page and the IBO school page; math stays null (IBO lists Math Analysis without SL/HL, and the slps.org course catalog PDF returns 404)"
+    ],
+    "confirmed": [
+     "academics",
+     "usNewsRank",
+     "nicheRank",
+     "enrollment",
+     "studentTeacherRatio",
+     "selective",
+     "volleyball",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "MO",
+   "metro": "St. Louis",
+   "religion": null,
+   "selective": "Zoned (School District of Clayton)",
+   "enrollmentHS": 797,
+   "gradClassSize": 193,
+   "classSize": 20,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": null,
+   "highlights": "Small public high school next to Washington University that sent 4 graduates each to Harvard and MIT and 3 to Stanford over five classes.",
+   "dated": [],
+   "confidence": "high",
+   "id": "mo-clayton-high-school",
+   "name": "Clayton High School",
+   "city": "Clayton",
+   "website": "https://chs.claytonschools.net",
+   "control": "public",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 797,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": 4,
+    "stanford": 3,
+    "mit": 4,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "2026 school profile, colleges 'CHS students have chosen to attend during the past five years', with counts.",
+    "source": "https://resources.finalsite.net/images/v1788900006/claytonschoolsnet/fjxdpxqwooc85djuppf5/CHS-Profile.pdf"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1247,
+    "actAvg": 28.9,
+    "nationalMerit": {
+     "semifinalists": 8,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1788900006/claytonschoolsnet/fjxdpxqwooc85djuppf5/CHS-Profile.pdf"
+    },
+    "apCount": 27,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Missouri (Niche 2027, via Stacker)",
+    "usNewsRank": "#308 National, #3 Missouri (2026-27)",
+    "text": "Level from the ACT composite of 28.9 in the 2026 profile and the Niche 2027 state rank (#1 public, via Stacker). SAT means are Reading/Writing 623 and Math 624. Class of 2026: 193 students, eight National Merit semifinalists. 27 AP and 12 honors classes; 951 AP exams with 90% at 3 or higher. Student-teacher ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Algebra and Number Theory, plus Honors Calculus III and Honors Differential Equations, both offered online through St. Louis Virtual Campus.",
+    "via": "St. Louis Virtual Campus (online) for Calculus III and Differential Equations",
+    "source": "https://resources.finalsite.net/images/v1769717068/claytonschoolsnet/claytonschoolsnet/fcgpt4bxaxz7lsuruunh/2026-2027-Program-of-Studies.pdf"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "Varsity and JV boys volleyball, entered with MSHSAA as 'Clayton with University City'. In 2026 it was the 3 seed in Class 1 District 3 (10-11) and won its district quarterfinal 3-0; no title found for 2024-2026.",
+    "source": "https://www.mshsaa.org/Activities/DistrictTournaments.aspx?alg=56&class=1&district=3&year=2025"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert and Symphonic Orchestra, band, Concert Choir, Chamber Choir and Vocal Jazz Ensemble, theatre with fall and spring plays, a student-run musical and a Broadway show, and visual arts including AP art courses.",
+    "source": "https://resources.finalsite.net/images/v1769717068/claytonschoolsnet/claytonschoolsnet/fcgpt4bxaxz7lsuruunh/2026-2027-Program-of-Studies.pdf"
+   },
+   "sources": [
+    {
+     "label": "About CHS",
+     "url": "https://chs.claytonschools.net/about"
+    },
+    {
+     "label": "CHS Profile 2026 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1788900006/claytonschoolsnet/fjxdpxqwooc85djuppf5/CHS-Profile.pdf"
+    },
+    {
+     "label": "Program of Studies page",
+     "url": "https://chs.claytonschools.net/student-resources/counseling/program-of-studies"
+    },
+    {
+     "label": "Program of Studies 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1769717068/claytonschoolsnet/claytonschoolsnet/fcgpt4bxaxz7lsuruunh/2026-2027-Program-of-Studies.pdf"
+    },
+    {
+     "label": "Spring athletics (boys volleyball schedules)",
+     "url": "https://chs.claytonschools.net/athletics-and-activities/spring"
+    },
+    {
+     "label": "MSHSAA 2026 Class 1 District 3 boys volleyball",
+     "url": "https://www.mshsaa.org/Activities/DistrictTournaments.aspx?alg=56&class=1&district=3&year=2025"
+    },
+    {
+     "label": "US News Best High Schools in Missouri 2026-27 (Wayback snapshot 24 Dec 2026)",
+     "url": "https://web.archive.org/web/20261224110637/https://www.usnews.com/education/best-high-schools/missouri/rankings"
+    },
+    {
+     "label": "Stacker: best public high schools in Missouri (Niche 2027)",
+     "url": "https://stacker.com/stories/missouri/best-public-high-schools-missouri"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 1 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 2 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=2&year=2025"
+    }
+   ],
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "US News source URL replaced with the Wayback snapshot of 24 Dec 2026 actually read; #308 national / #3 Missouri confirmed"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "satAvg",
+     "actAvg",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "usNewsRank",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "MO",
+   "metro": "St. Louis",
+   "religion": null,
+   "selective": "Zoned (Rockwood School District)",
+   "enrollmentHS": 2133,
+   "gradClassSize": 565,
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": null,
+   "highlights": "Large Rockwood high school with 20 National Merit semifinalists in the class of 2027, the most of any Missouri public school.",
+   "dated": [],
+   "confidence": "medium",
+   "id": "mo-marquette-high-school",
+   "name": "Marquette High School",
+   "city": "Chesterfield",
+   "website": "https://marquette.rsdmo.org",
+   "control": "public",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "enrollment": 2133,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile has no college list.",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 22.43,
+    "nationalMerit": {
+     "semifinalists": 20,
+     "year": 2027,
+     "source": "https://www.rsdmo.org/news/article/~board/rsd/post/nearly-30-rockwood-students-named-semifinalists-for-national-merit-scholarships"
+    },
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Missouri (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the Niche 2027 state rank (#4 public, via Stacker). The 2026-27 profile gives a class of 2026 ACT average composite of 22.43 with 100% of students tested in 11th grade, which alone would be level 1. 20 National Merit semifinalists in the 2027 program, which Rockwood says is the most of any Missouri public school, in a senior class of 565. 24 AP courses; 695 students took 1,665 AP exams with 95% at 3 or higher. The US News rank was not on the part of the Missouri list that loaded. Student-teacher ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Rockwood course catalog: Algebra 1 through Precalculus, AP Statistics, AP Calculus AB and AP Calculus BC (the ceiling). The catalog's data also holds inactive 'Dual Enrollment Calculus 2' and 'Calculus 3' codes tied to all four Rockwood high schools; they have no description and are flagged out of sync, so they are not counted.",
+    "via": null,
+    "source": "https://app.schoolinks.com/course-catalog/rockwood-school-district/course-offerings/e2f9070c-844f-4159-a9dd-4f3b24866cb8/math-math"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "School lists Volleyball (Boys). In 2026 it was the 4 seed in MSHSAA Class 2 District 3 with a 10-16-1 regular-season record; no title found for 2024-2026.",
+    "source": "https://www.mshsaa.org/Activities/DistrictTournaments.aspx?alg=56&class=2&district=3&year=2025"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Co-curricular band, Marquette Show Choir and Marquette Theatre Company; the district report card counts 72 competitive sports and fine art groups.",
+    "source": "https://marquette.rsdmo.org/get-involved/activities"
+   },
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787587209/rsdmoorg/nzqo4k3w926ubplwk2nq/2026-2027SchoolProfile.pdf"
+    },
+    {
+     "label": "College and Career page",
+     "url": "https://marquette.rsdmo.org/learn/college-and-career"
+    },
+    {
+     "label": "Rockwood: 2027 National Merit semifinalists",
+     "url": "https://www.rsdmo.org/news/article/~board/rsd/post/nearly-30-rockwood-students-named-semifinalists-for-national-merit-scholarships"
+    },
+    {
+     "label": "Rockwood annual report card 2025-26, Marquette",
+     "url": "https://annualreport.rsdmo.org/reportcards/marquette/"
+    },
+    {
+     "label": "Athletics teams",
+     "url": "https://marquette.rsdmo.org/athletics/teams"
+    },
+    {
+     "label": "Activities",
+     "url": "https://marquette.rsdmo.org/get-involved/activities"
+    },
+    {
+     "label": "MSHSAA 2026 Class 2 District 3 boys volleyball",
+     "url": "https://www.mshsaa.org/Activities/DistrictTournaments.aspx?alg=56&class=2&district=3&year=2025"
+    },
+    {
+     "label": "Stacker: best public high schools in Missouri (Niche 2027)",
+     "url": "https://stacker.com/stories/missouri/best-public-high-schools-missouri"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 1 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 2 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=2&year=2025"
+    },
+    {
+     "label": "Rockwood course catalog: math",
+     "url": "https://app.schoolinks.com/course-catalog/rockwood-school-district/course-offerings/e2f9070c-844f-4159-a9dd-4f3b24866cb8/math-math"
+    }
+   ],
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "2026-12-31: added math ceiling (AP Calculus BC, level 2) from the Rockwood course catalog"
+    ],
+    "confirmed": [
+     "academics",
+     "actAvg",
+     "nationalMerit",
+     "apCount",
+     "nicheRank",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "volleyball",
+     "arts",
+     "tuition",
+     "grades",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "MO",
+   "metro": "St. Louis",
+   "religion": "Catholic (Benedictine)",
+   "selective": null,
+   "enrollmentHS": null,
+   "gradClassSize": 60,
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": {
+    "level": 3,
+    "text": "Form II (8th grade) takes Algebra I or Algebra II; Form I (7th) takes Beginning Algebra or Algebra I. Geometry follows in 9th grade.",
+    "source": "https://www.priory.org/academics/curriculum"
+   },
+   "highlights": "Benedictine boys' day school for grades 6-12 where every senior writes a thesis; the school says it is the only US high school with a working medieval arts guild.",
+   "dated": [
+    "academics",
+    "gradClassSize"
+   ],
+   "confidence": "medium",
+   "id": "mo-saint-louis-priory-school",
+   "name": "Saint Louis Priory School",
+   "city": "St. Louis (Creve Coeur)",
+   "website": "https://www.priory.org",
+   "control": "private",
+   "kind": "Catholic",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "day",
+   "enrollment": 354,
+   "tuition": {
+    "day": 31500,
+    "boarding": null,
+    "lower": 26700,
+    "year": "2026-27",
+    "note": "Form A (6th grade) $26,700; grades 7-12 $31,500. Lunch $1,550 and laptop lease $500 are extra."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Floor values, not counts: the 2026-27 profile lists colleges that admitted graduates of 2022-2026, with bold meaning at least one student matriculated. Stanford and MIT are both on the list in bold, so each is at least 1; no counts are published. Harvard is not on the 2022-2026 list; it is left null because the list does not say it is complete. (The older 2022-23 profile showed Harvard in bold for the classes of 2020-2022.)",
+    "source": "https://resources.finalsite.net/images/v1785962751/prioryorg/bu3gvgrvfshgbc6k8g2p/PrioryProfile26_27FINAL.pdf"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 31,
+    "nationalMerit": null,
+    "apCount": 12,
+    "nicheGrade": "A+",
+    "nicheRank": "#7 Best Private High School in Missouri (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the ACT mean of 31 (middle 50% 28-33) for the classes of 2020-22 in the 2022-23 profile, the last one to print a mean, and the Niche 2027 state rank (#7 private, via Stacker). The 2026-27 profile gives only an ACT middle-50% range of 30-32, lists 12 AP courses and says about 20% of seniors are recognized by National Merit (finalist, semifinalist, commended or National Recognition Program); no semifinalist count is given. Graduating class size is the class of 2022 (60; 2020: 64, 2021: 74). Enrollment is Niche's figure via Stacker; the school gives a 7:1 student-teacher ratio."
+   },
+   "math": {
+    "level": 2,
+    "courses": "2026-27 Course Guide: AP/ACC Calculus AB, AP/ACC Calculus BC (a separate course when staffing allows), AP/ACC Statistics and Probability, and AP Statistics and Advanced Mathematics, whose third term may cover multivariable calculus, Physics C topics or more BC material. No full post-BC course. The 2026-27 profile's grade 12 options read 'AP Calculus AB, AP Statistics, Multivariable Calculus', which matches that combined course rather than a separate full-year course.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1782914754/prioryorg/s2yy48jmif6ckr2kznoi/CourseGuide2026-27.pdf"
+   },
+   "volleyball": {
+    "level": 3,
+    "text": "Priory's own list of 12 sports has no volleyball; boys play on an MSHSAA co-op varsity team, 'Whitfield with Priory', hosted by Whitfield School. In 2026 it was the 1 seed in Class 1 District 4 (14-13-1), won the district to reach the eight-team Class 1 state bracket as Whitfield/Priory, and lost the quarterfinal 3-0 to eventual champion Vianney.",
+    "source": "https://www.mshsaa.org/Activities/DistrictTournaments.aspx?alg=56&class=1&district=4&year=2025"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Vocal music, theatre, studio art and a medieval arts program (calligraphy, stained glass, mosaic, heraldry) with a guild system; all students take a fine arts survey in grades 6-8. No band or orchestra course appears in the course guide.",
+    "source": "https://resources.finalsite.net/images/v1782914754/prioryorg/s2yy48jmif6ckr2kznoi/CourseGuide2026-27.pdf"
+   },
+   "sources": [
+    {
+     "label": "Tuition and Assistance 2026-27",
+     "url": "https://www.priory.org/admissions/tuition-and-tuition-assistance"
+    },
+    {
+     "label": "Home page (at a glance)",
+     "url": "https://www.priory.org/"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.priory.org/academics/college-counseling"
+    },
+    {
+     "label": "School Profile 2022-23 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1660071585/prioryorg/ajr64ptlhb0adxuimwfu/SLPPROFILE2022FINAL.pdf"
+    },
+    {
+     "label": "Curriculum and Course Offerings",
+     "url": "https://www.priory.org/academics/curriculum"
+    },
+    {
+     "label": "Course Guide 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1782914754/prioryorg/s2yy48jmif6ckr2kznoi/CourseGuide2026-27.pdf"
+    },
+    {
+     "label": "Athletic teams",
+     "url": "https://www.priory.org/athletics/sports"
+    },
+    {
+     "label": "Visual and Performing Arts",
+     "url": "https://www.priory.org/academics/academic-departments/visual-and-performing-arts"
+    },
+    {
+     "label": "MSHSAA 2026 Class 1 District 4 boys volleyball",
+     "url": "https://www.mshsaa.org/Activities/DistrictTournaments.aspx?alg=56&class=1&district=4&year=2025"
+    },
+    {
+     "label": "MSHSAA 2026 Class 1 boys volleyball state bracket",
+     "url": "https://www.mshsaa.org/Activities/DistrictWinners.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "Stacker: best private high schools in Missouri (Niche 2027)",
+     "url": "https://stacker.com/stories/missouri/best-private-high-schools-missouri"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 1 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 2 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=2&year=2025"
+    },
+    {
+     "label": "School Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1785962751/prioryorg/bu3gvgrvfshgbc6k8g2p/PrioryProfile26_27FINAL.pdf"
+    }
+   ],
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "Found the 2026-27 school profile the researcher missed (they used 2022-23)",
+     "hsm: stanford null -> 1 and mit null -> 1 as floors (floor=true, bold = at least one matriculant, classes of 2022-26); harvard stays null (absent from the 2022-26 list)",
+     "apCount null -> 12 from the 2026-27 profile",
+     "academics.text updated with the 2026 ACT range 30-32; 'hsm' removed from dated",
+     "volleyball.text clarified: co-op hosted by Whitfield, district champion, state quarterfinal loss"
+    ],
+    "confirmed": [
+     "tuition",
+     "actAvg",
+     "nicheRank",
+     "enrollment",
+     "studentTeacherRatio",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  },
+  {
+   "state": "MO",
+   "metro": "St. Louis",
+   "religion": "Catholic (Jesuit)",
+   "selective": null,
+   "enrollmentHS": 1000,
+   "gradClassSize": 251,
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "math8": null,
+   "highlights": "Jesuit boys' school founded in 1818 and the MSHSAA boys volleyball state runner-up in both 2025 and 2026.",
+   "dated": [],
+   "confidence": "high",
+   "id": "mo-st-louis-university-high-school",
+   "name": "St. Louis University High School",
+   "city": "St. Louis",
+   "website": "https://www.sluh.org",
+   "control": "private",
+   "kind": "Jesuit",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "day",
+   "enrollment": 1000,
+   "tuition": {
+    "day": 26000,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": null,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Floor values, not counts: the 2026-27 profile's five-year report (2022-2026) lists college acceptances with matriculations in bold. Harvard and Stanford are both in bold, so each is at least 1; no counts are published. MIT is not on the acceptance list; it is left null because the list does not say it is complete.",
+    "source": "https://resources.finalsite.net/images/v1787256081/stlouis/pk1lfhlfnrghzjnlbsrt/2027SLUHProfile1.pdf"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1787256081/stlouis/pk1lfhlfnrghzjnlbsrt/2027SLUHProfile1.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#12 Best Private High School in Missouri (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the five-year ACT average of 29 in the 2026-27 profile (2026 middle 50%: 26-33). For the class of 2026 the profile shows 10 commended, 1 semifinalist and 5 finalists, recorded here as 6 students at semifinalist level. In May 2026, 618 students took 1,227 AP exams and about 91% scored 3 or higher. The profile says about 1,000 students with 251 seniors in the class of 2027; student-teacher ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Mathematics of Data Science, Honors Calculus III. No linear algebra or differential equations listed.",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1787256081/stlouis/pk1lfhlfnrghzjnlbsrt/2027SLUHProfile1.pdf"
+   },
+   "volleyball": {
+    "level": 4,
+    "text": "MSHSAA state runner-up in 2025 (single class, lost 3-0 to De Smet Jesuit) and in 2026 (Class 2, the larger class, lost 3-2 to De Smet Jesuit).",
+    "source": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=56"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert, symphonic, lab and jazz bands, chamber orchestra, two choruses, theater, dance and studio art (ceramics, painting, printmaking, design); the school says its ensembles have performed in China, Boston, New York and Rome.",
+    "source": "https://www.sluh.org/discover-sluh/arts"
+   },
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1787256081/stlouis/pk1lfhlfnrghzjnlbsrt/2027SLUHProfile1.pdf"
+    },
+    {
+     "label": "Our Mission & Profile",
+     "url": "https://www.sluh.org/about-sluh/quick-facts"
+    },
+    {
+     "label": "Tuition & affordability 2026-27",
+     "url": "https://www.sluh.org/admissions/tuition-affordability"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.sluh.org/discover-sluh/arts"
+    },
+    {
+     "label": "Volleyball team page",
+     "url": "https://www.sluh.org/athletics/teams-schedules/volleyball"
+    },
+    {
+     "label": "MSHSAA boys volleyball state championship history",
+     "url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=56"
+    },
+    {
+     "label": "MSHSAA 2026 Class 2 boys volleyball state bracket",
+     "url": "https://www.mshsaa.org/Activities/DistrictWinners.aspx?alg=56&class=2&year=2025"
+    },
+    {
+     "label": "Stacker: best private high schools in Missouri (Niche 2027)",
+     "url": "https://stacker.com/stories/missouri/best-private-high-schools-missouri"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 1 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=1&year=2025"
+    },
+    {
+     "label": "MSHSAA boys volleyball 2025-26 Class 2 district assignments",
+     "url": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=56&class=2&year=2025"
+    }
+   ],
+   "verification": {
+    "date": "2026-12-30",
+    "changes": [
+     "hsm: harvard null -> 1 and stanford null -> 1 as floors (floor=true); both are printed in bold (matriculation) in the profile's 2022-26 list, which the researcher did not use; mit stays null"
+    ],
+    "confirmed": [
+     "tuition",
+     "academics",
+     "actAvg",
+     "nationalMerit",
+     "nicheRank",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "hasHS/hasMS/hasES"
+    ]
+   }
+  }
+ ]
+}

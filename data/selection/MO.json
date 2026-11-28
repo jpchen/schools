@@ -1,0 +1,141 @@
+{
+  "state": "MO",
+  "target": 10,
+  "schools": [
+    {
+      "name": "John Burroughs School",
+      "city": "St. Louis",
+      "control": "private",
+      "why": "Independent day school, grades 7-12. Niche 2027 #1 private high school in Missouri (via Stacker). SchoolAlly's profile reports 22 National Merit semifinalists in the class of 2027 (Rockwood's release implies the state high is above 20), 114 graduates in the class of 2026, median ACT 35, and Harvard 4 / Stanford 5 / MIT 2 matriculants over 2022-2026, citing a school document."
+    },
+    {
+      "name": "Thomas Jefferson School",
+      "city": "St. Louis",
+      "control": "private",
+      "why": "Small day and boarding school. Niche 2027 #2 private high school in Missouri (via Stacker). The school's college-prep page is reported in search results as giving an average SAT of 1450 and average ACT of 32 (page itself returned 403; year not confirmed). No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "MICDS (Mary Institute and St. Louis Country Day School)",
+      "city": "St. Louis",
+      "control": "private",
+      "why": "Independent day school. Niche 2027 #3 private high school in Missouri (via Stacker). 11 National Merit semifinalists in the class of 2026 (school news, 13 Oct 2025). Class of 2026: 160 graduates at 94 colleges, Stanford on the list, no Ivy and no MIT (College Transitions, 18 Dec 2026, from the school's matriculation list, which gives no counts)."
+    },
+    {
+      "name": "The Pembroke Hill School",
+      "city": "Kansas City",
+      "control": "private",
+      "why": "Independent day school; the strongest Kansas City entry. Niche 2027 #4 private high school in Missouri (via Stacker). Per College Transitions' reading of the school's 2026-27 profile: middle-50% SAT 1250-1510, ACT 26-32; Harvard 2 and Stanford 3 enrolled over the classes of 2022-2026 (MIT not on the two-or-more list)."
+    },
+    {
+      "name": "Ladue Horton Watkins High School",
+      "city": "St. Louis (Ladue)",
+      "control": "public",
+      "why": "District public. Niche 2027 #2 public high school in Missouri (via Stacker). District news reports 21 National Merit semifinalists in the 2026 program (the post's headline says 20; page returned 403, read from search-result text). US News 2026-27 rank not found."
+    },
+    {
+      "name": "Metro Academic and Classical High School",
+      "city": "St. Louis",
+      "control": "public",
+      "why": "Selective St. Louis Public Schools magnet. US News 2026-27 #1 in Missouri (US News listing text via search); a US News top-25 listing and an SLPS report put it #22 nationally (edition of the SLPS report not confirmed). Niche 2027 #3 public high school in Missouri (via Stacker)."
+    },
+    {
+      "name": "Clayton High School",
+      "city": "Clayton",
+      "control": "public",
+      "why": "District public. Niche 2027 #1 public high school in Missouri (via Stacker). US News 2026-27 #3 in Missouri, #308 national (US News listing text via search). School's 2025 profile reports ACT composite 27.3."
+    },
+    {
+      "name": "Marquette High School",
+      "city": "Chesterfield",
+      "control": "public",
+      "why": "District public (Rockwood). 20 National Merit semifinalists in the 2027 program, which Rockwood says is the second-highest of any Missouri school and the most of any public (district release, read from search-result text). Niche 2027 #4 public high school in Missouri (via Stacker)."
+    },
+    {
+      "name": "Saint Louis Priory School",
+      "city": "St. Louis (Creve Coeur)",
+      "control": "private",
+      "why": "Benedictine boys' day school, grades 7-12. Niche 2027 #7 private high school in Missouri (via Stacker). College Transitions (Feb 2025) reports mean ACT 30, about 21% of seniors recognized by National Merit on average, and Harvard among recent matriculation destinations (no counts)."
+    },
+    {
+      "name": "St. Louis University High School",
+      "city": "St. Louis",
+      "control": "private",
+      "why": "Jesuit boys' day school. Niche 2027 #12 private high school in Missouri (via Stacker). College Transitions (Feb 2025) reports mean ACT 29, 23 National Merit scholars, and Stanford among recent matriculation destinations. Won the 2026 MSHSAA Class 2 boys volleyball final over De Smet (MSHSAA box score, 27 May 2026) and many pre-sanction Class 4 titles."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Missouri State High School Activities Association (MSHSAA)",
+    "since": "2024",
+    "season": "spring",
+    "note": "MSHSAA recognized boys volleyball as a sanctioned sport starting spring 2024 (Lancer Feed, 24 Aug 2023); MSHSAA's Information Central page lists the 4th MSHSAA Boys Volleyball Championship for May 25-26, 2027 at the Show Me Center, Cape Girardeau, which makes 2024 the first. Before that it was a MSHSAA 'emerging activity' (recognized as such from 1996) with a coaches-run state championship dating to 1987, St. Louis-area schools winning every listed title through 2019. The 2023 article expected a single class; the 2026 championship had Class 1 and Class 2 finals (MSHSAA box scores).",
+    "source": "https://www.mshsaa.org/Content/Volleyball/Boys/InformationCentral.aspx"
+  },
+  "listSources": [
+    {
+      "label": "Stacker: Best private high schools in Missouri, Niche 2027 rankings (29 Sep 2026)",
+      "url": "https://stacker.com/stories/missouri/best-private-high-schools-missouri"
+    },
+    {
+      "label": "Stacker: Best public high schools in Missouri, Niche 2027 rankings (16 Oct 2026)",
+      "url": "https://stacker.com/stories/missouri/best-public-high-schools-missouri"
+    },
+    {
+      "label": "US News 2026-2027 Best High Schools in Missouri (page timed out on fetch; top-8 order and Clayton national rank read from search-result text)",
+      "url": "https://www.usnews.com/education/best-high-schools/missouri/rankings"
+    },
+    {
+      "label": "Rockwood School District: 26 students named 2027 National Merit semifinalists, Marquette 20, 264 statewide (403 on fetch; read from search-result text)",
+      "url": "https://www.rsdmo.org/news/article/~board/rsd/post/nearly-30-rockwood-students-named-semifinalists-for-national-merit-scholarships"
+    },
+    {
+      "label": "Ladue Schools: LHWHS National Merit semifinalists, 2026 program (403 on fetch; read from search-result text)",
+      "url": "https://www.ladueschools.net/post-details/~board/district-news/post/a-tradition-of-excellence-20-lhwhs-seniors-advance-as-national-merit-semifinalists"
+    },
+    {
+      "label": "MICDS: National Merit semifinalists recognized at assembly (13 Oct 2025)",
+      "url": "https://www.micds.org/news/article/national-merit-semifinalists-recognized-at-assembly/"
+    },
+    {
+      "label": "SchoolAlly: John Burroughs School profile (National Merit, test medians, Ivy+ counts 2022-2026)",
+      "url": "https://schoolally.com/school/john-burroughs-school-st-louis-mo"
+    },
+    {
+      "label": "College Transitions: Best Private Schools in St. Louis (27 Feb 2025)",
+      "url": "https://www.collegetransitions.com/blog/best-private-schools-in-st-louis/"
+    },
+    {
+      "label": "College Transitions: MICDS Class of 2026 matriculation (18 Dec 2026)",
+      "url": "https://www.collegetransitions.com/blog/micds-college-matriculation-160-graduates-at-94-colleges-in-2026/"
+    },
+    {
+      "label": "College Transitions: Pembroke Hill School matriculation, classes of 2022-2026 (21 Dec 2026)",
+      "url": "https://www.collegetransitions.com/blog/pembroke-hill-school-college-matriculation-kansas-leads/"
+    },
+    {
+      "label": "Thomas Jefferson School college prep page (403 on fetch; SAT/ACT averages read from search-result text)",
+      "url": "https://www.tjs.org/apps/pages/collegeprep"
+    },
+    {
+      "label": "Clayton High School Profile 2025 (search-result text)",
+      "url": "https://www.claytonschools.net//cms/lib/MO01000419/Centricity/Domain/104/Profile 2025.pdf"
+    },
+    {
+      "label": "MSHSAA Boys Volleyball Information Central",
+      "url": "https://www.mshsaa.org/Content/Volleyball/Boys/InformationCentral.aspx"
+    },
+    {
+      "label": "MSHSAA: Missouri Boys Volleyball Championship History, 1987-2020 (PDF)",
+      "url": "https://www.mshsaa.org/resources/Activities/Volleyball/Boys-Volleyball-Championship-History.pdf"
+    },
+    {
+      "label": "Lancer Feed: Boys volleyball becomes official sanctioned sport (24 Aug 2023)",
+      "url": "https://lancerfeed.press/news/2023/boys-volleyball-becomes-official-sanctioned-sport/"
+    },
+    {
+      "label": "MSHSAA box score: Class 2 State Boys Volleyball Championship, 27 May 2026 (search-result text)",
+      "url": "https://www.mshsaa.org/resources/boxscores/Class 2 State Boys Volleyball Championship.pdf"
+    }
+  ],
+  "notes": "No statewide NMSC Missouri semifinalist PDF could be found for the 2027 program, so National Merit counts are per-school and mix years (Burroughs and Marquette class of 2027; MICDS and Ladue class of 2026); no current counts were found for Thomas Jefferson, Pembroke Hill, Metro, Clayton, Priory or SLUH. Niche, US News, Ladue, Rockwood, Burroughs, Pembroke Hill, SLUH and TJS pages returned 403 or timed out; where noted, figures come from search-result text or from Stacker / College Transitions / SchoolAlly pages that were opened. Burroughs figures rest on SchoolAlly, a third-party aggregator, and should be re-verified against the school profile in the per-school research pass. Ordering below the top four is a judgment call on thin evidence. Considered and left out: The Barstow School (Niche #10 private; 6 semifinalists in the class of 2024, no newer count found), Whitfield School (Niche #5; College Transitions shows no Harvard/Stanford/MIT), Principia School (Niche #6), Visitation Academy (Niche #8), Notre Dame de Sion (Niche #9), Rockhurst High School (Niche #11), Parkway West High School (US News 2026-27 #4 in Missouri, Niche #5 public), Collegiate School of Medicine and Bioscience (US News #2 in Missouri, Niche #15 public), Lafayette High School (US News #7, Niche #6 public), Lincoln College Preparatory Academy (US News #6, Niche #10 public)."
+}
