@@ -1,0 +1,74 @@
+{
+  "state": "AR",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Haas Hall Academy",
+      "city": "Fayetteville",
+      "control": "public",
+      "why": "Open-enrollment charter (lottery), grades 7-12; the flagship Haas Hall campus. 11 National Merit semifinalists in the class of 2027 per the official NMSC Arkansas list (third-highest count in the state, from a school Niche lists at 452 students in grades 7-12). Niche 2027 #3 public high school in Arkansas, A+ (via Stacker). US News 2026-27 #3 in Arkansas as reported in search results of the US News Arkansas page (page itself would not load; national rank not confirmed). No published Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Haas Hall Academy Bentonville",
+      "city": "Bentonville",
+      "control": "public",
+      "why": "Open-enrollment charter (lottery), grades 7-12. US News 2026-27 #1 in Arkansas and #20 nationally, the only Arkansas school in the US News national top 25 (as reported in search results of the US News school page and slideshow; pages would not load directly). Niche 2027 #5 public high school in Arkansas, A+ (via Stacker). 1 National Merit semifinalist in the class of 2027 (NMSC list). College Transitions reports 100% AP participation. No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Pulaski Academy",
+      "city": "Little Rock",
+      "control": "private",
+      "why": "Independent, nonsectarian PK-12 day school; Niche 2027 #1 private high school in Arkansas, A+ (via Stacker). 5 National Merit semifinalists in the class of 2027 (NMSC list), the most of any Arkansas private school. The school's 2024-25 profile (dated) shows 396 students in grades 9-12, 20 National Merit Finalists, SAT ERW 648 / Math 636, ACT composite 26, and a college list that includes Harvard and Stanford (MIT is not on it; the list mixes acceptances and matriculations and gives no counts)."
+    },
+    {
+      "name": "Arkansas School for Mathematics, Sciences, and the Arts (ASMSA)",
+      "city": "Hot Springs",
+      "control": "public",
+      "why": "State residential public school (University of Arkansas System campus), selective admission, juniors and seniors plus small sophomore programs. Niche 2027 #1 public high school in Arkansas, A+ (via Stacker). School's 2025-26 profile: class of 2026 has 110 students, 6 National Merit semifinalists, middle-50% ACT 24-31; the 2021-2025 matriculation list includes MIT (Harvard and Stanford are not on it; no counts given). Catalog lists Calculus III, Differential Equations, Linear Algebra, Discrete Math and Number Theory. Only 1 semifinalist in the class of 2027 (NMSC list)."
+    },
+    {
+      "name": "Bentonville High School",
+      "city": "Bentonville",
+      "control": "public",
+      "why": "Zoned district public, about 3,579 students. 24 National Merit semifinalists in the class of 2027 per the official NMSC Arkansas list, the highest count in the state. Niche 2027 #6 public high school in Arkansas, A+ (via Stacker); the top-ranked non-charter, non-residential public. College Transitions reports average SAT 1260, average ACT 27 and US News #5 in Arkansas (undated figures). No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Little Rock Central High School",
+      "city": "Little Rock",
+      "control": "public",
+      "why": "District public with an international studies magnet, about 2,400 students. 16 National Merit semifinalists in the class of 2027 by my count of the official NMSC Arkansas list (5 names under the Central heading plus an 11-name alphabetical continuation in the next column), second-highest in the state. School's 2024-25 profile (dated): 15 semifinalists in 2023-24 and the most in the state that year, SAT composite 1350 for test takers, ACT 22.1 with every junior tested, 543 seniors; Harvard and Stanford appear on its partial five-year acceptance list (acceptances, no counts; MIT not seen). Niche 2027 #14 public, A (via Stacker)."
+    },
+    {
+      "name": "Haas Hall Academy at the Lane",
+      "city": "Rogers",
+      "control": "public",
+      "why": "Open-enrollment charter (lottery), grades 7-12, Niche lists 186 students. 6 National Merit semifinalists in the class of 2027 (NMSC list), a very high share for a school this small. US News 2026-27 #2 in Arkansas as reported in search results of the US News Arkansas page (not opened directly; national rank not confirmed). Niche 2027 #4 public high school in Arkansas, A+ (via Stacker). No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Episcopal Collegiate School",
+      "city": "Little Rock",
+      "control": "private",
+      "why": "Episcopal PK-12 day school. 3 National Merit semifinalists in the class of 2027 (NMSC list), second among Arkansas private schools after Pulaski Academy. Niche 2027 #8 private high school in Arkansas, grade A, 837 students, 8:1 student-teacher ratio (via Stacker). No current school profile, test averages or Harvard/Stanford/MIT counts found in this session. Chosen over Thaden School (Niche #3 private, 1 semifinalist, average ACT 29 per College Transitions), Subiaco Academy (Niche #2 private, boys' boarding, no semifinalists) and Fayetteville High School (9 semifinalists, Niche #12 public) on National Merit strength among privates; those three are the next in line."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Arkansas Activities Association (AAA)",
+    "since": null,
+    "season": null,
+    "note": "Boys' volleyball is not an AAA-sanctioned sport. The AAA sport list shows volleyball as a girls-only fall sport, and its state championship lists cover girls only. No AAA emerging-sport designation, vote or school-based boys' league was found in searches this session; club play runs through USA Volleyball's Delta Region. The 2025-26 AAA handbook PDF could not be opened (access denied), so the sport list is taken from the Wikipedia article on the AAA rather than from the association itself.",
+    "source": "https://en.wikipedia.org/wiki/Arkansas_Activities_Association"
+  },
+  "listSources": [
+    { "label": "Niche 2027 best private high schools in Arkansas (via Stacker, 29 Sep 2026)", "url": "https://stacker.com/stories/arkansas/best-private-high-schools-arkansas" },
+    { "label": "Niche 2027 best public high schools in Arkansas (via Stacker, 16 Oct 2026)", "url": "https://stacker.com/stories/arkansas/best-public-high-schools-arkansas" },
+    { "label": "NMSC 2027 National Merit semifinalists, Arkansas (official list PDF hosted by Arkansas Times)", "url": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf" },
+    { "label": "US News 2026-27 Best High Schools in Arkansas (search-result summary only; page timed out)", "url": "https://www.usnews.com/education/best-high-schools/arkansas/rankings" },
+    { "label": "US News: Haas Hall Bentonville (search-result summary only)", "url": "https://www.usnews.com/education/best-high-schools/arkansas/districts/haas-hall-academy/haas-hall-bentonville-409268" },
+    { "label": "Pulaski Academy school profile 2024-25", "url": "https://pulaskiacademy.org/userfiles/pamvc/Documents/2024-2025%20Pulaski%20Academy%20School%20Profile.pdf" },
+    { "label": "ASMSA school profile 2025-26", "url": "https://www.asmsa.org/wp-content/uploads/2025/10/ASMSA-2025-26-School-Profile-for-upload.pdf" },
+    { "label": "Little Rock Central High School profile 2024-25", "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3892/Central/4768863/2024.2025_Central_High_School_Profile.pdf" },
+    { "label": "College Transitions: top high schools in the Bentonville area", "url": "https://www.collegetransitions.com/blog/top-high-schools-in-the-bentonville-ar-area/" },
+    { "label": "Arkansas Activities Association sport list (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arkansas_Activities_Association" }
+  ]
+}

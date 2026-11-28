@@ -1,0 +1,1331 @@
+{
+ "state": "AR",
+ "part": 1,
+ "schools": [
+  {
+   "id": "ar-haas-hall-academy-fayetteville",
+   "name": "Haas Hall Academy",
+   "state": "AR",
+   "city": "Fayetteville",
+   "metro": "Northwest Arkansas",
+   "website": "https://haashall.org/fayetteville/",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Open-enrollment charter: random, anonymous lottery for each grade at each campus (applications Sept 1 - Feb 1, lottery Feb 24); unselected applicants go on a waiting list. No academic screen.",
+   "enrollment": 461,
+   "enrollmentHS": 335,
+   "gradClassSize": 61,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public charter school"
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "admit",
+    "floor": false,
+    "note": "The Haas Hall district profile 2026-27 lists the 190 colleges that accepted class of 2026 graduates across all five campuses (193 graduates). Harvard, Stanford and MIT are not on that list, so each is 0 admits for the class of 2026 at every campus. The list is district-wide, not per campus; no matriculation counts and no earlier classes are published. The school's alumni page instead says the class of 2026 was accepted by 195 colleges, without naming the other five.",
+    "source": "https://haashall.org/wp-content/uploads/2026/09/HHA-Profile-2026-2027.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Lottery admission; applicant and seat counts are not published (the school says demand 'dramatically exceeds' its enrollment cap)",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 11,
+     "year": 2027,
+     "source": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Arkansas (Niche 2027, via Stacker)",
+    "usNewsRank": "#3 Arkansas, #110 National, #26 Charter (2026-2027 edition)",
+    "text": "Level 4 on U.S. News national rank #110 (2026-2027 edition; #3 in Arkansas, AP participation 97%). 11 National Merit semifinalists in the class of 2027 (NMSC list) against a 12th grade of about 61 (U.S. News). The school does not publish ACT/SAT averages; district-wide, 21 of 193 class of 2026 graduates were 'National Merit scholars' and 70% of 681 AP exams scored 3+. Total enrollment 461 is the state's 2026-27 figure; the 9-12 enrollment (335) and 12th-grade count (61) are from the U.S. News page and are an earlier data year."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC is the highest math course on the district's 2026-27 AP list (also AP Calculus AB, AP Statistics, AP Precalculus). The campus page says 'nearly 30' AP courses, and the profile notes that not every AP course is offered at every campus. The profile says qualified students may take concurrent college classes at the University of Arkansas or Northwest Arkansas Community College but names no math courses, and no course catalog is published.",
+    "via": null,
+    "source": "https://haashall.org/wp-content/uploads/2026/09/HHA-Profile-2026-2027.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Grades 7-8 are enrolled, but no course catalog or middle-grades math sequence is published (the Scholar Hub is login-only).",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Fayetteville tab of the school's 2026-27 extracurriculars list has no volleyball of any kind (sports listed: boys' and girls' basketball, boys' and girls' varsity soccer, bowling, cross country/track, swimming, cheer, esports). Boys' volleyball is not an Arkansas Activities Association sport (the AAA lists a single fall volleyball sport; its Wikipedia sport list shows volleyball as girls-only), and MaxPreps' Arkansas boys' volleyball page shows no teams.",
+    "source": "https://docs.google.com/spreadsheets/d/1gPrCdXaFlVcsOzDTatoiMx3fYRFWNY6yXSgZC8vm1UE/edit?usp=sharing"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Mostly extracurricular: Theatre Club and Rock Lab at Fayetteville, plus the district-wide Youth Music Collective band and orchestra and a literary magazine. The district AP list includes AP Art 2D/3D, AP Art Studio and AP Art History; 0.5 fine arts credit is required. No curricular band, orchestra or choir was found.",
+    "source": "https://docs.google.com/spreadsheets/d/1gPrCdXaFlVcsOzDTatoiMx3fYRFWNY6yXSgZC8vm1UE/edit?usp=sharing"
+   },
+   "highlights": "Accelerated block schedule in which a full year of curriculum is completed in one semester; AP English Language and AP English Literature are both required for graduation.",
+   "sources": [
+    {
+     "label": "Haas Hall Academy District Profile 2026-2027 (PDF)",
+     "url": "https://haashall.org/wp-content/uploads/2026/09/HHA-Profile-2026-2027.pdf"
+    },
+    {
+     "label": "Campus page",
+     "url": "https://haashall.org/fayetteville/"
+    },
+    {
+     "label": "Haas Hall 2026-27 Extracurriculars (Google Sheet, one tab per campus)",
+     "url": "https://docs.google.com/spreadsheets/d/1gPrCdXaFlVcsOzDTatoiMx3fYRFWNY6yXSgZC8vm1UE/edit?usp=sharing"
+    },
+    {
+     "label": "Arkansas DESE My School Info, 2026-27 (enrollment, student-teacher ratio)",
+     "url": "https://myschoolinfo.arkansas.gov/Schools/Detail/7240703"
+    },
+    {
+     "label": "U.S. News 2026-2027 school page (Wayback snapshot)",
+     "url": "https://web.archive.org/web/20261207135924/https://www.usnews.com/education/best-high-schools/arkansas/districts/haas-hall-academy/haas-hall-academy-1219"
+    },
+    {
+     "label": "U.S. News 2026-2027 Arkansas rankings (Wayback snapshot 2026-12-22)",
+     "url": "https://web.archive.org/web/20261222200243/https://www.usnews.com/education/best-high-schools/arkansas/rankings"
+    },
+    {
+     "label": "NMSC 2027 National Merit semifinalists, Arkansas (PDF hosted by Arkansas Times)",
+     "url": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Arkansas (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/arkansas/best-public-high-schools-arkansas"
+    },
+    {
+     "label": "Haas Hall admissions page (lottery)",
+     "url": "https://haashall.org/admissions/"
+    },
+    {
+     "label": "Haas Hall Scholar Handbook 2026-27 (Google Doc)",
+     "url": "https://docs.google.com/document/d/1vC67AI76-KvMabKuOZUMD48y4VI1aduIz4kibWOEKvQ/edit?usp=sharing"
+    },
+    {
+     "label": "Haas Hall alumni achievements page",
+     "url": "https://haashall.org/alumni-achievements/"
+    },
+    {
+     "label": "AAA volleyball page",
+     "url": "https://www.ahsaa.org/page/volleyball"
+    },
+    {
+     "label": "Arkansas Activities Association sport list (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Arkansas_Activities_Association"
+    },
+    {
+     "label": "MaxPreps Arkansas boys' volleyball page (no teams listed)",
+     "url": "https://www.maxpreps.com/ar/volleyball/boys/"
+    }
+   ],
+   "dated": [
+    "enrollmentHS",
+    "gradClassSize"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm note: added that the school's alumni page says 195 colleges, versus the 190 in the published list; counts unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "enrollmentHS",
+     "gradClassSize",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ar-haas-hall-academy-bentonville",
+   "name": "Haas Hall Academy Bentonville",
+   "state": "AR",
+   "city": "Bentonville",
+   "metro": "Northwest Arkansas",
+   "website": "https://haashall.org/bentonville/",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Open-enrollment charter: random, anonymous lottery for each grade at each campus (applications Sept 1 - Feb 1, lottery Feb 24); unselected applicants go on a waiting list. No academic screen.",
+   "enrollment": 413,
+   "enrollmentHS": 277,
+   "gradClassSize": 45,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public charter school"
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "admit",
+    "floor": false,
+    "note": "The Haas Hall district profile 2026-27 lists the 190 colleges that accepted class of 2026 graduates across all five campuses (193 graduates). Harvard, Stanford and MIT are not on that list, so each is 0 admits for the class of 2026 at every campus. The list is district-wide, not per campus; no matriculation counts and no earlier classes are published. The school's alumni page instead says the class of 2026 was accepted by 195 colleges, without naming the other five.",
+    "source": "https://haashall.org/wp-content/uploads/2026/09/HHA-Profile-2026-2027.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 18,
+   "admitRate": {
+    "pct": null,
+    "note": "Lottery admission; applicant and seat counts are not published (the school says demand 'dramatically exceeds' its enrollment cap)",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2027,
+     "source": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    "apCount": 23,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Public High School in Arkansas (Niche 2027, via Stacker)",
+    "usNewsRank": "#1 Arkansas, #20 National, #4 Charter (2026-2027 edition)",
+    "text": "Level 5 on U.S. News national rank #20 (2026-2027 edition; #1 in Arkansas, #4 charter high school, AP participation 100%, 90% passed at least one AP exam). 1 National Merit semifinalist in the class of 2027 (NMSC list). The school does not publish ACT/SAT averages. Total enrollment 413 is the state's 2026-27 figure; the 9-12 enrollment (277) and 12th-grade count (45) are from the U.S. News page and are an earlier data year."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC is the highest math course on the district's 2026-27 AP list (also AP Calculus AB, AP Statistics, AP Precalculus). The Bentonville campus page says 23 AP courses are offered there; the profile notes that not every AP course is offered at every campus. The profile says qualified students may take concurrent college classes at the University of Arkansas or Northwest Arkansas Community College but names no math courses, and no course catalog is published.",
+    "via": null,
+    "source": "https://haashall.org/wp-content/uploads/2026/09/HHA-Profile-2026-2027.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Grades 7-8 are enrolled, but no course catalog or middle-grades math sequence is published (the Scholar Hub is login-only).",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Bentonville tab of the school's 2026-27 extracurriculars list has no boys' volleyball team. It lists a 'Volleyball Club' for grades 7-12 that meets Thursdays 2:30-3:30 on the outside court (an after-school activity club with no gender or competition stated), which is not counted as a boys' team. Boys' volleyball is not an Arkansas Activities Association sport (the AAA lists a single fall volleyball sport; its Wikipedia sport list shows volleyball as girls-only), and MaxPreps' Arkansas boys' volleyball page shows no teams.",
+    "source": "https://docs.google.com/spreadsheets/d/1gPrCdXaFlVcsOzDTatoiMx3fYRFWNY6yXSgZC8vm1UE/edit?usp=sharing"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Mostly extracurricular: Art Club, Drama Club/Musical Theater and Origami Club at Bentonville, plus the district-wide Youth Music Collective band and orchestra and a literary magazine. The district AP list includes AP Art 2D/3D, AP Art Studio and AP Art History; 0.5 fine arts credit is required. No curricular band, orchestra or choir was found.",
+    "source": "https://docs.google.com/spreadsheets/d/1gPrCdXaFlVcsOzDTatoiMx3fYRFWNY6yXSgZC8vm1UE/edit?usp=sharing"
+   },
+   "highlights": "Accelerated block schedule in which a full year of curriculum is completed in one semester; AP English Language and AP English Literature are both required for graduation.",
+   "sources": [
+    {
+     "label": "Haas Hall Academy District Profile 2026-2027 (PDF)",
+     "url": "https://haashall.org/wp-content/uploads/2026/09/HHA-Profile-2026-2027.pdf"
+    },
+    {
+     "label": "Campus page",
+     "url": "https://haashall.org/bentonville/"
+    },
+    {
+     "label": "Haas Hall 2026-27 Extracurriculars (Google Sheet, one tab per campus)",
+     "url": "https://docs.google.com/spreadsheets/d/1gPrCdXaFlVcsOzDTatoiMx3fYRFWNY6yXSgZC8vm1UE/edit?usp=sharing"
+    },
+    {
+     "label": "Arkansas DESE My School Info, 2026-27 (enrollment, student-teacher ratio)",
+     "url": "https://myschoolinfo.arkansas.gov/Schools/Detail/7240712"
+    },
+    {
+     "label": "U.S. News 2026-2027 school page (Wayback snapshot)",
+     "url": "https://web.archive.org/web/20261208235052/https://www.usnews.com/education/best-high-schools/arkansas/districts/haas-hall-academy/haas-hall-bentonville-409268"
+    },
+    {
+     "label": "U.S. News 2026-2027 Arkansas rankings (Wayback snapshot 2026-12-22)",
+     "url": "https://web.archive.org/web/20261222200243/https://www.usnews.com/education/best-high-schools/arkansas/rankings"
+    },
+    {
+     "label": "NMSC 2027 National Merit semifinalists, Arkansas (PDF hosted by Arkansas Times)",
+     "url": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Arkansas (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/arkansas/best-public-high-schools-arkansas"
+    },
+    {
+     "label": "Haas Hall admissions page (lottery)",
+     "url": "https://haashall.org/admissions/"
+    },
+    {
+     "label": "Haas Hall Scholar Handbook 2026-27 (Google Doc)",
+     "url": "https://docs.google.com/document/d/1vC67AI76-KvMabKuOZUMD48y4VI1aduIz4kibWOEKvQ/edit?usp=sharing"
+    },
+    {
+     "label": "Haas Hall alumni achievements page",
+     "url": "https://haashall.org/alumni-achievements/"
+    },
+    {
+     "label": "AAA volleyball page",
+     "url": "https://www.ahsaa.org/page/volleyball"
+    },
+    {
+     "label": "Arkansas Activities Association sport list (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Arkansas_Activities_Association"
+    },
+    {
+     "label": "MaxPreps Arkansas boys' volleyball page (no teams listed)",
+     "url": "https://www.maxpreps.com/ar/volleyball/boys/"
+    }
+   ],
+   "dated": [
+    "enrollmentHS",
+    "gradClassSize"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm note: added that the school's alumni page says 195 colleges, versus the 190 in the published list; counts unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "enrollmentHS",
+     "gradClassSize",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ar-pulaski-academy",
+   "name": "Pulaski Academy",
+   "state": "AR",
+   "city": "Little Rock",
+   "metro": "Little Rock",
+   "website": "https://www.pulaskiacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1429,
+   "enrollmentHS": 388,
+   "gradClassSize": 96,
+   "tuition": {
+    "day": 20645,
+    "boarding": null,
+    "lower": 17660,
+    "year": "2027-28",
+    "note": "The school's tuition page now shows only 2027-28 rates (grades 9-12 $20,645; grades 5-8 $19,450; K-4 $17,660), including a $750 deposit. The 2026-27 schedule is no longer posted; the newest archived copy of the page is 2025-26."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": null,
+    "window": "2020-24",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2024-25 school profile lists 'College acceptances by Pulaski Academy graduates in the past five years' with matriculations in bold and no counts. Harvard and Stanford are both in bold, so each is at least 1 matriculation; MIT is not on the list. The five-class window (2020-24) is inferred from the profile year. No newer profile is posted.",
+    "source": "https://pulaskiacademy.org/userfiles/pamvc/Documents/2024-2025%20Pulaski%20Academy%20School%20Profile.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1284,
+    "actAvg": 26,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2027,
+     "source": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    "apCount": 20,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Arkansas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 as a top-10 Arkansas private school on Niche (#1, A+). The 2024-25 school profile reports SAT ERW 648 + Math 636 (1284) and ACT composite 26, which alone would be level 2; the school's Quick Facts page gives five-year averages of SAT 603 reading / 619 math and ACT 27. 5 National Merit semifinalists in the class of 2027 (NMSC list) for a graduating class averaging 96. 20 AP courses on the 2024-25 profile."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Most advanced pathway: Honors Geometry and Honors Algebra II (9th), Honors Pre-Calculus, AP Calculus AB, AP Calculus BC (12th); AP Statistics as an elective. Nothing beyond AP Calculus BC is listed.",
+    "via": null,
+    "source": "https://www.pulaskiacademy.org/userfiles/pamvc/Documents/Academics/Curriculum%20Landing%20Page/Upper%20School%20Mathematics%20Pathways.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The Upper School math pathways start at Geometry in 9th grade for students who have completed Algebra I (the top pathway doubles Honors Geometry and Honors Algebra II in 9th), and a separate pathway exists for those 'who have not yet taken Algebra I', so Algebra I is the 8th-grade ceiling shown. The 8th-grade course sheet lists only 'Math Placement'.",
+    "source": "https://www.pulaskiacademy.org/userfiles/pamvc/Documents/Academics/Curriculum%20Landing%20Page/Upper%20School%20Mathematics%20Pathways.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's full sports list (baseball, basketball, cross country, dance, football, golf, lacrosse, volleyball, soccer, softball, spirit squad, swim, tennis, trap shooting, wrestling) has a single volleyball program with no boys' team; basketball, lacrosse and soccer are split into boys' and girls' teams and volleyball is not, and its junior program is for girls. Boys' volleyball is not an Arkansas Activities Association sport (the AAA lists a single fall volleyball sport; its Wikipedia sport list shows volleyball as girls-only), and MaxPreps' Arkansas boys' volleyball page shows no teams.",
+    "source": "https://www.pulaskiacademy.org/athletics/sports"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert bands, pep band, auditioned and introductory jazz bands, piano lab, AP Music Theory; choirs in all grades including PA Sounds; theatre with a fall play, spring musical and middle school musical (International Thespian Society member); visual arts through AP design, studio art and ceramics.",
+    "source": "https://www.pulaskiacademy.org/achieve/performing-arts"
+   },
+   "highlights": "Independent, nonsectarian day school founded in 1971, from age 2.5 through 12th grade.",
+   "sources": [
+    {
+     "label": "Tuition information (2027-28)",
+     "url": "https://www.pulaskiacademy.org/admission/tuition-information"
+    },
+    {
+     "label": "Tuition sheet 2027-28 (PDF)",
+     "url": "https://www.pulaskiacademy.org/userfiles/pamvc/Documents/04-Admission/PA%20Tuition%202027-28.pdf"
+    },
+    {
+     "label": "School Profile 2024-25 (PDF)",
+     "url": "https://pulaskiacademy.org/userfiles/pamvc/Documents/2024-2025%20Pulaski%20Academy%20School%20Profile.pdf"
+    },
+    {
+     "label": "Quick Facts (enrollment, five-year averages, arts, sports)",
+     "url": "https://www.pulaskiacademy.org/about/quick-facts"
+    },
+    {
+     "label": "Upper School Mathematics Pathways (PDF)",
+     "url": "https://www.pulaskiacademy.org/userfiles/pamvc/Documents/Academics/Curriculum%20Landing%20Page/Upper%20School%20Mathematics%20Pathways.pdf"
+    },
+    {
+     "label": "Courses page (2026-27 course guide is an Issuu embed that could not be read as text)",
+     "url": "https://www.pulaskiacademy.org/academics/courses"
+    },
+    {
+     "label": "12th Grade Course Request Worksheet 2026-27 (PDF)",
+     "url": "https://www.pulaskiacademy.org/userfiles/pamvc/Documents/Academics/Courses/12th%20Grade%20Electives%202026-2027.pdf"
+    },
+    {
+     "label": "8th Grade Course Request Worksheet 2026-27 (PDF)",
+     "url": "https://www.pulaskiacademy.org/userfiles/pamvc/Documents/Academics/Courses/8th%20Grade%20Electives%202026-2027.pdf"
+    },
+    {
+     "label": "Sports list",
+     "url": "https://www.pulaskiacademy.org/athletics/sports"
+    },
+    {
+     "label": "Performing Arts",
+     "url": "https://www.pulaskiacademy.org/achieve/performing-arts"
+    },
+    {
+     "label": "Upper School page",
+     "url": "https://www.pulaskiacademy.org/academics/upper-school"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Arkansas (via Stacker, 29 Sep 2026)",
+     "url": "https://stacker.com/stories/arkansas/best-private-high-schools-arkansas"
+    },
+    {
+     "label": "NMSC 2027 National Merit semifinalists, Arkansas (PDF hosted by Arkansas Times)",
+     "url": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    {
+     "label": "AAA volleyball page",
+     "url": "https://www.ahsaa.org/page/volleyball"
+    },
+    {
+     "label": "Arkansas Activities Association sport list (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Arkansas_Activities_Association"
+    },
+    {
+     "label": "MaxPreps Arkansas boys' volleyball page (no teams listed)",
+     "url": "https://www.maxpreps.com/ar/volleyball/boys/"
+    }
+   ],
+   "dated": [
+    "hsm",
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "arts text: removed venue name not found on the pages opened",
+     "highlights: removed Nobel Prize alumnus claim not found on the pages opened"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "enrollmentHS",
+     "gradClassSize",
+     "math8",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ar-arkansas-school-for-mathematics-sciences-and-the-arts",
+   "name": "Arkansas School for Mathematics, Sciences, and the Arts (ASMSA)",
+   "state": "AR",
+   "city": "Hot Springs",
+   "metro": null,
+   "website": "https://www.asmsa.org",
+   "control": "public",
+   "kind": "State residential",
+   "religion": null,
+   "grades": "10-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "boarding",
+   "selective": "Selective statewide admission by application for Arkansas students; main entry is 11th grade with a smaller sophomore-entry program. Standard applicants must have completed Algebra 1 and Geometry.",
+   "enrollment": 231,
+   "enrollmentHS": 231,
+   "gradClassSize": 81,
+   "tuition": {
+    "day": 0,
+    "boarding": 0,
+    "lower": null,
+    "year": "2026-27",
+    "note": "State-funded residential school for Arkansas residents: tuition, books, room and board are covered. Families pay a $350 annual residential fee (waivable for students who qualify for school meal programs)."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 school profile's 'College Matriculation Classes 2022-2026' list includes Stanford and MIT without counts, so each is at least 1 matriculation over five classes. Harvard is not on the list; the list does not state that it is complete, so Harvard is left null rather than 0.",
+    "source": "https://www.asmsa.org/wp-content/uploads/2026/09/ASMSA-2026-27-School-Profile.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": 27.4,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2027,
+     "source": "https://www.asmsa.org/wp-content/uploads/2026/09/ASMSA-2026-27-School-Profile.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Arkansas and #58 nationally (Niche 2027, per the school's 2026-27 profile; #1 also confirmed via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on Niche national rank (#58 public high school, 2027, as stated in the school's 2026-27 profile). Class of 2027: mean ACT composite 27.4 (middle 50% 24-31), 81 students, 1 National Merit semifinalist (the class of 2026 had 6 among 110). No AP courses by design: nearly 70 courses carry concurrent credit from the University of Arkansas - Fort Smith. No U.S. News rank was found."
+   },
+   "math": {
+    "level": 5,
+    "courses": "Calculus I, II, III (multivariable), Differential Equations, Linear Algebra, Numerical Analysis, Discrete Math (proof development, logic, basic abstract algebra), Number Theory (described as a pure mathematics course with proof; offered pending faculty availability and student interest). Level 5 rests on Number Theory and the proof-based Discrete Math. Taught on campus; Calculus I-III, Differential Equations and Discrete Math carry University of Arkansas - Fort Smith concurrent credit.",
+    "via": null,
+    "source": "https://catalog.asmsa.org/math-cs/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No school varsity teams: the admissions FAQ says ASMSA offers intramural sports (soccer, football, ultimate frisbee, tennis) and that varsity sports are available only through a partnership with Hot Springs High School. No boys' volleyball is offered. Boys' volleyball is not an Arkansas Activities Association sport (the AAA lists a single fall volleyball sport; its Wikipedia sport list shows volleyball as girls-only), and MaxPreps' Arkansas boys' volleyball page shows no teams.",
+    "source": "https://www.asmsa.org/admissions/faqs/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Choir, string ensemble, wind ensemble, applied lessons and Music Theory I-II; visual art courses in 2D/3D design, ceramics, drawing, painting, photography, graphic design and fused glass. Offers Programs of Distinction in Visual Arts and Design and in Music (senior portfolio/studio, four semesters of ensembles and lessons) and is a member of the Arts Schools Network.",
+    "source": "https://www.asmsa.org/wp-content/uploads/2026/09/ASMSA-2026-27-School-Profile.pdf"
+   },
+   "highlights": "One of 17 public residential high schools in the U.S. for math and science, a campus of the University of Arkansas System; students typically earn 30-50 hours of college credit and complete a capstone research or creative project.",
+   "sources": [
+    {
+     "label": "ASMSA School Profile 2026-27 (PDF)",
+     "url": "https://www.asmsa.org/wp-content/uploads/2026/09/ASMSA-2026-27-School-Profile.pdf"
+    },
+    {
+     "label": "ASMSA School Profile 2025-26 (PDF)",
+     "url": "https://www.asmsa.org/wp-content/uploads/2025/10/ASMSA-2025-26-School-Profile-for-upload.pdf"
+    },
+    {
+     "label": "Course catalog: Mathematics",
+     "url": "https://catalog.asmsa.org/math-cs/mathematics"
+    },
+    {
+     "label": "Course catalog: Music",
+     "url": "https://catalog.asmsa.org/arts-and-humanities/music"
+    },
+    {
+     "label": "Admissions FAQ (cost, entry grades, sports, 1:9 faculty to student ratio)",
+     "url": "https://www.asmsa.org/admissions/faqs/"
+    },
+    {
+     "label": "ASMSA home page",
+     "url": "https://www.asmsa.org/"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Arkansas (via Stacker, 16 Oct 2026): rank, 231 students, 7:1",
+     "url": "https://stacker.com/stories/arkansas/best-public-high-schools-arkansas"
+    },
+    {
+     "label": "NMSC 2027 National Merit semifinalists, Arkansas (PDF hosted by Arkansas Times)",
+     "url": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    {
+     "label": "AAA volleyball page",
+     "url": "https://www.ahsaa.org/page/volleyball"
+    },
+    {
+     "label": "Arkansas Activities Association sport list (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Arkansas_Activities_Association"
+    },
+    {
+     "label": "MaxPreps Arkansas boys' volleyball page (no teams listed)",
+     "url": "https://www.maxpreps.com/ar/volleyball/boys/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math.level 4 -> 5: the rubric names number theory with proofs, and the catalog and 2026-27 profile list Number Theory; added Numerical Analysis",
+     "studentTeacherRatio 7 (Niche via Stacker) -> 9 (school's own FAQ)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "volleyball",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ar-bentonville-high-school",
+   "name": "Bentonville High School",
+   "state": "AR",
+   "city": "Bentonville",
+   "metro": "Northwest Arkansas",
+   "website": "https://www.bentonvillek12.org/o/bhs",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "District public high school, one of two in the Bentonville School District; no admission screen. The Ignite Professional Studies program for grades 11-12 admits by interview.",
+   "enrollment": 3637,
+   "enrollmentHS": 3637,
+   "gradClassSize": 896,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-2027 school profile publishes no college list or matriculation data.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (district public school)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 22.7,
+    "nationalMerit": {
+     "semifinalists": 24,
+     "year": 2027,
+     "source": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    "apCount": 34,
+    "nicheGrade": "A+",
+    "nicheRank": "#6 Best Public High School in Arkansas (Niche 2027, via Stacker)",
+    "usNewsRank": "#5 Arkansas, #496 National (2026-2027 edition)",
+    "text": "Level 3 as a top-10 Arkansas public high school on Niche (#6, A+). 24 National Merit semifinalists in the class of 2027 (NMSC list, the most in Arkansas) and 17 in the class of 2026 of 896 (school profile), about 2-3% of a class. ACT composite 22.7 for the class of 2026 with district-wide testing. One of three Arkansas high schools with the IB Diploma Programme; 34 AP courses on the 2026-2027 profile. U.S. News: AP participation 65%."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC is the ceiling in the 2026-2027 catalog (also AP Calculus AB, AP Statistics, AP Precalculus, IB Math Applications and Interpretations SL I-II). Concurrent NWACC math stops at College Algebra, Finite Math and Trigonometry.",
+    "via": null,
+    "source": "https://online.flippingbook.com/view/943238373/48/"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The Bentonville Tigers athletics site lists volleyball as a girls' sport only (boys' sports: baseball, basketball, bowling, cross country, golf, soccer, swim, tennis, track and field, wrestling, plus football). Boys' volleyball is not an Arkansas Activities Association sport (the AAA lists a single fall volleyball sport; its Wikipedia sport list shows volleyball as girls-only), and MaxPreps' Arkansas boys' volleyball page shows no teams.",
+    "source": "https://www.gobentonvilletigers.com/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band I-IV, Jazz Band, Color Guard, Orchestra I-IV, Choir I-IV, guitar lab, AP Music Theory; Theatre I-IV, technical theatre, IB Theatre; visual arts through AP Drawing, AP 2-D and 3-D Art and Design, AP Art History and IB Visual Arts. Performances are held in the school's Arend Arts Center.",
+    "source": "https://resources.finalsite.net/images/v1786636356/bentonvillek12org2/wvdomfo12fgr2csir9dr/BHS-School-Profile-August2026-lowres.pdf"
+   },
+   "highlights": "Large comprehensive high school (about 3,600 students) offering both AP and the IB Diploma Programme, with the most National Merit semifinalists in Arkansas for the class of 2027.",
+   "sources": [
+    {
+     "label": "Bentonville High School Profile 2026-2027 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1786636356/bentonvillek12org2/wvdomfo12fgr2csir9dr/BHS-School-Profile-August2026-lowres.pdf"
+    },
+    {
+     "label": "School website",
+     "url": "https://www.bentonvillek12.org/o/bhs"
+    },
+    {
+     "label": "HS Course Catalog 2026-2027, Mathematics Courses At-A-Glance (page 48)",
+     "url": "https://online.flippingbook.com/view/943238373/48/"
+    },
+    {
+     "label": "District course catalogs page",
+     "url": "https://www.bentonvillek12.org/academics/high/course-catalogs"
+    },
+    {
+     "label": "Bentonville Tigers athletics (sports list)",
+     "url": "https://www.gobentonvilletigers.com/"
+    },
+    {
+     "label": "Arend Arts Center",
+     "url": "https://www.bentonvillek12.org/academics/visual-performing-arts1/art-centers/arend-arts-center"
+    },
+    {
+     "label": "Arkansas DESE My School Info, 2026-27 (enrollment 3,615; 15:1)",
+     "url": "https://myschoolinfo.arkansas.gov/Schools/Detail/0401003"
+    },
+    {
+     "label": "U.S. News 2026-2027 school page (Wayback snapshot 2026-11-21)",
+     "url": "https://web.archive.org/web/20261121003003/https://www.usnews.com/education/best-high-schools/arkansas/districts/bentonville-school-district/bentonville-high-school-1242"
+    },
+    {
+     "label": "U.S. News 2026-2027 Arkansas rankings (Wayback snapshot 2026-12-22)",
+     "url": "https://web.archive.org/web/20261222200243/https://www.usnews.com/education/best-high-schools/arkansas/rankings"
+    },
+    {
+     "label": "NMSC 2027 National Merit semifinalists, Arkansas (PDF hosted by Arkansas Times)",
+     "url": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Arkansas (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/arkansas/best-public-high-schools-arkansas"
+    },
+    {
+     "label": "AAA volleyball page",
+     "url": "https://www.ahsaa.org/page/volleyball"
+    },
+    {
+     "label": "Arkansas Activities Association sport list (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Arkansas_Activities_Association"
+    },
+    {
+     "label": "MaxPreps Arkansas boys' volleyball page (no teams listed)",
+     "url": "https://www.maxpreps.com/ar/volleyball/boys/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "arts text: removed Arend Arts Center opening year, not found on the page opened"
+    ],
+    "confirmed": [
+     "academics",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ar-little-rock-central-high-school",
+   "name": "Little Rock Central High School",
+   "state": "AR",
+   "city": "Little Rock",
+   "metro": "Little Rock",
+   "website": "https://www.lrsd.org/o/central",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Little Rock School District public high school; also houses the district's International Studies Magnet Program.",
+   "enrollment": 2381,
+   "enrollmentHS": 2381,
+   "gradClassSize": 543,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition"
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": null,
+    "window": "2020-24",
+    "years": 5,
+    "kind": "admit",
+    "floor": true,
+    "note": "The 2024-2025 College Admission Profile gives 'a partial list of the institutions accepting LRCH graduates the past five years' without counts. Harvard and Stanford are on it, so each is at least 1 acceptance (not matriculation); MIT is not on the partial list, so it is null. The five-class window (2020-24) is inferred from the profile year. No newer profile is posted.",
+    "source": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3892/Central/4836131/2024_2025_Central_High_School_Profile.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Not applicable (district public school with a magnet program)",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1350,
+    "actAvg": 22.1,
+    "nationalMerit": {
+     "semifinalists": 16,
+     "year": 2027,
+     "source": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    "apCount": 37,
+    "nicheGrade": "A",
+    "nicheRank": "#14 Best Public High School in Arkansas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on the SAT composite of 1350 in the 2024-2025 profile (2023-24 seniors who chose to take the SAT, a self-selected group); the ACT composite, taken by every junior, was 22.1. 16 National Merit semifinalists in the class of 2027 by count of the NMSC list (5 names under the Central heading plus an 11-name continuation in the next column), and 17 in 2024-25 per the profile, about 3% of roughly 543 seniors. 37 AP courses; 796 students took 2,198 AP exams in 2023-24 with 75% scoring 3+. U.S. News rank not found (not among the top-ranked Arkansas schools shown on the page opened)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC (offered for concurrent credit) is the ceiling; also AP Calculus AB, regular Calculus, AP Statistics, AP Precalculus. No post-BC course appears in the school's course listings or its 2024 course descriptions.",
+    "via": null,
+    "source": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3892/Central/3963706/LRCH_Course_Descriptions_2024.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's athletics page lists one volleyball program, not split by gender, while basketball, soccer, track and wrestling each list separate boys' and girls' teams; no boys' volleyball team is listed. Boys' volleyball is not an Arkansas Activities Association sport (the AAA lists a single fall volleyball sport; its Wikipedia sport list shows volleyball as girls-only), and MaxPreps' Arkansas boys' volleyball page shows no teams. MaxPreps labels Central's volleyball team as varsity girls.",
+    "source": "https://www.lrsd.org/o/central/page/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Marching and concert band with brass, woodwind, percussion and jazz ensembles; full orchestra; auditioned choirs; Drama I-IV with productions; visual arts through AP Studio Art (Drawing, 2D, 3D) and AP Art History; AP Music Theory.",
+    "source": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3892/Central/3963706/LRCH_Course_Descriptions_2024.pdf"
+   },
+   "highlights": "Built in 1927 and designated a National Historic Landmark in 1982 and a national park site in 1998; the largest of Little Rock's five high schools, holding the oldest Cum Laude Society charter west of the Mississippi.",
+   "sources": [
+    {
+     "label": "2024-2025 College Admission Profile (PDF, linked from the Guidance page)",
+     "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3892/Central/4836131/2024_2025_Central_High_School_Profile.pdf"
+    },
+    {
+     "label": "Guidance page",
+     "url": "https://www.lrsd.org/o/central/page/guidance"
+    },
+    {
+     "label": "LRCH Course Descriptions 2024 (PDF)",
+     "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3892/Central/3963706/LRCH_Course_Descriptions_2024.pdf"
+    },
+    {
+     "label": "LRCH Course Listings (PDF)",
+     "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3892/Central/3388118/Course_Listings.pdf"
+    },
+    {
+     "label": "Athletics page (sports and coaches list)",
+     "url": "https://www.lrsd.org/o/central/page/athletics"
+    },
+    {
+     "label": "School home page",
+     "url": "https://www.lrsd.org/o/central"
+    },
+    {
+     "label": "Arkansas DESE My School Info, 2026-27 (enrollment 2,381; 14:1)",
+     "url": "https://myschoolinfo.arkansas.gov/Schools/Detail/6001001"
+    },
+    {
+     "label": "NMSC 2027 National Merit semifinalists, Arkansas (PDF hosted by Arkansas Times)",
+     "url": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Arkansas (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/arkansas/best-public-high-schools-arkansas"
+    },
+    {
+     "label": "U.S. News 2026-2027 Arkansas rankings (Wayback snapshot 2026-12-22; Central not among the schools shown)",
+     "url": "https://web.archive.org/web/20261222200243/https://www.usnews.com/education/best-high-schools/arkansas/rankings"
+    },
+    {
+     "label": "AAA volleyball page",
+     "url": "https://www.ahsaa.org/page/volleyball"
+    },
+    {
+     "label": "Arkansas Activities Association sport list (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Arkansas_Activities_Association"
+    },
+    {
+     "label": "MaxPreps Arkansas boys' volleyball page (no teams listed)",
+     "url": "https://www.maxpreps.com/ar/volleyball/boys/"
+    },
+    {
+     "label": "MaxPreps Central volleyball page (girls)",
+     "url": "https://www.maxpreps.com/ar/little-rock/central-tigers/volleyball/"
+    }
+   ],
+   "dated": [
+    "hsm",
+    "academics",
+    "math",
+    "gradClassSize"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "volleyball: added MaxPreps page labelling the team as girls'; level unchanged",
+     "academics text: corrected description of the U.S. News list"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gradClassSize",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ar-haas-hall-academy-at-the-lane",
+   "name": "Haas Hall Academy at the Lane",
+   "state": "AR",
+   "city": "Rogers",
+   "metro": "Northwest Arkansas",
+   "website": "https://haashall.org/rogers/",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Open-enrollment charter: random, anonymous lottery for each grade at each campus (applications Sept 1 - Feb 1, lottery Feb 24); unselected applicants go on a waiting list. No academic screen.",
+   "enrollment": 117,
+   "enrollmentHS": null,
+   "gradClassSize": 42,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free public charter school"
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2026",
+    "years": 1,
+    "kind": "admit",
+    "floor": false,
+    "note": "The Haas Hall district profile 2026-27 lists the 190 colleges that accepted class of 2026 graduates across all five campuses (193 graduates). Harvard, Stanford and MIT are not on that list, so each is 0 admits for the class of 2026 at every campus. The list is district-wide, not per campus; no matriculation counts and no earlier classes are published. The school's alumni page instead says the class of 2026 was accepted by 195 colleges, without naming the other five.",
+    "source": "https://haashall.org/wp-content/uploads/2026/09/HHA-Profile-2026-2027.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Lottery admission; applicant and seat counts are not published (the school says demand 'dramatically exceeds' its enrollment cap)",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2027,
+     "source": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    "apCount": 23,
+    "nicheGrade": "A+",
+    "nicheRank": "#4 Best Public High School in Arkansas (Niche 2027, via Stacker)",
+    "usNewsRank": "#2 Arkansas, #71 National, #20 Charter (2026-2027 edition)",
+    "text": "Level 4 on U.S. News national rank #71 (2026-2027 edition; #2 in Arkansas, #20 charter high school, AP participation 97%). 6 National Merit semifinalists in the class of 2027 (NMSC list, listed under Rogers) against a 12th grade of about 42 (U.S. News), roughly 14%. The school does not publish ACT/SAT averages. Enrollment sources disagree: the state's 2026-27 figure for 'Haas Hall Academy Rogers' is 117 in grades 7-12 (used here), while U.S. News shows 168 in grades 9-12 and Niche (via Stacker) 186, both earlier data years, so 9-12 enrollment is left null."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus BC is the highest math course on the district's 2026-27 AP list (also AP Calculus AB, AP Statistics, AP Precalculus). The Rogers campus page says 23 AP courses are offered there; the profile notes that not every AP course is offered at every campus. The profile says qualified students may take concurrent college classes at the University of Arkansas or Northwest Arkansas Community College but names no math courses, and no course catalog is published.",
+    "via": null,
+    "source": "https://haashall.org/wp-content/uploads/2026/09/HHA-Profile-2026-2027.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "Grades 7-8 are enrolled, but no course catalog or middle-grades math sequence is published (the Scholar Hub is login-only).",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The Rogers tab of the school's 2026-27 extracurriculars list has no volleyball of any kind (sports listed: basketball, table tennis, run club, spirit squad, esports). Boys' volleyball is not an Arkansas Activities Association sport (the AAA lists a single fall volleyball sport; its Wikipedia sport list shows volleyball as girls-only), and MaxPreps' Arkansas boys' volleyball page shows no teams.",
+    "source": "https://docs.google.com/spreadsheets/d/1gPrCdXaFlVcsOzDTatoiMx3fYRFWNY6yXSgZC8vm1UE/edit?usp=sharing"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Mostly extracurricular: Art Club, Drama Club, Music Club and Poetry Club at Rogers, plus the district-wide Youth Music Collective band and orchestra and a literary magazine. The campus page mentions 'music and fine arts' without detail. The district AP list includes AP Art 2D/3D, AP Art Studio and AP Art History. No curricular band, orchestra or choir was found.",
+    "source": "https://docs.google.com/spreadsheets/d/1gPrCdXaFlVcsOzDTatoiMx3fYRFWNY6yXSgZC8vm1UE/edit?usp=sharing"
+   },
+   "highlights": "Accelerated block schedule in which a full year of curriculum is completed in one semester; AP English Language and AP English Literature are both required for graduation.",
+   "sources": [
+    {
+     "label": "Haas Hall Academy District Profile 2026-2027 (PDF)",
+     "url": "https://haashall.org/wp-content/uploads/2026/09/HHA-Profile-2026-2027.pdf"
+    },
+    {
+     "label": "Campus page",
+     "url": "https://haashall.org/rogers/"
+    },
+    {
+     "label": "Haas Hall 2026-27 Extracurriculars (Google Sheet, one tab per campus)",
+     "url": "https://docs.google.com/spreadsheets/d/1gPrCdXaFlVcsOzDTatoiMx3fYRFWNY6yXSgZC8vm1UE/edit?usp=sharing"
+    },
+    {
+     "label": "Arkansas DESE My School Info, 2026-27 (enrollment, student-teacher ratio)",
+     "url": "https://myschoolinfo.arkansas.gov/Schools/Detail/7240709"
+    },
+    {
+     "label": "U.S. News 2026-2027 school page (Wayback snapshot)",
+     "url": "https://web.archive.org/web/20261215180137/https://www.usnews.com/education/best-high-schools/arkansas/districts/haas-hall-academy/haas-hall-academy-at-the-lane-200921"
+    },
+    {
+     "label": "U.S. News 2026-2027 Arkansas rankings (Wayback snapshot 2026-12-22)",
+     "url": "https://web.archive.org/web/20261222200243/https://www.usnews.com/education/best-high-schools/arkansas/rankings"
+    },
+    {
+     "label": "NMSC 2027 National Merit semifinalists, Arkansas (PDF hosted by Arkansas Times)",
+     "url": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    {
+     "label": "Niche 2027 best public high schools in Arkansas (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/arkansas/best-public-high-schools-arkansas"
+    },
+    {
+     "label": "Haas Hall admissions page (lottery)",
+     "url": "https://haashall.org/admissions/"
+    },
+    {
+     "label": "Haas Hall Scholar Handbook 2026-27 (Google Doc)",
+     "url": "https://docs.google.com/document/d/1vC67AI76-KvMabKuOZUMD48y4VI1aduIz4kibWOEKvQ/edit?usp=sharing"
+    },
+    {
+     "label": "Haas Hall alumni achievements page",
+     "url": "https://haashall.org/alumni-achievements/"
+    },
+    {
+     "label": "AAA volleyball page",
+     "url": "https://www.ahsaa.org/page/volleyball"
+    },
+    {
+     "label": "Arkansas Activities Association sport list (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Arkansas_Activities_Association"
+    },
+    {
+     "label": "MaxPreps Arkansas boys' volleyball page (no teams listed)",
+     "url": "https://www.maxpreps.com/ar/volleyball/boys/"
+    }
+   ],
+   "dated": [
+    "gradClassSize"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm note: added that the school's alumni page says 195 colleges, versus the 190 in the published list; counts unchanged"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gradClassSize",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "ar-episcopal-collegiate-school",
+   "name": "Episcopal Collegiate School",
+   "state": "AR",
+   "city": "Little Rock",
+   "metro": "Little Rock",
+   "website": "https://www.episcopalcollegiate.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 830,
+   "enrollmentHS": 248,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 20780,
+    "boarding": null,
+    "lower": 17600,
+    "year": "2026-27",
+    "note": "Grades 6-12 $20,780; grades K-5 $17,600; full-day Pre-K $13,420."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": null,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 school profile lists 'College Matriculations 2023-2026' without counts. Harvard is on it, so it is at least 1 matriculation over four classes. Stanford and MIT are not on the list; the list does not state that it is complete, so they are left null rather than 0.",
+    "source": "https://resources.finalsite.net/images/v1790361433/episcopal/jlwarpwemz8xpdgufj7h/ESC_SchoolProfile_2026_finaldigital.pdf"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1236,
+    "actAvg": 27,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    "apCount": 19,
+    "nicheGrade": "A",
+    "nicheRank": "#8 Best Private High School in Arkansas (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 as a top-10 Arkansas private school on Niche (#8, A). The 2026-27 school profile reports a 2023-2026 average ACT of 27 and average SAT of 1236, which alone would be level 2. 3 National Merit semifinalists in the class of 2027 (NMSC list) from an Upper School of 248. 19 AP courses on the profile; 91% of students took at least one AP course, average AP score 3.37."
+   },
+   "math": {
+    "level": null,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, and a separate Advanced Topics in Mathematics course on the 2026-27 profile. The content and prerequisite of Advanced Topics could not be re-opened during verification, so the level is left null; the floor is AP Calculus BC (level 2).",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1790361433/episcopal/jlwarpwemz8xpdgufj7h/ESC_SchoolProfile_2026_finaldigital.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The Middle School (6-8) course list tops out at Algebra I and Advanced Algebra I; no geometry is listed in the middle school.",
+    "source": "https://www.episcopalcollegiate.org/academics/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The 2026-27 school profile lists the sports offered and gives 'Volleyball (girls)'; the Teams page shows one varsity volleyball team (fall) and no boys' volleyball. Boys' volleyball is not an Arkansas Activities Association sport (the AAA lists a single fall volleyball sport; its Wikipedia sport list shows volleyball as girls-only), and MaxPreps' Arkansas boys' volleyball page shows no teams.",
+    "source": "https://www.episcopalcollegiate.org/athletics/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra/instrumental music, percussion ensembles, Concert Choir and glee clubs, theatre and technical theatre, visual arts (drawing, painting, ceramics, AP Art & Design), video production/broadcast journalism, AP Music Theory; a Fine and Performing Arts Certificate of Distinction for seniors.",
+    "source": "https://www.episcopalcollegiate.org/arts"
+   },
+   "highlights": "PK3-12 Episcopal day school near the State Capitol with a four-year Entrepreneurial Studies program; every senior delivers a Chapel Talk.",
+   "sources": [
+    {
+     "label": "Tuition & Financial Aid (2026-27)",
+     "url": "https://www.episcopalcollegiate.org/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "School Profile 2026-27 (PDF)",
+     "url": "https://resources.finalsite.net/images/v1790361433/episcopal/jlwarpwemz8xpdgufj7h/ESC_SchoolProfile_2026_finaldigital.pdf"
+    },
+    {
+     "label": "College Counseling page (links the profile)",
+     "url": "https://www.episcopalcollegiate.org/academics/college-counseling"
+    },
+    {
+     "label": "Upper School page (course list)",
+     "url": "https://www.episcopalcollegiate.org/academics/upper-school"
+    },
+    {
+     "label": "Middle School page (course list)",
+     "url": "https://www.episcopalcollegiate.org/academics/middle-school"
+    },
+    {
+     "label": "Athletics: Teams",
+     "url": "https://www.episcopalcollegiate.org/athletics/teams"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.episcopalcollegiate.org/arts"
+    },
+    {
+     "label": "Niche 2027 best private high schools in Arkansas (via Stacker, 29 Sep 2026)",
+     "url": "https://stacker.com/stories/arkansas/best-private-high-schools-arkansas"
+    },
+    {
+     "label": "NMSC 2027 National Merit semifinalists, Arkansas (PDF hosted by Arkansas Times)",
+     "url": "https://arktimes.com/wp-content/uploads/2026/09/merit.pdf"
+    },
+    {
+     "label": "AAA volleyball page",
+     "url": "https://www.ahsaa.org/page/volleyball"
+    },
+    {
+     "label": "Arkansas Activities Association sport list (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Arkansas_Activities_Association"
+    },
+    {
+     "label": "MaxPreps Arkansas boys' volleyball page (no teams listed)",
+     "url": "https://www.maxpreps.com/ar/volleyball/boys/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math.level 4 -> null: the Advanced Topics description (first researcher: after AP Calculus BC; differential equations, multivariable calculus, intro to proofs) sits behind a Cloudflare challenge and could not be confirmed; restore level 4 if it is re-read"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "volleyball",
+     "tuition",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "math8",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "arts"
+    ]
+   }
+  }
+ ]
+}
