@@ -1,0 +1,1254 @@
+{
+  "state": "ME",
+  "part": 1,
+  "schools": [
+    {
+      "id": "me-maine-school-of-science-and-mathematics",
+      "name": "Maine School of Science and Mathematics",
+      "state": "ME",
+      "city": "Limestone",
+      "metro": null,
+      "website": "https://www.mssm.org",
+      "control": "public",
+      "kind": "State residential",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "boarding",
+      "selective": "Selective application (transcripts, recommendations, essay, approved standardized test, interview); open to students entering grades 9-11, with grade 12 entry possible by arrangement. The school says it has historically accepted the large majority of academically qualified applicants.",
+      "enrollment": 100,
+      "enrollmentHS": 100,
+      "gradClassSize": 22,
+      "tuition": {
+        "day": 0,
+        "boarding": 11400,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Tuition is waived for Maine residents; families pay room and board ($11,400 for 2026-27). All students board. Out-of-state students pay tuition plus room and board; that amount is not posted on the pages read."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 1,
+        "mit": 1,
+        "window": "2024-26",
+        "years": 3,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "2026-27 School Profile, 'College Matriculation, Classes of 2024 - 2026': Stanford and MIT are listed without the asterisk that marks multiple matriculations (one each); Harvard is not on the list.",
+        "source": "https://resources.finalsite.net/images/v1793730278/mssm/ljekklbt952lwf9cslv7/26-27MSSMProfile.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 7,
+      "admitRate": {
+        "pct": null,
+        "note": "The school states it does not publish an acceptance rate.",
+        "source": "https://www.mssm.org/admission/admissions-faq"
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1359,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 4,
+          "year": 2027,
+          "source": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        "apCount": 7,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Public High School in Maine (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 4 rests on National Merit semifinalists as a share of the senior class: 4 semifinalists in the 2027 program (Maine Wire list, Sept 2026) against a class of 2027 that NCES counted at 25 students as juniors in 2025-26 (113 students in all), about 16% (an approximation, since the current senior count is not published). (2026 program: 2 semifinalists from 22 seniors, about 9%.) The 2026-27 School Profile reports an average SAT of 1359 (ERW 690, Math 669), which alone would be level 3. Niche 2027 ranks it #1 among Maine public high schools (A+). Seven AP courses plus post-AP electives; eligible courses carry University of Maine at Presque Isle credit. It does not appear in the U.S. News 2026-2027 Maine ranking page opened."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Multivariable Calculus I (MAT404U), Linear Algebra (MAT502U), Differential Equations (named in the 2026-27 profile), Probability and Statistics for Engineers and Scientists, AP Calculus BC",
+        "via": null,
+        "source": "https://www.mssm.org/academics/academics/mathematics"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": null,
+        "text": "The school's sports list shows intramural volleyball in fall and 'Aroostook League Volleyball' in spring without saying whether it is a boys', girls' or coed team; no boys' varsity volleyball team is named. Could not determine.",
+        "source": "https://www.mssm.org/studentlife/athletics"
+      },
+      "arts": {
+        "level": 1,
+        "text": "Limited offerings at a STEM school: piano, chorus, instrumental ensemble, music theory/composition, digital video production and short oil-painting courses; one year of fine arts required.",
+        "source": "https://www.mssm.org/academics/academics/english-and-fine-arts"
+      },
+      "highlights": "Maine's only tuition-free public residential STEM high school (about 100 students, all boarding), with a 4-1-4 calendar and a January Term.",
+      "sources": [
+        {
+          "label": "2026-27 School Profile (SAT, matriculation 2024-26, enrollment, ratio, AP list)",
+          "url": "https://resources.finalsite.net/images/v1793730278/mssm/ljekklbt952lwf9cslv7/26-27MSSMProfile.pdf"
+        },
+        {
+          "label": "School profile page",
+          "url": "https://www.mssm.org/about-mssm/profile"
+        },
+        {
+          "label": "Mathematics department and course list",
+          "url": "https://www.mssm.org/academics/academics/mathematics"
+        },
+        {
+          "label": "Course offerings",
+          "url": "https://www.mssm.org/academics/course-offerings"
+        },
+        {
+          "label": "College counseling (Where We Go)",
+          "url": "https://www.mssm.org/academics/college-counseling"
+        },
+        {
+          "label": "Athletics (sports list)",
+          "url": "https://www.mssm.org/studentlife/athletics"
+        },
+        {
+          "label": "English and Fine Arts",
+          "url": "https://www.mssm.org/academics/academics/english-and-fine-arts"
+        },
+        {
+          "label": "Admissions FAQ (room and board 2026-27, selectivity)",
+          "url": "https://www.mssm.org/admission/admissions-faq"
+        },
+        {
+          "label": "Cost of attendance",
+          "url": "https://www.mssm.org/admission/cost-of-attendance"
+        },
+        {
+          "label": "National Merit semifinalists, 2026 program, Maine list by school (Maine Wire, Sept 2025)",
+          "url": "https://www.themainewire.com/2025/09/26-maine-students-named-national-merit-semifinalists/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Maine (via Stacker, Oct 2026)",
+          "url": "https://stacker.com/stories/maine/best-public-high-schools-maine"
+        },
+        {
+          "label": "National Merit semifinalists, 2027 program, Maine list by school (Maine Wire, Sept 16 2026)",
+          "url": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (enrollment by grade, teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&State=23&ID=230004900293"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "gradClassSize filled: 22 (NCES grade 12 count, 2025-26)",
+          "academics.text: removed the claim that the class cannot grow because entry is grades 9-11 only (the FAQ says grade 12 entry may be possible); level 4 kept on 4 of about 25 seniors",
+          "selective: grade 12 entry by arrangement added, 'statewide' dropped (out-of-state students may apply)",
+          "earlier check (2026-12-30): National Merit updated to the 2027 program and level raised 3 -> 4"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "academics.satAvg",
+          "academics.apCount",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.nicheGrade",
+          "math",
+          "arts",
+          "studentTeacherRatio (profile 7:1 and NCES 7.2:1; the FAQ says 9:1)",
+          "enrollment",
+          "admitRate",
+          "volleyball (null: volleyball listed with no gender stated)",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "me-waynflete-school",
+      "name": "Waynflete School",
+      "state": "ME",
+      "city": "Portland",
+      "metro": "Portland, ME",
+      "website": "https://www.waynflete.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 576,
+      "enrollmentHS": null,
+      "gradClassSize": 64,
+      "tuition": {
+        "day": 43340,
+        "boarding": null,
+        "lower": 35500,
+        "year": "2026-27",
+        "note": "Grade 12 $43,340; grades 6-11 $43,240; K-grade 1 $35,500. Includes textbooks, course supplies and lab fees."
+      },
+      "hsm": {
+        "harvard": 2,
+        "stanford": 0,
+        "mit": 2,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School's five-year matriculation list for the classes of 2022-26 with counts in parentheses: Harvard (2), MIT (2); Stanford does not appear on the list.",
+        "source": "https://drive.google.com/file/d/14rzAPxZauMhcAgI0qmsVleqbtpmicFvK/view"
+      },
+      "classSize": 13,
+      "studentTeacherRatio": 11,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1316,
+        "actAvg": 27,
+        "nationalMerit": {
+          "semifinalists": 1,
+          "year": 2027,
+          "source": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Private High School in Maine (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "2026-27 School Profile: class of 2026 SAT averages 671 EBRW + 645 Math = 1316 and ACT composite 27 (class of 2025: 641 + 604, ACT 30), which sets level 3; also #1 on Niche's 2027 Maine private list. 1 National Merit semifinalist in the 2027 program (4 in the 2026 program); 64 seniors in the class of 2027. The school offers no AP courses by design."
+      },
+      "math": {
+        "level": 4,
+        "courses": "Linear Algebra and Advanced Mathematical Topics (after Accelerated Calculus II, which covers AP Calculus BC), Multivariable Calculus (online), Advanced Statistics",
+        "via": "Linear Algebra on campus; Multivariable Calculus through the Malone Schools Online Network (juniors and seniors apply)",
+        "source": "https://issuu.com/waynflete/docs/wfs_middle_and_upper_school_curriculum_guide_2026-"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Grade 8 offerings are Math 8, Algebra 1 Accelerated, and Foundations for Advanced Integrated Mathematics (Algebra 1 and beyond, by placement); no geometry course in 8th.",
+        "source": "https://issuu.com/waynflete/docs/wfs_middle_and_upper_school_curriculum_guide_2026-"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The 2026-27 Curriculum Guide's Upper School sports list has volleyball only in fall, as a co-op (fall is the girls' season in Maine); spring lists baseball, crew, lacrosse, tennis, track and club ultimate, with no boys' volleyball.",
+        "source": "https://issuu.com/waynflete/docs/wfs_middle_and_upper_school_curriculum_guide_2026-"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, chorus, chamber ensembles and jazz combo; Upper School theater in Franklin Theater with technical theater; Danceflete Collective (two dance concerts a year); ceramics, sculpture, printmaking, photography and advanced studio courses.",
+        "source": "https://www.waynflete.org/beyond-the-classroom/performing-arts"
+      },
+      "highlights": "Early childhood through grade 12 day school in Portland with no AP courses, a member of the Malone Schools Online Network (the only Malone school in Maine).",
+      "sources": [
+        {
+          "label": "2026-27 School Profile (enrollment, SAT/ACT, courses, class of 2027 size)",
+          "url": "https://drive.google.com/file/d/1vXtgM3IOvnEJfAMl3ox0RjwkAtG5yKX8/view"
+        },
+        {
+          "label": "Five-year college matriculation, classes of 2022-26",
+          "url": "https://drive.google.com/file/d/14rzAPxZauMhcAgI0qmsVleqbtpmicFvK/view"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://www.waynflete.org/upper-school/college-counseling"
+        },
+        {
+          "label": "Tuition 2026-27",
+          "url": "https://www.waynflete.org/admission/tuition-and-tuition-assistance"
+        },
+        {
+          "label": "Upper School academics (class size, ratio)",
+          "url": "https://www.waynflete.org/upper-school/academics"
+        },
+        {
+          "label": "Athletics (team list)",
+          "url": "https://www.waynflete.org/beyond-the-classroom/athletics"
+        },
+        {
+          "label": "Volleyball team page",
+          "url": "https://www.waynflete.org/beyond-the-classroom/athletics/team-details?teamid=30134"
+        },
+        {
+          "label": "Performing arts",
+          "url": "https://www.waynflete.org/beyond-the-classroom/performing-arts"
+        },
+        {
+          "label": "Middle and Upper School Curriculum Guide 2026-27 (math courses, grade 8 math, sports list, MSON)",
+          "url": "https://issuu.com/waynflete/docs/wfs_middle_and_upper_school_curriculum_guide_2026-"
+        },
+        {
+          "label": "National Merit semifinalists, 2026 program, Maine list by school (Maine Wire, Sept 2025)",
+          "url": "https://www.themainewire.com/2025/09/26-maine-students-named-national-merit-semifinalists/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Maine (via Stacker, Sept 2026)",
+          "url": "https://stacker.com/stories/maine/best-private-high-schools-maine"
+        },
+        {
+          "label": "National Merit semifinalists, 2027 program, Maine list by school (Maine Wire, Sept 16 2026)",
+          "url": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "math.level raised 3 -> 4: Linear Algebra on campus plus Multivariable Calculus, which the Curriculum Guide says students have taken through the Malone Schools Online Network; 'via' set",
+          "math8 filled: level 2 (Algebra 1 Accelerated in grade 8), read by OCR from the Issuu page images the researcher could not read",
+          "volleyball source and text changed to the guide's full sports list (fall co-op only); level 0 unchanged",
+          "earlier check (2026-12-30): National Merit updated to the 2027 program"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.level",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "volleyball",
+          "arts",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "me-falmouth-high-school",
+      "name": "Falmouth High School",
+      "state": "ME",
+      "city": "Falmouth",
+      "metro": "Portland, ME",
+      "website": "https://fhs.falmouthschools.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district public school (Falmouth Public Schools)",
+      "enrollment": 565,
+      "enrollmentHS": 565,
+      "gradClassSize": 157,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": null
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 0,
+        "window": "2025-26",
+        "years": 2,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "The school's 2026-27 and 2025-26 profiles each list one class's college matriculations with counts. Class of 2026: Harvard and Stanford appear once each, MIT not listed. Class of 2025: none of the three listed.",
+        "source": "https://docs.google.com/document/d/19vTwEHp19Fk50_EM3EvTg45lOYocXm_ma4DvdoDlcik/edit"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 6,
+          "year": 2027,
+          "source": "https://docs.google.com/document/d/19vTwEHp19Fk50_EM3EvTg45lOYocXm_ma4DvdoDlcik/edit"
+        },
+        "apCount": 20,
+        "nicheGrade": "A-",
+        "nicheRank": "#4 Best Public High School in Maine (Niche 2027, via Stacker)",
+        "usNewsRank": "#6 in Maine, #5,253 National (2026-2027)",
+        "text": "Level 3 rests on Niche's 2027 Maine public ranking (#4, top 10 in state). The 2026-27 profile reports 6 National Merit semifinalists (about 4% of the 157-student class of 2027; the Maine Wire's 2027-program list also names 6); the prior profile reported 14, matching the 14 named in the 2026 program (about 8% of 185 seniors, the most of any Maine school). The profile states 20 AP courses; 141 AP Scholars in 2026. U.S. News 2026-2027 ranks it #6 in Maine and #5,253 nationally (U.S. News notes Maine did not release AP data, so its Maine scores use IB results only). The profile does not publish SAT/ACT averages."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, AP Statistics (2026-27 Program of Studies lists nothing beyond BC)",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1lJ9ZJee2g0vm6bURSrG1wOe4gthtoSKZaiV67-ap9cc/edit"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 1,
+        "text": "The Falmouth athletics site lists 'Volleyball (Boys)' among its spring sports. Boys' volleyball is not an MPA championship sport and no schedule, results or postseason record were found.",
+        "source": "https://athletics.falmouthschools.org/teams-schedules/spring-sports/volleyball-boys"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert band, concert choir, jazz ensemble and jazz band, vocal jazz, steel drum bands, theatre courses and productions, AP Music Theory, AP Art & Design; Fine Arts diploma endorsement with music, theater and visual arts strands.",
+        "source": "https://docs.google.com/document/d/1lJ9ZJee2g0vm6bURSrG1wOe4gthtoSKZaiV67-ap9cc/edit"
+      },
+      "highlights": "Had the most National Merit semifinalists of any Maine school in the 2026 program (14) and is one of the few Maine schools listing a boys' volleyball team.",
+      "sources": [
+        {
+          "label": "FHS Profile 2026-27 (enrollment, AP, National Merit, class of 2026 matriculations)",
+          "url": "https://docs.google.com/document/d/19vTwEHp19Fk50_EM3EvTg45lOYocXm_ma4DvdoDlcik/edit"
+        },
+        {
+          "label": "FHS Profile 2025-26 (class of 2025 matriculations, 14 semifinalists)",
+          "url": "https://docs.google.com/document/d/1Y1T3n9prh5_hNEP575IQU89m7_BovymSllyswW9YK4A/edit"
+        },
+        {
+          "label": "School profile page",
+          "url": "https://fhs.falmouthschools.org/departments/school-counseling/school-profile"
+        },
+        {
+          "label": "Program of Studies 2026-27 course descriptions",
+          "url": "https://docs.google.com/document/d/1lJ9ZJee2g0vm6bURSrG1wOe4gthtoSKZaiV67-ap9cc/edit"
+        },
+        {
+          "label": "Program of Studies page",
+          "url": "https://fhs.falmouthschools.org/fhs-students/program-of-studies"
+        },
+        {
+          "label": "Falmouth Athletics (sports list)",
+          "url": "https://athletics.falmouthschools.org/"
+        },
+        {
+          "label": "Boys volleyball team page",
+          "url": "https://athletics.falmouthschools.org/teams-schedules/spring-sports/volleyball-boys"
+        },
+        {
+          "label": "National Merit semifinalists, 2026 program, Maine list by school (Maine Wire, Sept 2025)",
+          "url": "https://www.themainewire.com/2025/09/26-maine-students-named-national-merit-semifinalists/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Maine (via Stacker, Oct 2026)",
+          "url": "https://stacker.com/stories/maine/best-public-high-schools-maine"
+        },
+        {
+          "label": "National Merit semifinalists, 2027 program, Maine list by school (Maine Wire, Sept 16 2026)",
+          "url": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Maine High Schools (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/maine/rankings"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (enrollment by grade, teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&State=23&ID=230567000145"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "no value changes on this pass",
+          "earlier check (2026-12-30): U.S. News rank added; student-teacher ratio sourced to NCES"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "academics.nationalMerit",
+          "academics.apCount (as stated by the school)",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "math",
+          "volleyball (boys' varsity page with a head coach; no events or results posted)",
+          "arts",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "me-cape-elizabeth-high-school",
+      "name": "Cape Elizabeth High School",
+      "state": "ME",
+      "city": "Cape Elizabeth",
+      "metro": "Portland, ME",
+      "website": "https://cehs.cape.k12.me.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district public school (Cape Elizabeth School Department)",
+      "enrollment": 435,
+      "enrollmentHS": 435,
+      "gradClassSize": 131,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": null
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2026",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School profile lists 'College Matriculation: Class of 2026' (no counts); Harvard, Stanford and MIT are not on it. Only one class is published.",
+        "source": "https://drive.google.com/file/d/1fjJ4iy_Mn1rjAIRhm9-WI2vvS9l8DWKh/view"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 3,
+          "year": 2027,
+          "source": "https://drive.google.com/file/d/1fjJ4iy_Mn1rjAIRhm9-WI2vvS9l8DWKh/view"
+        },
+        "apCount": 18,
+        "nicheGrade": "A",
+        "nicheRank": "#2 Best Public High School in Maine (Niche 2027, via Stacker)",
+        "usNewsRank": "#3 in Maine, #3,682 National (2026-2027)",
+        "text": "Level 3 rests on Niche's 2027 Maine public ranking (#2, the top district public). The school profile lists 18 AP courses, 87 AP Scholars and 3 National Merit semifinalists for 2026-27 (the Maine Wire's 2027-program list also names 3; 4 were named in the 2026 program). U.S. News 2026-2027 ranks it #3 in Maine and #3,682 nationally (U.S. News notes Maine did not release AP data, so its Maine scores use IB results only). The profile publishes no SAT/ACT averages."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC, AP Calculus AB, Honors Calculus (dual enrollment option), AP Statistics, AP Precalculus",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1wbQywZzEcRPZoB4CPLrhUanuG-DjQ_DB/view"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school profile's full sports list by season names 'Girls' Volleyball' in fall and no boys' volleyball (spring: outdoor track, lacrosse, baseball, softball, tennis).",
+        "source": "https://drive.google.com/file/d/1fjJ4iy_Mn1rjAIRhm9-WI2vvS9l8DWKh/view"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Wind Symphony, Symphonic Band, three large jazz ensembles and three jazz combos; the school reports being a five-time winner of the Berklee College Jazz Festival, national prizes in visual art, and a theater program producing three shows a year.",
+        "source": "https://drive.google.com/file/d/1fjJ4iy_Mn1rjAIRhm9-WI2vvS9l8DWKh/view"
+      },
+      "highlights": "Small coastal district high school (about 435 students) with a decorated jazz program and 71% athletic participation.",
+      "sources": [
+        {
+          "label": "School Profile 2026-27 (enrollment, AP, National Merit, athletics, arts, class of 2026 matriculation)",
+          "url": "https://drive.google.com/file/d/1fjJ4iy_Mn1rjAIRhm9-WI2vvS9l8DWKh/view"
+        },
+        {
+          "label": "Program of Studies 2026-27",
+          "url": "https://drive.google.com/file/d/1wbQywZzEcRPZoB4CPLrhUanuG-DjQ_DB/view"
+        },
+        {
+          "label": "Programs of Studies page",
+          "url": "https://cehs.cape.k12.me.us/o/cehs/page/programs-of-studies"
+        },
+        {
+          "label": "School home page",
+          "url": "https://cehs.cape.k12.me.us"
+        },
+        {
+          "label": "National Merit semifinalists, 2026 program, Maine list by school (Maine Wire, Sept 2025)",
+          "url": "https://www.themainewire.com/2025/09/26-maine-students-named-national-merit-semifinalists/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Maine (via Stacker, Oct 2026)",
+          "url": "https://stacker.com/stories/maine/best-public-high-schools-maine"
+        },
+        {
+          "label": "National Merit semifinalists, 2027 program, Maine list by school (Maine Wire, Sept 16 2026)",
+          "url": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Maine High Schools (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/maine/rankings"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (enrollment by grade, teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&State=23&ID=230393000108"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "gradClassSize filled: 131 (NCES grade 12 count, 2025-26)",
+          "earlier check (2026-12-30): U.S. News rank added; student-teacher ratio sourced to NCES"
+        ],
+        "confirmed": [
+          "hsm (class of 2026 list, no counts, none of the three on it)",
+          "tuition",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "math",
+          "volleyball (profile sports list names girls' volleyball only)",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "me-berwick-academy",
+      "name": "Berwick Academy",
+      "state": "ME",
+      "city": "South Berwick",
+      "metro": null,
+      "website": "https://www.berwickacademy.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PK-12, PG",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 514,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 55200,
+        "boarding": 73300,
+        "lower": 34400,
+        "year": "2026-27",
+        "note": "Upper School (9-12, PG) day $55,200; seven-day residential $73,300 (boarding is grades 9-12/PG only, 14 boarders); Middle School (5-8) $44,300; Lower School (K-4) $34,400; full-day Pre-K $18,300."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "2026-27 School Profile lists colleges 'to which our graduates have matriculated from the past five graduating classes (2022-2026)' with counts in parentheses for multiples: Harvard appears with no count (one); Stanford and MIT are not on the list.",
+        "source": "https://berwickacademy.myschoolapp.com/ftpimages/226/download/download_5413561.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 8,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published; the profile says only that admission is 'highly selective'.",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 0,
+          "year": 2027,
+          "source": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        "apCount": 0,
+        "nicheGrade": "A",
+        "nicheRank": "#10 Best Private High School in Maine (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 rests on Niche's 2027 Maine private ranking (#10, top 10 in state); the school deliberately does not publish SAT/ACT averages. No AP courses: the most rigorous courses are in-house 'Pinnacle' courses. No Berwick student appears in the Maine National Merit semifinalist lists for the 2027 or 2026 programs. Sections are typically capped at 17."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Advanced Topics in Calculus (Pinnacle; multivariable and vector calculus through Green's, Stokes' and the Divergence theorems, with optional topics in differential equations, linear algebra and real analysis), Advanced Single Variable Calculus (Honors), Statistics in Society",
+        "via": null,
+        "source": "https://www.berwickacademy.org/academics/upper-school"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Eighth grade page lists 'MS Algebra IB', which completes a two-year Algebra I program; no geometry option is shown.",
+        "source": "https://www.berwickacademy.org/eighth-grade"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "Upper School athletics lists varsity, JV and middle school volleyball only in fall (the varsity page points to @berwickgvvolleyball, the girls' team); spring sports are baseball, lacrosse, rowing, softball and tennis, with no boys' volleyball.",
+        "source": "https://www.berwickacademy.org/athletics/upper-school-athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Visual & Performing Arts program with Jazz Ensemble and String Ensemble as Pinnacle courses, Senior Studio Art and Honors Portfolio, and Visual Arts and Performing Arts Pathways; one credit of art and music required.",
+        "source": "https://berwickacademy.myschoolapp.com/ftpimages/226/download/download_5413561.pdf"
+      },
+      "highlights": "Chartered in 1791, the oldest educational institution in Maine; mostly day with a small residential program, and Pinnacle courses instead of AP.",
+      "sources": [
+        {
+          "label": "2026-27 School Profile (enrollment, curriculum, matriculations 2022-26)",
+          "url": "https://berwickacademy.myschoolapp.com/ftpimages/226/download/download_5413561.pdf"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://www.berwickacademy.org/academics/college-counseling"
+        },
+        {
+          "label": "Tuition and affording Berwick",
+          "url": "https://www.berwickacademy.org/admission/affording-berwick"
+        },
+        {
+          "label": "Boarding program",
+          "url": "https://www.berwickacademy.org/admission/boarding"
+        },
+        {
+          "label": "Upper School (Pinnacle course descriptions)",
+          "url": "https://www.berwickacademy.org/academics/upper-school"
+        },
+        {
+          "label": "Mathematics",
+          "url": "https://www.berwickacademy.org/mathematics"
+        },
+        {
+          "label": "Eighth grade",
+          "url": "https://www.berwickacademy.org/eighth-grade"
+        },
+        {
+          "label": "Upper School athletics",
+          "url": "https://www.berwickacademy.org/athletics/upper-school-athletics"
+        },
+        {
+          "label": "Volleyball",
+          "url": "https://www.berwickacademy.org/athletics/teams-and-schedules/fall-sports/volleyball"
+        },
+        {
+          "label": "Arts at Berwick",
+          "url": "https://www.berwickacademy.org/arts/arts-at-berwick"
+        },
+        {
+          "label": "National Merit semifinalists, 2026 program, Maine list by school (Maine Wire, Sept 2025)",
+          "url": "https://www.themainewire.com/2025/09/26-maine-students-named-national-merit-semifinalists/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Maine (via Stacker, Sept 2026)",
+          "url": "https://stacker.com/stories/maine/best-private-high-schools-maine"
+        },
+        {
+          "label": "National Merit semifinalists, 2027 program, Maine list by school (Maine Wire, Sept 16 2026)",
+          "url": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "no value changes on this pass",
+          "earlier check (2026-12-30): National Merit moved to the 2027 program"
+        ],
+        "confirmed": [
+          "hsm",
+          "tuition",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "math8",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "me-greely-high-school",
+      "name": "Greely High School",
+      "state": "ME",
+      "city": "Cumberland",
+      "metro": "Portland, ME",
+      "website": "https://ghs.msad51.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district public school (MSAD 51: Cumberland and North Yarmouth)",
+      "enrollment": 660,
+      "enrollmentHS": 660,
+      "gradClassSize": 168,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": null
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2026",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "2026-27 profile lists the colleges 2026 graduates 'will be attending' (no counts); Harvard, Stanford and MIT are not on it. Only one class is published.",
+        "source": "https://drive.google.com/file/d/1VikGgCnErrNCBJ-idw8GgyQgntp4a9CI/view"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 0,
+          "year": 2027,
+          "source": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        "apCount": 10,
+        "nicheGrade": "A-",
+        "nicheRank": "#6 Best Public High School in Maine (Niche 2027, via Stacker)",
+        "usNewsRank": "#1 in Maine, #222 National (2026-2027)",
+        "text": "Level 4 rests on U.S. News 2026-2027: #1 in Maine and #222 in its national ranking (national top 51-250). U.S. News notes that Maine did not release AP data, so Maine schools were scored on IB results only, which favors an IB school like Greely; the rank is recorded as published. Niche 2027 ranks it #6 among Maine public high schools (A-). The profile states 10 AP courses (its list names 11) plus the IB Diploma Programme (15 IB courses); 77% of 251 AP exams scored 3+ in 2026. No Greely student is on the Maine National Merit semifinalist list for the 2027 program (the profile also reads Semifinalist 0); one was a semifinalist in the 2026 program. No SAT/ACT averages are published."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus BC (dual credit with USM MAT 152/153), Calculus CP, AP Statistics, IB Mathematics: Analysis & Approaches SL",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1bGQqdypqa9xpH3hNL0uFrt55fd3goMUO/view"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The Greely athletics site lists only girls' volleyball (high school) and a middle school team; no boys' volleyball team.",
+        "source": "https://greelyrangers.digitalsports.com/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, jazz band, chorus, Madrigals and Treble Choir (honors options), AP Studio Art, and IB Music and IB Visual Arts at higher level; the district operates the Greely Center for the Arts.",
+        "source": "https://drive.google.com/file/d/1VikGgCnErrNCBJ-idw8GgyQgntp4a9CI/view"
+      },
+      "highlights": "One of four Maine schools offering the IB Diploma Programme alongside AP.",
+      "sources": [
+        {
+          "label": "GHS Profile 2026-27 (enrollment, class size, AP/IB, U.S. News claim, class of 2026 colleges)",
+          "url": "https://drive.google.com/file/d/1VikGgCnErrNCBJ-idw8GgyQgntp4a9CI/view"
+        },
+        {
+          "label": "GHS Course Catalog 2026-27",
+          "url": "https://drive.google.com/file/d/1bGQqdypqa9xpH3hNL0uFrt55fd3goMUO/view"
+        },
+        {
+          "label": "School home page",
+          "url": "https://ghs.msad51.org"
+        },
+        {
+          "label": "Greely athletics",
+          "url": "https://greelyrangers.digitalsports.com/"
+        },
+        {
+          "label": "National Merit semifinalists, 2026 program, Maine list by school (Maine Wire, Sept 2025)",
+          "url": "https://www.themainewire.com/2025/09/26-maine-students-named-national-merit-semifinalists/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Maine (via Stacker, Oct 2026)",
+          "url": "https://stacker.com/stories/maine/best-public-high-schools-maine"
+        },
+        {
+          "label": "National Merit semifinalists, 2027 program, Maine list by school (Maine Wire, Sept 16 2026)",
+          "url": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Maine High Schools (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/maine/rankings"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (enrollment by grade, teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&State=23&ID=231424000679"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics.text: noted that the profile states 10 AP courses but names 11; apCount kept as stated",
+          "earlier check (2026-12-30): level raised 3 -> 4 on U.S. News #222 national; student-teacher ratio corrected 9 -> 10"
+        ],
+        "confirmed": [
+          "hsm (class of 2026 list, no counts, none of the three on it)",
+          "tuition",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "math",
+          "volleyball (girls' high school team and mixed middle school team only)",
+          "arts",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "me-bangor-high-school",
+      "name": "Bangor High School",
+      "state": "ME",
+      "city": "Bangor",
+      "metro": "Bangor, ME",
+      "website": "https://www.bangorschools.net/o/bhs",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned district public school; also receives students from neighboring towns without a high school",
+      "enrollment": 1053,
+      "enrollmentHS": 1053,
+      "gradClassSize": 268,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": null
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2023-24 School Profile's 'College Matriculation Highlights' names Harvard College, MIT and Stanford University, but gives no counts and no graduating-class window, so no numbers are recorded.",
+        "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4068/Bhs/c1c4151b-091e-40a7-a6ce-c3b163fcf6c1/School_Profile__2023-24_.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 14,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1113,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 3,
+          "year": 2027,
+          "source": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        "apCount": 20,
+        "nicheGrade": "A-",
+        "nicheRank": "#7 Best Public High School in Maine (Niche 2027, via Stacker)",
+        "usNewsRank": "#19 in Maine, #8,269 National (2026-2027)",
+        "text": "Level 3 rests on Niche's 2027 Maine public ranking (#7, top 10 in state). The newest profile on the school's site is 2023-24: mean SAT 1113 for the class of 2023 (130 test-takers, ERW 559, Math 554) and 20 AP courses. 3 National Merit semifinalists in the 2027 program (4 in the 2026 program). U.S. News 2026-2027 ranks it #19 in Maine and #8,269 nationally. NCES counts 1,053 students in 2025-26 (the 2023-24 profile said 1,151)."
+      },
+      "math": {
+        "level": 4,
+        "courses": "MAT450 Multivariable Calculus and MAT460 Linear Algebra (honors, after or alongside AP Calculus BC), AP Calculus BC, AP Statistics",
+        "via": null,
+        "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4068/Bhs/ab0e3923-dbeb-4464-95df-47e688c886f5/2024-25-BHS-Program-of-Studies.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's 2026 master fall and spring sports schedules list no volleyball of any kind (spring: baseball, softball, lacrosse, tennis, track).",
+        "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4068/Bhs/4332960e-f341-4688-92f4-91793acb08b5/2025_MASTER_SPRING_SCHEDULE_-_Sheet1__19_.pdf"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, orchestra, chorus and chamber choir with honors ensembles; Theatre Arts I-III; 2-D and 3-D visual art with three AP art courses; a four-year Fine Arts Academy with visual, performing, graphic and theatre pathways and a capstone.",
+        "source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4068/Bhs/ab0e3923-dbeb-4464-95df-47e688c886f5/2024-25-BHS-Program-of-Studies.pdf"
+      },
+      "highlights": "Largest high school in its region, with STEM, Humanities, Fine Arts and Business academies and math through multivariable calculus and linear algebra on campus.",
+      "sources": [
+        {
+          "label": "School Profile 2023-24 (enrollment, SAT, AP list, matriculation highlights)",
+          "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4068/Bhs/c1c4151b-091e-40a7-a6ce-c3b163fcf6c1/School_Profile__2023-24_.pdf"
+        },
+        {
+          "label": "Program of Studies for the 2025-26 school year (the file name says 2024-25)",
+          "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4068/Bhs/ab0e3923-dbeb-4464-95df-47e688c886f5/2024-25-BHS-Program-of-Studies.pdf"
+        },
+        {
+          "label": "2026 Spring Sports Schedule (the file name says 2025)",
+          "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4068/Bhs/4332960e-f341-4688-92f4-91793acb08b5/2025_MASTER_SPRING_SCHEDULE_-_Sheet1__19_.pdf"
+        },
+        {
+          "label": "2026 master fall sports schedule",
+          "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4068/Bhs/4b1e4b5e-aa85-4f6d-8cef-c96a37e12292/2026-MASTER-FALL-SCHEDULE.xlsx---Sheet1-%2824%29.pdf"
+        },
+        {
+          "label": "About BHS",
+          "url": "https://www.bangorschools.net/o/bhs/page/about-bhs"
+        },
+        {
+          "label": "School documents",
+          "url": "https://www.bangorschools.net/o/bhs/documents"
+        },
+        {
+          "label": "National Merit semifinalists, 2026 program, Maine list by school (Maine Wire, Sept 2025)",
+          "url": "https://www.themainewire.com/2025/09/26-maine-students-named-national-merit-semifinalists/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Maine (via Stacker, Oct 2026)",
+          "url": "https://stacker.com/stories/maine/best-public-high-schools-maine"
+        },
+        {
+          "label": "National Merit semifinalists, 2027 program, Maine list by school (Maine Wire, Sept 16 2026)",
+          "url": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best Maine High Schools (state and national ranks)",
+          "url": "https://www.usnews.com/education/best-high-schools/maine/rankings"
+        },
+        {
+          "label": "NCES Common Core of Data school detail, 2025-26 (enrollment by grade, teachers FTE, student/teacher ratio)",
+          "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&State=23&ID=230282000047"
+        }
+      ],
+      "dated": [
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "gradClassSize filled: 268 (NCES grade 12 count, 2025-26)",
+          "earlier check (2026-12-30): enrollment, ratio, National Merit and U.S. News rank updated"
+        ],
+        "confirmed": [
+          "hsm (2023-24 profile names all three without counts or window, so nulls are right)",
+          "tuition",
+          "academics.satAvg (class of 2023)",
+          "academics.apCount",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "academics.level",
+          "math",
+          "volleyball (2026 fall and spring master schedules list none)",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    },
+    {
+      "id": "me-gould-academy",
+      "name": "Gould Academy",
+      "state": "ME",
+      "city": "Bethel",
+      "metro": null,
+      "website": "https://www.gouldacademy.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "9-12, PG",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 210,
+      "enrollmentHS": 210,
+      "gradClassSize": 56,
+      "tuition": {
+        "day": 57057,
+        "boarding": 79921,
+        "lower": null,
+        "year": "2027-28",
+        "note": "The school now posts only 2027-28 tuition (boarding $79,921, day $57,057); the 2026-27 figures are no longer on the page. International student fee $5,540; winter competition, golf, equestrian and some academic support programs carry extra fees."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 0,
+        "mit": 1,
+        "window": "2022-26",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "School's 'Five Year Matriculations ... from 2021 to 2026' list, with counts in parentheses for multiples: Harvard and MIT appear without a count (one each); Stanford is not on the list. The heading does not say exactly which five classes; 2022-26 is the reading used.",
+        "source": "https://drive.google.com/file/d/1dk9y2hLxAMDtDncT5CEVbEirE6dGadUr/view"
+      },
+      "classSize": 11,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1210,
+        "actAvg": 26,
+        "nationalMerit": {
+          "semifinalists": 0,
+          "year": 2027,
+          "source": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        },
+        "apCount": 12,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Private High School in Maine (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 rests on Niche's 2027 Maine private ranking (#4, top 10 in state); on test scores alone it would be level 2. The college counseling sheet gives a three-year average SAT of 1210 and ACT of 26; the 2026-27 profile shows 1161 across 34 SAT exams (ACT 24 across 17) and the website's At a Glance page says 1230. The profile says 12 AP classes a year (the counseling sheet says 11); 39% of 2026 AP exams scored 3+. No Gould student appears in the Maine National Merit semifinalist lists for the 2027 or 2026 programs."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus BC with Multivariable Calculus, AP Calculus BC with Python Applications, AP Calculus AB, AP Statistics",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1zrUSgarD6wm8jEkrCeINHrWJn21A_uCd/view"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's fall, winter and spring team lists contain no volleyball (spring teams: baseball, boys' and girls' lacrosse, boys' and girls' tennis, competitive gravity bike, equestrian, skateboarding, road and trail biking, outing club).",
+        "source": "https://www.gouldacademy.org/athletics/spring"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Community Band, fall drama and spring musical in Bingham Auditorium, private lessons through a partnership with the Manhattan School of Music, and a visual arts cottage with pottery, a wood-fired kiln, blacksmithing forge, silversmithing and portfolio development.",
+        "source": "https://www.gouldacademy.org/academics/arts"
+      },
+      "highlights": "Boarding school six miles from Sunday River: about half the students are competitive snow-sport athletes, and every class takes part in the Four Point experiential program.",
+      "sources": [
+        {
+          "label": "2026-27 School Profile (class size, curriculum, AP, test scores)",
+          "url": "https://drive.google.com/file/d/1zrUSgarD6wm8jEkrCeINHrWJn21A_uCd/view"
+        },
+        {
+          "label": "College matriculations and 2026 acceptances",
+          "url": "https://drive.google.com/file/d/1dk9y2hLxAMDtDncT5CEVbEirE6dGadUr/view"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://www.gouldacademy.org/academics/college-counseling"
+        },
+        {
+          "label": "Gould at a Glance",
+          "url": "https://www.gouldacademy.org/about/at-a-glance"
+        },
+        {
+          "label": "Affording Gould (2027-28 tuition)",
+          "url": "https://www.gouldacademy.org/admissions/affording-gould"
+        },
+        {
+          "label": "Athletics",
+          "url": "https://www.gouldacademy.org/athletics"
+        },
+        {
+          "label": "Spring athletics",
+          "url": "https://www.gouldacademy.org/athletics/spring"
+        },
+        {
+          "label": "Fall athletics",
+          "url": "https://www.gouldacademy.org/athletics/fall"
+        },
+        {
+          "label": "Arts",
+          "url": "https://www.gouldacademy.org/academics/arts"
+        },
+        {
+          "label": "National Merit semifinalists, 2026 program, Maine list by school (Maine Wire, Sept 2025)",
+          "url": "https://www.themainewire.com/2025/09/26-maine-students-named-national-merit-semifinalists/"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Maine (via Stacker, Sept 2026)",
+          "url": "https://stacker.com/stories/maine/best-private-high-schools-maine"
+        },
+        {
+          "label": "National Merit semifinalists, 2027 program, Maine list by school (Maine Wire, Sept 16 2026)",
+          "url": "https://www.themainewire.com/2026/09/51-maine-students-named-national-merit-scholarship-semifinalists/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "no value changes on this pass",
+          "earlier check (2026-12-30): National Merit moved to the 2027 program; spring team list corrected"
+        ],
+        "confirmed": [
+          "hsm (five-year list headed '2021 to 2026'; exact classes not stated, as the note says)",
+          "tuition (2027-28 is the only year posted)",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.apCount",
+          "academics.nationalMerit",
+          "academics.nicheRank",
+          "academics.level",
+          "math",
+          "classSize",
+          "studentTeacherRatio",
+          "enrollment",
+          "gradClassSize",
+          "volleyball",
+          "arts",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS/hasMS/hasES"
+        ]
+      }
+    }
+  ]
+}

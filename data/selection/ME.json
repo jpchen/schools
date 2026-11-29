@@ -1,0 +1,74 @@
+{
+  "state": "ME",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Maine School of Science and Mathematics",
+      "city": "Limestone",
+      "control": "public",
+      "why": "Maine's only public residential STEM magnet: #1 on Niche's 2027 Best Public High Schools in Maine and the only A+ public (97 students, 6:1 student-teacher ratio, via Stacker). 2 National Merit semifinalists in the 2026 program and 5 in the 2024 program (Maine Wire lists) from graduating classes of about 25 (BDN reported 25 graduates in 2024). Ranked #3 in Maine by U.S. News in 2022 (Maine Monitor); Maine did not consent to U.S. News using its data for the 2026-27 edition, so no current U.S. News rank was found. Average SAT of 1430 / ACT 30 is from a circa-2019 Press Herald report (dated). Harvard/Stanford/MIT counts not found."
+    },
+    {
+      "name": "Waynflete School",
+      "city": "Portland",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Maine (A+, 575 students, 12:1, via Stacker). Best verified Harvard/MIT placement in the state: the school's five-year matriculation list for the classes of 2021-25 shows Harvard 2, MIT 2, Stanford not listed, plus Brown 6, Cornell 4, Dartmouth 2, Penn 2, Yale 2 (College Transitions analysis of the school's list, 326 enrollments). 4 National Merit semifinalists in the 2026 program and 2 in the 2024 program (Maine Wire lists)."
+    },
+    {
+      "name": "Falmouth High School",
+      "city": "Falmouth",
+      "control": "public",
+      "why": "Most National Merit semifinalists of any Maine school in the 2026 program: 14 of the 58 named statewide (Maine Wire list); 4 in the 2024 program. #4 on Niche's 2027 Best Public High Schools in Maine (A-, 669 students, 10:1, via Stacker); #5 in Maine in U.S. News 2022 (Maine Monitor; newer U.S. News Maine list not found). Zoned district public. Harvard/Stanford/MIT counts not found."
+    },
+    {
+      "name": "Cape Elizabeth High School",
+      "city": "Cape Elizabeth",
+      "control": "public",
+      "why": "#2 on Niche's 2027 Best Public High Schools in Maine and the top-graded district public (A, 471 students, 10:1, via Stacker). 4 National Merit semifinalists in the 2026 program and 7 in the 2024 program, the most in the state that year (Maine Wire lists). #4 in Maine in U.S. News 2022 (Maine Monitor). Zoned district public. Harvard/Stanford/MIT counts not found."
+    },
+    {
+      "name": "Berwick Academy",
+      "city": "South Berwick",
+      "control": "private",
+      "why": "PK-12 independent day school: #10 on Niche's 2027 Best Private High Schools in Maine (A, 544 students, 8:1, via Stacker). The school's own matriculation list for the classes of 2022-26 includes Harvard, Yale, Dartmouth, Brown, Cornell and Penn (no per-college counts published; Stanford and MIT are not on the list). 3 National Merit semifinalists in the 2024 program (Maine Wire list); none named in the 2026 program list."
+    },
+    {
+      "name": "Greely High School",
+      "city": "Cumberland",
+      "control": "public",
+      "why": "#6 on Niche's 2027 Best Public High Schools in Maine (A-, 615 students, 9:1, via Stacker) and #1 in Maine in U.S. News 2022 (Maine Monitor; newer U.S. News Maine list not found). 1 National Merit semifinalist in the 2026 program and 2 in the 2024 program (Maine Wire lists). Zoned district public (MSAD 51). Harvard/Stanford/MIT counts not found."
+    },
+    {
+      "name": "Bangor High School",
+      "city": "Bangor",
+      "control": "public",
+      "why": "#7 on Niche's 2027 Best Public High Schools in Maine (A-, 1,068 students, 13:1, via Stacker) and the strongest public outside greater Portland on the evidence found: 4 National Merit semifinalists in the 2026 program (tied for second-most in the state) and 2 in the 2024 program (Maine Wire lists). Zoned district public. Harvard/Stanford/MIT counts not found."
+    },
+    {
+      "name": "Gould Academy",
+      "city": "Bethel",
+      "control": "private",
+      "why": "Boarding/day school: #4 on Niche's 2027 Best Private High Schools in Maine (A+, 230 students, 6:1, via Stacker). Chosen over the other A+ Maine boarding schools (Kents Hill, Carrabassett Valley, Hebron) on college-placement evidence seen in search results: a College Transitions five-year list showing Dartmouth 2, Johns Hopkins 2, Bowdoin 6, Boston College 5, Colby 5, Bates 4. Individual Harvard/Stanford/MIT counts were not found and must be verified from the school's list. 1 National Merit semifinalist in the 2024 program (Maine Wire list); none in the 2026 list."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Maine Principals' Association (MPA)",
+    "since": null,
+    "season": null,
+    "note": "Boys' volleyball is not an MPA championship sport. The MPA's 2026-2027 Sport Season Dates sheet lists a single fall 'Volleyball' season (first practice Aug 17, state finals Oct 30-31, 2026), which is the girls' tournament (the MPA's 2026-27 volleyball bulletin is filed under 'Volleyball Girls'), and no spring boys' volleyball season. MaxPreps' Maine volleyball school listing is girls only. A Press Herald story of Dec 28, 2024 (page itself returned 403; details read from search-result summaries and the Marshwood High School repost title) reported a push to have the MPA sanction boys' volleyball, with a few schools (Marshwood, Falmouth, Washington Academy, Mount Desert Island named) interested in fielding teams for spring 2026, pending an MPA management committee vote; no report of approval, a sanctioned season or a state champion was found. Any boys' volleyball in Maine is therefore club/emerging only, and school-level programs must be confirmed school by school.",
+    "source": "https://www.mpa.cc/resources/Resources/Sport%20Season%20Dates%202026-2027.pdf"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Maine (via Stacker, Sept 29 2026)", "url": "https://stacker.com/stories/maine/best-private-high-schools-maine" },
+    { "label": "Niche 2027 Best Public High Schools in Maine (via Stacker, Oct 16 2026)", "url": "https://stacker.com/stories/maine/best-public-high-schools-maine" },
+    { "label": "National Merit semifinalists, 2026 program, Maine list by school (Maine Wire, Sept 2025)", "url": "https://www.themainewire.com/2025/09/26-maine-students-named-national-merit-semifinalists/" },
+    { "label": "National Merit semifinalists, 2024 program, Maine list by school (Maine Wire, Sept 2023)", "url": "https://www.themainewire.com/2023/09/these-56-maine-high-school-seniors-are-semifinalists-for-national-merit-scholarship/" },
+    { "label": "U.S. News top 10 Maine high schools, 2022 edition (Maine Monitor, May 2022; dated)", "url": "https://themainemonitor.org/these-are-the-top-10-high-schools-in-maine" },
+    { "label": "Waynflete five-year matriculation 2021-25 (College Transitions)", "url": "https://www.collegetransitions.com/blog/waynflete-school-college-matriculation-2021-2025/" },
+    { "label": "Berwick Academy college counseling: matriculation list, classes of 2022-26", "url": "https://www.berwickacademy.org/academics/college-counseling" },
+    { "label": "MPA 2026-2027 Sport Season Dates", "url": "https://www.mpa.cc/resources/Resources/Sport%20Season%20Dates%202026-2027.pdf" },
+    { "label": "MaxPreps Maine volleyball schools (girls only)", "url": "https://www.maxpreps.com/me/volleyball/schools/" },
+    { "label": "Press Herald, Dec 28 2024: Boys volleyball aims to become Maine's newest high school sport (403 on fetch)", "url": "https://www.pressherald.com/2024/12/28/boys-volleyball-aims-to-become-maines-newest-high-school-sport/" }
+  ]
+}
