@@ -1,0 +1,77 @@
+{
+  "state": "OK",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Oklahoma School of Science and Mathematics",
+      "city": "Oklahoma City",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Oklahoma (A+, via Stacker, Oct 16, 2026). Tuition-free state residential school for juniors and seniors, admission by application and interview. 20 National Merit semifinalists in the 2026 program (school news, Sept 12, 2025); the school's 2024-25 profile lists 118 students (46 seniors, 72 juniors), 19 semifinalists in the class of 2025, mean ACT 29.5 (81 tested) and mean SAT 1420 (15 tested). Its 5-year matriculation list includes Harvard, Stanford and MIT (no counts published). Math catalog runs through Multivariate Calculus, Linear Algebra, Differential Equations, Real Analysis, Complex Analysis and Number Theory. Athletics are club rowing and intramurals only. Not on the U.S. News 2026-27 Oklahoma top 10 reported by KOKH."
+    },
+    {
+      "name": "Casady School",
+      "city": "Oklahoma City",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Oklahoma (A+, via Stacker, Sept 29, 2026; PK-12, 1,100 students). Independent day school. The college counseling page reports 8 National Merit Finalists in the class of 2026 and 343 acceptances to 154 colleges. Harvard, Stanford and MIT all appear on the school's five-year list of colleges that offered admission, but none is bolded as a class of 2026 matriculation (2026 matriculations include Yale, Brown, Georgetown, Vanderbilt, Bowdoin, Pomona); no counts are published."
+    },
+    {
+      "name": "Holland Hall",
+      "city": "Tulsa",
+      "control": "private",
+      "why": "#6 on Niche's 2027 Best Private High Schools in Oklahoma (A+, via Stacker; PK-12). Independent Episcopal day school; the 2025-26 school profile lists 1,061 students PK-12, 358 in the Upper School, a 9:1 upper school ratio and a class of 2026 of 89. Class of 2025: 3 National Merit semifinalists, 2 finalists, ACT composite 25.8 (84 tested), SAT middle 50% 630-730 EBRW / 590-750 math (22 tested). Math ceiling is Introduction to Multivariable Calculus Honors. The 2021-2025 colleges-attended list includes Brown, Cornell, Dartmouth, Penn, Williams, Johns Hopkins, Northwestern and Rice; Harvard, Stanford and MIT are not on it. Full band, orchestra, choir, jazz, dance, theatre and visual arts."
+    },
+    {
+      "name": "Cascia Hall Preparatory School",
+      "city": "Tulsa",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Oklahoma (A+, via Stacker; grades 6-12, 555 students, 9:1). Catholic (Augustinian) college-prep school. Seven National Merit semifinalists and three Commended students in the class of 2025, which the school headlined as 10% of the class (school news, Sept 11, 2024; dated). No Harvard/Stanford/MIT figures were found."
+    },
+    {
+      "name": "Booker T. Washington High School",
+      "city": "Tulsa",
+      "control": "public",
+      "why": "#2 on Niche's 2027 Best Public High Schools in Oklahoma (A+, via Stacker; 1,302 students) and #3 in Oklahoma / #315 national in U.S. News 2026-27 (KOKH, Aug 21, 2026), the only school near the top of both public lists. Tulsa Public Schools magnet with an IB Diploma programme. Search results for Tulsa Public Schools releases describe 9 to 10 National Merit semifinalists in recent years, but the district page returned 403, so no count was verified on an opened page."
+    },
+    {
+      "name": "Heritage Hall",
+      "city": "Oklahoma City",
+      "control": "private",
+      "why": "#4 on Niche's 2027 Best Private High Schools in Oklahoma (A+, via Stacker; PK-12, 890 students, 9:1). Independent day school. No current National Merit count or Harvard/Stanford/MIT figures were found in this session (search results mention three seniors recognized in an earlier year; not opened)."
+    },
+    {
+      "name": "Classen High School of Advanced Studies",
+      "city": "Oklahoma City",
+      "control": "public",
+      "why": "#2 in Oklahoma / #282 national in U.S. News 2026-27 (KOKH, Aug 21, 2026) and #4 on Niche's 2027 Best Public High Schools in Oklahoma (A, via Stacker; 810 students; listed by Niche as Classen School of Advanced Studies). Oklahoma City Public Schools application magnet. No current National Merit count was found (a 2017 parent note, seen only in search results, reported five)."
+    },
+    {
+      "name": "Jenks High School",
+      "city": "Jenks",
+      "control": "public",
+      "why": "#3 on Niche's 2027 Best Public High Schools in Oklahoma (A+, via Stacker; 3,655 students), the highest-placed zoned district school. Search results for the district's own pages report 11 National Merit semifinalists in the 2026 program, 15 in the 2025 program, and 10 or more in 15 of the last 17 years; the district page itself came back truncated, so these counts are not verified on an opened page. Not in the U.S. News 2026-27 Oklahoma top 10."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Oklahoma Secondary School Activities Association (OSSAA) does not sanction boys' volleyball; school-based club teams play under the Oklahoma Boys Volleyball Association (OKBVA)",
+    "since": "OKBVA established 2020; last an OSSAA sport in 1986",
+    "season": "Spring (OKBVA advertises a Spring 2027 season with registration opening in January; its 2022 state championship was played in the fall, Oct 29-30, 2022)",
+    "note": "Club/emerging only. The OKBVA home page, opened Dec 2026, says it expects growth that will eventually lead to boys volleyball becoming a sanctioned OSSAA sport in the future. A Nov 3, 2022 Countywide & Sun article reported 16 participating schools (eight varsity, eight JV teams) and that the sport was last sanctioned by OSSAA in 1986. No current team count was found. OSSAA's volleyball championships are girls only.",
+    "source": "https://www.okbva.com/"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Oklahoma (via Stacker, Sept 29, 2026)", "url": "https://stacker.com/stories/oklahoma/best-private-high-schools-oklahoma" },
+    { "label": "Niche 2027 Best Public High Schools in Oklahoma (via Stacker, Oct 16, 2026)", "url": "https://stacker.com/stories/oklahoma/best-public-high-schools-oklahoma" },
+    { "label": "U.S. News 2026-27 Oklahoma top 10 (KOKH, Aug 21, 2026)", "url": "https://okcfox.com/news/local/back-to-school-guide-see-which-oklahoma-schools-made-us-news-2026-27-list-education-public-schools-charter-schools" },
+    { "label": "OSSM 20 National Merit semifinalists, 2026 program (Sept 12, 2025)", "url": "https://www.ossm.edu/?p=25140" },
+    { "label": "OSSM 2024-25 Profile for Colleges (enrollment, ACT/SAT, math courses, 5-year matriculation)", "url": "https://www.ossm.edu/wp-content/uploads/2025/06/Profile-24-25-for-Colleges-1.pdf" },
+    { "label": "OSSM school profile page", "url": "https://www.ossm.edu/school-profile/" },
+    { "label": "Casady college counseling (class of 2026 highlights)", "url": "https://www.casady.org/academics/college-counseling" },
+    { "label": "Casady college acceptances and class of 2026 matriculation list", "url": "https://www.casady.org/academics/college-counseling/college-matriculation" },
+    { "label": "Holland Hall School Profile 2025-2026", "url": "https://www.hollandhall.org/wp-content/uploads/2026/02/Holland-Hall-School-Profile.pdf" },
+    { "label": "Cascia Hall: 10% of the Class of 2025 are National Merit Scholars (Sept 11, 2024)", "url": "https://www.casciahall.com/news-detail?pk=1530747" },
+    { "label": "Bishop Kelley: six 2027 National Merit semifinalists (Sept 9, 2026; near miss, not selected)", "url": "https://www.bishopkelley.org/bishop-kelley-2027-national-merit-scholar-semifinalists" },
+    { "label": "Oklahoma Boys Volleyball Association", "url": "https://www.okbva.com/" },
+    { "label": "Countywide & Sun: Shawnee JV Boys Volleyball Win State (Nov 3, 2022)", "url": "https://www.countywidenews.com/node/4614" }
+  ]
+}

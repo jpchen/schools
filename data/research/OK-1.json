@@ -1,0 +1,1197 @@
+{
+  "state": "OK",
+  "part": 1,
+  "schools": [
+    {
+      "id": "ok-oklahoma-school-of-science-and-mathematics",
+      "name": "Oklahoma School of Science and Mathematics",
+      "state": "OK",
+      "city": "Oklahoma City",
+      "metro": "Oklahoma City",
+      "website": "https://www.ossm.edu",
+      "control": "public",
+      "kind": "State residential",
+      "religion": null,
+      "grades": "11-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "boarding",
+      "selective": "Competitive written application (essays, recommendations) and interview; two-year residential program for Oklahoma juniors and seniors",
+      "enrollment": 118,
+      "enrollmentHS": 118,
+      "gradClassSize": 46,
+      "tuition": {
+        "day": 0,
+        "boarding": 0,
+        "lower": null,
+        "year": null,
+        "note": "Free for Oklahoma residents, including fees, room and board. Up to 10% of new students may come from elsewhere: domestic out-of-state $36,500 a year, international $46,000 a year (tuition, fees, room and board). The page does not label a school year."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 1,
+        "window": "5 years to 2024 (5-year list in the 2024-25 profile)",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Harvard, Stanford and MIT each appear on the school's 5-year college matriculation list; no counts are published, so each is recorded as at least 1.",
+        "source": "https://www.ossm.edu/wp-content/uploads/2025/06/Profile-24-25-for-Colleges-1.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 4,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 5,
+        "satAvg": 1420,
+        "actAvg": 29.5,
+        "nationalMerit": {
+          "semifinalists": 20,
+          "year": 2026,
+          "source": "https://www.ossm.edu/?p=25140"
+        },
+        "apCount": 0,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Public High School in Oklahoma (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "19 National Merit semifinalists in a class of 2025 with 46 seniors (41%), and 20 semifinalists in the 2026 program. Mean ACT 29.5 (81 tested) and mean SAT 1420 (15 tested) are from the 2024-25 profile; the school offers no AP courses (college-level curriculum; students sat 183 AP exams in May 2024). Not found in the U.S. News Oklahoma ranking list."
+      },
+      "math": {
+        "level": 5,
+        "courses": "Calculus I/II, Multivariate Calculus, Differential Equations, Linear Algebra, Real Analysis, Complex Analysis, Number Theory, Topics in Higher Math",
+        "via": null,
+        "source": "https://www.ossm.edu/wp-content/uploads/2026/02/2026-OSSM-Course-Offerings.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "No interscholastic boys' volleyball: the school profile says athletics are club rowing plus intramural/floor competitions (volleyball is intramural only).",
+        "source": "https://www.ossm.edu/wp-content/uploads/2025/06/Profile-24-25-for-Colleges-1.pdf"
+      },
+      "arts": {
+        "level": 1,
+        "text": "One unit of fine arts required; evening fine arts courses whose offerings vary (music, dance, visual arts, creative writing).",
+        "source": "https://www.ossm.edu/wp-content/uploads/2025/06/Profile-24-25-for-Colleges-1.pdf"
+      },
+      "highlights": "Tuition-free two-year residential school for Oklahoma juniors and seniors with a college-level math and science curriculum and a faculty that is 74% doctorate-holding.",
+      "sources": [
+        {
+          "label": "OSSM 2024-25 Profile for Colleges",
+          "url": "https://www.ossm.edu/wp-content/uploads/2025/06/Profile-24-25-for-Colleges-1.pdf"
+        },
+        {
+          "label": "OSSM 2026 Course Offerings",
+          "url": "https://www.ossm.edu/wp-content/uploads/2026/02/2026-OSSM-Course-Offerings.pdf"
+        },
+        {
+          "label": "OSSM: 20 National Merit Semifinalists (Sept 12, 2025)",
+          "url": "https://www.ossm.edu/?p=25140"
+        },
+        {
+          "label": "OSSM school profile page",
+          "url": "https://www.ossm.edu/school-profile/"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Oklahoma (via Stacker)",
+          "url": "https://stacker.com/stories/oklahoma/best-public-high-schools-oklahoma"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Oklahoma",
+          "url": "https://www.usnews.com/education/best-high-schools/oklahoma/rankings"
+        },
+        {
+          "label": "OKBVA list of schools that fielded boys' volleyball teams in 2026",
+          "url": "https://www.okbva.com/page/show/6049809-schools"
+        },
+        {
+          "label": "OSSM tuition and fees",
+          "url": "https://www.ossm.edu/tuition-and-fees/"
+        }
+      ],
+      "dated": [
+        "enrollment",
+        "gradClassSize",
+        "hsm",
+        "satAvg",
+        "actAvg"
+      ],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "tuition.note: added free room/board and fees for residents and the out-of-state and international rates (fees had not been checked)"
+        ],
+        "confirmed": [
+          "name",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "selective",
+          "enrollment",
+          "gradClassSize",
+          "hsm",
+          "studentTeacherRatio",
+          "academics",
+          "math",
+          "volleyball",
+          "arts",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "ok-casady-school",
+      "name": "Casady School",
+      "state": "OK",
+      "city": "Oklahoma City",
+      "metro": "Oklahoma City",
+      "website": "https://www.casady.org",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1111,
+      "enrollmentHS": 351,
+      "gradClassSize": 86,
+      "tuition": {
+        "day": 27950,
+        "boarding": null,
+        "lower": 19290,
+        "year": "2026-27",
+        "note": "Grades 9-12 $27,950; kindergarten $19,290; grades 1-4 $21,650; grades 5-8 $25,140. Plus $1,545 lunch fee (grades 5-12) and books/supplies."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2026",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "Class of 2026 matriculations only (71 graduates): none of the three is bolded as a 2026 matriculation. Harvard, Stanford and MIT all appear on the school's list of colleges that offered admission over the past five years, but no counts are published.",
+        "source": "https://www.casady.org/academics/college-counseling/college-matriculation"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 5,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": null,
+          "finalists": 8,
+          "year": 2026,
+          "source": "https://www.casady.org/academics/college-counseling"
+        },
+        "apCount": 14,
+        "nicheGrade": "A+",
+        "nicheRank": "#1 Best Private High School in Oklahoma (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "8 National Merit Finalists in a class of 2026 of 71 graduates (about 11%; the semifinalist count is not published). Class of 2026 middle 50%: ACT 24-32 (47 testers), SAT 1190-1410 (53 testers); averages are not published. 14 AP courses plus Malone Schools Online Network courses."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multivariable Calculus (full year, ending with a unit on differential equations); Linear Algebra and Differential Equations online",
+        "via": "Multivariable Calculus with differential equations is taught on campus; Linear Algebra and a separate Differential Equations course are through the Malone Schools Online Network",
+        "source": "https://casady.myschoolapp.com/ftpimages/779/download/download_10786091.pdf"
+      },
+      "math8": {
+        "level": 3,
+        "text": "Eighth graders take Pre-Algebra, Algebra or Geometry; Geometry 8 is by recommendation for students who have mastered Algebra I.",
+        "source": "https://casady.myschoolapp.com/ftpimages/779/download/download_10786090.pdf"
+      },
+      "volleyball": {
+        "level": 2,
+        "text": "Varsity and two JV boys' teams in the Southwest Preparatory Conference (fall). Seeded 3rd in the 2026 SPC championship tournament, won its quarterfinal, lost in the semifinal and in the 3rd-place match (4th); lost in the quarterfinals in 2024 and 2025, winning the 5th-place match both years. Also listed by the Oklahoma Boys Volleyball Association among 2026 schools (varsity and JV).",
+        "source": "https://spcsports.org/tournaments/brackets/2026-Boys-Volleyball/135"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Upper Division choir, orchestra, concert band, theatre company and technical theatre; visual arts including 2D, 3D, digital art, photography and AP Studio Art.",
+        "source": "https://www.casady.org/arts/arts-overview"
+      },
+      "highlights": "80-acre PreK-12 Episcopal day school; member of the Malone Schools Online Network and the Southwest Preparatory Conference.",
+      "sources": [
+        {
+          "label": "Casady tuition rates 2026-27",
+          "url": "https://www.casady.org/admission/affording-casady"
+        },
+        {
+          "label": "Casady College Profile 2026-27 (Issuu)",
+          "url": "https://issuu.com/casadyschool/docs/college_profile_2026-27"
+        },
+        {
+          "label": "Casady college counseling, class of 2026 highlights",
+          "url": "https://www.casady.org/academics/college-counseling"
+        },
+        {
+          "label": "Casady college matriculation list",
+          "url": "https://www.casady.org/academics/college-counseling/college-matriculation"
+        },
+        {
+          "label": "Casady Upper Division teams and coaches",
+          "url": "https://www.casady.org/athletics/athletics-upper-division/teams-and-coaches-ud"
+        },
+        {
+          "label": "SPC 2026 boys volleyball bracket",
+          "url": "https://spcsports.org/tournaments/brackets/2026-Boys-Volleyball/135"
+        },
+        {
+          "label": "SPC 2025 boys volleyball bracket",
+          "url": "https://spcsports.org/tournaments/brackets/2025-Boys-Volleyball-Championship/108"
+        },
+        {
+          "label": "SPC 2024 boys volleyball bracket",
+          "url": "https://spcsports.org/tournaments/brackets/2024-SPC-Boys-Volleyball-Championship/88"
+        },
+        {
+          "label": "SPC fall sports champions",
+          "url": "https://www.spcsports.org/sports/2019/7/20/GEN_0720190811.aspx"
+        },
+        {
+          "label": "OKBVA list of schools that fielded boys' volleyball teams in 2026",
+          "url": "https://www.okbva.com/page/show/6049809-schools"
+        },
+        {
+          "label": "Casady arts overview",
+          "url": "https://www.casady.org/arts/arts-overview"
+        },
+        {
+          "label": "Casady Middle Division",
+          "url": "https://www.casady.org/academics/middle-division-5-8"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Oklahoma (via Stacker)",
+          "url": "https://stacker.com/stories/oklahoma/best-private-high-schools-oklahoma"
+        },
+        {
+          "label": "Casady Upper Division Curriculum Guide 2026-27",
+          "url": "https://casady.myschoolapp.com/ftpimages/779/download/download_10786091.pdf"
+        },
+        {
+          "label": "Casady Middle Division Curriculum Guide 2026-27",
+          "url": "https://casady.myschoolapp.com/ftpimages/779/download/download_10786090.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "math: level 3 -> 4 (Multivariable Calculus course includes differential equations; Linear Algebra and Differential Equations through MSON), source now the 2026-27 curriculum guide",
+          "math8: null -> 3 (Geometry 8, 2026-27 Middle Division guide)",
+          "volleyball.text: added 2024 and 2025 SPC results; level unchanged"
+        ],
+        "confirmed": [
+          "name",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "tuition",
+          "hsm",
+          "studentTeacherRatio",
+          "academics",
+          "volleyball",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "ok-holland-hall",
+      "name": "Holland Hall",
+      "state": "OK",
+      "city": "Tulsa",
+      "metro": "Tulsa",
+      "website": "https://www.hollandhall.org",
+      "control": "private",
+      "kind": "Episcopal",
+      "religion": "Episcopal",
+      "grades": "PK-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1061,
+      "enrollmentHS": 358,
+      "gradClassSize": 89,
+      "tuition": {
+        "day": 27660,
+        "boarding": null,
+        "lower": 20125,
+        "year": null,
+        "note": "From the school's tuition table as opened Dec 2026; the page does not label the school year. Grades 9-12 $27,660; kindergarten $20,125; grades 6-8 $25,715."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 0,
+        "mit": 0,
+        "window": "2021-25",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": false,
+        "note": "None of the three appears on the school profile's list of colleges that graduates of 2021-2025 have attended.",
+        "source": "https://www.hollandhall.org/wp-content/uploads/2026/02/Holland-Hall-School-Profile.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": 25.8,
+        "nationalMerit": {
+          "semifinalists": 3,
+          "year": 2025,
+          "source": "https://www.hollandhall.org/wp-content/uploads/2026/02/Holland-Hall-School-Profile.pdf"
+        },
+        "apCount": 5,
+        "nicheGrade": "A+",
+        "nicheRank": "#6 Best Private High School in Oklahoma (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level rests on Niche's top 10 private high schools in Oklahoma (#6, 2027). Class of 2025 ACT composite 25.8 (84 tested; superscore average 26.7); SAT middle 50% 630-730 EBRW and 590-750 math (22 tested); 3 National Merit semifinalists. Only 5 AP courses; most advanced work is in honors courses."
+      },
+      "math": {
+        "level": 3,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Introduction to Multivariable Calculus Honors (semester)",
+        "via": null,
+        "source": "https://www.hollandhall.org/wp-content/uploads/2026/02/Holland-Hall-School-Profile.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Middle School course list tops out at Algebra in 8th grade (accelerated math in 6th, full-year pre-algebra in 7th).",
+        "source": "https://www.hollandhall.org/middle-school/"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball team found: the school's volleyball page shows a 0-0 boys' record with no events against a 23-9 girls' record, and its head coach is the girls' coach. Holland Hall is absent from the 2024, 2025 and 2026 SPC boys' brackets and from the Oklahoma Boys Volleyball Association's 2026 schools.",
+        "source": "https://www.hollandhall.org/sport-v5/volleyball/"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Walter Arts Center with a 1,200-seat main theater, studio theater, dance studio, darkroom and the Holliman Gallery; concert band, string orchestra, chamber strings, jazz ensemble, two choirs, modern dance, theatre and visual arts; performs at the ISAS Arts Festival.",
+        "source": "https://www.hollandhall.org/arts/"
+      },
+      "highlights": "PreK-12 Episcopal day school on a six-day modular upper school schedule; 99 percent of graduates historically attend four-year institutions.",
+      "sources": [
+        {
+          "label": "Holland Hall School Profile 2025-2026",
+          "url": "https://www.hollandhall.org/wp-content/uploads/2026/02/Holland-Hall-School-Profile.pdf"
+        },
+        {
+          "label": "Holland Hall admissions and tuition details",
+          "url": "https://www.hollandhall.org/admissions/"
+        },
+        {
+          "label": "Holland Hall athletics",
+          "url": "https://www.hollandhall.org/athletics/"
+        },
+        {
+          "label": "Holland Hall volleyball page",
+          "url": "https://www.hollandhall.org/sport-v5/volleyball/"
+        },
+        {
+          "label": "Holland Hall arts",
+          "url": "https://www.hollandhall.org/arts/"
+        },
+        {
+          "label": "Holland Hall Middle School curriculum",
+          "url": "https://www.hollandhall.org/middle-school/"
+        },
+        {
+          "label": "OKBVA list of schools that fielded boys' volleyball teams in 2026",
+          "url": "https://www.okbva.com/page/show/6049809-schools"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Oklahoma (via Stacker)",
+          "url": "https://stacker.com/stories/oklahoma/best-private-high-schools-oklahoma"
+        },
+        {
+          "label": "SPC 2026 boys volleyball bracket",
+          "url": "https://spcsports.org/tournaments/brackets/2026-Boys-Volleyball/135"
+        },
+        {
+          "label": "Holland Hall Upper School curriculum",
+          "url": "https://www.hollandhall.org/upper-school/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "volleyball: evidence strengthened and source changed to the volleyball page; level 0 unchanged"
+        ],
+        "confirmed": [
+          "name",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "tuition amounts (page gives no year)",
+          "hsm",
+          "studentTeacherRatio",
+          "academics",
+          "math",
+          "math8",
+          "volleyball",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "ok-cascia-hall-preparatory-school",
+      "name": "Cascia Hall Preparatory School",
+      "state": "OK",
+      "city": "Tulsa",
+      "metro": "Tulsa",
+      "website": "https://www.casciahall.com",
+      "control": "private",
+      "kind": "Catholic",
+      "religion": "Catholic (Augustinian)",
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 555,
+      "enrollmentHS": 359,
+      "gradClassSize": 100,
+      "tuition": {
+        "day": 19875,
+        "boarding": null,
+        "lower": 19875,
+        "year": "2026-27",
+        "note": "One rate for all grades 6-12, including books and most fees. Extra: AP exams ($99 each), senior fee ($250), some art fees."
+      },
+      "hsm": {
+        "harvard": 0,
+        "stanford": 1,
+        "mit": 0,
+        "window": "2026",
+        "years": 1,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Class of 2026 only (73 students). Stanford is bolded as a college choice on the class of 2026 acceptance list, so at least one graduate enrolled; the count is not published. Harvard and MIT are not on the acceptance list.",
+        "source": "https://casciahall.myschoolapp.com/ftpimages/1018/download/download_11504874.pdf"
+      },
+      "classSize": 15,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 7,
+          "year": 2025,
+          "source": "https://www.casciahall.com/news-detail?pk=1530747"
+        },
+        "apCount": 18,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Private High School in Oklahoma (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level rests on Niche's top 10 private high schools in Oklahoma (#2, 2027). Class of 2026 (73 students): 5 National Merit Finalists, 17 students (23%) scored 30+ on the ACT, top-25% ACT average 32.1; no overall ACT or SAT average is published. The class of 2025 had 7 National Merit semifinalists; the class of 2026 semifinalist count was not found. 18 AP courses; 92% of 345 AP exams in May 2026 scored 3 or higher."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics",
+        "via": null,
+        "source": "https://casciahall.myschoolapp.com/ftpimages/1018/download/download_11504874.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Middle school math placement not found on the pages opened.",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the 2026-27 profile's sports list marks coed sports as boys/girls and lists volleyball without a boys' team; Cascia Hall is not among the schools the Oklahoma Boys Volleyball Association lists for 2026.",
+        "source": "https://casciahall.myschoolapp.com/ftpimages/1018/download/download_11504874.pdf"
+      },
+      "arts": {
+        "level": 2,
+        "text": "General chorus, performance ensemble, guitar (three levels), music theory and history, drama and musical theatre, visual art through AP Art & Design 2D/3D, photography; on-campus Performing Arts Center. No band or orchestra course is listed (pep band is a club).",
+        "source": "https://casciahall.myschoolapp.com/ftpimages/1018/download/download_11504874.pdf"
+      },
+      "highlights": "Augustinian Catholic school for grades 6-12 founded in 1926; 4-1-4 calendar with a January Minimester.",
+      "sources": [
+        {
+          "label": "Cascia Hall Upper School Profile 2026-27",
+          "url": "https://casciahall.myschoolapp.com/ftpimages/1018/download/download_11504874.pdf"
+        },
+        {
+          "label": "Cascia Hall tuition 2026-27",
+          "url": "https://www.casciahall.com/admissions/tuition"
+        },
+        {
+          "label": "Cascia Hall athletics program",
+          "url": "https://www.casciahall.com/athletics/our-program"
+        },
+        {
+          "label": "Cascia Hall college placement",
+          "url": "https://www.casciahall.com/academics/college-placement"
+        },
+        {
+          "label": "Cascia Hall fine and performing arts",
+          "url": "https://www.casciahall.com/academics/fine-and-performing-arts"
+        },
+        {
+          "label": "OKBVA list of schools that fielded boys' volleyball teams in 2026",
+          "url": "https://www.okbva.com/page/show/6049809-schools"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Oklahoma (via Stacker)",
+          "url": "https://stacker.com/stories/oklahoma/best-private-high-schools-oklahoma"
+        },
+        {
+          "label": "Cascia Hall: class of 2025 National Merit semifinalists",
+          "url": "https://www.casciahall.com/news-detail?pk=1530747"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics.nationalMerit: now the published semifinalist count (7, class of 2025); the 5 class of 2026 finalists stay in the text"
+        ],
+        "confirmed": [
+          "name",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "tuition",
+          "hsm",
+          "classSize",
+          "studentTeacherRatio",
+          "academics",
+          "math",
+          "volleyball",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "ok-booker-t-washington-high-school",
+      "name": "Booker T. Washington High School",
+      "state": "OK",
+      "city": "Tulsa",
+      "metro": "Tulsa",
+      "website": "https://btw.tulsaschools.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Tulsa Public Schools criteria magnet: application with 2.5 GPA and 35th percentile or higher in reading and math; about 350 freshmen accepted a year, by quadrant",
+      "enrollment": 1302,
+      "enrollmentHS": 1302,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public magnet school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "Not published by the school.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 21,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 9,
+          "year": 2025,
+          "source": "https://www.tulsaschools.org/about/news/news-item/~board/district-news/post/ten-tulsa-public-schools-students-named-national-merit-semifinalists"
+        },
+        "apCount": null,
+        "nicheGrade": "A+",
+        "nicheRank": "#2 Best Public High School in Oklahoma (Niche 2027, via Stacker)",
+        "usNewsRank": "#3 in Oklahoma, #315 National (2026-2027)",
+        "text": "Level rests on Niche's top 10 public high schools in Oklahoma (#2, 2027); U.S. News 2026-2027 ranks it #3 in Oklahoma and #315 nationally (college readiness 49.2, 99% graduation). IB Diploma school that also offers AP; four-time National Blue Ribbon School. 9 National Merit semifinalists in the 2025 program (Tulsa Public Schools, Sept 2024). No school-published test averages were found."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics, IB Mathematics Applications and Interpretation SL/HL",
+        "via": null,
+        "source": "https://btw.tulsaschools.org/academics"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the school's sports list marks coed sports as boys and girls and lists volleyball without a boys' team; not among the schools the Oklahoma Boys Volleyball Association lists for 2026.",
+        "source": "https://btw.tulsaschools.org/programsactivities"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, advanced orchestra, jazz lab, choruses, drama and technical theater, visual arts through AP and IB HL Visual Art, IB Film.",
+        "source": "https://btw.tulsaschools.org/academics"
+      },
+      "highlights": "Tulsa's historic magnet high school (founded 1913) and one of the few Oklahoma schools offering the IB Diploma.",
+      "sources": [
+        {
+          "label": "Booker T. Washington academics",
+          "url": "https://btw.tulsaschools.org/academics"
+        },
+        {
+          "label": "Booker T. Washington admissions criteria 2027-28",
+          "url": "https://btw.tulsaschools.org/students/admissions"
+        },
+        {
+          "label": "Booker T. Washington athletics",
+          "url": "https://btw.tulsaschools.org/programsactivities"
+        },
+        {
+          "label": "Booker T. Washington about",
+          "url": "https://btw.tulsaschools.org/about-us"
+        },
+        {
+          "label": "Booker T. Washington IB",
+          "url": "https://btw.tulsaschools.org/academics/international-baccalaureate-ib"
+        },
+        {
+          "label": "Tulsa Public Schools course catalog, Washington High School",
+          "url": "https://courses.tulsaschools.org/schools/735"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Oklahoma",
+          "url": "https://www.usnews.com/education/best-high-schools/oklahoma/rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Oklahoma (via Stacker)",
+          "url": "https://stacker.com/stories/oklahoma/best-public-high-schools-oklahoma"
+        },
+        {
+          "label": "OKBVA list of schools that fielded boys' volleyball teams in 2026",
+          "url": "https://www.okbva.com/page/show/6049809-schools"
+        },
+        {
+          "label": "Tulsa Public Schools: National Merit semifinalists (Sept 17, 2024)",
+          "url": "https://www.tulsaschools.org/about/news/news-item/~board/district-news/post/ten-tulsa-public-schools-students-named-national-merit-semifinalists"
+        }
+      ],
+      "dated": [
+        "nationalMerit"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics.nationalMerit: null -> 9 semifinalists (2025 program)"
+        ],
+        "confirmed": [
+          "name",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "selective",
+          "enrollment",
+          "studentTeacherRatio",
+          "academics.level",
+          "nicheRank",
+          "usNewsRank",
+          "math",
+          "volleyball",
+          "arts",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "ok-heritage-hall",
+      "name": "Heritage Hall",
+      "state": "OK",
+      "city": "Oklahoma City",
+      "metro": "Oklahoma City",
+      "website": "https://www.heritagehall.com",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "PS-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 1041,
+      "enrollmentHS": 378,
+      "gradClassSize": 92,
+      "tuition": {
+        "day": 27525,
+        "boarding": null,
+        "lower": 20975,
+        "year": "2026-27",
+        "note": "Grades 7-12 $27,525; grades K-4 $20,975; grades 5-6 $22,150."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": null,
+        "mit": null,
+        "window": "past 5 years (2025-26 profile)",
+        "years": 5,
+        "kind": "matriculation",
+        "floor": true,
+        "note": "Harvard appears on the profile's 'sample of college matriculations in the past 5 years'; no counts are published, so it is recorded as at least 1. Stanford and MIT are not on the sample list, which is not a complete list.",
+        "source": "https://heritagehall.myschoolapp.com/ftpimages/790/download/download_11013883.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": 27.6,
+        "nationalMerit": null,
+        "apCount": 17,
+        "nicheGrade": "A+",
+        "nicheRank": "#4 Best Private High School in Oklahoma (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level rests on Niche's top 10 private high schools in Oklahoma (#4, 2027). Class of 2025 (67 students): ACT reporting average 27.6, top 25% 30.2; 7 National Merit Finalists over 5 years. 17 AP courses listed on the 2025-26 profile."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics",
+        "via": null,
+        "source": "https://www.heritagehall.com/ftpimages/790/download/download_8953901.pdf"
+      },
+      "math8": {
+        "level": 2,
+        "text": "Eighth graders take Algebra I or Honors Algebra (2026-27 middle school curriculum overview); no geometry course is listed for 8th grade.",
+        "source": "https://www.heritagehall.com/ftpimages/790/download/download_11477114.pdf"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball found: the school's athletic offerings list a single fall volleyball program and Heritage Hall is not among the schools the Oklahoma Boys Volleyball Association lists for 2026.",
+        "source": "https://www.heritagehall.com/athletics/charger-athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Chorus, instrumental orchestra, dance (three levels), drama and stagecraft, music theory, visual arts through AP Portfolio Art; Challenge Artist diploma distinction; music building and Embree Gallery.",
+        "source": "https://www.heritagehall.com/ftpimages/790/download/download_8953901.pdf"
+      },
+      "highlights": "Secular independent PS-12 day school founded in 1969, with Challenge Scholar and Challenge Artist distinctions and an Independent Studies Program.",
+      "sources": [
+        {
+          "label": "Heritage Hall School Profile 2025-26 (PDF)",
+          "url": "https://heritagehall.myschoolapp.com/ftpimages/790/download/download_11013883.pdf"
+        },
+        {
+          "label": "Heritage Hall school profile page",
+          "url": "https://www.heritagehall.com/about/school-profile"
+        },
+        {
+          "label": "Heritage Hall tuition 2026-27",
+          "url": "https://www.heritagehall.com/admission/tuition"
+        },
+        {
+          "label": "Heritage Hall 2026-27 Upper School Curriculum Guide",
+          "url": "https://www.heritagehall.com/ftpimages/790/download/download_8953901.pdf"
+        },
+        {
+          "label": "Heritage Hall athletics",
+          "url": "https://www.heritagehall.com/athletics/charger-athletics"
+        },
+        {
+          "label": "Heritage Hall performing arts",
+          "url": "https://www.heritagehall.com/arts/performing-arts"
+        },
+        {
+          "label": "OKBVA list of schools that fielded boys' volleyball teams in 2026",
+          "url": "https://www.okbva.com/page/show/6049809-schools"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Oklahoma (via Stacker)",
+          "url": "https://stacker.com/stories/oklahoma/best-private-high-schools-oklahoma"
+        },
+        {
+          "label": "Heritage Hall Middle School Curriculum Overview 2026-27",
+          "url": "https://www.heritagehall.com/ftpimages/790/download/download_11477114.pdf"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "math8: null -> 2 (Algebra or Honors Algebra in 8th grade)"
+        ],
+        "confirmed": [
+          "name",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "tuition",
+          "hsm",
+          "studentTeacherRatio",
+          "academics",
+          "math",
+          "volleyball",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "ok-classen-high-school-of-advanced-studies",
+      "name": "Classen High School of Advanced Studies",
+      "state": "OK",
+      "city": "Oklahoma City",
+      "metro": "Oklahoma City",
+      "website": "https://csashs.okcps.org",
+      "control": "public",
+      "kind": "Magnet",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Oklahoma City Public Schools application school; IB program application or audition for the visual and performing arts program",
+      "enrollment": 810,
+      "enrollmentHS": 810,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public application school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "Not published by the school.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": null,
+        "apCount": 20,
+        "nicheGrade": "A",
+        "nicheRank": "#4 Best Public High School in Oklahoma (Niche 2027, via Stacker; listed as Classen School of Advanced Studies)",
+        "usNewsRank": "#2 in Oklahoma, #282 National (2026-2027)",
+        "text": "Level rests on Niche's top 10 public high schools in Oklahoma (#4, 2027); U.S. News 2026-2027 ranks it #2 in Oklahoma and #282 nationally (college readiness 63.2, 100% graduation). IB Diploma school with about 20 AP courses listed on its AP page. No school-published test averages or National Merit count were found."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics, IB Mathematics SL/HL",
+        "via": null,
+        "source": "https://csashs.okcps.org/academics/mathematics"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "No boys' volleyball: the school's athletics site lists volleyball as a girls' sport only; not among the schools the Oklahoma Boys Volleyball Association lists for 2026.",
+        "source": "https://www.csasnecomets.com/"
+      },
+      "arts": {
+        "level": 3,
+        "text": "Audition-based Visual and Performing Arts program described by the school as rigorous conservatory-style, pre-professional training: band, orchestra, guitar, piano, vocal music, dance, theater, musical theatre and visual art.",
+        "source": "https://csashs.okcps.org/academics/visual-performing-art"
+      },
+      "highlights": "Application school pairing an IB Diploma track with a conservatory-style visual and performing arts track; the high school moved to the Northeast campus in 2019.",
+      "sources": [
+        {
+          "label": "Classen SAS HS at Northeast home",
+          "url": "https://csashs.okcps.org"
+        },
+        {
+          "label": "Classen SAS general information",
+          "url": "https://csashs.okcps.org/our-school/general-information/about-classen-sas-at-northeast"
+        },
+        {
+          "label": "Classen SAS mathematics",
+          "url": "https://csashs.okcps.org/academics/mathematics"
+        },
+        {
+          "label": "Classen SAS Advanced Placement",
+          "url": "https://csashs.okcps.org/academics/advanced-placement"
+        },
+        {
+          "label": "Classen SAS visual and performing art",
+          "url": "https://csashs.okcps.org/academics/visual-performing-art"
+        },
+        {
+          "label": "OKCPS application schools: Classen SAS HS",
+          "url": "https://www.okcps.org/academics/application-schools/csashs"
+        },
+        {
+          "label": "Classen SAS athletics site",
+          "url": "https://www.csasnecomets.com/"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Oklahoma",
+          "url": "https://www.usnews.com/education/best-high-schools/oklahoma/rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Oklahoma (via Stacker)",
+          "url": "https://stacker.com/stories/oklahoma/best-public-high-schools-oklahoma"
+        },
+        {
+          "label": "OKBVA list of schools that fielded boys' volleyball teams in 2026",
+          "url": "https://www.okbva.com/page/show/6049809-schools"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [],
+        "confirmed": [
+          "name",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "selective",
+          "enrollment",
+          "studentTeacherRatio",
+          "academics",
+          "math",
+          "volleyball",
+          "arts",
+          "tuition"
+        ]
+      }
+    },
+    {
+      "id": "ok-jenks-high-school",
+      "name": "Jenks High School",
+      "state": "OK",
+      "city": "Jenks",
+      "metro": "Tulsa",
+      "website": "https://www.jenksps.org/o/high-school",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "District high school of Jenks Public Schools",
+      "enrollment": 3655,
+      "enrollmentHS": 3655,
+      "gradClassSize": 844,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public district school"
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "Not published by the school.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 11,
+          "year": 2026,
+          "source": "https://web.archive.org/web/20260408215214/https://www.jenksps.org/o/high-school/article/2409793"
+        },
+        "apCount": 30,
+        "nicheGrade": "A+",
+        "nicheRank": "#3 Best Public High School in Oklahoma (Niche 2027, via Stacker)",
+        "usNewsRank": "#16 in Oklahoma, #2,159 National (2026-2027)",
+        "text": "Level rests on Niche's top 10 public high schools in Oklahoma (#3, 2027). 11 National Merit semifinalists in the 2026 program; the district says the school has had 10 or more in 15 of the last 17 years. U.S. News 2026-2027: #16 in Oklahoma, 47% AP participation, 92% graduation. The AP course count (30) is from College Transitions, a secondary source. Test averages were not found."
+      },
+      "math": {
+        "level": 4,
+        "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics, Linear Algebra and Calculus 3, Differential Equations",
+        "via": null,
+        "source": "https://www.flipsnack.com/AECBC59BDC9/final-course-planning-guide-hs-2026-27-school-year"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 2,
+        "text": "Varsity and JV boys' teams in the Oklahoma Boys Volleyball Association (club league, not OSSAA-sanctioned). The spring 2026 varsity went 18-3 and won two matches MaxPreps marks as playoffs (Shawnee 2-0 on May 8, Edmond Memorial 3-0 on May 9); MaxPreps ranks it #1 in Oklahoma. The 2026 state tournament placing was not found. Hosts the 2027 OKBVA state tournament.",
+        "source": "https://www.maxpreps.com/ok/jenks/jenks-trojans/volleyball/boys/spring/25-26/schedule/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Audition band, marching and concert band, color and winter guard, five string orchestra levels up to a symphony orchestra, choir and show choir, theatre with technical courses, dance, and visual art through AP Studio Art.",
+        "source": "https://www.flipsnack.com/AECBC59BDC9/final-course-planning-guide-hs-2026-27-school-year"
+      },
+      "highlights": "Large suburban Tulsa district high school with a long run of double-digit National Merit semifinalist classes.",
+      "sources": [
+        {
+          "label": "Jenks: National Merit Semifinalists 2025-26 (Sept 10, 2025; Wayback snapshot Apr 8, 2026)",
+          "url": "https://web.archive.org/web/20260408215214/https://www.jenksps.org/o/high-school/article/2409793"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Oklahoma",
+          "url": "https://www.usnews.com/education/best-high-schools/oklahoma/rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Oklahoma (via Stacker)",
+          "url": "https://stacker.com/stories/oklahoma/best-public-high-schools-oklahoma"
+        },
+        {
+          "label": "OKBVA list of schools that fielded boys' volleyball teams in 2026",
+          "url": "https://www.okbva.com/page/show/6049809-schools"
+        },
+        {
+          "label": "OKBVA 2027 spring season announcement",
+          "url": "https://www.okbva.com/news_article/show/1370267"
+        },
+        {
+          "label": "Jenks High School Course Planning Guide 2026-27",
+          "url": "https://www.flipsnack.com/AECBC59BDC9/final-course-planning-guide-hs-2026-27-school-year"
+        },
+        {
+          "label": "MaxPreps: Jenks boys volleyball, spring 2026 schedule",
+          "url": "https://www.maxpreps.com/ok/jenks/jenks-trojans/volleyball/boys/spring/25-26/schedule/"
+        },
+        {
+          "label": "College Transitions: top Tulsa high schools (Jenks senior class size)",
+          "url": "https://www.collegetransitions.com/blog/top-high-schools-tulsa-ok/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "math: null -> 4 (Linear Algebra and Calculus 3, Differential Equations in the 2026-27 planning guide)",
+          "volleyball: level 1 -> 2 (2026 playoff wins, 18-3)",
+          "arts: null -> 2 (2026-27 planning guide)",
+          "gradClassSize: null -> 844 and apCount: null -> 30 (College Transitions, secondary source)",
+          "confidence: low -> medium"
+        ],
+        "confirmed": [
+          "name",
+          "grades",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "gender",
+          "boarding",
+          "enrollment",
+          "studentTeacherRatio",
+          "academics",
+          "volleyball",
+          "tuition"
+        ]
+      }
+    }
+  ]
+}
