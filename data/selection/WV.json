@@ -1,0 +1,132 @@
+{
+  "state": "WV",
+  "target": 8,
+  "schools": [
+    {
+      "name": "The Linsly School",
+      "city": "Wheeling",
+      "control": "private",
+      "why": "Independent coed day and boarding school, grades 5-12, and the only NAIS-member school in West Virginia with a high school (Private School Review NAIS list). Niche 2027 #1 private high school in West Virginia, grade A (Stacker, Sept 29, 2026). 444 students, average class size 12, student-teacher ratio 7:1, 12 AP courses, 100% college acceptance (Private School Review). No average SAT/ACT, National Merit count or Harvard/Stanford/MIT figures found in this pass; the school's own site returned 403. Its sports list shows 'Volleyball' with no gender given, so no boys' program is confirmed."
+    },
+    {
+      "name": "Morgantown High School",
+      "city": "Morgantown",
+      "control": "public",
+      "why": "Monongalia County district high school, 1,754 students. Niche 2027 #1 public high school in West Virginia, grade A, the only A among the state's publics (Stacker, Oct 16, 2026). 11 of West Virginia's 76 National Merit semifinalists in the 2027 program, the most of any school in the state (Dominion Post, Sept 9, 2026, seen in search-result listing; article page returned 403). 2 National Merit Scholars and 1 U.S. Presidential Scholar in 2023 (WVDE release). Wikipedia reports 23 AP classes (flagged citation needed) and US News #2 in West Virginia in 2024. State test proficiency 41% math / 63% reading (Public School Review). No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "George Washington High School",
+      "city": "Charleston",
+      "control": "public",
+      "why": "Kanawha County district high school, 1,145 students. Public School Review ranks it #2 among West Virginia public high schools on state test proficiency (45% math, 78% reading, the highest reading figure on the list); SchoolDigger lists it #1 of 87 (seen in search-result listing only). Niche 2027 #7 public high school in West Virginia, grade B+ (Stacker). 2 National Merit Scholars in 2023 (WVDE release). National Blue Ribbon school 2005 (Wikipedia). No test averages, 2027 National Merit count or Harvard/Stanford/MIT counts found in this pass."
+    },
+    {
+      "name": "Bridgeport High School",
+      "city": "Bridgeport",
+      "control": "public",
+      "why": "Harrison County district high school, 817 students. Public School Review ranks it #1 among West Virginia public high schools on state test proficiency (45-49% math, 70-74% reading). Niche 2027 #4 public high school in West Virginia, grade A- (Stacker). National Blue Ribbon school 2005-06 (Wikipedia). No test averages, National Merit count or Harvard/Stanford/MIT counts found in this pass."
+    },
+    {
+      "name": "University High School",
+      "city": "Morgantown",
+      "control": "public",
+      "why": "Monongalia County district high school, 1,371 students. Niche 2027 #3 public high school in West Virginia, grade A- (Stacker). Wikipedia reports 24 AP courses, described as one of the largest AP programs in the state (undated). State test proficiency 28% math / 67% reading, #10 on Public School Review's list. No test averages, National Merit count or Harvard/Stanford/MIT counts found in this pass."
+    },
+    {
+      "name": "Winfield High School",
+      "city": "Winfield",
+      "control": "public",
+      "why": "Putnam County district high school, 743 students. Niche 2027 #2 public high school in West Virginia, grade A- (Stacker). State test proficiency 35-39% math / 70-74% reading, tied #4-5 on Public School Review's list. National Blue Ribbon school 1996 (Wikipedia). No test averages, National Merit count or Harvard/Stanford/MIT counts found in this pass."
+    },
+    {
+      "name": "Charleston Catholic High School",
+      "city": "Charleston",
+      "control": "private",
+      "why": "Catholic coed day school, grades 6-12 (school site), 365 students, 11:1 ratio. Niche 2027 #10 private high school in West Virginia, grade A- (Stacker). Included ahead of higher-Niche-ranked but much smaller schools because it has the only documented National Merit record among the state's privates found in this pass, though dated: 13% of the class of 2014 were National Merit semifinalists and the class of 2009 had 8 finalists in a class of 69 (Wikipedia). No current test averages, National Merit count or Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Central Catholic High School",
+      "city": "Wheeling",
+      "control": "private",
+      "why": "Catholic coed day school, grades 9-12, 271 students, 7:1 ratio. Niche 2027 #9 private high school in West Virginia, grade A- (Stacker). One National Merit Scholar in 2023 (WVDE release). Chosen for the eighth slot on verified size and that National Merit result; St. Joseph Catholic (Huntington, Niche #2, grade A, 44 students), Mount Hope Christian Academy (Niche #3, A) and Notre Dame (Clarksburg, Niche #4, A, 111 students in grades 7-12) rank higher on Niche but no academic outcome data was found for them. No test averages or Harvard/Stanford/MIT counts found."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "West Virginia Secondary School Activities Commission (WVSSAC)",
+    "since": null,
+    "season": null,
+    "note": "The WVSSAC's volleyball rule is titled 'Volleyball (Girls)' (W. Va. Code R. 127-3-30; same heading in the 2025-2026 WVSSAC Rules and Regulations book), with no provision for boys, and the WVSSAC site lists a single fall 'Volleyball' sport. No boys' volleyball section, club league or emerging-sport designation was found in this pass, and the MaxPreps West Virginia boys' volleyball URL returned 404. Web search budget ran out before a dedicated search for club-level boys' play could be completed, so club activity is not confirmed either way.",
+    "source": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-127-3-30"
+  },
+  "listSources": [
+    {
+      "label": "Stacker: Best private high schools in West Virginia (Niche 2027 rankings), Sept 29, 2026",
+      "url": "https://stacker.com/stories/west-virginia/best-private-high-schools-west-virginia"
+    },
+    {
+      "label": "Stacker: Best public high schools in West Virginia (Niche 2027 rankings), Oct 16, 2026",
+      "url": "https://stacker.com/stories/west-virginia/best-public-high-schools-west-virginia"
+    },
+    {
+      "label": "Public School Review: top-ranked West Virginia public high schools (state test proficiency)",
+      "url": "https://www.publicschoolreview.com/top-ranked-public-schools/west-virginia/high"
+    },
+    {
+      "label": "Dominion Post, Sept 9, 2026: 2027 National Merit semifinalists, 76 statewide, 11 at Morgantown High (search-result listing; page 403)",
+      "url": "https://www.dominionpost.com/2026/09/09/morgantown-high-school-is-with-merit-again/"
+    },
+    {
+      "label": "WVDE release, May 11, 2023: National Merit and Presidential Scholars by high school",
+      "url": "https://wvde.us/articles/wv-department-ed-congratulates-us-presidential-national-merit-scholars"
+    },
+    {
+      "label": "Private School Review: The Linsly School profile",
+      "url": "https://www.privateschoolreview.com/the-linsly-school-profile"
+    },
+    {
+      "label": "Private School Review: NAIS-member schools in West Virginia",
+      "url": "https://www.privateschoolreview.com/west-virginia/national-association-of-independent-schools-(nais)-members/high"
+    },
+    {
+      "label": "Wikipedia: Morgantown High School",
+      "url": "https://en.wikipedia.org/wiki/Morgantown_High_School"
+    },
+    {
+      "label": "Wikipedia: George Washington High School (Charleston)",
+      "url": "https://en.wikipedia.org/wiki/George_Washington_High_School_(Charleston,_West_Virginia)"
+    },
+    {
+      "label": "Wikipedia: Bridgeport High School",
+      "url": "https://en.wikipedia.org/wiki/Bridgeport_High_School_(West_Virginia)"
+    },
+    {
+      "label": "Wikipedia: University High School (Morgantown)",
+      "url": "https://en.wikipedia.org/wiki/University_High_School_(Morgantown,_West_Virginia)"
+    },
+    {
+      "label": "Wikipedia: Winfield High School",
+      "url": "https://en.wikipedia.org/wiki/Winfield_High_School_(West_Virginia)"
+    },
+    {
+      "label": "Wikipedia: Charleston Catholic High School",
+      "url": "https://en.wikipedia.org/wiki/Charleston_Catholic_High_School"
+    },
+    {
+      "label": "Charleston Catholic High School site (grades 6-12)",
+      "url": "https://www.charlestoncatholicwv.org/"
+    },
+    {
+      "label": "WVSSAC rule 127-3-30 Volleyball (Girls)",
+      "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-127-3-30"
+    },
+    {
+      "label": "2025-2026 WVSSAC Rules and Regulations, Volleyball (Girls)",
+      "url": "https://online.flippingbook.com/view/191229056/67"
+    },
+    {
+      "label": "WVSSAC site sports menu",
+      "url": "https://www.wvssac.org/"
+    }
+  ]
+}

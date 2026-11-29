@@ -1,0 +1,1240 @@
+{
+  "state": "WV",
+  "part": 1,
+  "schools": [
+    {
+      "id": "wv-linsly-school",
+      "name": "The Linsly School",
+      "state": "WV",
+      "city": "Wheeling",
+      "metro": "Wheeling",
+      "website": "https://www.linsly.org",
+      "control": "private",
+      "kind": "Independent",
+      "religion": null,
+      "grades": "5-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": true,
+      "gender": "Coed",
+      "boarding": "day+boarding",
+      "selective": null,
+      "enrollment": 417,
+      "enrollmentHS": null,
+      "gradClassSize": null,
+      "tuition": {
+        "day": 17000,
+        "boarding": 57000,
+        "lower": 15000,
+        "year": "2026-27",
+        "note": "Published rates after the school's 2026-27 \"tuition reset\": upper school day $17,000, middle school (grades 5-8) day $15,000; boarding $57,000 upper, $55,000 middle. Uniform, textbooks, computer, trips and lunch are extra. The school uses indexed tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": 1,
+        "window": "2027",
+        "years": 1,
+        "kind": "admit",
+        "floor": true,
+        "note": "At least one: a senior (class of 2027) admitted to MIT through the QuestBridge National College Match, per a school news post dated Dec 17, 2026. This is a single announcement, not a class total, and the class of 2027 cycle is still in progress. The school publishes no counts; its 2026-27 profile names sample colleges only and lists none of the three.",
+        "source": "https://www.linsly.org/parents/newsroom/details/~board/linsly-news/post/senior-earns-full-four-year-scholarship-to-mit"
+      },
+      "classSize": 10,
+      "studentTeacherRatio": 6,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1210,
+        "actAvg": 26,
+        "nationalMerit": {
+          "semifinalists": 1,
+          "year": 2027,
+          "source": "https://www.heraldstaronline.com/news/local-news/2026/09/several-ohio-valley-students-named-national-merit-semifinalists/"
+        },
+        "apCount": 11,
+        "nicheGrade": "A",
+        "nicheRank": "#1 Best Private High School in West Virginia (Niche 2027)",
+        "usNewsRank": null,
+        "text": "Level from Niche: #1 of 24 private high schools in West Virginia, grade A (read on Niche and via Stacker, 2027 rankings). 11 AP courses and one National Merit semifinalist in the 2027 program (Herald-Star, Sept 2026). Average SAT 1210 (119 responses) and ACT 26 (78 responses) are reported by Niche users, not published by the school."
+      },
+      "math": {
+        "level": 2,
+        "courses": "Algebra I, Geometry, Algebra II, Algebra III, Pre Calculus, Statistics, Math Finance, AP Calculus AB, AP Calculus BC",
+        "via": null,
+        "source": "https://www.linsly.org/academics/departments-and-programs/mathematics-department"
+      },
+      "math8": {
+        "level": null,
+        "text": "The department page lists Pre Algebra and Algebra I but does not say which is taken in 8th grade.",
+        "source": "https://www.linsly.org/academics/departments-and-programs/mathematics-department"
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The school's teams page and 2026-27 profile list volleyball for girls only (varsity and junior high); boys' sports are cross country, football, golf, soccer, basketball, bowling, hockey, swimming, wrestling, baseball, lacrosse, tennis and track.",
+        "source": "https://www.linsly.org/athletics/athleticteams"
+      },
+      "arts": {
+        "level": 2,
+        "text": "String orchestra, band / stage band, upper school choir, theater arts and school plays, studio art, advanced art, ceramics, photography, audio production; annual all-school Extravaganza variety show at Wheeling's Capitol Theatre.",
+        "source": "https://www.linsly.org/academics/departments-and-programs/fine-arts-department"
+      },
+      "highlights": "Founded in 1814; day and boarding school for grades 5-12 with boarders from 7 U.S. states and 24 countries, and a 2026-27 tuition reset that cut published day tuition to $17,000.",
+      "sources": [
+        {
+          "label": "Linsly tuition reset and 2026-27 tuition overview",
+          "url": "https://www.linsly.org/admissions/tuition-cost-and-aid/reset"
+        },
+        {
+          "label": "Linsly School Profile 2026-2027 (PDF)",
+          "url": "https://resources.finalsite.net/images/v1793977542/linslyorg/grem8gujuoa5skbod3xj/LinslySchoolProfile.pdf"
+        },
+        {
+          "label": "Mission and school facts",
+          "url": "https://www.linsly.org/about/mission-and-school-facts"
+        },
+        {
+          "label": "Mathematics department course list",
+          "url": "https://www.linsly.org/academics/departments-and-programs/mathematics-department"
+        },
+        {
+          "label": "Fine arts department course list",
+          "url": "https://www.linsly.org/academics/departments-and-programs/fine-arts-department"
+        },
+        {
+          "label": "The Arts",
+          "url": "https://www.linsly.org/the-arts"
+        },
+        {
+          "label": "Athletic teams and coaches",
+          "url": "https://www.linsly.org/athletics/athleticteams"
+        },
+        {
+          "label": "College counseling",
+          "url": "https://www.linsly.org/academics/college-counseling"
+        },
+        {
+          "label": "Middle school",
+          "url": "https://www.linsly.org/academics/introduction/middle-school"
+        },
+        {
+          "label": "School news, Dec 17, 2026: senior admitted to MIT (QuestBridge)",
+          "url": "https://www.linsly.org/parents/newsroom/details/~board/linsly-news/post/senior-earns-full-four-year-scholarship-to-mit"
+        },
+        {
+          "label": "Herald-Star, Sept 2026: Ohio Valley National Merit semifinalists",
+          "url": "https://www.heraldstaronline.com/news/local-news/2026/09/several-ohio-valley-students-named-national-merit-semifinalists/"
+        },
+        {
+          "label": "Stacker: best private high schools in West Virginia (Niche 2027 rankings)",
+          "url": "https://stacker.com/stories/west-virginia/best-private-high-schools-west-virginia"
+        },
+        {
+          "label": "Niche academics page (user-reported SAT/ACT)",
+          "url": "https://www.niche.com/k12/the-linsly-school-wheeling-wv/academics/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "hsm: MIT admit confirmed; floor set to true and note reworded because one news post is a minimum, not a class count",
+          "academics: added Niche user-reported SAT 1210 / ACT 26; rank now read directly on Niche"
+        ],
+        "confirmed": [
+          "name",
+          "city",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "enrollment",
+          "tuition",
+          "hsm.mit",
+          "classSize",
+          "studentTeacherRatio",
+          "academics.level",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "math",
+          "volleyball",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "wv-morgantown-high-school",
+      "name": "Morgantown High School",
+      "state": "WV",
+      "city": "Morgantown",
+      "metro": "Morgantown",
+      "website": "https://mohigans.mono.k12.wv.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Monongalia County Schools district high school; students come largely from its feeder middle schools (Wikipedia).",
+      "enrollment": 1754,
+      "enrollmentHS": 1754,
+      "gradClassSize": 412,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No class-level Harvard, Stanford or MIT counts found. One individual report only: the state education department said a class of 2022 U.S. Presidential Scholar would enroll at Stanford.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 18,
+      "admitRate": {
+        "pct": null,
+        "note": "Public district school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1190,
+        "actAvg": 26,
+        "nationalMerit": {
+          "semifinalists": 11,
+          "year": 2027,
+          "source": "https://www.dominionpost.com/2026/09/09/morgantown-high-school-is-with-merit-again/"
+        },
+        "apCount": 25,
+        "nicheGrade": "A",
+        "nicheRank": "#1 Best Public High School in West Virginia (Niche 2027)",
+        "usNewsRank": "#870 National, #3 in West Virginia (2026-27)",
+        "text": "Level from Niche 2027: #1 public high school in West Virginia, grade A (Niche and Stacker). US News 2026-27: #870 nationally, #3 in the state; 46% of students took an AP exam and 36% passed one. 11 of West Virginia's 76 National Merit semifinalists in the 2027 program, the most of any school. The 2026-27 scheduling booklet lists 25 AP courses, counting AP Studio Art once; its math and science pathways also mention AP Calculus BC and AP Physics 2. Average SAT 1190 (566 responses) and ACT 26 (154 responses) are reported by Niche users, not published by the school."
+      },
+      "math": {
+        "level": 2,
+        "courses": "The 2026-27 scheduling booklet lists AP Pre-Calculus, AP Statistics, AP Calculus AB and \"AP Calc B (cannot be taken before AP Calc AB)\" (read as Calculus BC) as the top of the on-campus sequence, plus WVU Math 126/128 taught at the school. It also says sophomores through seniors may take West Virginia University ACCESS courses numbered 100-299 on the WVU campus or online, but names no math courses, so nothing beyond calculus is counted here.",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1aK8aOiZAZ4Rz7SZhWK_wpaq_Yrx3BAFW/view"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "MaxPreps lists volleyball for girls only at this school, and the state association (WVSSAC) sanctions volleyball for girls only. The school's own athletics page could not be loaded.",
+        "source": "https://www.maxpreps.com/wv/morgantown/morgantown-mohigans/"
+      },
+      "arts": {
+        "level": null,
+        "text": "Not scored: the school's arts pages could not be loaded. Verified pieces only: AP Studio Art (2-D, Drawing, 3-D) and AP Music Theory in the 2026-27 booklet; Wikipedia reports the Red & Blue Marching Band marched in the 2009 Macy's Thanksgiving Day Parade and 2013 Rose Parade and won its concert band class at the 2025 Smoky Mountain Music Festival.",
+        "source": "https://en.wikipedia.org/wiki/Morgantown_High_School"
+      },
+      "highlights": "Largest high school in West Virginia and the state's leader in National Merit semifinalists (11 of 76 in the 2027 program).",
+      "sources": [
+        {
+          "label": "MHS Scheduling Guidance Booklet 2026-27 (PDF)",
+          "url": "https://drive.google.com/file/d/1aK8aOiZAZ4Rz7SZhWK_wpaq_Yrx3BAFW/view"
+        },
+        {
+          "label": "MHS scheduling site, rising 10-12",
+          "url": "https://sites.google.com/boe.mono.k12.wv.us/morgantownhighscheduling/rising-10-12-scheduling-information"
+        },
+        {
+          "label": "US News 2026-27 school page",
+          "url": "https://www.usnews.com/education/best-high-schools/west-virginia/districts/monongalia-county-schools/morgantown-high-school-21405"
+        },
+        {
+          "label": "US News 2026-2027 Best High Schools in West Virginia",
+          "url": "https://www.usnews.com/education/best-high-schools/west-virginia/rankings"
+        },
+        {
+          "label": "Stacker: best public high schools in West Virginia (Niche 2027 rankings)",
+          "url": "https://stacker.com/stories/west-virginia/best-public-high-schools-west-virginia"
+        },
+        {
+          "label": "Dominion Post, Sept 9, 2026: 2027 National Merit semifinalists",
+          "url": "https://www.dominionpost.com/2026/09/09/morgantown-high-school-is-with-merit-again/"
+        },
+        {
+          "label": "Public School Review profile (enrollment by grade)",
+          "url": "https://www.publicschoolreview.com/morgantown-high-school-profile"
+        },
+        {
+          "label": "MaxPreps school page (teams list)",
+          "url": "https://www.maxpreps.com/wv/morgantown/morgantown-mohigans/"
+        },
+        {
+          "label": "WVSSAC rule 127-3-30, \"Volleyball (Girls)\"",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-127-3-30"
+        },
+        {
+          "label": "Wikipedia: Morgantown High School",
+          "url": "https://en.wikipedia.org/wiki/Morgantown_High_School"
+        },
+        {
+          "label": "WV Department of Education, 2022 U.S. Presidential Scholars",
+          "url": "https://wvde.us/articles/two-west-virginia-students-named-2022-us-presidential-scholars"
+        },
+        {
+          "label": "Niche academics page (user-reported SAT/ACT)",
+          "url": "https://www.niche.com/k12/morgantown-high-school-morgantown-wv/academics/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics: added Niche user-reported SAT 1190 / ACT 26; clarified how the 25 AP courses are counted",
+          "hsm: counts stay null; note now records one individual Stanford report (class of 2022)",
+          "math: level 2 kept; WVU ACCESS allows 100-299 level courses but the booklet names no math beyond calculus"
+        ],
+        "confirmed": [
+          "name",
+          "city",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "tuition",
+          "academics.level",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "volleyball",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "math"
+        ]
+      }
+    },
+    {
+      "id": "wv-george-washington-high-school",
+      "name": "George Washington High School",
+      "state": "WV",
+      "city": "Charleston",
+      "metro": "Charleston",
+      "website": "https://gwhs.kana.k12.wv.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Kanawha County Schools district high school.",
+      "enrollment": 1145,
+      "enrollmentHS": 1145,
+      "gradClassSize": 315,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard, Stanford or MIT counts found in an archived copy of the school site (April 2025) or in news searches.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 22,
+      "admitRate": {
+        "pct": null,
+        "note": "Public district school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1210,
+        "actAvg": 27,
+        "nationalMerit": null,
+        "apCount": 17,
+        "nicheGrade": "B+",
+        "nicheRank": "#7 Best Public High School in West Virginia (Niche 2027)",
+        "usNewsRank": "#785 National, #2 in West Virginia (2026-27)",
+        "text": "Level from Niche 2027: #7 public high school in West Virginia, grade B+ (Niche and Stacker). US News 2026-27: #785 nationally, #2 in the state, 96% graduation rate. State test proficiency 45% math / 78% reading per Public School Review. AP count is the 17 courses named on GreatSchools (undated); Niche says 13. No 2027 National Merit count found. Average SAT 1210 (459 responses) and ACT 27 (154 responses) are reported by Niche users, not published by the school."
+      },
+      "math": {
+        "level": null,
+        "courses": "AP Calculus AB and AP Calculus BC are listed on GreatSchools (undated); no school course catalog found, so the ceiling is not confirmed.",
+        "via": null,
+        "source": "https://www.greatschools.org/west-virginia/charleston/312-George-Washington-High-School/"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "MaxPreps lists volleyball for girls only at this school, and the state association (WVSSAC) sanctions volleyball for girls only. The school's own athletics page could not be loaded.",
+        "source": "https://www.maxpreps.com/wv/charleston/george-washington-patriots/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Archived school site (April 2025) lists marching and concert band, the Unaccompanied Minors group, chorus and a theatre group; AP 2-D and 3-D Art and AP Drawing are listed on GreatSchools. Wikipedia reports the marching band was the 2022 West Virginia Music Educators Association State Honor Band.",
+        "source": "https://web.archive.org/web/20250417181455/https://gwhs.kana.k12.wv.us/activities/performing_arts"
+      },
+      "highlights": "Ranked #2 in West Virginia by US News for 2026-27; 78% of students were proficient in reading per Public School Review.",
+      "sources": [
+        {
+          "label": "US News 2026-2027 Best High Schools in West Virginia",
+          "url": "https://www.usnews.com/education/best-high-schools/west-virginia/rankings"
+        },
+        {
+          "label": "Stacker: best public high schools in West Virginia (Niche 2027 rankings)",
+          "url": "https://stacker.com/stories/west-virginia/best-public-high-schools-west-virginia"
+        },
+        {
+          "label": "Public School Review profile (enrollment by grade, proficiency)",
+          "url": "https://www.publicschoolreview.com/george-washington-high-school-profile/25314"
+        },
+        {
+          "label": "MaxPreps school page (teams list)",
+          "url": "https://www.maxpreps.com/wv/charleston/george-washington-patriots/"
+        },
+        {
+          "label": "WVSSAC rule 127-3-30, \"Volleyball (Girls)\"",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-127-3-30"
+        },
+        {
+          "label": "Wikipedia: George Washington High School (Charleston)",
+          "url": "https://en.wikipedia.org/wiki/George_Washington_High_School_(Charleston,_West_Virginia)"
+        },
+        {
+          "label": "Niche academics page (user-reported SAT/ACT)",
+          "url": "https://www.niche.com/k12/george-washington-high-school-charleston-wv/academics/"
+        },
+        {
+          "label": "GreatSchools (AP course list)",
+          "url": "https://www.greatschools.org/west-virginia/charleston/312-George-Washington-High-School/"
+        },
+        {
+          "label": "GWHS performing arts page, archived April 17, 2025",
+          "url": "https://web.archive.org/web/20250417181455/https://gwhs.kana.k12.wv.us/activities/performing_arts"
+        }
+      ],
+      "dated": [
+        "arts"
+      ],
+      "confidence": "low",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics: filled apCount 17 (GreatSchools list) and Niche user-reported SAT 1210 / ACT 27",
+          "math: level stays null (no catalog); noted AP Calculus AB and BC from GreatSchools",
+          "arts: null to 2 from an archived school page (April 2025), marked dated",
+          "highlights: removed an unconfirmed comparative claim"
+        ],
+        "confirmed": [
+          "name",
+          "city",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "tuition",
+          "academics.level",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "volleyball"
+        ]
+      }
+    },
+    {
+      "id": "wv-bridgeport-high-school",
+      "name": "Bridgeport High School",
+      "state": "WV",
+      "city": "Bridgeport",
+      "metro": null,
+      "website": "https://www.harcoboe.net/o/bhs",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Harrison County Schools district high school.",
+      "enrollment": 817,
+      "enrollmentHS": 817,
+      "gradClassSize": 216,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard, Stanford or MIT counts found; only archived copies of the school home and overview pages could be read.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16,
+      "admitRate": {
+        "pct": null,
+        "note": "Public district school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 4,
+        "satAvg": 1140,
+        "actAvg": 24,
+        "nationalMerit": {
+          "semifinalists": 1,
+          "year": 2027,
+          "source": "https://www.dominionpost.com/2026/09/09/morgantown-high-school-is-with-merit-again/"
+        },
+        "apCount": 16,
+        "nicheGrade": "A-",
+        "nicheRank": "#4 Best Public High School in West Virginia (Niche 2027)",
+        "usNewsRank": "#241 National, #1 in West Virginia (2026-27)",
+        "text": "Level from US News 2026-27: #241 nationally and #1 in West Virginia, 99% graduation rate. Niche 2027 #4 public high school in the state, grade A- (Niche and Stacker). One National Merit semifinalist in the 2027 program. AP count is the 16 courses named on GreatSchools (undated); Niche says 13. Average SAT 1140 (304 responses) and ACT 24 (199 responses) are reported by Niche users, not published by the school."
+      },
+      "math": {
+        "level": null,
+        "courses": "AP Calculus AB and AP Calculus BC are listed on GreatSchools (undated); no school course catalog found, so the ceiling is not confirmed.",
+        "via": null,
+        "source": "https://www.greatschools.org/west-virginia/bridgeport/214-Bridgeport-High-School/"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "MaxPreps lists volleyball for girls only at this school, and the state association (WVSSAC) sanctions volleyball for girls only. The school's own athletics page could not be loaded.",
+        "source": "https://www.maxpreps.com/wv/bridgeport/bridgeport-indians/"
+      },
+      "arts": {
+        "level": null,
+        "text": "Not scored: no page covering the full arts program was found. Verified pieces only: a band that co-hosted the 2025 Region 10 Band Festival (WBOY), an orchestra page on the school site, and AP 2-D Art, 3-D Art, Drawing and Music Theory on GreatSchools.",
+        "source": "https://www.yahoo.com/news/bridgeport-high-middle-schools-host-223838808.html"
+      },
+      "highlights": "West Virginia's top-ranked public high school in US News 2026-27 and the only one in the national top 250.",
+      "sources": [
+        {
+          "label": "US News 2026-2027 Best High Schools in West Virginia",
+          "url": "https://www.usnews.com/education/best-high-schools/west-virginia/rankings"
+        },
+        {
+          "label": "Stacker: best public high schools in West Virginia (Niche 2027 rankings)",
+          "url": "https://stacker.com/stories/west-virginia/best-public-high-schools-west-virginia"
+        },
+        {
+          "label": "Dominion Post, Sept 9, 2026: 2027 National Merit semifinalists",
+          "url": "https://www.dominionpost.com/2026/09/09/morgantown-high-school-is-with-merit-again/"
+        },
+        {
+          "label": "Public School Review profile (enrollment by grade, proficiency)",
+          "url": "https://www.publicschoolreview.com/bridgeport-high-school-profile/26330"
+        },
+        {
+          "label": "MaxPreps school page (teams list)",
+          "url": "https://www.maxpreps.com/wv/bridgeport/bridgeport-indians/"
+        },
+        {
+          "label": "WVSSAC rule 127-3-30, \"Volleyball (Girls)\"",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-127-3-30"
+        },
+        {
+          "label": "Niche academics page (user-reported SAT/ACT)",
+          "url": "https://www.niche.com/k12/bridgeport-high-school-bridgeport-wv/academics/"
+        },
+        {
+          "label": "GreatSchools (AP course list)",
+          "url": "https://www.greatschools.org/west-virginia/bridgeport/214-Bridgeport-High-School/"
+        },
+        {
+          "label": "WBOY via Yahoo, Region 10 Band Festival 2025",
+          "url": "https://www.yahoo.com/news/bridgeport-high-middle-schools-host-223838808.html"
+        },
+        {
+          "label": "School home page, archived Dec 2, 2026",
+          "url": "https://web.archive.org/web/20261202075531/https://www.harcoboe.net/o/bhs"
+        }
+      ],
+      "dated": [],
+      "confidence": "low",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics: filled apCount 16 (GreatSchools list) and Niche user-reported SAT 1140 / ACT 24",
+          "math: level stays null (no catalog); noted AP Calculus AB and BC from GreatSchools",
+          "arts: level stays null; recorded verified pieces"
+        ],
+        "confirmed": [
+          "name",
+          "city",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "tuition",
+          "academics.level",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "volleyball",
+          "academics.nationalMerit"
+        ]
+      }
+    },
+    {
+      "id": "wv-university-high-school",
+      "name": "University High School",
+      "state": "WV",
+      "city": "Morgantown",
+      "metro": "Morgantown",
+      "website": "https://hawks.mono.k12.wv.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Monongalia County Schools district high school; students come largely from its two feeder middle schools (Wikipedia).",
+      "enrollment": 1371,
+      "enrollmentHS": 1371,
+      "gradClassSize": 328,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard, Stanford or MIT counts found.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16,
+      "admitRate": {
+        "pct": null,
+        "note": "Public district school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1160,
+        "actAvg": 26,
+        "nationalMerit": {
+          "semifinalists": 4,
+          "year": 2027,
+          "source": "https://www.dominionpost.com/2026/09/09/morgantown-high-school-is-with-merit-again/"
+        },
+        "apCount": 32,
+        "nicheGrade": "A-",
+        "nicheRank": "#3 Best Public High School in West Virginia (Niche 2027)",
+        "usNewsRank": "#1,550 National, #5 in West Virginia (2026-27)",
+        "text": "Level from Niche 2027: #3 public high school in West Virginia, grade A- (Niche and Stacker). US News 2026-27: #1,550 nationally, #5 in the state, 97% graduation rate. Four National Merit semifinalists in the 2027 program. The school's 2027-28 course description handbook describes 32 AP courses, counting AP Seminar once and Micro/Macroeconomics separately. Average SAT 1160 (369 responses) and ACT 26 (165 responses) are reported by Niche users, not published by the school."
+      },
+      "math": {
+        "level": 2,
+        "courses": "Math 1, Math II, Math III (with honors), Math IV, AP Precalculus, AP Statistics, AP Calculus AB, AP Calculus BC; WVU Math 126/128 (college algebra, trigonometry) taught at the school. Juniors and seniors may take other WVU Access courses, but no math beyond calculus is named, so none is counted.",
+        "via": null,
+        "source": "https://docs.google.com/document/d/18bwp6zCsIszbV8jiUQegbnM_imgKmkCHNUAvgjbX5bk/edit"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "MaxPreps lists volleyball for girls only at this school, and the state association (WVSSAC) sanctions volleyball for girls only. The school's own athletics page could not be loaded.",
+        "source": "https://www.maxpreps.com/wv/morgantown/university-hawks/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert and marching band, Symphonic Winds, jazz band, percussion ensemble, orchestra, chorus, chamber choir and glee club; four levels of theatre plus stagecraft with a fall play and spring musical; Art I-IV, clay, and AP 2-D, 3-D and Drawing.",
+        "source": "https://docs.google.com/document/d/18bwp6zCsIszbV8jiUQegbnM_imgKmkCHNUAvgjbX5bk/edit"
+      },
+      "highlights": "Founded in 1925 by West Virginia University as a demonstration school; now a Monongalia County district high school.",
+      "sources": [
+        {
+          "label": "US News 2026-2027 Best High Schools in West Virginia",
+          "url": "https://www.usnews.com/education/best-high-schools/west-virginia/rankings"
+        },
+        {
+          "label": "Stacker: best public high schools in West Virginia (Niche 2027 rankings)",
+          "url": "https://stacker.com/stories/west-virginia/best-public-high-schools-west-virginia"
+        },
+        {
+          "label": "Dominion Post, Sept 9, 2026: 2027 National Merit semifinalists",
+          "url": "https://www.dominionpost.com/2026/09/09/morgantown-high-school-is-with-merit-again/"
+        },
+        {
+          "label": "Public School Review profile (enrollment by grade, proficiency)",
+          "url": "https://www.publicschoolreview.com/university-high-school-profile/26508"
+        },
+        {
+          "label": "MaxPreps school page (teams list)",
+          "url": "https://www.maxpreps.com/wv/morgantown/university-hawks/"
+        },
+        {
+          "label": "WVSSAC rule 127-3-30, \"Volleyball (Girls)\"",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-127-3-30"
+        },
+        {
+          "label": "Wikipedia: University High School (Morgantown)",
+          "url": "https://en.wikipedia.org/wiki/University_High_School_(Morgantown,_West_Virginia)"
+        },
+        {
+          "label": "Niche school page (user-reported SAT/ACT)",
+          "url": "https://www.niche.com/k12/university-high-school-morgantown-wv/"
+        },
+        {
+          "label": "UHS Course Description Handbook 2027-2028",
+          "url": "https://docs.google.com/document/d/18bwp6zCsIszbV8jiUQegbnM_imgKmkCHNUAvgjbX5bk/edit"
+        },
+        {
+          "label": "UHS scheduling page 2026-27",
+          "url": "https://sites.google.com/boe.mono.k12.wv.us/universityhighschool/scheduling"
+        },
+        {
+          "label": "UHS 12th grade course request form 2026-27",
+          "url": "https://drive.google.com/file/d/1HMhYlYr5pD_v5SPN5XvSPy6EGGTR5nIm/view"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "math: null to level 2 from the school course handbook and 2026-27 request form",
+          "arts: null to level 2 from the handbook",
+          "academics: filled apCount 32 (handbook) and Niche user-reported SAT 1160 / ACT 26; dropped the undated Wikipedia count of 24"
+        ],
+        "confirmed": [
+          "name",
+          "city",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "tuition",
+          "academics.level",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "volleyball",
+          "academics.nationalMerit"
+        ]
+      }
+    },
+    {
+      "id": "wv-winfield-high-school",
+      "name": "Winfield High School",
+      "state": "WV",
+      "city": "Winfield",
+      "metro": null,
+      "website": "https://www.putnamschools.com/o/whs",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Putnam County Schools district high school.",
+      "enrollment": 743,
+      "enrollmentHS": 743,
+      "gradClassSize": 164,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No Harvard, Stanford or MIT counts found; the school website could not be loaded and its newest archived copy is from 2021.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 14,
+      "admitRate": {
+        "pct": null,
+        "note": "Public district school; not applicable",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1130,
+        "actAvg": 24,
+        "nationalMerit": null,
+        "apCount": 17,
+        "nicheGrade": "A-",
+        "nicheRank": "#2 Best Public High School in West Virginia (Niche 2027)",
+        "usNewsRank": "#1,541 National, #4 in West Virginia (2026-27)",
+        "text": "Level from Niche 2027: #2 public high school in West Virginia, grade A- (Niche and Stacker). US News 2026-27: #1,541 nationally, #4 in the state, 100% graduation rate. AP count of 17 is from Niche; GreatSchools names only 9. No National Merit count found. Average SAT 1130 (310 responses) and ACT 24 (203 responses) are reported by Niche users, not published by the school."
+      },
+      "math": {
+        "level": null,
+        "courses": "AP Calculus AB and AP Calculus BC are listed on GreatSchools (undated); no school course catalog found, so the ceiling is not confirmed.",
+        "via": null,
+        "source": "https://www.greatschools.org/west-virginia/winfield/671-Winfield-High-School/"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "MaxPreps lists volleyball for girls only at this school, and the state association (WVSSAC) sanctions volleyball for girls only. The school's own athletics page could not be loaded.",
+        "source": "https://www.maxpreps.com/wv/winfield/winfield-generals/"
+      },
+      "arts": {
+        "level": null,
+        "text": "Not found: the school's website could not be loaded.",
+        "source": null
+      },
+      "highlights": "Putnam County high school with a 100% graduation rate in the US News 2026-27 data.",
+      "sources": [
+        {
+          "label": "US News 2026-2027 Best High Schools in West Virginia",
+          "url": "https://www.usnews.com/education/best-high-schools/west-virginia/rankings"
+        },
+        {
+          "label": "Stacker: best public high schools in West Virginia (Niche 2027 rankings)",
+          "url": "https://stacker.com/stories/west-virginia/best-public-high-schools-west-virginia"
+        },
+        {
+          "label": "Public School Review profile (enrollment by grade, proficiency)",
+          "url": "https://www.publicschoolreview.com/winfield-high-school-profile/25213"
+        },
+        {
+          "label": "MaxPreps school page (teams list)",
+          "url": "https://www.maxpreps.com/wv/winfield/winfield-generals/"
+        },
+        {
+          "label": "WVSSAC rule 127-3-30, \"Volleyball (Girls)\"",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-127-3-30"
+        },
+        {
+          "label": "Niche academics page (user-reported SAT/ACT)",
+          "url": "https://www.niche.com/k12/winfield-high-school-winfield-wv/academics/"
+        },
+        {
+          "label": "GreatSchools (AP course list)",
+          "url": "https://www.greatschools.org/west-virginia/winfield/671-Winfield-High-School/"
+        }
+      ],
+      "dated": [],
+      "confidence": "low",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics: filled apCount 17 and user-reported SAT 1130 / ACT 24 from Niche",
+          "math: level stays null (no catalog); noted AP Calculus AB and BC from GreatSchools"
+        ],
+        "confirmed": [
+          "name",
+          "city",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "tuition",
+          "academics.level",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "volleyball"
+        ]
+      }
+    },
+    {
+      "id": "wv-charleston-catholic-high-school",
+      "name": "Charleston Catholic High School",
+      "state": "WV",
+      "city": "Charleston",
+      "metro": "Charleston",
+      "website": "https://charlestoncatholicwv.org",
+      "control": "private",
+      "kind": "Catholic",
+      "religion": "Catholic (Diocese of Wheeling-Charleston)",
+      "grades": "6-12",
+      "hasHS": true,
+      "hasMS": true,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 318,
+      "enrollmentHS": 195,
+      "gradClassSize": 36,
+      "tuition": {
+        "day": 12489,
+        "boarding": null,
+        "lower": 10736,
+        "year": "2026-27",
+        "note": "2026-27 rates: grades 9-12 $12,489, grades 6-8 $10,736. Diocesan need-based tuition assistance and the WV Hope Scholarship can be applied."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-27 profile's list of colleges that accepted students from the classes of 2018-2026 includes Harvard, Stanford and MIT, but gives no counts.",
+        "source": "https://charlestoncatholicwv.org/wp-content/uploads/sites/55/2026/09/CCHS-Profile-2026-2027.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 12,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 1,
+        "satAvg": 1105,
+        "actAvg": 24,
+        "nationalMerit": {
+          "semifinalists": 1,
+          "year": 2026,
+          "source": "https://charlestoncatholicwv.org/wp-content/uploads/sites/55/2026/09/CCHS-Profile-2026-2027.pdf"
+        },
+        "apCount": 19,
+        "nicheGrade": "A-",
+        "nicheRank": "#4 Best Catholic High School in West Virginia (Niche, read Dec 2026)",
+        "usNewsRank": null,
+        "text": "Level from the school profile 2026-27: class of 2027 SAT mean 1105 (ERW 574, math 531) and ACT composite mean 24. The Niche top-10 criterion is not met on the evidence: Stacker, which leaves out online schools, lists the school #10 among private high schools, one place below Central Catholic (Wheeling), but Niche itself shows Central Catholic at #10, so this school ranks lower than 10th there. Niche grade A-; Niche users report higher averages (SAT 1280, 88 responses; ACT 28, 49 responses), not used. 251 AP exams by 98 students in 2026 with 76% scoring 3 or higher. National Merit semifinalists by class: 3, 1, 3, 3, 1 for 2022-2026 (1 of 54 seniors in 2026). AP count is the AP courses named in the profile, counting Latin, French and Spanish AP and Calculus AB and BC separately."
+      },
+      "math": {
+        "level": 2,
+        "courses": "Algebra I, Geometry, Algebra II, Math Functions, Precalculus I/Trigonometry, AP Precalculus, Precalculus II/Calculus A, AP Calculus AB, AP Calculus AB/BC, AP Computer Science A, AP Computer Science Principles",
+        "via": null,
+        "source": "https://charlestoncatholicwv.org/wp-content/uploads/sites/55/2026/09/CCHS-Profile-2026-2027.pdf"
+      },
+      "math8": {
+        "level": null,
+        "text": "Middle school math sequence not published on the pages opened.",
+        "source": null
+      },
+      "volleyball": {
+        "level": 0,
+        "text": "The 2026-27 profile's athletics list (cross country, golf, soccer, volleyball, cheerleading, basketball, swimming, baseball, softball, tennis, track) has a single volleyball entry with no boys' team named, and the school competes in the WVSSAC, which sanctions volleyball for girls only.",
+        "source": "https://charlestoncatholicwv.org/wp-content/uploads/sites/55/2026/09/CCHS-Profile-2026-2027.pdf"
+      },
+      "arts": {
+        "level": 1,
+        "text": "Limited course offerings in the 2026-27 profile: Art I and II, Art for Portfolio, AP Art History, Music Theory; choir, drama club, art club and dance team as activities. No band or orchestra is listed. Every student must attend and critique fine arts events each year (\"Focus on the Arts\").",
+        "source": "https://charlestoncatholicwv.org/wp-content/uploads/sites/55/2026/09/CCHS-Profile-2026-2027.pdf"
+      },
+      "highlights": "Downtown Charleston Catholic school for grades 6-12 where every student in an AP course must sit the exam; typically 100% of seniors enroll in four-year colleges.",
+      "sources": [
+        {
+          "label": "CCHS School Profile 2026-2027 (PDF)",
+          "url": "https://charlestoncatholicwv.org/wp-content/uploads/sites/55/2026/09/CCHS-Profile-2026-2027.pdf"
+        },
+        {
+          "label": "Admissions and tuition 2026-27",
+          "url": "https://charlestoncatholicwv.org/admissions/"
+        },
+        {
+          "label": "About us",
+          "url": "https://charlestoncatholicwv.org/about-us/"
+        },
+        {
+          "label": "Academics and graduation requirements",
+          "url": "https://charlestoncatholicwv.org/academics/"
+        },
+        {
+          "label": "Athletics",
+          "url": "https://charlestoncatholicwv.org/athletics/"
+        },
+        {
+          "label": "Fine arts and humanities requirements (PDF)",
+          "url": "https://charlestoncatholicwv.org/wp-content/uploads/sites/55/2025/10/CCHS-Fine-Arts-Requirements.pdf"
+        },
+        {
+          "label": "Stacker: best private high schools in West Virginia (Niche 2027 rankings)",
+          "url": "https://stacker.com/stories/west-virginia/best-private-high-schools-west-virginia"
+        },
+        {
+          "label": "WVSSAC rule 127-3-30, \"Volleyball (Girls)\"",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-127-3-30"
+        },
+        {
+          "label": "Niche school page",
+          "url": "https://www.niche.com/k12/charleston-catholic-high-school-charleston-wv/"
+        },
+        {
+          "label": "Niche academics page (user-reported SAT/ACT)",
+          "url": "https://www.niche.com/k12/charleston-catholic-high-school-charleston-wv/academics/"
+        },
+        {
+          "label": "Niche page for Central Catholic (shows it at #10 of 24 private)",
+          "url": "https://www.niche.com/k12/central-catholic-high-school-wheeling-wv/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics.level: 3 to 1. The #10 private rank came from Stacker, which omits online schools; Niche shows another school at #10 that Stacker places above this one, so the level now rests on the published SAT 1105 / ACT 24",
+          "academics.nicheRank: replaced with the Catholic-school rank shown on Niche"
+        ],
+        "confirmed": [
+          "name",
+          "city",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "enrollment",
+          "enrollmentHS",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "tuition",
+          "hsm",
+          "academics.satAvg",
+          "academics.actAvg",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "math",
+          "volleyball",
+          "arts"
+        ]
+      }
+    },
+    {
+      "id": "wv-central-catholic-high-school",
+      "name": "Central Catholic High School",
+      "state": "WV",
+      "city": "Wheeling",
+      "metro": "Wheeling",
+      "website": "https://cchsknights.org",
+      "control": "private",
+      "kind": "Catholic",
+      "religion": "Catholic (Diocese of Wheeling-Charleston)",
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 271,
+      "enrollmentHS": 271,
+      "gradClassSize": 68,
+      "tuition": {
+        "day": 9100,
+        "boarding": null,
+        "lower": null,
+        "year": "2024-25",
+        "note": "Newest rates the school posts are for 2024-25: $9,100 out-of-parish, $7,570 for active members of subsidizing Catholic parishes; lower rates for younger siblings. Course and technology fees are included. No 2025-26 or 2026-27 figure is on the school's tuition or admission-forms pages."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No counts published. The 2026-27 course catalog lists colleges that accepted students from 2019-2025; Harvard, Stanford and MIT are not on it, but the list does not say it is complete.",
+        "source": "https://cchsknights.org/wp-content/uploads/2026/03/CourseCatalog_2026_27-3.pdf"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 10,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": 1100,
+        "actAvg": 25,
+        "nationalMerit": null,
+        "apCount": 7,
+        "nicheGrade": "A-",
+        "nicheRank": "#10 Best Private High School in West Virginia (Niche, read Dec 2026)",
+        "usNewsRank": null,
+        "text": "Level from Niche: #10 of 24 private high schools in West Virginia, grade A- (Stacker, which leaves out online schools, shows #9). The 2026-27 course catalog lists 7 AP courses plus dual-credit courses with West Liberty University and WV Northern Community College, 68 seniors in the class of 2025 with 91% going on to colleges and universities, and a 10:1 student/teacher ratio. No National Merit count found. Enrollment is the Niche figure. Average SAT 1100 (77 responses) and ACT 25 (59 responses) are reported by Niche users, not published by the school."
+      },
+      "math": {
+        "level": 2,
+        "courses": "Algebra I, Geometry, Algebra II, (H) Precalculus with Trigonometry, Advanced Algebra, Calculus (semester), Statistics and Probability, AP Statistics, AP Calculus AB, AP Calculus BC",
+        "via": null,
+        "source": "https://cchsknights.org/wp-content/uploads/2026/03/CourseCatalog_2026_27-3.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics menu separates boys' and girls' soccer and basketball but has a single volleyball program with no boys' team, and the 2026-27 catalog's sports list has one volleyball entry; the school competes in the WVSSAC, which sanctions volleyball for girls only.",
+        "source": "https://cchsknights.org/student-life/athletics/volleyball/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Choir (competes in regional contests), Rock Band, steel drums, guitar, music theory and music technology, studio art, video and audio production; band, chorus and performing arts clubs and a drama program.",
+        "source": "https://cchsknights.org/wp-content/uploads/2026/03/CourseCatalog_2026_27-3.pdf"
+      },
+      "highlights": "Wheeling's diocesan high school, founded in 1865, with a 2023 College Board AP Honor Roll and AP Access Award.",
+      "sources": [
+        {
+          "label": "Course Catalog 2026-2027 (PDF, includes school overview)",
+          "url": "https://cchsknights.org/wp-content/uploads/2026/03/CourseCatalog_2026_27-3.pdf"
+        },
+        {
+          "label": "Tuition policy 2024-25 (PDF)",
+          "url": "https://cchsknights.org/wp-content/uploads/2025/09/Tuition-Policy-2024.pdf"
+        },
+        {
+          "label": "Tuition and tuition assistance",
+          "url": "https://cchsknights.org/admissions/tuition-tuition-assistance/"
+        },
+        {
+          "label": "Admission forms",
+          "url": "https://cchsknights.org/resources/forms/admission-forms/"
+        },
+        {
+          "label": "Mathematics department",
+          "url": "https://cchsknights.org/academics/departments/mathematics/"
+        },
+        {
+          "label": "Volleyball",
+          "url": "https://cchsknights.org/student-life/athletics/volleyball/"
+        },
+        {
+          "label": "School home page (athletics and arts menus)",
+          "url": "https://cchsknights.org/"
+        },
+        {
+          "label": "Stacker: best private high schools in West Virginia (Niche 2027 rankings)",
+          "url": "https://stacker.com/stories/west-virginia/best-private-high-schools-west-virginia"
+        },
+        {
+          "label": "WVSSAC rule 127-3-30, \"Volleyball (Girls)\"",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-127-3-30"
+        },
+        {
+          "label": "Niche academics page (user-reported SAT/ACT)",
+          "url": "https://www.niche.com/k12/central-catholic-high-school-wheeling-wv/academics/"
+        },
+        {
+          "label": "Niche school page (rank, enrollment)",
+          "url": "https://www.niche.com/k12/central-catholic-high-school-wheeling-wv/"
+        }
+      ],
+      "dated": [
+        "tuition"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "academics.nicheRank: #9 (Stacker) corrected to #10 (Niche itself); level 3 still holds",
+          "academics: added Niche user-reported SAT 1100 / ACT 25",
+          "hsm: note corrected; the catalog does publish a 2019-2025 acceptance list, without Harvard, Stanford or MIT; counts stay null"
+        ],
+        "confirmed": [
+          "name",
+          "city",
+          "grades",
+          "gender",
+          "boarding",
+          "hasHS",
+          "hasMS",
+          "hasES",
+          "enrollment",
+          "gradClassSize",
+          "studentTeacherRatio",
+          "tuition (2024-25 is the newest posted)",
+          "academics.level",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "math",
+          "volleyball",
+          "arts"
+        ]
+      }
+    }
+  ]
+}
