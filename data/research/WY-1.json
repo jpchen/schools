@@ -1,0 +1,1192 @@
+{
+ "state": "WY",
+ "part": 1,
+ "schools": [
+  {
+   "id": "wy-jackson-hole-community-school",
+   "name": "Jackson Hole Community School",
+   "state": "WY",
+   "city": "Jackson",
+   "metro": null,
+   "website": "https://www.jhcommunityschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 150,
+   "enrollmentHS": 104,
+   "gradClassSize": 32,
+   "tuition": {
+    "day": 37600,
+    "boarding": null,
+    "lower": 34000,
+    "year": "2027-28",
+    "note": "The school's tuition page now quotes 2027-28 full tuition: $37,600 upper school (9-12), $34,000 middle school (6-8); the 2026-27 figure is no longer shown. Flexible (income-based) tuition; includes course fees, lunch, trips and sports/activities at Jackson Hole High School and Middle School; books and laptops extra."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "No counts published. The 2026-27 school profile lists colleges where 'members of the past five graduating classes of JHCS enrolled'; Harvard University, Stanford University and MIT are all on the list, so each is recorded as at least 1. The five classes are taken to be 2022-2026 (the profile does not name them).",
+    "source": "https://drive.google.com/file/d/1gZf4I7LUTclKnFDfGYGITUp70RFoNmx-/view?usp=sharing"
+   },
+   "classSize": 11,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2022,
+     "source": "https://jacksonholeradio.com/jackson-students-semifinalists-in-national-merit-scholarships"
+    },
+    "apCount": 0,
+    "nicheGrade": "A",
+    "nicheRank": "#1 Best Private High School in Wyoming (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #1 on the 2027 Best Private High Schools in Wyoming list (grade A), i.e. top 10 in its state. The school publishes no SAT or ACT averages. It offers no AP courses by design (students may sit AP exams). The newest National Merit figure found is dated: Jackson Hole Radio reported 3 semifinalists for the class of 2022 (and 4 in November 2020); no current count was found. Niche.com itself returned 403, so the grade and rank come from Stacker's republication."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: Algebra I, Geometry, Algebra II, Precalculus, Statistics for Data Science, Calculus, Calculus BC (covers the AP Calculus BC curriculum). Through Global Online Academy, juniors and seniors may take one approved elective per semester, recorded on the JHCS transcript; the 2026-27 GOA catalog lists Linear Algebra, Multivariable Calculus I and II, and Number Theory.",
+    "via": "online consortium (Global Online Academy) for everything beyond Calculus BC; the on-campus ceiling is Calculus BC (level 2)",
+    "source": "https://docs.google.com/document/d/1qpTStaNY8k1-_8WvlMw2l9GC3nWjX1CS1wbI0-l03g4/edit?tab=t.0"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle school (opened August 2026) uses an ability-based math curriculum in which motivated students can take Pre-Algebra, Algebra I and Geometry by the end of 8th grade.",
+    "source": "https://www.jhcommunityschool.org/middle-school/academics"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "JHCS fields no teams of its own; its tuition page says tuition includes sports and activities at Jackson Hole High School. MaxPreps lists volleyball at Jackson Hole High School only as a girls' team; no boys' volleyball. Wyoming context: the WHSAA runs a single fall volleyball season and MaxPreps' Wyoming boys' volleyball page lists no teams.",
+    "source": "https://www.maxpreps.com/wy/jackson/jackson-hole-broncs/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "1.5 credits of arts required. Electives: 2D Art, 3D Art, Video Production, Theater, American and World Architecture, Jazz Band (beginning and advanced), Music Theory, Music Appreciation. No choir or orchestra is listed.",
+    "source": "https://drive.google.com/file/d/1gZf4I7LUTclKnFDfGYGITUp70RFoNmx-/view?usp=sharing"
+   },
+   "highlights": "Small independent day school (104 upper-school students, 32 seniors) with no AP courses by design, required backcountry Fall Trips and a senior project; added grades 6-8 in August 2026.",
+   "sources": [
+    {
+     "label": "JHCS school profile 2026-27 (enrollment, seniors, curriculum, five-class matriculation list)",
+     "url": "https://drive.google.com/file/d/1gZf4I7LUTclKnFDfGYGITUp70RFoNmx-/view?usp=sharing"
+    },
+    {
+     "label": "Flexible Tuition and Scholarships (2027-28 tuition; sports at Jackson Hole High School)",
+     "url": "https://www.jhcommunityschool.org/admissions/flexible-tuition-and-scholarships"
+    },
+    {
+     "label": "26-27 Course Description Guide (math sequence, GOA / One Schoolhouse electives)",
+     "url": "https://docs.google.com/document/d/1qpTStaNY8k1-_8WvlMw2l9GC3nWjX1CS1wbI0-l03g4/edit?tab=t.0"
+    },
+    {
+     "label": "Upper School academics",
+     "url": "https://www.jhcommunityschool.org/upper-school/academics"
+    },
+    {
+     "label": "Middle School academics (8th grade math)",
+     "url": "https://www.jhcommunityschool.org/middle-school/academics"
+    },
+    {
+     "label": "JHCS At A Glance (150 students in grades 6-12, 1:6 ratio)",
+     "url": "https://www.jhcommunityschool.org/about/jhcs-at-a-glance"
+    },
+    {
+     "label": "College Counseling page (links the school profile)",
+     "url": "https://www.jhcommunityschool.org/upper-school/college-counseling"
+    },
+    {
+     "label": "Private School Review profile (average class size 11, NCES)",
+     "url": "https://www.privateschoolreview.com/jackson-hole-community-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Wyoming (via Stacker, 29 Sep 2026)",
+     "url": "https://stacker.com/stories/wyoming/best-private-high-schools-wyoming"
+    },
+    {
+     "label": "Jackson Hole Radio: 3 National Merit semifinalists, class of 2022 (15 Sep 2021)",
+     "url": "https://jacksonholeradio.com/jackson-students-semifinalists-in-national-merit-scholarships"
+    },
+    {
+     "label": "Jackson Hole Radio: 4 National Merit semifinalists (18 Nov 2020)",
+     "url": "https://jacksonholeradio.com/community-school-students-are-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "MaxPreps: Jackson Hole High School teams (girls' volleyball only)",
+     "url": "https://www.maxpreps.com/wy/jackson/jackson-hole-broncs/"
+    },
+    {
+     "label": "MaxPreps Wyoming boys volleyball (no teams listed)",
+     "url": "https://www.maxpreps.com/wy/volleyball/boys/"
+    },
+    {
+     "label": "Global Online Academy Student Course Catalog 2026-27 (copy hosted by a member school)",
+     "url": "https://louisvillecollegiate.org/wp-content/uploads/2025/12/2026-27-Student-Course-Catalog.pdf"
+    }
+   ],
+   "dated": [
+    "academics.nationalMerit",
+    "classSize"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math: level 2 to 4, via Global Online Academy (2026-27 GOA catalog opened: Linear Algebra, Multivariable Calculus I-II)",
+     "dated: classSize added; the Private School Review page carrying it still shows older school data (94 students, grades 9-12, $25,100 tuition)",
+     "tuition: 2027-28 figures confirmed; no 2026-27 figure found"
+    ],
+    "confirmed": [
+     "hsm",
+     "tuition",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nicheRank",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "math8",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "wy-jackson-hole-high-school",
+   "name": "Jackson Hole High School",
+   "state": "WY",
+   "city": "Jackson",
+   "metro": null,
+   "website": "https://jhhs.tcsd.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Teton County School District No. 1 comprehensive high school; no admission requirement found",
+   "enrollment": 861,
+   "enrollmentHS": 861,
+   "gradClassSize": 212,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The counseling site publishes no matriculation list (it mentions a 2022-23 school profile but gives no link); no Harvard, Stanford or MIT counts found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Public district school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 21.1,
+    "nationalMerit": null,
+    "apCount": 18,
+    "nicheGrade": "A",
+    "nicheRank": "#2 Best Public High School in Wyoming (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #2 on the 2027 Best Public High Schools in Wyoming list (grade A). The counseling site lists 18 AP courses (not all offered every year) plus concurrent enrollment with Central Wyoming College. Public School Review (2026-27 page, 2023 test data) shows 49% math and 52% reading proficiency. No SAT average found. Niche.com itself returned 403; the Niche grade and state rank come from Stacker's republication of the Niche 2027 list. The U.S. News pages timed out in this session, so no U.S. News rank is recorded. ACT average: all-student grade 11 state test day composite 21.1 (2025-26, 189 tested; 2024-25: 19.9, 211 tested), from the Wyoming Department of Education; on ACT alone the school would be level 1, so the level rests on the Niche state rank. National Merit (dated): Jackson Hole Radio reported one JHHS student in September 2020; no current count found."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Algebra 1, Geometry, Algebra II, AP Prep Algebra II, College Prep Algebra, AP Precalculus, Introduction to Probability and Statistics, AP Statistics, AP Calculus AB, AP Calculus BC (the program-of-studies page carries no school year)",
+    "via": null,
+    "source": "https://sites.google.com/tcsd.org/jhhscounseling/academic-planning/program-of-studies/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "MaxPreps' team list for Jackson Hole High School shows volleyball only under girls; no boys' volleyball team. The school's own activities page returned 403, so this rests on MaxPreps. Wyoming context: the WHSAA runs a single fall volleyball season and MaxPreps' Wyoming boys' volleyball page lists no teams.",
+    "source": "https://www.maxpreps.com/wy/jackson/jackson-hole-broncs/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, Mixed Choir, Concert Orchestra, Electronic Music, Theatre; Art I-III, AP Studio Art, Ceramics I-II, Sculpture & 3D Art; AP Art History.",
+    "source": "https://sites.google.com/tcsd.org/jhhscounseling/academic-planning/program-of-studies/electives"
+   },
+   "highlights": "Teton County's comprehensive high school, with 18 AP courses on its list including Calculus BC and two AP Spanish courses.",
+   "sources": [
+    {
+     "label": "JHHS counseling: Program of Studies, Mathematics",
+     "url": "https://sites.google.com/tcsd.org/jhhscounseling/academic-planning/program-of-studies/mathematics"
+    },
+    {
+     "label": "JHHS counseling: Program of Studies, Electives (arts)",
+     "url": "https://sites.google.com/tcsd.org/jhhscounseling/academic-planning/program-of-studies/electives"
+    },
+    {
+     "label": "JHHS counseling: Advanced Placement course list",
+     "url": "https://sites.google.com/tcsd.org/jhhscounseling/academic-planning/policiesprocedures/advanced-placement"
+    },
+    {
+     "label": "JHHS counseling: concurrent enrollment (Central Wyoming College)",
+     "url": "https://sites.google.com/tcsd.org/jhhscounseling/academic-planning/policiesprocedures/concurrent-enrollment"
+    },
+    {
+     "label": "JHHS counseling: college planning (no profile link)",
+     "url": "https://sites.google.com/tcsd.org/jhhscounseling/college-career-planning/college-planning"
+    },
+    {
+     "label": "Public School Review profile 2026-27 (861 students, 212 seniors, 12:1)",
+     "url": "https://www.publicschoolreview.com/jackson-hole-high-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Wyoming (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/wyoming/best-public-high-schools-wyoming"
+    },
+    {
+     "label": "MaxPreps: Jackson Hole High School teams",
+     "url": "https://www.maxpreps.com/wy/jackson/jackson-hole-broncs/"
+    },
+    {
+     "label": "MaxPreps Wyoming boys volleyball (no teams listed)",
+     "url": "https://www.maxpreps.com/wy/volleyball/boys/"
+    },
+    {
+     "label": "WHSAA volleyball page (single fall season)",
+     "url": "https://www.whsaa.org/volleyball/volleyball.html"
+    },
+    {
+     "label": "Wyoming Dept. of Education: Grade 11 ACT State Test Day Outcomes by school, 2025-26 (report linked as \"Grade 11 ACT Averages\")",
+     "url": "https://edu.wyoming.gov/data/assessment-reports/"
+    },
+    {
+     "label": "Jackson Hole Radio: National Merit, one JHHS student (9 Sep 2020)",
+     "url": "https://jacksonholeradio.com/5-finalists-for-national-merit-scholars"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg: filled 21.1 (2025-26 grade 11, Wyoming Department of Education)",
+     "academics.text: ACT basis and dated National Merit note added"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nicheRank",
+     "academics.apCount",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "wy-sheridan-high-school",
+   "name": "Sheridan High School",
+   "state": "WY",
+   "city": "Sheridan",
+   "metro": null,
+   "website": "https://scsd2.com/schools/sheridan-high",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Sheridan County School District No. 2 comprehensive high school; no admission requirement found",
+   "enrollment": 1001,
+   "enrollmentHS": 1001,
+   "gradClassSize": 237,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list found on the school's site; no Harvard, Stanford or MIT counts published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Public district school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 21.2,
+    "nationalMerit": null,
+    "apCount": 16,
+    "nicheGrade": "A-",
+    "nicheRank": "#5 Best Public High School in Wyoming (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #5 on the 2027 Best Public High Schools in Wyoming list (grade A-). The 2025-26 Course Description Booklet lists 16 AP courses and concurrent/dual enrollment with Sheridan College. Public School Review (2026-27 page, 2023 test data) shows 63% math and 70% reading proficiency and a 91% graduation rate. The school's ACT page gives no average. National Merit (dated): the principal announced three finalists for the 2023 program; no semifinalist count or newer figure found. Niche.com itself returned 403; the Niche grade and state rank come from Stacker's republication of the Niche 2027 list. The U.S. News pages timed out in this session, so no U.S. News rank is recorded. ACT average: all-student grade 11 state test day composite 21.2 (2025-26, 232 tested; 2024-25: 21.4, 222 tested), from the Wyoming Department of Education; on ACT alone the school would be level 1, so the level rests on the Niche state rank."
+   },
+   "math": {
+    "level": 1,
+    "courses": "Algebra I, Geometry / Honors Geometry, Algebra II / Advanced Algebra II, AP Precalculus, Introduction to Statistics and Probability, AP Statistics, AP Calculus AB (concurrent credit as Sheridan College MATH 2200 Calculus I). Juniors and seniors may also take dual-enrollment courses at Sheridan College, but the booklet names no math course beyond Calculus I.",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1TRRCEmrx2Gy_ec6xkoxDgCe_7K4ZdowYFu4ztLXqbb0/export?format=pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's athletics page lists fall Volleyball (Frosh, Soph, Varsity/JV) with no boys' volleyball, and MaxPreps lists Sheridan volleyball only under girls. Wyoming context: the WHSAA runs a single fall volleyball season and MaxPreps' Wyoming boys' volleyball page lists no teams.",
+    "source": "https://scsd2.com/schools/sheridan-high/shs-athletics-activities"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Honor Choir, Mixed Choir, Spectrum and a women's ensemble; Baroque and Symphony Orchestras; Symphonic Band, Wind Ensemble, Jazz Band, Percussion Ensemble, marching band; AP Music Theory; Studio Art, Ceramics and photography courses. No theater course was found in the booklet.",
+    "source": "https://docs.google.com/document/d/1TRRCEmrx2Gy_ec6xkoxDgCe_7K4ZdowYFu4ztLXqbb0/export?format=pdf"
+   },
+   "highlights": "Largest school in this Wyoming set, with separate band, orchestra and choir programs and college credit through Sheridan College.",
+   "sources": [
+    {
+     "label": "Sheridan High School 2025-2026 Course Description Booklet",
+     "url": "https://docs.google.com/document/d/1TRRCEmrx2Gy_ec6xkoxDgCe_7K4ZdowYFu4ztLXqbb0/export?format=pdf"
+    },
+    {
+     "label": "SHS Athletics & Activities (sports list)",
+     "url": "https://scsd2.com/schools/sheridan-high/shs-athletics-activities"
+    },
+    {
+     "label": "SHS coaching staff / programs 2026-27",
+     "url": "https://docs.google.com/document/d/1NiHrRo2c5dIzYwGHxw7iD4WQsfvzu1hid_lZ3XplVeo/edit?usp=sharing"
+    },
+    {
+     "label": "SHS home page",
+     "url": "https://scsd2.com/schools/sheridan-high"
+    },
+    {
+     "label": "SHS ACT information (no average published)",
+     "url": "https://scsd2.com/schools/sheridan-high/act-information"
+    },
+    {
+     "label": "SHS College Connection Center",
+     "url": "https://scsd2.com/schools/sheridan-high/shs-college-connection-center"
+    },
+    {
+     "label": "Sheridan Band site",
+     "url": "https://sites.google.com/scsd2.com/sheridanband"
+    },
+    {
+     "label": "Public School Review profile 2026-27 (1,001 students, 237 seniors, 14:1)",
+     "url": "https://www.publicschoolreview.com/sheridan-high-school-profile/82801"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Wyoming (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/wyoming/best-public-high-schools-wyoming"
+    },
+    {
+     "label": "MaxPreps: Sheridan teams",
+     "url": "https://www.maxpreps.com/wy/sheridan/sheridan-broncs/"
+    },
+    {
+     "label": "MaxPreps Wyoming boys volleyball (no teams listed)",
+     "url": "https://www.maxpreps.com/wy/volleyball/boys/"
+    },
+    {
+     "label": "Wyoming Dept. of Education: Grade 11 ACT State Test Day Outcomes by school, 2025-26 (report linked as \"Grade 11 ACT Averages\")",
+     "url": "https://edu.wyoming.gov/data/assessment-reports/"
+    },
+    {
+     "label": "SHS principal to Sheridan Press: three 2023 National Merit finalists (21 Feb 2023)",
+     "url": "https://docs.google.com/document/d/1Xl26Veu_BaK2VrYwpRDsWy9zRgM7DzKF-NpcuLxUo9U/export?format=pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg: filled 21.2 (2025-26 grade 11, Wyoming Department of Education)",
+     "academics.text: 2023 National Merit finalists added (dated)"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nicheRank",
+     "academics.apCount",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "wy-jackson-hole-classical-academy",
+   "name": "Jackson Hole Classical Academy",
+   "state": "WY",
+   "city": "Jackson",
+   "metro": null,
+   "website": "https://www.jacksonholeclassicalacademy.org",
+   "control": "private",
+   "kind": "Christian",
+   "religion": "Christian (non-denominational; no church affiliation)",
+   "grades": "K-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 112,
+   "enrollmentHS": 14,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 30925,
+    "boarding": null,
+    "lower": 29725,
+    "year": "2026-27",
+    "note": "Full tuition: K-4 $29,725; 5-8 $30,200; 9-12 $30,925; includes textbooks, materials and lunch. Tiered (need-based) tuition available."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school's site has no college counseling page, school profile or matriculation list.",
+    "source": null
+   },
+   "classSize": 10,
+   "studentTeacherRatio": 5,
+   "admitRate": {
+    "pct": 75,
+    "note": "As listed by Private School Review (2026-27 profile); the school does not publish a rate.",
+    "source": "https://www.privateschoolreview.com/jackson-hole-classical-academy-profile"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#2 Best Private High School in Wyoming (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #2 on the 2027 Best Private High Schools in Wyoming list (grade A), one of two Wyoming private schools Niche grades. Classical curriculum with Latin from the lower school; upper-school students sit the Classic Learning Test. No SAT/ACT/CLT averages, AP list or National Merit data are published. Niche.com itself returned 403, so the grade and rank come from Stacker's republication. Private School Review's grade table shows 14 students in grades 9-11 and lists no 12th graders."
+   },
+   "math": {
+    "level": 1,
+    "courses": "Upper-school sequence as published: pre-algebra, algebra, geometry, algebra II, trigonometry, calculus (no course catalog; calculus level not specified)",
+    "via": null,
+    "source": "https://www.jacksonholeclassicalacademy.org/classical-education/academic-program/upper-school"
+   },
+   "math8": {
+    "level": null,
+    "text": "Upper school starts in 7th grade with a sequence beginning at pre-algebra; the course taken in 8th grade is not stated.",
+    "source": "https://www.jacksonholeclassicalacademy.org/classical-education/academic-program/upper-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The athletics page lists only middle-school teams (volleyball, cross country, girls' and boys' basketball) and says high-school basketball is played through Jackson Hole High School; no boys' volleyball team. Volleyball also appears as an after-school club. Wyoming context: the WHSAA runs a single fall volleyball season and MaxPreps' Wyoming boys' volleyball page lists no teams.",
+    "source": "https://www.jacksonholeclassicalacademy.org/student-life/athletics"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Music and art for all K-8 students; high-school electives in oil painting, fine woodworking, keyboard, guitar and voice performance; Academy Choir, an annual Evening of the Arts and a drama club. No band or orchestra.",
+    "source": "https://www.jacksonholeclassicalacademy.org/classical-education/academic-program/upper-school"
+   },
+   "highlights": "K-12 classical school in the Christian tradition with Singapore Math in K-6, Latin from the early grades and homerooms capped at 15.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.jacksonholeclassicalacademy.org/admissions/tuition"
+    },
+    {
+     "label": "Upper School academic program (math sequence, arts electives)",
+     "url": "https://www.jacksonholeclassicalacademy.org/classical-education/academic-program/upper-school"
+    },
+    {
+     "label": "Lower School academic program (K-6, Singapore Math, Latin)",
+     "url": "https://www.jacksonholeclassicalacademy.org/classical-education/academic-program/lower-school"
+    },
+    {
+     "label": "Admissions FAQ (class cap of 15, religious identity, testing)",
+     "url": "https://www.jacksonholeclassicalacademy.org/admissions/admissions-faq"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://www.jacksonholeclassicalacademy.org/student-life/athletics"
+    },
+    {
+     "label": "Clubs and activities",
+     "url": "https://www.jacksonholeclassicalacademy.org/student-life/clubs-and-activities"
+    },
+    {
+     "label": "About us",
+     "url": "https://www.jacksonholeclassicalacademy.org/about-us"
+    },
+    {
+     "label": "Private School Review profile 2026-27 (112 students, 5:1, class size 10, 75% acceptance)",
+     "url": "https://www.privateschoolreview.com/jackson-hole-classical-academy-profile"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Wyoming (via Stacker, 29 Sep 2026)",
+     "url": "https://stacker.com/stories/wyoming/best-private-high-schools-wyoming"
+    },
+    {
+     "label": "MaxPreps Wyoming boys volleyball (no teams listed)",
+     "url": "https://www.maxpreps.com/wy/volleyball/boys/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "enrollmentHS: filled 14 (sum of grades 9-11 in the Private School Review grade table; no grade 12 row)"
+    ],
+    "confirmed": [
+     "tuition",
+     "enrollment",
+     "classSize",
+     "studentTeacherRatio",
+     "admitRate",
+     "academics.level",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "wy-poder-academy-secondary-school",
+   "name": "PODER Academy Secondary School",
+   "state": "WY",
+   "city": "Cheyenne",
+   "metro": "Cheyenne",
+   "website": "https://www.poderacademy.com",
+   "control": "public",
+   "kind": "Charter",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Tuition-free charter in Laramie County School District No. 1; random lottery when applicants exceed seats",
+   "enrollment": 131,
+   "enrollmentHS": 63,
+   "gradClassSize": 6,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school publishes no college list or profile; no Harvard, Stanford or MIT counts found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Lottery when oversubscribed; rate not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 21.2,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#3 Best Public High School in Wyoming (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #3 on the 2027 Best Public High Schools in Wyoming list (grade A). The school reports 2025 WY-TOPP proficiency of 85.4% in math, 89.5% in English and 87.5% in science; Public School Review lists it in Wyoming's top 10%. Seniors take college-credit courses through Laramie County Community College. Very small: Public School Review shows 6 twelfth-graders. No SAT average, AP list or National Merit data found. Niche.com itself returned 403; the Niche grade and state rank come from Stacker's republication of the Niche 2027 list. The U.S. News pages timed out in this session, so no U.S. News rank is recorded. ACT average: all-student grade 11 state test day composite 21.2 (2025-26, 14 tested; 2024-25: 17.6, 10 tested), from the Wyoming Department of Education; on ACT alone the school would be level 1, so the level rests on the Niche state rank."
+   },
+   "math": {
+    "level": null,
+    "courses": "No course list is published. The school says seniors take college-credit courses through Laramie County Community College and that online Gradpoint courses are available; no math courses are named.",
+    "via": null,
+    "source": null
+   },
+   "math8": {
+    "level": null,
+    "text": "No course sequence is published on the school's site or in the 2026-27 handbook.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's Programs menu lists only chess, tennis (taught during the school day) and e-sports; no volleyball of any kind is listed. Wyoming context: the WHSAA runs a single fall volleyball season and MaxPreps' Wyoming boys' volleyball page lists no teams. The WHSAA's 2026-27 volleyball alignment does not list PODER.",
+    "source": "https://www.poderacademy.com/tennis-program"
+   },
+   "arts": {
+    "level": null,
+    "text": "No music, art or theater offerings are described on the school's site or in the 2026-27 handbook.",
+    "source": null
+   },
+   "highlights": "Small tuition-free college-prep charter (grades 7-12) with uniforms, biweekly assessments and tennis and chess built into the school day.",
+   "sources": [
+    {
+     "label": "PODER Academy home page (grades, lottery, mission)",
+     "url": "https://www.poderacademy.com/"
+    },
+    {
+     "label": "PODER Secondary (7-12) page",
+     "url": "https://www.poderacademy.com/well-managed-classrooms"
+    },
+    {
+     "label": "College prep / LCCC courses",
+     "url": "https://www.poderacademy.com/college-prep"
+    },
+    {
+     "label": "Our Results (2025 WY-TOPP)",
+     "url": "https://www.poderacademy.com/the-road-ahead"
+    },
+    {
+     "label": "Tennis program",
+     "url": "https://www.poderacademy.com/tennis-program"
+    },
+    {
+     "label": "Student / Family Handbook 2026-27",
+     "url": "https://vahara-o2-public.s3.us-west-2.amazonaws.com/media/183736/PODER-Academy-Schools-Student-and-Family-Handbook-2026-2027.pdf"
+    },
+    {
+     "label": "Public School Review profile 2026-27 (131 students, 6 seniors, 15:1)",
+     "url": "https://www.publicschoolreview.com/poder-academy-secondary-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Wyoming (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/wyoming/best-public-high-schools-wyoming"
+    },
+    {
+     "label": "MaxPreps Wyoming boys volleyball (no teams listed)",
+     "url": "https://www.maxpreps.com/wy/volleyball/boys/"
+    },
+    {
+     "label": "Wyoming Dept. of Education: Grade 11 ACT State Test Day Outcomes by school, 2025-26 (report linked as \"Grade 11 ACT Averages\")",
+     "url": "https://edu.wyoming.gov/data/assessment-reports/"
+    },
+    {
+     "label": "PODER career counseling page (Gradpoint, college credit)",
+     "url": "https://www.poderacademy.com/career-counseling"
+    },
+    {
+     "label": "WHSAA volleyball page (2026 season and team alignment)",
+     "url": "https://www.whsaa.org/volleyball/volleyball.html"
+    }
+   ],
+   "dated": [],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg: filled 21.2 (2025-26 grade 11, 14 tested, Wyoming Department of Education)",
+     "enrollmentHS: filled 63 (sum of grades 9-12 on Public School Review)",
+     "math.courses: explanation added, level stays null"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nicheRank",
+     "volleyball",
+     "grades",
+     "selective"
+    ]
+   }
+  },
+  {
+   "id": "wy-big-horn-high-school",
+   "name": "Big Horn High School",
+   "state": "WY",
+   "city": "Big Horn",
+   "metro": null,
+   "website": "https://www.sheridan.k12.wy.us/o/bhhs",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Sheridan County School District No. 1 district high school; no admission requirement found",
+   "enrollment": 169,
+   "enrollmentHS": 169,
+   "gradClassSize": 37,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list found on the school's academics or guidance pages; no Harvard, Stanford or MIT counts.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Public district school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 21,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A-",
+    "nicheRank": "#6 Best Public High School in Wyoming (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #6 on the 2027 Best Public High Schools in Wyoming list (grade A-). Public School Review ranks it #4 of 303 Wyoming schools (2026-27 page, 2023 test data: 80-84% math, 75-79% reading proficiency). No SAT average, AP list or National Merit data found. Niche.com itself returned 403; the Niche grade and state rank come from Stacker's republication of the Niche 2027 list. The U.S. News pages timed out in this session, so no U.S. News rank is recorded. ACT average: all-student grade 11 state test day composite 21 (2025-26, 42 tested; 2024-25: 22.0, 40 tested), from the Wyoming Department of Education; on ACT alone the school would be level 1, so the level rests on the Niche state rank."
+   },
+   "math": {
+    "level": null,
+    "courses": "No usable course catalog: the school's 'BHHS Course Catalog' link opens a blank course approval form. The district curriculum lists Algebra 1, Geometry, Algebra 2 and Technical Algebra; the school's concurrent-course list adds College Algebra (Sheridan College MATH 1400) and Algebra & Trigonometry (MATH 1450). Dual enrollment at Sheridan College is open to juniors and seniors, but its math courses are not listed, so the ceiling is unconfirmed.",
+    "via": null,
+    "source": null
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's athletics page lists football, volleyball, cross country and golf in fall, boys' and girls' basketball, indoor track and wrestling in winter, and track and golf in spring, with no boys' volleyball; MaxPreps lists Big Horn volleyball only under girls. Wyoming context: the WHSAA runs a single fall volleyball season and MaxPreps' Wyoming boys' volleyball page lists no teams.",
+    "source": "https://www.sheridan.k12.wy.us/o/bhhs/page/bhhs-athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District high school fine arts curriculum (updated Aug 2026): Band, Choir, Art, Advanced Music, Guitar, Piano and individual voice / instrumental technique. No theater course is listed; the list is district-wide (Big Horn and Tongue River high schools).",
+    "source": "https://docs.google.com/document/d/1ODJKEQWWvzqiaO_Bjht_j4GNB-GtwERiJTjXVcKalSs/edit?usp=sharing"
+   },
+   "highlights": "Small rural high school (169 students) that Public School Review ranks #4 of 303 Wyoming schools on 2023 state test proficiency.",
+   "sources": [
+    {
+     "label": "Public School Review profile 2026-27 (169 students, 37 seniors, 12:1)",
+     "url": "https://www.publicschoolreview.com/big-horn-high-school-profile"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Wyoming (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/wyoming/best-public-high-schools-wyoming"
+    },
+    {
+     "label": "Sheridan County SD1 2026-2027 Curriculum Transparency document",
+     "url": "https://docs.google.com/document/d/1dvxUUMJcj0l8bt2JllcBrbSRZBXz3VFVVudo37AwIJ0/edit?usp=sharing"
+    },
+    {
+     "label": "Sheridan County SD1 high school math curriculum",
+     "url": "https://docs.google.com/document/d/1ssrA3IGKzW4__sZgfopxlQpwaS4H95mFCE1_max9h5Q/edit?usp=sharing"
+    },
+    {
+     "label": "Sheridan County SD1 high school fine arts curriculum",
+     "url": "https://docs.google.com/document/d/1ODJKEQWWvzqiaO_Bjht_j4GNB-GtwERiJTjXVcKalSs/edit?usp=sharing"
+    },
+    {
+     "label": "Sheridan County SD1 dual / concurrent enrollment FAQ",
+     "url": "https://aptg.co/b57Z1F"
+    },
+    {
+     "label": "Sheridan County SD1 home page (Wayback snapshot, 5 Sep 2026)",
+     "url": "https://web.archive.org/web/20260905111810/https://www.sheridan.k12.wy.us/"
+    },
+    {
+     "label": "MaxPreps: Big Horn teams",
+     "url": "https://www.maxpreps.com/wy/big-horn/big-horn-rams/"
+    },
+    {
+     "label": "MaxPreps Wyoming boys volleyball (no teams listed)",
+     "url": "https://www.maxpreps.com/wy/volleyball/boys/"
+    },
+    {
+     "label": "Wyoming Dept. of Education: Grade 11 ACT State Test Day Outcomes by school, 2025-26 (report linked as \"Grade 11 ACT Averages\")",
+     "url": "https://edu.wyoming.gov/data/assessment-reports/"
+    },
+    {
+     "label": "BHHS Athletics page (sports list)",
+     "url": "https://www.sheridan.k12.wy.us/o/bhhs/page/bhhs-athletics"
+    },
+    {
+     "label": "BHHS Academics page",
+     "url": "https://www.sheridan.k12.wy.us/o/bhhs/page/bhhs-academics"
+    },
+    {
+     "label": "BHHS approved concurrent courses",
+     "url": "https://docs.google.com/spreadsheets/d/15kpBO4beTYiHhTdSll7pfeBs7TJeCz7wnIdYJ3um3II/edit?usp=sharing"
+    }
+   ],
+   "dated": [],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg: filled 21.0 (2025-26 grade 11, Wyoming Department of Education)",
+     "volleyball: source changed from MaxPreps alone to the school's own sports list; level 0 stands",
+     "math.courses: concurrent College Algebra and Algebra & Trigonometry added; level stays null",
+     "highlights: corrected, Public School Review ranks it #4, not first",
+     "hsm.note: corrected, the school site does load"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nicheRank",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "wy-ten-sleep-school",
+   "name": "Ten Sleep School",
+   "state": "WY",
+   "city": "Ten Sleep",
+   "metro": null,
+   "website": "https://www.wsh2.k12.wy.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "The only school in Washakie County School District No. 2; no admission requirement found",
+   "enrollment": 104,
+   "enrollmentHS": 30,
+   "gradClassSize": 3,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list is published; no Harvard, Stanford or MIT counts.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Public district school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#1 Best Public High School in Wyoming (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #1 on the 2027 Best Public High Schools in Wyoming list (grade A). A PK-12 school of about 104 students (Public School Review shows 3 twelfth-graders); Public School Review's 2026-27 page (2023 test data) shows 60-64% math and 70-74% reading proficiency. No SAT average, AP list or National Merit data found. Niche.com itself returned 403; the Niche grade and state rank come from Stacker's republication of the Niche 2027 list. The U.S. News pages timed out in this session, so no U.S. News rank is recorded. The Wyoming Department of Education suppresses the ACT average because only 9 juniors tested in 2025-26."
+   },
+   "math": {
+    "level": null,
+    "courses": "No course catalog is published. The district's curriculum transparency document lists high school Pre-Algebra, Algebra I, Geometry, Algebra II and Trigonometry (a precalculus text), with no calculus. Juniors and seniors may also take Northwest College courses by dual enrollment; the math courses available are not listed, so the ceiling is unconfirmed.",
+    "via": null,
+    "source": null
+   },
+   "math8": {
+    "level": null,
+    "text": "No middle-school math sequence is published.",
+    "source": null
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The district's athletics page lists Basketball, Football, Golf, Track and Volleyball, and the 2026-27 activities handbook names football, basketball, track and volleyball; MaxPreps lists Ten Sleep volleyball only under girls. No boys' volleyball. Wyoming context: the WHSAA runs a single fall volleyball season and MaxPreps' Wyoming boys' volleyball page lists no teams.",
+    "source": "http://www.wsh2.k12.wy.us/apps/departments/index.jsp?show=ATH"
+   },
+   "arts": {
+    "level": 2,
+    "text": "K-12 art and K-12 music teachers; band and choir (varsity letters, state and regional festivals), theatre and an Art Club (State Art Symposium) are named in the 2026-27 activities handbook.",
+    "source": "https://4.files.edl.io/f3b4/07/16/26/161048-1d61ee05-b8ca-465a-ab3f-89e2118049d9.pdf"
+   },
+   "highlights": "A single PK-12 school of about 104 students that is Niche's #1 public high school in Wyoming for 2027; plays six-man football.",
+   "sources": [
+    {
+     "label": "Washakie County SD2 / Ten Sleep School home page",
+     "url": "https://www.wsh2.k12.wy.us/"
+    },
+    {
+     "label": "Athletics department page (sports list)",
+     "url": "http://www.wsh2.k12.wy.us/apps/departments/index.jsp?show=ATH"
+    },
+    {
+     "label": "2026-2027 Student Activities Handbook",
+     "url": "https://4.files.edl.io/f3b4/07/16/26/161048-1d61ee05-b8ca-465a-ab3f-89e2118049d9.pdf"
+    },
+    {
+     "label": "2026-2027 Student Handbook (staff list, graduation requirements)",
+     "url": "https://4.files.edl.io/be7e/07/16/26/160947-395ca78a-bcc1-453f-9e89-dce135c31b40.pdf"
+    },
+    {
+     "label": "Public School Review profile 2026-27 (104 students, 7:1)",
+     "url": "https://www.publicschoolreview.com/ten-sleep-k-12-profile"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Wyoming (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/wyoming/best-public-high-schools-wyoming"
+    },
+    {
+     "label": "MaxPreps: Ten Sleep teams",
+     "url": "https://www.maxpreps.com/wy/ten-sleep/ten-sleep-pioneers/"
+    },
+    {
+     "label": "MaxPreps Wyoming boys volleyball (no teams listed)",
+     "url": "https://www.maxpreps.com/wy/volleyball/boys/"
+    },
+    {
+     "label": "Wyoming Dept. of Education: Grade 11 ACT State Test Day Outcomes by school, 2025-26 (report linked as \"Grade 11 ACT Averages\")",
+     "url": "https://edu.wyoming.gov/data/assessment-reports/"
+    },
+    {
+     "label": "WCSD#2 curriculum transparency document (high school math list)",
+     "url": "https://drive.google.com/open?id=1uXt5OvbRX_z2NhyaiMzj_4rq7uXg856Mo-fP2GTWWiI"
+    }
+   ],
+   "dated": [],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "enrollmentHS: filled 30 (sum of grades 9-12 on Public School Review)",
+     "math.courses: district high school math list and Northwest College dual enrollment added; level stays null",
+     "academics.text: state ACT average is suppressed (9 tested)"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nicheRank",
+     "volleyball",
+     "arts",
+     "grades"
+    ]
+   }
+  },
+  {
+   "id": "wy-burlington-high-school",
+   "name": "Burlington High School",
+   "state": "WY",
+   "city": "Burlington",
+   "metro": null,
+   "website": "https://www.bighorn1.com/o/burlington",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Big Horn County School District No. 1 district high school on the Burlington K-12 campus; no admission requirement found",
+   "enrollment": 69,
+   "enrollmentHS": 69,
+   "gradClassSize": 22,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list is published; no Harvard, Stanford or MIT counts.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Public district school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 20.6,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A-",
+    "nicheRank": "#7 Best Public High School in Wyoming (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #7 on the 2027 Best Public High Schools in Wyoming list (grade A-). Public School Review ranks it #14 of 303 Wyoming schools (2026-27 page, 2023 test data: 70-79% math, 90%+ reading proficiency). Juniors and seniors may take concurrent, dual and distance college courses per the student handbook. No SAT average, AP list or National Merit data found. Niche.com itself returned 403; the Niche grade and state rank come from Stacker's republication of the Niche 2027 list. The U.S. News pages timed out in this session, so no U.S. News rank is recorded. ACT average: all-student grade 11 state test day composite 20.6 (2025-26, 20 tested; 2024-25: 26.1, 13 tested), from the Wyoming Department of Education; on ACT alone the school would be level 1, so the level rests on the Niche state rank."
+   },
+   "math": {
+    "level": null,
+    "courses": "No school course catalog found. The district's high school curriculum map (undated; shared with Rocky Mountain High School) lists Algebra I, Geometry, Algebra II, Business Math and Advanced Math (precalculus and college algebra texts), with no calculus. Juniors and seniors may take concurrent, dual and distance courses, which are not listed, so the ceiling is unconfirmed.",
+    "via": null,
+    "source": null
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's ArbiterLive team list (linked from its site as Husky Sports) shows basketball, cross country, six-player football and volleyball, with every volleyball team a girls' team; MaxPreps agrees. No boys' volleyball. Wyoming context: the WHSAA runs a single fall volleyball season and MaxPreps' Wyoming boys' volleyball page lists no teams.",
+    "source": "https://www.arbiterlive.com/Teams?entityId=2776"
+   },
+   "arts": {
+    "level": 2,
+    "text": "The district's high school curriculum map (undated; shared with Rocky Mountain High School) lists Art I-IV, HS Band, HS Choir, Guitar and Modern Band; Burlington's own directory shows a music teacher and its home page reports high school music activities. No theater course is listed.",
+    "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSNxenddz8n5h-nAXe2UgRyN1ABXdlTwMsphiSHKftj4zpebFbf1PHDdx1VOycWwqkC4bE2uirnf0lr/pubhtml"
+   },
+   "highlights": "Very small high school (69 students) sharing a K-12 campus; plays six-man football.",
+   "sources": [
+    {
+     "label": "Burlington K-12 home page (Wayback snapshot, 11 Oct 2026; live site is behind a bot wall)",
+     "url": "https://web.archive.org/web/20261011102937/https://www.bighorn1.com/o/burlington/"
+    },
+    {
+     "label": "Burlington Student Handbook (college / dual / concurrent courses)",
+     "url": "https://drive.google.com/file/d/1FDI2p-L2ZnpgWiurGmPyRwE7R8xyo24T/view?usp=drive_link"
+    },
+    {
+     "label": "Activity Handbook - BMS/BHS",
+     "url": "https://docs.google.com/document/d/1rtMzBPjL0bcf19PkblAyHoGXbqxCGtZb_9tDREd5egc/edit?usp=sharing"
+    },
+    {
+     "label": "Burlington staff directory (site CMS feed)",
+     "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/17831/cms/directories?section_ids=296673&page_size=200"
+    },
+    {
+     "label": "ArbiterLive: Burlington teams (Husky Sports)",
+     "url": "https://www.arbiterlive.com/Teams?entityId=2776"
+    },
+    {
+     "label": "Public School Review profile 2026-27 (69 students, 22 seniors, 8:1)",
+     "url": "https://www.publicschoolreview.com/burlington-high-school-profile/82411"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Wyoming (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/wyoming/best-public-high-schools-wyoming"
+    },
+    {
+     "label": "MaxPreps: Burlington teams",
+     "url": "https://www.maxpreps.com/wy/burlington/burlington-huskies/"
+    },
+    {
+     "label": "MaxPreps Wyoming boys volleyball (no teams listed)",
+     "url": "https://www.maxpreps.com/wy/volleyball/boys/"
+    },
+    {
+     "label": "Wyoming Dept. of Education: Grade 11 ACT State Test Day Outcomes by school, 2025-26 (report linked as \"Grade 11 ACT Averages\")",
+     "url": "https://edu.wyoming.gov/data/assessment-reports/"
+    },
+    {
+     "label": "Big Horn County SD1 curriculum map (High School tab)",
+     "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSNxenddz8n5h-nAXe2UgRyN1ABXdlTwMsphiSHKftj4zpebFbf1PHDdx1VOycWwqkC4bE2uirnf0lr/pubhtml"
+    }
+   ],
+   "dated": [],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg: filled 20.6 (2025-26 grade 11, 20 tested, Wyoming Department of Education)",
+     "arts: level 1 to 2 on the district curriculum map (band, choir, Art I-IV)",
+     "math.courses: district math list added; level stays null"
+    ],
+    "confirmed": [
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "academics.level",
+     "academics.nicheRank",
+     "volleyball"
+    ]
+   }
+  }
+ ]
+}

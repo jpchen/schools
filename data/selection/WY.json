@@ -1,0 +1,132 @@
+{
+  "state": "WY",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Jackson Hole Community School",
+      "city": "Jackson",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Wyoming (grade A, via Stacker, 29 Sep 2026). The school's own 2026-27 profile says members of the past five graduating classes enrolled at Harvard, Stanford, MIT and Princeton among others (list of colleges, no per-college counts). Independent coed day school, grades 6-12 (middle school added 2026-27), 104 upper-school students and 32 seniors; no AP courses by design, math runs through Calculus BC. Jackson Hole Radio reported 4 National Merit semifinalists in Nov 2020 and 3 for the class of 2022. No published SAT/ACT averages found."
+    },
+    {
+      "name": "Jackson Hole High School",
+      "city": "Jackson",
+      "control": "public",
+      "why": "#2 on Niche's 2027 Best Public High Schools in Wyoming (grade A, via Stacker, 16 Oct 2026), the highest-placed comprehensive high school on that list. Teton County School District No. 1 zoned public, 861 students (Public School Review 2026-27), 49% math / 52% reading proficiency, 90-94% graduation rate. Was #2 in Wyoming in U.S. News in 2016 (KING FM, dated). The school site and the current U.S. News page could not be opened this session; no Harvard/Stanford/MIT or National Merit data found."
+    },
+    {
+      "name": "Sheridan High School",
+      "city": "Sheridan",
+      "control": "public",
+      "why": "#5 on Niche's 2027 Best Public High Schools in Wyoming (A-, via Stacker) and the strongest large high school on Public School Review's 2026-27 Wyoming list: #10 among public high schools, rated 9/10, 63% math / 70% reading proficiency with 1,001 students. Sheridan County School District No. 2 zoned public. Was #3 in Wyoming in U.S. News in 2016 (KING FM, dated). No Harvard/Stanford/MIT or National Merit data found."
+    },
+    {
+      "name": "Jackson Hole Classical Academy",
+      "city": "Jackson",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Wyoming (grade A, via Stacker), one of only two Wyoming private high schools Niche grades. Private K-12 school in the classical liberal arts tradition (school site); Private School Review lists it as Christian with 112 students. No test averages, college list or National Merit data found on the pages opened."
+    },
+    {
+      "name": "Poder Academy Secondary School",
+      "city": "Cheyenne",
+      "control": "public",
+      "why": "Charter school in Laramie County School District No. 1. #3 on Niche's 2027 Best Public High Schools in Wyoming (grade A, via Stacker) and #5 on Public School Review's 2026-27 list of Wyoming public high schools (10/10; 60-64% math, 80-84% reading proficiency; 131 students). The school's own site could not be opened, so grade span and admission method are unverified. No Harvard/Stanford/MIT or National Merit data found."
+    },
+    {
+      "name": "Big Horn High School",
+      "city": "Big Horn",
+      "control": "public",
+      "why": "#1 on Public School Review's 2026-27 list of Wyoming public high schools (#4 of 303 Wyoming schools overall, 10/10; 80-84% math and 75-79% reading proficiency against state averages of 49% and 53%) and #6 on Niche's 2027 Best Public High Schools in Wyoming (A-, via Stacker). Sheridan County School District No. 1, grades 9-12, 169 students, 12:1 student-teacher ratio. Very small; no Harvard/Stanford/MIT or National Merit data found."
+    },
+    {
+      "name": "Ten Sleep School",
+      "city": "Ten Sleep",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Wyoming (grade A, via Stacker, 16 Oct 2026) and #9 on Public School Review's 2026-27 Wyoming public high school list (60-64% math, 70-74% reading proficiency). A very small K-12 district school, so course breadth is likely limited; no course catalog, Harvard/Stanford/MIT or National Merit data found."
+    },
+    {
+      "name": "Burlington High School",
+      "city": "Burlington",
+      "control": "public",
+      "why": "#3 on Public School Review's 2026-27 list of Wyoming public high schools (70-79% math, 90%+ reading proficiency) and #7 on Niche's 2027 Best Public High Schools in Wyoming (A-, via Stacker). Big Horn County School District No. 1; very small rural school. Chosen over Laramie High School (Niche #17, B+; Public School Review 6/10; #1 in U.S. News back in 2016) and Cokeville High School (Niche #9, PSR #6) on current two-list standing. No Harvard/Stanford/MIT or National Merit data found."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Wyoming High School Activities Association (WHSAA)",
+    "since": null,
+    "season": null,
+    "note": "No evidence of sanctioned boys' volleyball in Wyoming. The WHSAA runs one volleyball season, in the fall (2026 first practice Aug 17, regionals Oct 30-31, state tournament in Casper); its volleyball page links only a women's schedule (Dragonfly parameter team=W), and its 2026-28 culminating-event structure names boys' and girls' teams for other sports but a single volleyball bracket per class. MaxPreps' Wyoming boys' volleyball page lists no teams, rankings or scores, and a WyoPreps site search for 'boys volleyball' returned only the (girls') fall season coverage. The WHSAA February 2025 board minutes show no boys' volleyball proposal. The WHSAA handbook itself could not be opened and the session's web-search budget ran out before press coverage of any club or emerging-sport effort could be checked, so 'no club league' is not confirmed. Expect volleyball level 0 or null for Wyoming schools unless a school shows its own boys' team.",
+    "source": "https://www.whsaa.org/volleyball/volleyball.html"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Public High Schools in Wyoming (via Stacker, 16 Oct 2026)",
+      "url": "https://stacker.com/stories/wyoming/best-public-high-schools-wyoming"
+    },
+    {
+      "label": "Niche 2027 Best Private High Schools in Wyoming (via Stacker, 29 Sep 2026)",
+      "url": "https://stacker.com/stories/wyoming/best-private-high-schools-wyoming"
+    },
+    {
+      "label": "Public School Review: top-ranked Wyoming public high schools 2026-27 (state test proficiency)",
+      "url": "https://www.publicschoolreview.com/top-ranked-public-schools/wyoming/high"
+    },
+    {
+      "label": "Public School Review: Sheridan County high schools",
+      "url": "https://www.publicschoolreview.com/wyoming/sheridan-county/high"
+    },
+    {
+      "label": "Public School Review: Teton County high schools",
+      "url": "https://www.publicschoolreview.com/wyoming/teton-county/high"
+    },
+    {
+      "label": "Public School Review: Laramie County high schools",
+      "url": "https://www.publicschoolreview.com/wyoming/laramie-county/high"
+    },
+    {
+      "label": "Public School Review: Albany County high schools (Laramie HS, near miss)",
+      "url": "https://www.publicschoolreview.com/wyoming/albany-county/high"
+    },
+    {
+      "label": "Public School Review: Big Horn High School profile",
+      "url": "https://www.publicschoolreview.com/big-horn-high-school-profile"
+    },
+    {
+      "label": "Private School Review: Wyoming private high schools",
+      "url": "https://www.privateschoolreview.com/wyoming/high"
+    },
+    {
+      "label": "Jackson Hole Community School 2026-27 school profile (five-class matriculation list)",
+      "url": "https://drive.google.com/file/d/1gZf4I7LUTclKnFDfGYGITUp70RFoNmx-/view?usp=sharing"
+    },
+    {
+      "label": "Jackson Hole Radio: 4 JHCS National Merit semifinalists (18 Nov 2020, dated)",
+      "url": "https://jacksonholeradio.com/community-school-students-are-national-merit-scholarship-semifinalists"
+    },
+    {
+      "label": "Jackson Hole Radio: 3 JHCS National Merit semifinalists, class of 2022 (15 Sep 2021, dated)",
+      "url": "https://jacksonholeradio.com/jackson-students-semifinalists-in-national-merit-scholarships"
+    },
+    {
+      "label": "KING FM: U.S. News top Wyoming high schools (30 Mar 2016, dated; current U.S. News page would not load)",
+      "url": "https://kingfm.com/where-are-wyomings-best-high-schools/"
+    },
+    {
+      "label": "Teton Science Schools Mountain Academy (now early childhood-8 only, so excluded)",
+      "url": "https://www.tetonscience.org/mountain-academy/"
+    },
+    {
+      "label": "WHSAA 2026-28 culminating event structure",
+      "url": "https://www.whsaa.org/Forms/CulEventStructure26-27-27-28.pdf"
+    },
+    {
+      "label": "WHSAA board minutes, February 2025",
+      "url": "https://www.whsaa.org/whsaa/boardminutes/BOARDMINUTES-FEBRUARY2025.pdf"
+    },
+    {
+      "label": "MaxPreps Wyoming boys volleyball (no teams listed)",
+      "url": "https://www.maxpreps.com/wy/volleyball/boys/"
+    }
+  ]
+}
