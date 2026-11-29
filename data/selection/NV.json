@@ -1,0 +1,116 @@
+{
+  "state": "NV",
+  "target": 8,
+  "schools": [
+    {
+      "name": "The Davidson Academy",
+      "city": "Reno",
+      "control": "public",
+      "why": "Free public school for profoundly gifted students on the University of Nevada, Reno campus: #4 nationally and #1 in Nevada in U.S. News 2026-27 (The Nevadan News, Aug 19, 2026); #1 on Niche's 2027 Best Public High Schools in Nevada (A+, 168 students, 7:1, via Stacker). 30 National Merit semifinalists in the 2026 program (school news, Sept 9, 2025) and 19 in the 2025 program; no 2027-program count found. Harvard/Stanford/MIT counts not gathered in this pass."
+    },
+    {
+      "name": "The Meadows School",
+      "city": "Las Vegas",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Nevada (A+, 1,020 students PK-12, 5:1, via Stacker). School site reports a 1410 average SAT and nine National Merit semifinalists in the class of 2027; nine in the 2026 program were described as 12% of the senior class (school pages seen via search excerpts only: the site blocked direct fetch). Newest matriculation list found is the 2017-19 school profile; Harvard/Stanford/MIT counts not verified."
+    },
+    {
+      "name": "Ed W. Clark High School",
+      "city": "Las Vegas",
+      "control": "public",
+      "why": "Most National Merit semifinalists of any Clark County School District school in the 2027 program: 21 of the district's 88 (FOX5, Sept 14, 2026). Not in the U.S. News 2026-27 Nevada top 10 or Niche's 2027 Nevada public top 25 as a whole school, so it is selected on National Merit depth; magnet program details and Harvard/Stanford/MIT counts not verified in this pass."
+    },
+    {
+      "name": "Advanced Technologies Academy",
+      "city": "Las Vegas",
+      "control": "public",
+      "why": "CCSD magnet: #2 in Nevada and #122 nationally in U.S. News 2026-27 (The Nevadan News); #2 on Niche's 2027 Nevada public list (A+, 1,225 students, 21:1, via Stacker). 10 National Merit semifinalists in the 2027 program (FOX5)."
+    },
+    {
+      "name": "West Career & Technical Academy",
+      "city": "Las Vegas",
+      "control": "public",
+      "why": "CCSD magnet: #4 in Nevada and #298 nationally in U.S. News 2026-27 (The Nevadan News); #3 on Niche's 2027 Nevada public list (A+, 1,482 students, 24:1, via Stacker). 12 National Merit semifinalists in the 2027 program (FOX5)."
+    },
+    {
+      "name": "Sage Ridge School",
+      "city": "Reno",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Nevada (A+, 211 students, 6:1, via Stacker); the leading independent day school in northern Nevada. Five National Merit semifinalists in the 2026 program, all of whom became finalists (school news, seen via search excerpts only: the site blocked direct fetch); for scale, the whole Washoe County School District had 21 that year. Harvard/Stanford/MIT counts not found."
+    },
+    {
+      "name": "Coronado High School",
+      "city": "Henderson",
+      "control": "public",
+      "why": "Strongest zoned district public by evidence: 16 National Merit semifinalists in the 2027 program, second in CCSD (FOX5); #9 in Nevada (#1,593 nationally) in U.S. News 2026-27; #20 on Niche's 2027 Nevada public list (A, 3,147 students). Best verified boys' volleyball among the eight: NIAA Class 5A state champion 2025, runner-up 2024 (Wikipedia NIAA champions table)."
+    },
+    {
+      "name": "The Dr. Miriam & Sheldon G. Adelson School",
+      "city": "Las Vegas",
+      "control": "private",
+      "why": "#3 on Niche's 2027 Best Private High Schools in Nevada and the only other A+ private in the state (625 students PK-12, 6:1, via Stacker). Thin outcome evidence: College Transitions lists a 1330 average SAT, 29 ACT and 23 seniors (undated); no National Merit or Harvard/Stanford/MIT data found. Chosen over Bishop Gorman (Niche #4 private, A, 21:1), Coral Academy Sandy Ridge (U.S. News #3 in Nevada, #240 nationally) and Palo Verde (7 semifinalists; 5A boys' volleyball champion 2024) on Niche grade and small classes; this last slot is a close call."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Nevada Interscholastic Activities Association (NIAA)",
+    "since": "Not found. The earliest championship in the Wikipedia NIAA table is 2012, but a Boulder City Review headline about a title ending a 28-year drought implies state titles go back much further; NIAA's own pages blocked access.",
+    "season": "Spring",
+    "note": "Sanctioned by the NIAA as a spring sport, but only Southern Nevada schools compete (Reno-area schools such as Davidson Academy and Sage Ridge have no NIAA boys' volleyball to play in). Class 5A champions: 2026 Arbor View (3-1 over Centennial), 2025 Coronado (3-2 over Palo Verde), 2024 Palo Verde (3-0 over Coronado). Lower classes also hold state finals (a Review-Journal item, seen as a search excerpt only, has Bishop Gorman and Basic meeting for the Class 4A title; year not confirmed).",
+    "source": "https://en.wikipedia.org/wiki/Nevada_Interscholastic_Activities_Association"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Private High Schools in Nevada (via Stacker, Sept 29, 2026)",
+      "url": "https://stacker.com/stories/nevada/best-private-high-schools-nevada"
+    },
+    {
+      "label": "Niche 2027 Best Public High Schools in Nevada (via Stacker, Oct 16, 2026)",
+      "url": "https://stacker.com/stories/nevada/best-public-high-schools-nevada"
+    },
+    {
+      "label": "U.S. News 2026-27 Best High Schools, Nevada top 10 (The Nevadan News, Aug 19, 2026)",
+      "url": "https://thenevadannews.com/news/education/nevada-high-school-ranks-in-top-5-nationally-in-us-news-2026-27-list/"
+    },
+    {
+      "label": "CCSD 2027-program National Merit semifinalists by school (FOX5, Sept 14, 2026)",
+      "url": "https://www.fox5vegas.com/2026/09/14/88-ccsd-high-school-seniors-named-national-merit-semifinalists/"
+    },
+    {
+      "label": "Washoe County SD 2026-program National Merit semifinalists by school (Tahoe Daily Tribune, Sept 17, 2025)",
+      "url": "https://www.tahoedailytribune.com/news/incline-high-student-among-21-wcsd-students-named-as-semifinalists-in-2026-national-merit-scholarship-program"
+    },
+    {
+      "label": "Davidson Academy: 30 National Merit semifinalists, 2026 program",
+      "url": "https://www.davidsonacademy.unr.edu/news/30-davidson-academy-students-named-2026-national-merit-semifinalists/"
+    },
+    {
+      "label": "The Meadows School: nine National Merit semifinalists, 2026 program (search excerpt; direct fetch blocked)",
+      "url": "https://www.themeadowsschool.org/about-us/school-news/news-post/~board/all-school-news/post/national-merit-semifinalists-2026"
+    },
+    {
+      "label": "The Meadows School home page: 1410 average SAT, class of 2027 semifinalists (search excerpt; direct fetch blocked)",
+      "url": "https://www.themeadowsschool.org/"
+    },
+    {
+      "label": "Sage Ridge School: five National Merit semifinalists, 2026 program (search excerpt; direct fetch blocked)",
+      "url": "https://www.sageridge.org/community/news/details/~board/news/post/fivenationalmeritscholarshipsemifinalists"
+    },
+    {
+      "label": "Adelson Educational Campus profile (College Transitions, undated)",
+      "url": "https://www.collegetransitions.com/blog/private-schools/the-adelson-educational-campus-las-vegas/"
+    },
+    {
+      "label": "NIAA sports and boys volleyball 5A champions 2012-2026 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nevada_Interscholastic_Activities_Association"
+    },
+    {
+      "label": "Review-Journal: boys volleyball sanctioned only for Southern Nevada teams (search excerpt; direct fetch blocked)",
+      "url": "https://www.reviewjournal.com/nevada-preps/who-has-the-most-nevada-high-school-boys-volleyball-state-titles-3351562"
+    },
+    {
+      "label": "Boulder City Review: Boulder City boys volleyball state title ends 28-year drought (headline only)",
+      "url": "https://bouldercityreview.com/sports/state-volleyball-champs-bchs-ends-28-year-drought-against-longtime-rival"
+    }
+  ]
+}

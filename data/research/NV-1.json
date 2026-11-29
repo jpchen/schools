@@ -1,0 +1,1212 @@
+{
+ "state": "NV",
+ "part": 1,
+ "schools": [
+  {
+   "id": "nv-davidson-academy",
+   "name": "The Davidson Academy",
+   "state": "NV",
+   "city": "Reno",
+   "metro": "Reno",
+   "website": "https://www.davidsonacademy.unr.edu",
+   "control": "public",
+   "kind": "Exam/selective public",
+   "religion": null,
+   "grades": "Middle and high school (ungraded; students grouped by ability)",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Admission by application: a score at or above the 99.9th percentile on nationally normed intelligence and/or achievement tests, plus demonstrated social and emotional maturity and readiness. Students must reside in Nevada (the school says about half of its families relocated to attend).",
+   "enrollment": 168,
+   "enrollmentHS": 114,
+   "gradClassSize": 23,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Free public school for Nevada residents (\"university school for profoundly gifted pupils\", NRS 388C). University courses taken beyond graduation requirements are paid by the family."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 5,
+    "mit": 5,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "Published as bands, not exact counts: the 2026-27 profile lists matriculations for 136 graduates of the classes of 2022-2026 and marks Harvard as \"two or more students\" and Stanford and MIT as \"five or more students\". The numbers recorded are those minimums.",
+    "source": "https://www.davidsonacademy.unr.edu/wp-content/uploads/2026/10/DavidsonAcademy-School-Profile-2026-2027.pdf"
+   },
+   "classSize": 9,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 19,
+     "year": 2027,
+     "source": "https://www.davidsonacademy.unr.edu/wp-content/uploads/2026/10/DavidsonAcademy-School-Profile-2026-2027.pdf"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Nevada (Niche 2027, via Stacker); the school profile cites #2 Best Public High School in America (Niche 2027)",
+    "usNewsRank": "#4 National, #1 Nevada (U.S. News 2026-27)",
+    "text": "Level 5 on three criteria: #4 nationally in U.S. News 2026-27, #2 public high school in America on Niche 2027 (as cited in the school profile), and 19 National Merit semifinalists in a class of 2027 of 23 students (83%). The school offers no AP courses (its classes run at high school, undergraduate and graduate level) but students sit AP exams: 93 students took 191 exams in May 2026 and every score was 3 or above. No SAT or ACT averages are published. Enrollment 168, of whom 114 are high school students; average class size 9; mean GPA of the class of 2027 is 3.85. The 7:1 ratio is the Niche figure via Stacker."
+   },
+   "math": {
+    "level": 5,
+    "courses": "On campus: Algebra I through Calculus I, II and III, Differential Equations, Statistics. Through dual enrollment (listed on the school course page): MATH 283 Calculus III, MATH 285 Differential Equations, MATH 295 Proof Writing, MATH 310 Introduction to Analysis I, MATH 330 Linear Algebra, MATH 331 Groups, Rings and Fields, MATH 419 Topics in Analysis, MATH 430 Linear Algebra II, MATH 439 Topics in Algebra, MATH 485 Graph Theory and Combinatorics, MATH 486 Game Theory, STAT 461 Probability",
+    "via": "Calculus III and Differential Equations are taught by the school; the proof-based courses (analysis, abstract algebra and beyond) are dual enrollment at the University of Nevada, Reno, on whose campus the school sits",
+    "source": "https://www.davidsonacademy.unr.edu/academics/curriculum/our-courses/"
+   },
+   "math8": {
+    "level": null,
+    "text": "The school has no grade levels: it says classes group students by ability rather than age, students are placed in courses by ability level, and the middle school curriculum is built around high school level material. The page does not state which math courses 8th-grade-age students take, so no level is assigned.",
+    "source": "https://www.davidsonacademy.unr.edu/academics/curriculum/middle-school-curriculum/"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No school team. The 2026-27 profile states that interscholastic athletics are not offered through the Academy (students may play at their zoned school). In addition, only Southern Nevada schools compete in NIAA boys' volleyball.",
+    "source": "https://www.davidsonacademy.unr.edu/wp-content/uploads/2026/10/DavidsonAcademy-School-Profile-2026-2027.pdf"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Limited, elective-based: Acting, Improv, Drawing and Painting, Music Ensemble, Music Theory, Storytelling with Music, Film Critique and Creation, plus art, musicians, vocalist and dance clubs. The profile states that band is not offered through the Academy. Some students take university music and art courses by dual enrollment.",
+    "source": "https://www.davidsonacademy.unr.edu/academics/curriculum/our-courses/"
+   },
+   "highlights": "Free public school for profoundly gifted students on the University of Nevada, Reno campus, ranked #4 in the nation by U.S. News 2026-27; 19 of the 23 seniors in the class of 2027 are National Merit semifinalists.",
+   "sources": [
+    {
+     "label": "Davidson Academy School Profile 2026-27 (enrollment, class size, National Merit, AP exams, matriculation 2022-2026, athletics statement)",
+     "url": "https://www.davidsonacademy.unr.edu/wp-content/uploads/2026/10/DavidsonAcademy-School-Profile-2026-2027.pdf"
+    },
+    {
+     "label": "School profile page (link to the current profile)",
+     "url": "https://www.davidsonacademy.unr.edu/admissions/school-profile/"
+    },
+    {
+     "label": "Davidson Academy course list (math, arts, dual enrollment)",
+     "url": "https://www.davidsonacademy.unr.edu/academics/curriculum/our-courses/"
+    },
+    {
+     "label": "Middle school curriculum page (ability grouping)",
+     "url": "https://www.davidsonacademy.unr.edu/academics/curriculum/middle-school-curriculum/"
+    },
+    {
+     "label": "Davidson Academy home page (rankings, eligibility)",
+     "url": "https://www.davidsonacademy.unr.edu/"
+    },
+    {
+     "label": "U.S. News 2026-27 Nevada top 10 (The Nevadan News / Reno Gazette Journal, Aug 19 2026)",
+     "url": "https://thenevadannews.com/news/education/nevada-high-school-ranks-in-top-5-nationally-in-us-news-2026-27-list/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Nevada via Stacker (rank, grade, ratio, enrollment)",
+     "url": "https://stacker.com/stories/nevada/best-public-high-schools-nevada"
+    },
+    {
+     "label": "NIAA sports list: boys' volleyball played only in Southern Nevada (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Nevada_Interscholastic_Activities_Association"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "volleyball",
+     "tuition.day",
+     "math",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "arts",
+     "hasHS",
+     "hasMS"
+    ]
+   }
+  },
+  {
+   "id": "nv-meadows-school",
+   "name": "The Meadows School",
+   "state": "NV",
+   "city": "Las Vegas",
+   "metro": "Las Vegas",
+   "website": "https://www.themeadowsschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1020,
+   "enrollmentHS": 283,
+   "gradClassSize": 71,
+   "tuition": {
+    "day": 36590,
+    "boarding": null,
+    "lower": 28210,
+    "year": "2026-27",
+    "note": "Upper School (9-12) $36,590; Middle School (6-8) $31,030; Lower School (K-5) $28,210; Beginning School (PreK) $24,350. Uniforms, bookstore and after-school programs are extra."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the 2026-27 school profile, which lists every college that admitted its graduates \"over the past five years (2021 to 2026)\" (312 graduates) with matriculation counts in parentheses. Harvard shows 2 matriculations. Stanford and MIT do not appear anywhere on the list, as admits or matriculations, so they are recorded as 0. The window is read as the five graduating classes 2022-2026 (the profile's own class sizes for those years sum to 314).",
+    "source": "https://resources.finalsite.net/images/v1789486107/themeadowsschoolorg/umtn1uud3jtrc7az9laf/MeadowsSchoolProfile26-2713.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1297,
+    "actAvg": 30,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://www.themeadowsschool.org/"
+    },
+    "apCount": 31,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Nevada (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 4 on National Merit: nine semifinalists in the class of 2027, which has 71 students (12.7%); the class of 2026 also had nine. Class of 2026 final testing in the school profile: SAT mean 658 EBRW + 639 Math = 1297 (69 students, median 1300) and ACT composite mean 30 (24 students, median 32). The school home page separately advertises a \"1410 average SAT\" without a class year or method; the profile figure is recorded because it is the dated, per-class one. 31 AP courses per the home page, plus post-AP \"Advanced Topics\" courses. The 9:1 ratio is the school's figure (Niche shows 5:1). Average class size is not published."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Calculus AB, AP Calculus BC, AT Multivariable Calculus (Advanced Topics, prerequisite AP Calculus BC), AP Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1785516104/themeadowsschoolorg/gzzet3v3ebykb8sexxbd/26-27_US_Course_Catalog_v1.pdf"
+   },
+   "math8": {
+    "level": 3,
+    "text": "The Middle School curriculum page lists Math 7, Pre-Algebra (open to sixth graders), Math 8, Algebra I and Geometry, so Geometry is available before 9th grade for accelerated students.",
+    "source": "https://www.themeadowsschool.org/academics/middle-school/curriculum"
+   },
+   "volleyball": {
+    "level": 2,
+    "text": "Fields varsity boys' volleyball in NIAA 3A Desert. Spring 2026: 11-12 overall, 5-3 and 4th in league, lost a playoff match to Virgin Valley on May 5. Spring 2025: 4-13, no playoff match listed.",
+    "source": "https://www.maxpreps.com/nv/las-vegas/the-meadows-school-mustangs/volleyball/boys/25-26/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: Meadows Orchestra/Strings, Symphonic Band (with pep band, percussion ensemble and jazz band), Contemporary Vocal Ensemble, acting, play and musical production, technical theatre, studio art through AP Studio Art, digital media and filmmaking. The Wanda Lamb Peccole Center for the Arts has a 330-seat main stage with orchestra pit, a black box theater, two art studios, a photography studio and darkroom, and a gallery. The orchestra received an Outstanding Student Orchestra award at the Nevada High School Musical Theater Awards in 2025-26.",
+    "source": "https://www.themeadowsschool.org/arts/facilities"
+   },
+   "highlights": "Niche's #1 private high school in Nevada for 2027; nine National Merit semifinalists in each of the last three senior classes and a post-AP \"Advanced Topics\" course tier.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27",
+     "url": "https://www.themeadowsschool.org/admissions/tuition"
+    },
+    {
+     "label": "Meadows School Profile 2026-27 (enrollment by division, testing, National Merit, acceptances and matriculation)",
+     "url": "https://resources.finalsite.net/images/v1789486107/themeadowsschoolorg/umtn1uud3jtrc7az9laf/MeadowsSchoolProfile26-2713.pdf"
+    },
+    {
+     "label": "Upper School Course Catalog 2026-27 (math sequence)",
+     "url": "https://resources.finalsite.net/images/v1785516104/themeadowsschoolorg/gzzet3v3ebykb8sexxbd/26-27_US_Course_Catalog_v1.pdf"
+    },
+    {
+     "label": "Home page (enrollment, ratio, AP count, class of 2027 semifinalists, advertised SAT)",
+     "url": "https://www.themeadowsschool.org/"
+    },
+    {
+     "label": "College Counseling page (class of 2026 facts; links to profile and catalog)",
+     "url": "https://www.themeadowsschool.org/academics/college-counseling"
+    },
+    {
+     "label": "Middle School curriculum (math courses)",
+     "url": "https://www.themeadowsschool.org/academics/middle-school/curriculum"
+    },
+    {
+     "label": "Musical Arts courses",
+     "url": "https://www.themeadowsschool.org/arts/music-arts"
+    },
+    {
+     "label": "Arts facilities",
+     "url": "https://www.themeadowsschool.org/arts/facilities"
+    },
+    {
+     "label": "Athletics overview",
+     "url": "https://www.themeadowsschool.org/athletics"
+    },
+    {
+     "label": "MaxPreps team list (boys' volleyball listed)",
+     "url": "https://www.maxpreps.com/nv/las-vegas/the-meadows-school-mustangs/"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2025-26 schedule and results",
+     "url": "https://www.maxpreps.com/nv/las-vegas/the-meadows-school-mustangs/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2024-25 schedule and results",
+     "url": "https://www.maxpreps.com/nv/las-vegas/the-meadows-school-mustangs/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Nevada via Stacker",
+     "url": "https://stacker.com/stories/nevada/best-private-high-schools-nevada"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "nv-ed-w-clark-high-school",
+   "name": "Ed W. Clark High School",
+   "state": "NV",
+   "city": "Las Vegas",
+   "metro": "Las Vegas",
+   "website": "https://www.clarkchargers.org",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned neighborhood high school with three school-within-a-school magnet academies: the Academy of Mathematics, Science and Applied Technology (AMSAT), the Academy of Finance and the Teacher Education Academy. How students are selected for the magnet academies was not found on the pages opened.",
+   "enrollment": 2584,
+   "enrollmentHS": 2584,
+   "gradClassSize": 566,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free district public school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile names Harvard, Stanford and MIT in its matriculation list, but gives no counts and no range of years, so no numbers are recorded.",
+    "source": "https://resources.finalsite.net/images/v1796760421/ccsdnet/c6yjmajduwtyy1ydbeyb/2026-27SchoolProfileCLARK12.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": null,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 1,
+    "satAvg": null,
+    "actAvg": 18.6,
+    "nationalMerit": {
+     "semifinalists": 21,
+     "year": 2027,
+     "source": "https://www.fox5vegas.com/2026/09/14/88-ccsd-high-school-seniors-named-national-merit-semifinalists/"
+    },
+    "apCount": 32,
+    "nicheGrade": null,
+    "nicheRank": null,
+    "usNewsRank": null,
+    "text": "Level 1 by the literal rubric: the only school-wide score found is an ACT composite of 18.6 (school profile, marked 2024; Nevada 17.2), and the school is not in the U.S. News Nevada top 10 or the Niche Nevada top 25. That whole-school figure hides a very strong magnet: 21 National Merit semifinalists in the class of 2027 (566 students, 3.7%), the most of any Clark County district school, 182 AP Scholars with Distinction, 46 AP Capstone diplomas and a top-decile average weighted GPA of 4.81. The profile lists 32 AP courses (it counts AP Pre-Calculus twice, as AB and BC, and AP Seminar twice) and UNLV dual enrollment; it reports 40% of graduates going to four-year colleges. Niche and U.S. News pages for the school could not be opened."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AMSAT AP Calculus AB and BC, AP Statistics, AMSAT Calculus III Honors (dual enrollment MATH 283: partial derivatives, multiple integrals, Green, Gauss and Stokes), MATH 330 Linear Algebra (dual enrollment), MATH 251 Discrete Math I (dual enrollment), AMSAT Advanced Study Mathematics. The catalog heading for MATH 330 is Linear Algebra but its description text repeats Discrete Math I, and the school profile swaps the two course names (251 Linear Algebra, 330 Discrete Mathematics); both sources list a linear algebra course",
+    "via": "Calculus III, Linear Algebra and Discrete Math are dual enrollment courses taught at Clark under a CCSD agreement with a Nevada System of Higher Education institution (the school profile names UNLV as its dual enrollment partner)",
+    "source": "https://resources.finalsite.net/images/v1777323013/ccsdnet/vaj9bs3lqk8eqpoedot8/ClarkCourseCatalog26-27docx.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 1,
+    "text": "Fields varsity boys' volleyball in NIAA 4A Mountain: 7-22 in spring 2026 (2-4, 5th in league), 4-19 in 2025, 0-16 in 2024. No playoff matches listed in any of the three seasons.",
+    "source": "https://www.maxpreps.com/nv/las-vegas/clark-chargers/volleyball/boys/25-26/schedule/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program: marching, intermediate, advanced and jazz band, orchestra, mariachi, four levels of choir including chamber choir, piano, guitar, dance, theatre I-IV and a theatre technology program, ceramics and painting, AP Music Theory.",
+    "source": "https://www.clarkchargers.org/academics/fineperforming-arts/overview"
+   },
+   "highlights": "Home of the AMSAT math and science magnet, which produced 21 National Merit semifinalists in the class of 2027, the most of any Clark County School District school, inside a 2,584-student neighborhood high school.",
+   "sources": [
+    {
+     "label": "Clark High School Profile 2026-27 (enrollment, class size, ACT, AP list, matriculation list, magnet academies)",
+     "url": "https://resources.finalsite.net/images/v1796760421/ccsdnet/c6yjmajduwtyy1ydbeyb/2026-27SchoolProfileCLARK12.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://www.clarkchargers.org/about/school-profile"
+    },
+    {
+     "label": "Clark Course Catalog 2026-27 (math and arts courses)",
+     "url": "https://resources.finalsite.net/images/v1777323013/ccsdnet/vaj9bs3lqk8eqpoedot8/ClarkCourseCatalog26-27docx.pdf"
+    },
+    {
+     "label": "Course catalog page",
+     "url": "https://www.clarkchargers.org/academics/course-catalog"
+    },
+    {
+     "label": "Fine and Performing Arts overview",
+     "url": "https://www.clarkchargers.org/academics/fineperforming-arts/overview"
+    },
+    {
+     "label": "CCSD 2027-program National Merit semifinalists by school (FOX5, Sept 14 2026)",
+     "url": "https://www.fox5vegas.com/2026/09/14/88-ccsd-high-school-seniors-named-national-merit-semifinalists/"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2025-26",
+     "url": "https://www.maxpreps.com/nv/las-vegas/clark-chargers/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2024-25",
+     "url": "https://www.maxpreps.com/nv/las-vegas/clark-chargers/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2023-24",
+     "url": "https://www.maxpreps.com/nv/las-vegas/clark-chargers/volleyball/boys/23-24/schedule/"
+    },
+    {
+     "label": "U.S. News 2026-27 Nevada top 10 (school not listed)",
+     "url": "https://thenevadannews.com/news/education/nevada-high-school-ranks-in-top-5-nationally-in-us-news-2026-27-list/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Nevada via Stacker (school not in top 25)",
+     "url": "https://stacker.com/stories/nevada/best-public-high-schools-nevada"
+    }
+   ],
+   "dated": [
+    "actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math.courses: noted that the catalog and profile label MATH 251/330 inconsistently; level 4 unchanged",
+     "academics.text: noted that the 32 AP courses include two double-listed entries"
+    ],
+    "confirmed": [
+     "hsm (names listed, no counts)",
+     "academics.level",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "volleyball",
+     "math.level",
+     "enrollment",
+     "gradClassSize",
+     "arts",
+     "grades",
+     "hasHS"
+    ]
+   }
+  },
+  {
+   "id": "nv-advanced-technologies-academy",
+   "name": "Advanced Technologies Academy",
+   "state": "NV",
+   "city": "Las Vegas",
+   "metro": "Las Vegas",
+   "website": "https://www.atech.org",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Clark County School District career and technical academy magnet; students from across the Las Vegas Valley join one of eight four-year programs, and the school site links to the CCSD magnet application (magnet.ccsd.net). How applicants are selected was not found on the pages opened.",
+   "enrollment": 1246,
+   "enrollmentHS": 1246,
+   "gradClassSize": 290,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free district magnet school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile has no college matriculation or acceptance list; no Harvard, Stanford or MIT counts found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 21,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": 24.2,
+    "nationalMerit": {
+     "semifinalists": 10,
+     "year": 2027,
+     "source": "https://www.fox5vegas.com/2026/09/14/88-ccsd-high-school-seniors-named-national-merit-semifinalists/"
+    },
+    "apCount": 27,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Nevada (Niche 2027, via Stacker)",
+    "usNewsRank": "#122 National, #2 Nevada (U.S. News 2026-27)",
+    "text": "Level 4 on the U.S. News 2026-27 national rank of #122 (#2 in Nevada). Mean ACT composite 24.2 for 2025-26 (all juniors test; Nevada 17.2). 10 National Merit semifinalists in the class of 2027 and 15 in the class of 2026 (six became scholarship winners). 27 AP courses and nine dual enrollment courses; in the latest AP year 744 students took 1,710 exams and 89.9% of students scored 3 or higher. Enrollment 1,246 with 290 seniors; class of 2026 graduated 261 at a 98.5% rate. Four-time National Blue Ribbon School (2003, 2011, 2019, 2023). The 21:1 ratio is the Niche figure via Stacker."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics, Calculus III Honors (for students with a 3 or higher on the AP Calculus BC exam); dual enrollment MATH 120 and MATH 124",
+    "via": null,
+    "source": "https://sites.google.com/nv.ccsd.net/a-techcoursecatalog2627/home/a-tech-course-information/math"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No school teams. A-TECH states that as a CCSD magnet its students play sports at their zoned home schools; the school itself lists only a volleyball club.",
+    "source": "https://www.atech.org/apps/pages/?type=d&uREC_ID=561121&pREC_ID=1074112"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (beginning to advanced), orchestra (beginning to advanced), guitar, percussion ensemble, music theory and AP Music Theory, Art I, Drawing, AP Drawing, AP 2-D and AP 3-D Art and Design. No choir or theatre courses appear in the 2026-27 catalog (there is an improv club). Graphic Design and Digital Game Development are magnet programs.",
+    "source": "https://sites.google.com/nv.ccsd.net/a-techcoursecatalog2627/home/a-tech-course-information/visual-performing-arts"
+   },
+   "highlights": "Career and technical magnet with eight four-year programs, ranked #2 in Nevada and #122 nationally by U.S. News 2026-27 and a four-time National Blue Ribbon School.",
+   "sources": [
+    {
+     "label": "A-TECH School Profile 2026-27 (enrollment, AP list, ACT, National Merit, rankings, activities)",
+     "url": "https://drive.google.com/file/d/1pNFLGwHjWs6AbV8zKetBc7pVB_0t5I6t/view"
+    },
+    {
+     "label": "A-TECH home page (links to profile and course catalog)",
+     "url": "https://www.atech.org/"
+    },
+    {
+     "label": "A-TECH Course Catalog 2026-27: Math",
+     "url": "https://sites.google.com/nv.ccsd.net/a-techcoursecatalog2627/home/a-tech-course-information/math"
+    },
+    {
+     "label": "A-TECH Course Catalog 2026-27: Visual / Performing Arts",
+     "url": "https://sites.google.com/nv.ccsd.net/a-techcoursecatalog2627/home/a-tech-course-information/visual-performing-arts"
+    },
+    {
+     "label": "A-TECH Athletics page (sports through zoned schools)",
+     "url": "https://www.atech.org/apps/pages/?type=d&uREC_ID=561121&pREC_ID=1074112"
+    },
+    {
+     "label": "U.S. News 2026-27 Nevada top 10 (The Nevadan News / Reno Gazette Journal, Aug 19 2026)",
+     "url": "https://thenevadannews.com/news/education/nevada-high-school-ranks-in-top-5-nationally-in-us-news-2026-27-list/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Nevada via Stacker (rank, grade, ratio)",
+     "url": "https://stacker.com/stories/nevada/best-public-high-schools-nevada"
+    },
+    {
+     "label": "CCSD 2027-program National Merit semifinalists by school (FOX5, Sept 14 2026)",
+     "url": "https://www.fox5vegas.com/2026/09/14/88-ccsd-high-school-seniors-named-national-merit-semifinalists/"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "hsm (no list in profile)",
+     "academics.level",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "volleyball",
+     "math",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize",
+     "arts",
+     "grades",
+     "hasHS"
+    ]
+   }
+  },
+  {
+   "id": "nv-west-career-and-technical-academy",
+   "name": "West Career & Technical Academy",
+   "state": "NV",
+   "city": "Las Vegas",
+   "metro": "Las Vegas",
+   "website": "https://www.wctawranglers.com",
+   "control": "public",
+   "kind": "Magnet",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Clark County School District career and technical academy magnet with nine program areas. How students are selected was not found on the pages opened.",
+   "enrollment": 1482,
+   "enrollmentHS": 1482,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free district magnet school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile lists Harvard and Stanford among out-of-state universities that have accepted its graduates (MIT is not named), with no counts and no range of years, so no numbers are recorded.",
+    "source": "https://drive.google.com/file/d/14iMkaXjJvVnFsFCaI7RqrHFyxROWpoo4/view"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 24,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 12,
+     "year": 2027,
+     "source": "https://www.fox5vegas.com/2026/09/14/88-ccsd-high-school-seniors-named-national-merit-semifinalists/"
+    },
+    "apCount": 23,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in Nevada (Niche 2027, via Stacker)",
+    "usNewsRank": "#298 National, #4 Nevada (U.S. News 2026-27)",
+    "text": "Level 3 as a Niche top-10 school in its state (#3 public, A+); its U.S. News 2026-27 national rank of #298 falls just outside the level 4 band. 12 National Merit semifinalists in the class of 2027. The school profile lists 23 AP courses and reports a 100% graduation rate for 2025, with 84% of 2,020 AP exams scored 3 or higher and 84% of the class of 2025 going to four-year institutions. No SAT or ACT averages or senior class size were found. Enrollment (1,482) and the 24:1 ratio are Niche figures via Stacker; the profile says \"approximately 1500\". National Blue Ribbon School 2020."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics; dual enrollment Math 120, 126 and 127 (precalculus level)",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1hdhTe8QYxVaEO0z2COvtUyk1K-4GpQ8L/edit"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No school teams. The district athletic information the school posts says students at a career and technical academy or magnet high school play sports through their geographically zoned school, and the school provides a sport release form for that purpose; its own profile lists only a Volleyball Club.",
+    "source": "https://www.wctawranglers.com/pdf/2026_2027%20Clark%20County%20School%20District%20Athletic%20Information.pdf"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Limited: orchestra at four levels (beginning, intermediate, advanced, chamber), Art I, Drawing I-II and AP 2-D Studio Art in the course catalog, plus jazz band, guitar and bass, dance, improv and performing arts clubs and a Tri-M Music Honor Society chapter. No band, choir or theatre courses found in the catalog. Digital Art and Design is one of the magnet programs.",
+    "source": "https://docs.google.com/document/d/1hdhTe8QYxVaEO0z2COvtUyk1K-4GpQ8L/edit"
+   },
+   "highlights": "Summerlin-area career and technical magnet with nine program areas, ranked #4 in Nevada by U.S. News 2026-27 and #3 among Nevada public high schools by Niche 2027.",
+   "sources": [
+    {
+     "label": "West CTA School Profile (AP list, class of 2025 highlights, clubs; linked from the school home page)",
+     "url": "https://drive.google.com/file/d/14iMkaXjJvVnFsFCaI7RqrHFyxROWpoo4/view"
+    },
+    {
+     "label": "West CTA home page (links to profile, catalog, athletic information)",
+     "url": "https://www.wctawranglers.com/"
+    },
+    {
+     "label": "WCTA Course Catalog (math and arts courses)",
+     "url": "https://docs.google.com/document/d/1hdhTe8QYxVaEO0z2COvtUyk1K-4GpQ8L/edit"
+    },
+    {
+     "label": "2026-27 Clark County School District Athletic Information (magnet students play at zoned schools)",
+     "url": "https://www.wctawranglers.com/pdf/2026_2027%20Clark%20County%20School%20District%20Athletic%20Information.pdf"
+    },
+    {
+     "label": "U.S. News 2026-27 Nevada top 10 (The Nevadan News / Reno Gazette Journal, Aug 19 2026)",
+     "url": "https://thenevadannews.com/news/education/nevada-high-school-ranks-in-top-5-nationally-in-us-news-2026-27-list/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Nevada via Stacker (rank, grade, ratio, enrollment)",
+     "url": "https://stacker.com/stories/nevada/best-public-high-schools-nevada"
+    },
+    {
+     "label": "CCSD 2027-program National Merit semifinalists by school (FOX5, Sept 14 2026)",
+     "url": "https://www.fox5vegas.com/2026/09/14/88-ccsd-high-school-seniors-named-national-merit-semifinalists/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "hsm (names listed, no counts)",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "volleyball",
+     "math",
+     "studentTeacherRatio",
+     "enrollment",
+     "arts",
+     "grades",
+     "hasHS"
+    ]
+   }
+  },
+  {
+   "id": "nv-sage-ridge-school",
+   "name": "Sage Ridge School",
+   "state": "NV",
+   "city": "Reno",
+   "metro": "Reno",
+   "website": "https://www.sageridge.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "1-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 225,
+   "enrollmentHS": 74,
+   "gradClassSize": 13,
+   "tuition": {
+    "day": 26000,
+    "boarding": null,
+    "lower": 17000,
+    "year": "2026-27",
+    "note": "2026-27 rates, from an archived copy of the school's tuition page: grades 6-12 $26,000; grade 5 $25,400; grade 4 $23,000; grade 3 $19,000; grades 1-2 $17,000. Activity fee, laptop, books and uniforms are extra. The live page now shows 2027-28 rates: grades 6-12 $26,910; kindergarten to grade 2 $17,595. Kindergarten opens in 2027-28."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "The 2026-27 school profile lists where all 79 graduates of the classes of 2022-2026 enrolled (57 colleges); Harvard, Stanford and MIT are not on it. Harvard and Stanford do appear on the school's cumulative 2003-2025 college list, and the counseling page names Stanford among past admissions.",
+    "source": "https://resources.finalsite.net/images/v1794846562/sageridgeorg/wteo3lcavtgf86wdj12e/SchoolProfile2026-2027.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 5,
+    "satAvg": 1356,
+    "actAvg": 30.8,
+    "nationalMerit": {
+     "semifinalists": 4,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1794846562/sageridgeorg/wteo3lcavtgf86wdj12e/SchoolProfile2026-2027.pdf"
+    },
+    "apCount": 15,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Nevada (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 5 by the literal National Merit criterion: four semifinalists in a class of 2027 of 13 students (31%), a very small class, so the percentage swings widely year to year. Test averages sit at level 3: SAT 1356 (701 EBRW, 655 Math; 17 students, Aug 2025 to Aug 2026) and ACT 30.8 (4 students). 2026 AP results: 139 exams by 54 students in 19 subjects, average score 4.36; College Board AP School Honor Roll Platinum 2025. The profile's AP column lists 15 courses, and its course pathways name several more. Upper School has 74 students at 6:1; the profile says \"more than 225 students in grades 1-12\" (225 recorded; Niche shows 211). The school says class sizes typically range from 5 to 15; no average is published."
+   },
+   "math": {
+    "level": 3,
+    "courses": "AP Precalculus, AP Calculus AB, AP Calculus BC, Honors Multivariable, AP Statistics",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1794846562/sageridgeorg/wteo3lcavtgf86wdj12e/SchoolProfile2026-2027.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "The Middle School page says students follow individualized math pathways based on readiness, aiming at AP Calculus AB or BC or beyond in Upper School; it does not say which courses 8th graders reach, so no level is assigned.",
+    "source": "https://www.sageridge.org/experience/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball. The school's sports-by-season list has varsity girls' volleyball in the fall and no boys' team, and only Southern Nevada schools compete in NIAA boys' volleyball.",
+    "source": "https://www.sageridge.org/experience/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Visual art through AP Studio Art, ceramics and sculpture and four levels of media arts, with student work shown at venues such as the Nevada Museum of Art and Reno-Tahoe International Airport; theatre across all grades with a spring musical; music taught as contemporary ensembles (guitar, drums, bass, keyboard, vocals) rather than a traditional band, orchestra or choir.",
+    "source": "https://www.sageridge.org/experience/arts"
+   },
+   "highlights": "Northern Nevada's only non-sectarian independent college-preparatory day school, with 74 Upper School students, a 6:1 ratio and four National Merit semifinalists in a senior class of 13.",
+   "sources": [
+    {
+     "label": "Tuition 2026-27 (archived copy of the tuition page)",
+     "url": "https://web.archive.org/web/20260601/https://www.sageridge.org/apply/tuition-and-aid"
+    },
+    {
+     "label": "Tuition and fees (live page, 2027-28 rates)",
+     "url": "https://www.sageridge.org/apply/tuition-and-aid"
+    },
+    {
+     "label": "Sage Ridge School Profile 2026-27 (enrollment, testing, National Merit, AP, course pathways, matriculation 2022-2026)",
+     "url": "https://resources.finalsite.net/images/v1794846562/sageridgeorg/wteo3lcavtgf86wdj12e/SchoolProfile2026-2027.pdf"
+    },
+    {
+     "label": "College Counseling page (links to profile)",
+     "url": "https://www.sageridge.org/experience/college-counseling"
+    },
+    {
+     "label": "College matriculations page (cumulative 2003-2025 list)",
+     "url": "https://www.sageridge.org/experience/college-counseling/college-matriculations"
+    },
+    {
+     "label": "Academic course guide",
+     "url": "https://www.sageridge.org/experience/course-guide"
+    },
+    {
+     "label": "Athletics page (teams by season)",
+     "url": "https://www.sageridge.org/experience/athletics"
+    },
+    {
+     "label": "Arts page",
+     "url": "https://www.sageridge.org/experience/arts"
+    },
+    {
+     "label": "Middle School page (math pathways)",
+     "url": "https://www.sageridge.org/experience/middle-school"
+    },
+    {
+     "label": "Admissions FAQ (class size range)",
+     "url": "https://www.sageridge.org/apply/faq"
+    },
+    {
+     "label": "Kindergarten page (launches 2027-28)",
+     "url": "https://www.sageridge.org/experience/lower-school/kindergarten"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Nevada via Stacker",
+     "url": "https://stacker.com/stories/nevada/best-private-high-schools-nevada"
+    },
+    {
+     "label": "NIAA sports list: boys' volleyball played only in Southern Nevada (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Nevada_Interscholastic_Activities_Association"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "tuition: replaced next-year 2027-28 rates (26,910 / 17,595) with current 2026-27 rates (26,000 / 17,000) from the archived tuition page; 2027-28 kept in note"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.satAvg",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "math",
+     "studentTeacherRatio",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "nv-coronado-high-school",
+   "name": "Coronado High School",
+   "state": "NV",
+   "city": "Henderson",
+   "metro": "Las Vegas",
+   "website": "https://www.1001coronado.net",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Clark County School District high school.",
+   "enrollment": 3147,
+   "enrollmentHS": 3147,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Tuition-free district public school."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list was found on the school site; no Harvard, Stanford or MIT counts found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 25,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 2,
+    "satAvg": 1250,
+    "actAvg": 26,
+    "nationalMerit": {
+     "semifinalists": 16,
+     "year": 2027,
+     "source": "https://www.fox5vegas.com/2026/09/14/88-ccsd-high-school-seniors-named-national-merit-semifinalists/"
+    },
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#20 Best Public High School in Nevada (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,593 National, #9 Nevada (U.S. News 2026-27)",
+    "text": "Level 2 rests on Niche's user-reported averages, SAT 1250 (484 responses) and ACT 26 (796 responses), read from an archived copy of the school's Niche page with a 2023 copyright line; these are not school-published, all-student figures. The rankings found (U.S. News #1,593 nationally and #9 in Nevada; Niche #20 in Nevada, grade A) do not reach the level 3 thresholds. 16 National Merit semifinalists in the class of 2027, second most in the Clark County School District. The school runs a Coronado Academy of Advanced Placement; Wikipedia says it offers 26 AP courses, which was not confirmed on the school site. Enrollment (3,147) and the 25:1 ratio are Niche figures via Stacker. The school site has no school profile."
+   },
+   "math": {
+    "level": null,
+    "courses": "The mathematics department page shows AP Calculus AB, AP Calculus BC, AP Statistics and dual-credit Math 126/127 being taught. The 2026-27 course catalog is published only as an embedded flip book that could not be read, so the ceiling is not confirmed.",
+    "via": null,
+    "source": "https://www.1001coronado.net/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "NIAA Class 5A state champion in 2025 (38-2, beat Palo Verde 3-2 in the final; MaxPreps ranked the team #1 in Nevada and #59 nationally) and state runner-up in 2024 (24-5, lost the final to Palo Verde 3-0). Spring 2026: 12-14, lost a playoff match at Shadow Ridge on May 5.",
+    "source": "https://en.wikipedia.org/wiki/Nevada_Interscholastic_Activities_Association"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Full program by the school's Performing and Visual Arts staff page: band, choir, orchestra, guitar, theatre, theatre tech and film studies, Art I, Drawing, ceramics, AP Drawing, AP 2-D and AP 3-D Art. Wikipedia adds two mainstage productions a year and a choir that sang at Carnegie Hall in 2016 (partly uncited).",
+    "source": "https://www.1001coronado.net/performing-visual-arts"
+   },
+   "highlights": "Large zoned Henderson high school with the best boys' volleyball record of the Nevada schools reviewed (Class 5A state champion 2025, runner-up 2024) and 16 National Merit semifinalists in the class of 2027.",
+   "sources": [
+    {
+     "label": "Coronado High School home page",
+     "url": "https://www.1001coronado.net/"
+    },
+    {
+     "label": "Mathematics department page (courses taught)",
+     "url": "https://www.1001coronado.net/mathematics"
+    },
+    {
+     "label": "Performing and Visual Arts department page",
+     "url": "https://www.1001coronado.net/performing-visual-arts"
+    },
+    {
+     "label": "Course Catalog 2026-27 page (flip book, not readable)",
+     "url": "https://www.1001coronado.net/course-catalog-2026-27"
+    },
+    {
+     "label": "Advanced Placement academy page",
+     "url": "https://www.1001coronado.net/ap-academy-application"
+    },
+    {
+     "label": "NIAA boys' volleyball 5A champions and runners-up 2019-2026 (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Nevada_Interscholastic_Activities_Association"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2024-25 (38-2, playoff results, rankings)",
+     "url": "https://www.maxpreps.com/nv/henderson/coronado-cougars/volleyball/boys/24-25/schedule/"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2023-24",
+     "url": "https://www.maxpreps.com/nv/henderson/coronado-cougars/volleyball/boys/23-24/schedule/"
+    },
+    {
+     "label": "MaxPreps boys' volleyball 2025-26",
+     "url": "https://www.maxpreps.com/nv/henderson/coronado-cougars/volleyball/boys/25-26/schedule/"
+    },
+    {
+     "label": "Coronado High School (Wikipedia: website, enrollment, AP count, arts)",
+     "url": "https://en.wikipedia.org/wiki/Coronado_High_School_(Henderson,_Nevada)"
+    },
+    {
+     "label": "U.S. News 2026-27 Nevada top 10 (The Nevadan News / Reno Gazette Journal, Aug 19 2026)",
+     "url": "https://thenevadannews.com/news/education/nevada-high-school-ranks-in-top-5-nationally-in-us-news-2026-27-list/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Nevada via Stacker (rank, grade, ratio, enrollment)",
+     "url": "https://stacker.com/stories/nevada/best-public-high-schools-nevada"
+    },
+    {
+     "label": "CCSD 2027-program National Merit semifinalists by school (FOX5, Sept 14 2026)",
+     "url": "https://www.fox5vegas.com/2026/09/14/88-ccsd-high-school-seniors-named-national-merit-semifinalists/"
+    },
+    {
+     "label": "Archived Niche page (2023 copyright line): user-reported SAT/ACT averages",
+     "url": "https://web.archive.org/web/2026/https://www.niche.com/k12/coronado-high-school-henderson-nv/"
+    }
+   ],
+   "dated": [
+    "satAvg",
+    "actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.satAvg / actAvg: were null; added Niche user-reported averages (1250 / 26) from an archived Niche page, labelled and marked dated",
+     "academics.level: null to 2 on those averages"
+    ],
+    "confirmed": [
+     "volleyball",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "studentTeacherRatio",
+     "enrollment",
+     "arts",
+     "math (null: catalog unreadable)"
+    ]
+   }
+  },
+  {
+   "id": "nv-adelson-school",
+   "name": "The Dr. Miriam & Sheldon G. Adelson School",
+   "state": "NV",
+   "city": "Las Vegas",
+   "metro": "Las Vegas",
+   "website": "https://www.theadelsonschool.org",
+   "control": "private",
+   "kind": "Jewish",
+   "religion": "Jewish (pluralistic community day school)",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 625,
+   "enrollmentHS": 65,
+   "gradClassSize": 14,
+   "tuition": {
+    "day": 33665,
+    "boarding": null,
+    "lower": 28390,
+    "year": "2027-28",
+    "note": "The school now posts its 2027-28 schedule: grades 9-12 $33,665; grades 1-8 $29,970; kindergarten $28,390; preschool (5 full days) $24,575. Tuition includes books, meals and PE uniforms; $125 technology fee and a $300-$325 laptop fee (grades 6-12) are extra."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile lists MIT among \"select\" college acceptances for 2021-2026, with no count; Harvard and Stanford are not on that select list. No counts are published, so none are recorded.",
+    "source": "https://cdn.usa.digistormhosting.com/as-us-nv-1363-website-2024/documents/Profile/SchoolProfile26-27.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 6,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published; the school profile describes admission as \"selective, but not exclusive\"",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2026,
+     "source": "https://cdn.usa.digistormhosting.com/as-us-nv-1363-website-2024/documents/Profile/SchoolProfile26-27.pdf"
+    },
+    "apCount": 18,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in Nevada (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 as a Niche top-10 private school in its state (#3, A+). The school profile gives a median SAT of 1330 and a high score of 1540 but no average, so no SAT average is recorded. One National Merit semifinalist among the 28 members of the class of 2026. 18 AP courses; 87% of AP scores were 3 or higher. Very small high school: 65 students in grades 9-12 and 14 in the class of 2027. Total enrollment (625) and the 6:1 ratio are Niche figures via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Algebra I, Geometry, Algebra II, Pre-Calculus, AP Calculus AB, AP Calculus BC, AP Statistics (program of study in the 2026-27 school profile; the full curriculum guide is a flip book that could not be read)",
+    "via": null,
+    "source": "https://cdn.usa.digistormhosting.com/as-us-nv-1363-website-2024/documents/Profile/SchoolProfile26-27.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "The Middle School page describes \"multi-tiered mathematics\" in grades 6-8 without naming the courses.",
+    "source": "https://www.theadelsonschool.org/academics/middle-school"
+   },
+   "volleyball": {
+    "level": null,
+    "text": "Not determinable. The school lists \"Volleyball\" among sports offered \"depending upon student interest\" without saying whether there is a boys' team. MaxPreps has a boys' volleyball page for Adelson, but its newest season is 2020-21 and shows a 0-0 record and no schedule, so no current boys' team is confirmed.",
+    "source": "https://www.theadelsonschool.org/beyond-classroom/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "School band from grade 5 (Intermediate and Advanced Band, Adelson Ensemble), AP Music Theory, Studio Art and AP Studio Art, Art and Design, technical theatre and the Adelson Community Theatre program, with a middle school play and musical each year. Performances are in an on-campus theater the school describes as 290 seats on one page and 340 on another.",
+    "source": "https://www.theadelsonschool.org/beyond-classroom/performing-arts"
+   },
+   "highlights": "Nevada's only PK-12 Jewish community day school, with a very small high school (65 students) and a 25-meter indoor pool on campus.",
+   "sources": [
+    {
+     "label": "Tuition schedule 2027-28 (image on the tuition page)",
+     "url": "https://cdn.usa.digistormhosting.com/as-us-nv-1363-website-2024/documents/Tuition/Tuition-27-28.jpg"
+    },
+    {
+     "label": "Tuition page",
+     "url": "https://www.theadelsonschool.org/admissions/tuition-financial-aid/tuition"
+    },
+    {
+     "label": "Adelson School Profile 2026-27 (enrollment, class size, SAT, AP, National Merit, acceptances, program of study)",
+     "url": "https://cdn.usa.digistormhosting.com/as-us-nv-1363-website-2024/documents/Profile/SchoolProfile26-27.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://www.theadelsonschool.org/academics/school-profile"
+    },
+    {
+     "label": "Athletics page (sports list)",
+     "url": "https://www.theadelsonschool.org/beyond-classroom/athletics"
+    },
+    {
+     "label": "Arts, Music, Theatre page",
+     "url": "https://www.theadelsonschool.org/beyond-classroom/performing-arts"
+    },
+    {
+     "label": "High School page",
+     "url": "https://www.theadelsonschool.org/academics/high-school"
+    },
+    {
+     "label": "Middle School page",
+     "url": "https://www.theadelsonschool.org/academics/middle-school"
+    },
+    {
+     "label": "Home page (PK-12 Jewish community school)",
+     "url": "https://www.theadelsonschool.org/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Nevada via Stacker (rank, grade, ratio, enrollment)",
+     "url": "https://stacker.com/stories/nevada/best-private-high-schools-nevada"
+    },
+    {
+     "label": "MaxPreps boys' volleyball page (newest season 2020-21, no games)",
+     "url": "https://www.maxpreps.com/nv/las-vegas/adelson/volleyball/boys/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "volleyball.text: a MaxPreps boys' page does exist (last season 2020-21, 0-0, no schedule); level stays null"
+    ],
+    "confirmed": [
+     "hsm (MIT acceptance listed, no counts)",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "tuition",
+     "math",
+     "studentTeacherRatio",
+     "enrollmentHS",
+     "gradClassSize",
+     "arts",
+     "religion",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  }
+ ]
+}
