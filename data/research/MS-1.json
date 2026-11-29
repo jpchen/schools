@@ -1,0 +1,1269 @@
+{
+ "state": "MS",
+ "part": 1,
+ "schools": [
+  {
+   "id": "ms-st-andrews-episcopal-school",
+   "name": "St. Andrew's Episcopal School",
+   "state": "MS",
+   "city": "Ridgeland",
+   "metro": "Jackson",
+   "website": "https://www.gosaints.org",
+   "control": "private",
+   "kind": "Episcopal",
+   "religion": "Episcopal",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1011,
+   "enrollmentHS": 276,
+   "gradClassSize": 66,
+   "tuition": {
+    "day": 25130,
+    "boarding": null,
+    "lower": 17776,
+    "year": "2026-27",
+    "note": "Grades 9-12 tuition $25,130 plus $420 consolidated fee and $325 textbook fee. Lower figure is full-day Pre-K4/Kindergarten; grades 1-4 $21,604, grades 5-8 $23,909. Infant and half-day Pre-K programs are priced separately."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2020-24",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "No counts published. The school's \"All Acceptances and Matriculations, Classes 2020-2024\" page bolds colleges where graduates enrolled: Harvard and Stanford are both bold (recorded as at least 1 each); MIT does not appear on the list at all, as an acceptance or a matriculation (recorded 0). No list covering the classes of 2025-2026 was found.",
+    "source": "https://www.gosaints.org/academics/college-counseling/college-matriculations"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": 29,
+    "nationalMerit": {
+     "semifinalists": 8,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 18,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Mississippi (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level rests on National Merit: the 2024-25 school profile states that on average 12% of each class are semifinalists, and NMSC's 2027 list shows 8 (the 2027 class size is not published; the Class of 2025 had 66 students). Class of 2025 ACT composite mean 29 (middle 50% 23-33). 2023-24 AP: 120 students, 224 exams, 96% scoring 3+. AP count is tallied from the profile's 2023-24 curriculum list. Enrollment, upper-school enrollment and 8:1 ratio are from the 2024-25 profile (Niche lists 1,031 students, 9:1)."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: AP Calculus AB, AP Calculus BC, AP Statistics. Through the Malone Schools Online Network: Multivariable Calculus, Linear Algebra, Differential Equations (BC Calculus prerequisite)",
+    "via": "online consortium (Malone Schools Online Network); the on-campus ceiling is AP Calculus BC",
+    "source": "https://docs.google.com/document/d/1yj734UNOUgafkJSixoD-0XTtnX5w5ewWP2nr_gjU4vA/edit?usp=sharing"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Middle School math page: courses range from Pre-algebra through Algebra I and II, with honors options including geometry.",
+    "source": "https://www.gosaints.org/academics/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's team list has one volleyball program (5/6, 7/8, JV, Varsity) whose 2026-27 varsity roster and MHSAA schedule are the girls' team; other sports are split into Boys and Girls. MHSAA recognizes volleyball for girls only.",
+    "source": "https://www.gosaints.org/list-of-teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Upper School courses include studio art through AP Studio Art, ceramics, printmaking, three levels of graphic design, technical theatre and theatre performance (competition and musical), three choral ensembles (St. Andrew's Singers, Rhapsody, Encore), band and AP Music Theory; three fine and performing arts credits are required to graduate.",
+    "source": "https://www.gosaints.org/arts/the-arts-at-st-andrews"
+   },
+   "highlights": "Mississippi's only Malone Scholars school; its membership in the Malone Schools Online Network gives students multivariable calculus, linear algebra and differential equations beyond the on-campus AP sequence.",
+   "sources": [
+    {
+     "label": "Tuition & fees 2026-27",
+     "url": "https://www.gosaints.org/admission/tuition-and-fees"
+    },
+    {
+     "label": "School Profile 2024-25 (enrollment, Class of 2025 ACT, National Merit history, AP results, curriculum)",
+     "url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/968/misc/misc_229147.pdf"
+    },
+    {
+     "label": "All acceptances and matriculations, Classes 2020-2024",
+     "url": "https://www.gosaints.org/academics/college-counseling/college-matriculations"
+    },
+    {
+     "label": "NMSC official list of Mississippi semifinalists, 2027 National Merit program (Sept 9, 2026)",
+     "url": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Upper School (math through AP Calculus, online networks)",
+     "url": "https://www.gosaints.org/academics/upper-school"
+    },
+    {
+     "label": "Malone Schools Online Network at St. Andrew's",
+     "url": "https://www.gosaints.org/academics/signature-programs/malone-schools-online-network"
+    },
+    {
+     "label": "MSON Course Catalog 2026-2027",
+     "url": "https://docs.google.com/document/d/1yj734UNOUgafkJSixoD-0XTtnX5w5ewWP2nr_gjU4vA/edit?usp=sharing"
+    },
+    {
+     "label": "Middle School (math sequence)",
+     "url": "https://www.gosaints.org/academics/middle-school"
+    },
+    {
+     "label": "List of teams",
+     "url": "https://www.gosaints.org/list-of-teams"
+    },
+    {
+     "label": "Volleyball - Varsity 2026-27 schedule and roster",
+     "url": "https://www.gosaints.org/athletics?team=236866&fromId=283687&BlockId=6100"
+    },
+    {
+     "label": "The Arts at St. Andrew's",
+     "url": "https://www.gosaints.org/arts/the-arts-at-st-andrews"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Mississippi (Stacker republication, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/mississippi/best-private-high-schools-mississippi"
+    },
+    {
+     "label": "MHSAA 2026-27 Handbook, section 7.6 (volleyball recognized for girls only)",
+     "url": "https://www.misshsaa.com/wp-content/uploads/2026/10/2026-27-MHSAA-Handbook-Final-V7.pdf"
+    }
+   ],
+   "dated": [
+    "hsm",
+    "enrollment",
+    "gradClassSize",
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "tuition",
+     "math",
+     "math8",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "ms-mississippi-school-for-mathematics-and-science",
+   "name": "The Mississippi School for Mathematics and Science",
+   "state": "MS",
+   "city": "Columbus",
+   "metro": null,
+   "website": "https://themsms.org",
+   "control": "public",
+   "kind": "State residential",
+   "religion": null,
+   "grades": "11-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "boarding",
+   "selective": "Statewide application open to any Mississippi sophomore; selection by three review committees on academic record, test scores, STEM interest and activities.",
+   "enrollment": 242,
+   "enrollmentHS": 242,
+   "gradClassSize": 118,
+   "tuition": {
+    "day": 0,
+    "boarding": 1000,
+    "lower": null,
+    "year": "2026-27",
+    "note": "No tuition, application fee or book fees. Because the school is residential, families pay $500 per semester for housing and meals (recorded as $1,000 a year) plus about $200 a year in miscellaneous fees; financial assistance is available."
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": null,
+    "mit": 4,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Counts are from PolarisList's \"Last 4 Years\" figures (Harvard 2, Princeton 2, MIT 4), which it labels by college class 2023-2026; PolarisList does not track Stanford. The school publishes no counts: its 2024-25 profile lists Harvard among colleges attended by 2024 graduates and does not list Stanford or MIT for that class. College classes of 2023-2026 correspond to high school classes of roughly 2019-2022, which is the window shown.",
+    "source": "https://www.polarislist.com/schools/ms/mississippi-school-for-mathematics-and-science-165282"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1380,
+    "actAvg": 28.3,
+    "nationalMerit": {
+     "semifinalists": 8,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Public High School in Mississippi (Niche 2027, via Stacker)",
+    "usNewsRank": "#191 National, #1 in Mississippi (2026-2027)",
+    "text": "Level rests on U.S. News 2026-2027: #191 nationally and #1 in Mississippi. Mean ACT composite 28.3 for juniors tested in spring 2026 (108 students, state report); the school profile gives 28.2 for the Class of 2024. The SAT mean of 1380 is for the Class of 2022, the last data the school received. NMSC's 2027 list shows 8 semifinalists (the school's own release names 9) against roughly 120 seniors. All courses are honors level or above, with dual credit through Mississippi University for Women and Mississippi State; the profile lists AP classes in Physics C (Mechanics and E&M), Biology, Chemistry, Statistics and Calculus, so no single AP course count is recorded. Enrollment (124 juniors, 118 seniors) is from the 2024-25 profile; the 9:1 ratio is Niche's."
+   },
+   "math": {
+    "level": 4,
+    "courses": "Calculus I-III sequence (AP Calculus BC equivalent), Multivariable Calculus, Differential Equations, Linear Algebra, Discrete Mathematics (logic, set theory, formal proof writing), Statistics II, Special Topics in Mathematics",
+    "via": null,
+    "source": "https://themsms.org/wp-content/uploads/2026/04/2026-27-MSMS-Course-Catalog_3_31_26.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school lists its five varsity sports as men's and women's soccer, swimming, cross country, track and tennis (MHSAA Class 1A); volleyball is not among them.",
+    "source": "https://themsms.org/campus-life/athletics/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Fine and performing arts department with Wind Ensemble, Jazz Ensemble and University Chorus (dual credit with MUW), Dramatic Performance, class piano and guitar, songwriting, and studio courses in drawing, painting, sculpture and photography.",
+    "source": "https://themsms.org/wp-content/uploads/2026/04/2026-27-MSMS-Course-Catalog_3_31_26.pdf"
+   },
+   "highlights": "Mississippi's only public residential high school, for juniors and seniors on the Mississippi University for Women campus; math runs through multivariable calculus, differential equations, linear algebra and a proof-based discrete mathematics course.",
+   "sources": [
+    {
+     "label": "MSMS 2024-25 counseling profile (enrollment, ACT/SAT means, colleges attended by 2024 graduates)",
+     "url": "https://themsms.org/wp-content/uploads/2026/08/2024-25-counseling-profile.pdf"
+    },
+    {
+     "label": "Course Catalog 2026-2027",
+     "url": "https://themsms.org/wp-content/uploads/2026/04/2026-27-MSMS-Course-Catalog_3_31_26.pdf"
+    },
+    {
+     "label": "Mathematics department",
+     "url": "https://themsms.org/academics/mathematics-department/"
+    },
+    {
+     "label": "Admissions (no tuition; housing and meal fee)",
+     "url": "https://themsms.org/admissions/"
+    },
+    {
+     "label": "About MSMS",
+     "url": "https://themsms.org/about/"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://themsms.org/campus-life/athletics/"
+    },
+    {
+     "label": "Fine and Performing Arts",
+     "url": "https://themsms.org/academics/fine-and-performing-arts/"
+    },
+    {
+     "label": "MSMS release: semifinalists in the 2027 National Merit program",
+     "url": "https://themsms.org/msms-national-merit-semifinalists-2027/"
+    },
+    {
+     "label": "NMSC official list of Mississippi semifinalists, 2027 National Merit program (Sept 9, 2026)",
+     "url": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Mississippi",
+     "url": "https://www.usnews.com/education/best-high-schools/mississippi/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Mississippi (Stacker republication via AOL, Oct 16, 2026)",
+     "url": "https://www.aol.com/best-public-high-schools-mississippi-150827966.html"
+    },
+    {
+     "label": "PolarisList: MSMS Harvard/Princeton/MIT matriculation",
+     "url": "https://www.polarislist.com/schools/ms/mississippi-school-for-mathematics-and-science-165282"
+    },
+    {
+     "label": "PolarisList: Best high schools in Mississippi",
+     "url": "https://www.polarislist.com/best-high-schools-in-mississippi"
+    },
+    {
+     "label": "MDE 2026 ACT Junior Report (school averages, spring 2026)",
+     "url": "https://mdek12.org/wp-content/uploads/sites/33/2026/11/2026-ACT-Junior-Report.xlsx"
+    }
+   ],
+   "dated": [
+    "enrollment",
+    "gradClassSize",
+    "academics",
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg 28.2 (Class of 2024) updated to 28.3 (juniors, spring 2026, MDE report)",
+     "2026-12-31: window relabelled from college class years to high school class years"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.satAvg",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "ms-madison-central-high-school",
+   "name": "Madison Central High School",
+   "state": "MS",
+   "city": "Madison",
+   "metro": "Jackson",
+   "website": "https://mchs.madison-schools.com",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "10-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned (Madison County School District)",
+   "enrollment": 1260,
+   "enrollmentHS": 1260,
+   "gradClassSize": 433,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school publishes no college matriculation list or counts, and no named source with counts was found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school; no admission rate",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 22.1,
+    "nationalMerit": {
+     "semifinalists": 23,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 21,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Public High School in Mississippi (Niche 2027, via Stacker)",
+    "usNewsRank": "#3,816 National, #18 in Mississippi (2026-2027)",
+    "text": "Level rests on Niche 2027 (#2 public high school in Mississippi, one of two A+ grades). 23 semifinalists on NMSC's 2027 list, the most of any Mississippi school, about 5% of a senior class of 433 (U.S. News 12th grade enrollment, from an earlier year's government data). Average ACT composite 22.1 for juniors tested in spring 2026 (348 students, state report); no average SAT was found. State report card 2025-26: A rating, 91.6% math proficiency, 97.1% graduation rate. AP count is from the school's AP course page; the 13:1 ratio is Niche's; enrollment is the U.S. News / GreatSchools figure."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus, Calculus; dual-credit College Algebra through Holmes Community College",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1769550565/madisonschoolscom/tvo9scszfgiwflilx5na/2026-27HSCourseDescriptionBook.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's athletics site lists volleyball as a girls' sport only, while basketball, bowling, cross country, golf, powerlifting, soccer, swimming and tennis each have boys' and girls' teams. MHSAA recognizes volleyball for girls only.",
+    "source": "https://www.mcbigblue.com/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "The district high school course book lists band, choral music, Theatre I-IV and Theatre Production, visual arts through Visual Arts IV, media arts, AP Art History and AP Music Theory; the school lists AP Studio Art 2-D and 3-D.",
+    "source": "https://resources.finalsite.net/images/v1769550565/madisonschoolscom/tvo9scszfgiwflilx5na/2026-27HSCourseDescriptionBook.pdf"
+   },
+   "highlights": "Grades 10-12 only; led Mississippi with 23 National Merit semifinalists in the 2027 program and runs a Project Lead The Way Academy of Engineering.",
+   "sources": [
+    {
+     "label": "AP courses at MCHS",
+     "url": "https://mchs.madison-schools.com/about-us/student-services/ap-dual-credit-course-info/ap-courses"
+    },
+    {
+     "label": "Dual credit courses (Holmes Community College)",
+     "url": "https://mchs.madison-schools.com/about-us/student-services/ap-dual-credit-course-info/dual-credit-courses"
+    },
+    {
+     "label": "Madison County Schools 2026-27 High School Course Description Book",
+     "url": "https://resources.finalsite.net/images/v1769550565/madisonschoolscom/tvo9scszfgiwflilx5na/2026-27HSCourseDescriptionBook.pdf"
+    },
+    {
+     "label": "Course description books and choice sheets",
+     "url": "https://www.madison-schools.com/departments/curriculum/choice-sheets"
+    },
+    {
+     "label": "Madison Central athletics (sports list)",
+     "url": "https://www.mcbigblue.com/"
+    },
+    {
+     "label": "MDE School Report Card 2025-26",
+     "url": "https://msrc.mdek12.org/pdf/ESSASchoolReportCardPdf?EntityID=4500-036&SchoolYear=2025"
+    },
+    {
+     "label": "GreatSchools: Madison Central High School (grades 10-12, 1,260 students)",
+     "url": "https://www.greatschools.org/mississippi/madison/606-Madison-Central-High-School/"
+    },
+    {
+     "label": "NMSC official list of Mississippi semifinalists, 2027 National Merit program (Sept 9, 2026)",
+     "url": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Mississippi",
+     "url": "https://www.usnews.com/education/best-high-schools/mississippi/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Mississippi (Stacker republication via AOL, Oct 16, 2026)",
+     "url": "https://www.aol.com/best-public-high-schools-mississippi-150827966.html"
+    },
+    {
+     "label": "MHSAA 2026-27 Handbook, section 7.6 (volleyball recognized for girls only)",
+     "url": "https://www.misshsaa.com/wp-content/uploads/2026/10/2026-27-MHSAA-Handbook-Final-V7.pdf"
+    },
+    {
+     "label": "MDE 2026 ACT Junior Report (school averages, spring 2026)",
+     "url": "https://mdek12.org/wp-content/uploads/sites/33/2026/11/2026-ACT-Junior-Report.xlsx"
+    },
+    {
+     "label": "U.S. News school page (12th grade enrollment)",
+     "url": "https://www.usnews.com/education/best-high-schools/mississippi/districts/madison-county-school-district/madison-central-high-school-11351"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg filled: 22.1 (juniors, spring 2026, MDE report); level unchanged, rests on Niche state rank",
+     "gradClassSize filled: 433 (12th grade enrollment, U.S. News)"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "ms-oxford-high-school",
+   "name": "Oxford High School",
+   "state": "MS",
+   "city": "Oxford",
+   "metro": null,
+   "website": "https://ohs.oxfordsd.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned (Oxford School District)",
+   "enrollment": 1293,
+   "enrollmentHS": 1293,
+   "gradClassSize": 337,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": 2,
+    "stanford": null,
+    "mit": 1,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "Counts are from PolarisList's \"Last 4 Years\" figures (Harvard 2, Princeton 1, MIT 1), which it labels by college class 2023-2026; PolarisList does not track Stanford. The school's own profile publishes no college list. College classes of 2023-2026 correspond to high school classes of roughly 2019-2022, which is the window shown.",
+    "source": "https://www.polarislist.com/schools/ms/oxford-high-school-166844"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school; no admission rate",
+    "source": null
+   },
+   "academics": {
+    "level": 1,
+    "satAvg": null,
+    "actAvg": 20.8,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 20,
+    "nicheGrade": "A",
+    "nicheRank": "#17 Best Public High School in Mississippi (Niche 2027, via Stacker)",
+    "usNewsRank": "#3,462 National, #15 in Mississippi (2026-2027)",
+    "text": "Level rests on the average ACT composite of 20.8 for all juniors tested in spring 2026 (320 students, state report), below the rubric's 25 cutoff; the school is outside the rubric's ranking bands (Niche #17 in Mississippi, U.S. News #15 in state). No average SAT was found. What the 2025-26 profile does report: 20 AP courses, 344 AP students taking 670 exams with 89.87% scoring 3 or higher, 53 seniors with a 30+ ACT, and 2 National Merit Finalists. NMSC's 2027 list shows 7 semifinalists. The 15:1 ratio is Niche's."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus; dual-enrollment College Algebra and College Trigonometry",
+    "via": null,
+    "source": "https://ohs.oxfordsd.org/academics/math-pathways"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the school's activities list has a single OHS Volleyball program, while basketball and soccer are each listed separately for boys and girls. MHSAA recognizes volleyball for girls only.",
+    "source": "https://ohs.oxfordsd.org/arts-and-activities/activities-at-ohs"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (marching, winter guard and percussion), choir, orchestra and theatre programs; AP 2-D Art and AP Music Theory.",
+    "source": "https://ohs.oxfordsd.org/arts-and-activities/activities-at-ohs"
+   },
+   "highlights": "Public high school in the University of Mississippi's home town; PolarisList counts 2 Harvard, 1 Princeton and 1 MIT matriculants over its last four years.",
+   "sources": [
+    {
+     "label": "Oxford High School Profile 2025-26",
+     "url": "https://resources.finalsite.net/images/v1790093968/oxfordsdorg/m5rmjbcagttcav39fhna/Oxford-High-School-Profile-25-26.pdf"
+    },
+    {
+     "label": "School profile page",
+     "url": "https://ohs.oxfordsd.org/academics/ohs-counseling-office/school-profile"
+    },
+    {
+     "label": "Math pathways",
+     "url": "https://ohs.oxfordsd.org/academics/math-pathways"
+    },
+    {
+     "label": "A.P. courses",
+     "url": "https://ohs.oxfordsd.org/academics/ap-courses"
+    },
+    {
+     "label": "Activities at OHS (sports and arts list)",
+     "url": "https://ohs.oxfordsd.org/arts-and-activities/activities-at-ohs"
+    },
+    {
+     "label": "NMSC official list of Mississippi semifinalists, 2027 National Merit program (Sept 9, 2026)",
+     "url": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Mississippi",
+     "url": "https://www.usnews.com/education/best-high-schools/mississippi/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Mississippi (Stacker republication via AOL, Oct 16, 2026)",
+     "url": "https://www.aol.com/best-public-high-schools-mississippi-150827966.html"
+    },
+    {
+     "label": "MHSAA 2026-27 Handbook, section 7.6 (volleyball recognized for girls only)",
+     "url": "https://www.misshsaa.com/wp-content/uploads/2026/10/2026-27-MHSAA-Handbook-Final-V7.pdf"
+    },
+    {
+     "label": "PolarisList: Oxford High School Harvard/Princeton/MIT matriculation",
+     "url": "https://www.polarislist.com/schools/ms/oxford-high-school-166844"
+    },
+    {
+     "label": "MDE 2026 ACT Junior Report (school averages, spring 2026)",
+     "url": "https://mdek12.org/wp-content/uploads/sites/33/2026/11/2026-ACT-Junior-Report.xlsx"
+    },
+    {
+     "label": "U.S. News school page (12th grade enrollment)",
+     "url": "https://www.usnews.com/education/best-high-schools/mississippi/districts/oxford-school-district/oxford-high-school-11383"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg filled: 20.8 (juniors, spring 2026, MDE report)",
+     "academics.level null -> 1 per rubric (ACT below 25, no ranking criterion met)",
+     "gradClassSize filled: 337 (12th grade enrollment, U.S. News)",
+     "2026-12-31: window relabelled from college class years to high school class years"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "ms-ocean-springs-high-school",
+   "name": "Ocean Springs High School",
+   "state": "MS",
+   "city": "Ocean Springs",
+   "metro": "Mississippi Gulf Coast",
+   "website": "https://oshs.ossdms.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned (Ocean Springs School District); the IB Diploma Programme is open to motivated 11th and 12th graders",
+   "enrollment": 1857,
+   "enrollmentHS": 1857,
+   "gradClassSize": 459,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2025-26 school profile publishes no college matriculation list, and no named source with counts was found.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school; no admission rate",
+    "source": null
+   },
+   "academics": {
+    "level": 1,
+    "satAvg": null,
+    "actAvg": 20.5,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": 19,
+    "nicheGrade": "A",
+    "nicheRank": "#14 Best Public High School in Mississippi (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,050 National, #2 in Mississippi (2026-2027)",
+    "text": "Level rests on the average ACT composite of 20.5 for all juniors tested in spring 2026 (411 students, state report), below the rubric's 25 cutoff; the school is outside the rubric's ranking bands (U.S. News #1,050 nationally and #2 in Mississippi; Niche #14 in state). No average SAT was found. The 2025-26 profile lists 19 AP and 15 IB courses, AP Capstone, 1,141 AP exams taken by 516 students in 2025, and an IB Diploma Programme in which 27 of 28 seniors earned the diploma in 2025. NMSC's 2027 list shows 9 semifinalists in a senior class of 459. The 16:1 ratio is Niche's."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, AP Precalculus, IB Mathematics: Analysis and Approaches SL; dual-credit College Algebra and Statistics",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1tF4Dq9S7fJ9mm7PgdEF8dkT4FMO00WRX/view?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the district's coaches directory lists a single Varsity Volleyball program, while basketball and soccer have separate boys' and girls' teams. MHSAA recognizes volleyball for girls only.",
+    "source": "https://www.ossdms.org/discoverossd/departments/athletics/athletic-coaches-directory"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Course guide lists theatre (Introduction through Theatre 3, Theatre Production, Musical Theatre), marching, concert and technique bands with color guard, Chamber and Concert Choir, dance team and IB Visual Arts.",
+    "source": "https://drive.google.com/file/d/1tF4Dq9S7fJ9mm7PgdEF8dkT4FMO00WRX/view?usp=sharing"
+   },
+   "highlights": "Offers both AP Capstone and the IB Diploma Programme; U.S. News ranks it second in Mississippi behind MSMS.",
+   "sources": [
+    {
+     "label": "OSHS School Profile 2025-2026",
+     "url": "https://drive.google.com/file/d/1X9fOBNbePWZ5YbXRABTcL3gN0jKE5U8X/view?usp=drive_link"
+    },
+    {
+     "label": "Greyhound Guide 2026-2027 (course catalog)",
+     "url": "https://drive.google.com/file/d/1tF4Dq9S7fJ9mm7PgdEF8dkT4FMO00WRX/view?usp=sharing"
+    },
+    {
+     "label": "Counselors' Corner (profile and course guide links)",
+     "url": "https://oshs.ossdms.org/student-hub/counselorscorner"
+    },
+    {
+     "label": "International Baccalaureate Programme",
+     "url": "https://oshs.ossdms.org/staff-hub-clone/ib"
+    },
+    {
+     "label": "About OSHS",
+     "url": "https://oshs.ossdms.org/discoveroshs"
+    },
+    {
+     "label": "OSSD athletic coaches directory (sports list)",
+     "url": "https://www.ossdms.org/discoverossd/departments/athletics/athletic-coaches-directory"
+    },
+    {
+     "label": "NMSC official list of Mississippi semifinalists, 2027 National Merit program (Sept 9, 2026)",
+     "url": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Mississippi",
+     "url": "https://www.usnews.com/education/best-high-schools/mississippi/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Mississippi (Stacker republication via AOL, Oct 16, 2026)",
+     "url": "https://www.aol.com/best-public-high-schools-mississippi-150827966.html"
+    },
+    {
+     "label": "MHSAA 2026-27 Handbook, section 7.6 (volleyball recognized for girls only)",
+     "url": "https://www.misshsaa.com/wp-content/uploads/2026/10/2026-27-MHSAA-Handbook-Final-V7.pdf"
+    },
+    {
+     "label": "MDE 2026 ACT Junior Report (school averages, spring 2026)",
+     "url": "https://mdek12.org/wp-content/uploads/sites/33/2026/11/2026-ACT-Junior-Report.xlsx"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg filled: 20.5 (juniors, spring 2026, MDE report)",
+     "academics.level null -> 1 per rubric (ACT below 25, no ranking criterion met)"
+    ],
+    "confirmed": [
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "ms-lewisburg-high-school",
+   "name": "Lewisburg High School",
+   "state": "MS",
+   "city": "Olive Branch",
+   "metro": "Memphis",
+   "website": "https://lhs.desotocountyschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned (DeSoto County School District)",
+   "enrollment": 1329,
+   "enrollmentHS": 1329,
+   "gradClassSize": 298,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No college matriculation list or counts found; the school's website could not be opened directly (bot wall) and only an archived page was readable.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school; no admission rate",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 21.6,
+    "nationalMerit": {
+     "semifinalists": 8,
+     "year": 2027,
+     "source": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#5 Best Public High School in Mississippi (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,545 National, #3 in Mississippi (2026-2027)",
+    "text": "Level rests on Niche 2027 (#5 public high school in Mississippi). U.S. News 2026-2027 ranks it #3 in Mississippi and #1,545 nationally with a 100% graduation rate. NMSC's 2027 list shows 8 semifinalists. Average ACT composite 21.6 for juniors tested in spring 2026 (335 students, state report). No average SAT, AP course count or school profile could be found: the school and district websites sit behind a bot wall. Enrollment is the U.S. News figure; the 16:1 ratio is Niche's."
+   },
+   "math": {
+    "level": null,
+    "courses": null,
+    "via": null,
+    "source": null
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball found: the school site's athletics menu (archived June 2026) lists a single Volleyball page alongside separate Boys Basketball, Girls Basketball and Boys Soccer pages. MHSAA recognizes volleyball for girls only.",
+    "source": "https://web.archive.org/web/20260618013756/https://lhs.desotocountyschools.org/o/lhs/page/counselors-corner"
+   },
+   "arts": {
+    "level": 2,
+    "text": "The school site's menu (archived June 2026) lists Band and Theatre under Fine Arts plus Choir, Thespian Society and Art Club; no course catalog could be opened to confirm visual arts classes.",
+    "source": "https://web.archive.org/web/20260618013756/https://lhs.desotocountyschools.org/o/lhs/page/counselors-corner"
+   },
+   "highlights": "DeSoto County public school in the Memphis suburbs; ranked third in Mississippi by U.S. News for 2026-2027.",
+   "sources": [
+    {
+     "label": "Lewisburg High School Counselor's Corner and site menu (Wayback Machine snapshot, June 18, 2026)",
+     "url": "https://web.archive.org/web/20260618013756/https://lhs.desotocountyschools.org/o/lhs/page/counselors-corner"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in Mississippi",
+     "url": "https://www.usnews.com/education/best-high-schools/mississippi/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Mississippi (Stacker republication via AOL, Oct 16, 2026)",
+     "url": "https://www.aol.com/best-public-high-schools-mississippi-150827966.html"
+    },
+    {
+     "label": "NMSC official list of Mississippi semifinalists, 2027 National Merit program (Sept 9, 2026)",
+     "url": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "MHSAA 2026-27 Handbook, section 7.6 (volleyball recognized for girls only)",
+     "url": "https://www.misshsaa.com/wp-content/uploads/2026/10/2026-27-MHSAA-Handbook-Final-V7.pdf"
+    },
+    {
+     "label": "MDE 2026 ACT Junior Report (school averages, spring 2026)",
+     "url": "https://mdek12.org/wp-content/uploads/sites/33/2026/11/2026-ACT-Junior-Report.xlsx"
+    },
+    {
+     "label": "U.S. News school page (12th grade enrollment)",
+     "url": "https://www.usnews.com/education/best-high-schools/mississippi/districts/desoto-county-school-district/lewisburg-high-school-11255"
+    }
+   ],
+   "dated": [],
+   "confidence": "low",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.actAvg filled: 21.6 (juniors, spring 2026, MDE report); level unchanged, rests on Niche state rank",
+     "gradClassSize filled: 298 (12th grade enrollment, U.S. News)"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "tuition",
+     "volleyball",
+     "arts",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "enrollment"
+    ]
+   }
+  },
+  {
+   "id": "ms-jackson-preparatory-school",
+   "name": "Jackson Preparatory School",
+   "state": "MS",
+   "city": "Flowood",
+   "metro": "Jackson",
+   "website": "https://www.jacksonprep.net",
+   "control": "private",
+   "kind": "Independent",
+   "religion": "Christian",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 995,
+   "enrollmentHS": null,
+   "gradClassSize": 104,
+   "tuition": {
+    "day": 18909,
+    "boarding": null,
+    "lower": 10392,
+    "year": "2027-28",
+    "note": "The school's tuition page now posts 2027-28 rates: grades 8-12 $18,909, grades 5-7 $15,453, grades 1-4 $12,790, kindergarten $10,392 (recorded as the lower figure), PreK-3/PreK-4 $8,380. Additional $750 enrollment fee and $500 educational tools fee per student, plus a one-time $1,500 family foundation membership."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 1,
+    "mit": 0,
+    "window": "2021-26",
+    "years": 6,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "No counts published. The 2026-27 school profile lists every college that admitted Prep students between 2021 and 2026, with bold marking where students enrolled: Stanford is bold (recorded as at least 1); Harvard and MIT do not appear on the list at all. The college counseling page calls the profile's list comprehensive.",
+    "source": "https://resources.finalsite.net/images/v1789741044/jacksonprepnet/dk60selgsadgv4dvbn4f/SCHOOLPROFILE-JacksonPrep2026-2027.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 10,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1789741044/jacksonprepnet/dk60selgsadgv4dvbn4f/SCHOOLPROFILE-JacksonPrep2026-2027.pdf"
+    },
+    "apCount": 15,
+    "nicheGrade": "A",
+    "nicheRank": "#6 Best Private High School in Mississippi (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level rests on Niche 2027 (#6 private high school in Mississippi). The 2026-27 profile gives no ACT mean, only the Class of 2026 middle 50% (composite 22-30). National Merit semifinalists were 3 of 104 in the Class of 2027 and 8 of 109 in the Class of 2026. In May 2026, 106 students took 234 AP exams in 20 subjects, 94% scoring 3 or higher. AP count is tallied from the profile's course list; the 10:1 ratio is Niche's (Niche lists 886 students, the profile 995)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Applied Calculus, Honors Pre-Calculus",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1789741044/jacksonprepnet/dk60selgsadgv4dvbn4f/SCHOOLPROFILE-JacksonPrep2026-2027.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "The middle school page says students can apply for accelerated math in 7th grade and honors math in 8th grade, but does not name the 8th-grade courses.",
+    "source": "https://www.jacksonprep.net/academics/middle-school"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the 2026-27 school profile lists 10 boys' sports (archery, baseball, basketball, cross country, football, golf, soccer, swimming, tennis, track) and puts volleyball among the 11 girls' sports. Prep competes in the MAIS.",
+    "source": "https://resources.finalsite.net/images/v1789741044/jacksonprepnet/dk60selgsadgv4dvbn4f/SCHOOLPROFILE-JacksonPrep2026-2027.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, upper and middle school show choirs (Reveillon and Fusion), theatre, music theory and a wide studio program (drawing, painting, pottery, glass design, fiber arts, digital photography, graphic design, AP Art); the campus includes the Centre for Arts and Leadership.",
+    "source": "https://resources.finalsite.net/images/v1789741044/jacksonprepnet/dk60selgsadgv4dvbn4f/SCHOOLPROFILE-JacksonPrep2026-2027.pdf"
+   },
+   "highlights": "PreK-3 through grade 12 day school on a 90-acre campus in Flowood with a Classical Heritage program in Latin and Greek; Stanford is among the colleges where recent graduates enrolled.",
+   "sources": [
+    {
+     "label": "Jackson Prep School Profile 2026-2027",
+     "url": "https://resources.finalsite.net/images/v1789741044/jacksonprepnet/dk60selgsadgv4dvbn4f/SCHOOLPROFILE-JacksonPrep2026-2027.pdf"
+    },
+    {
+     "label": "Tuition and financial aid",
+     "url": "https://www.jacksonprep.net/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.jacksonprep.net/academics/college-counseling"
+    },
+    {
+     "label": "Upper School",
+     "url": "https://www.jacksonprep.net/academics/upper-school"
+    },
+    {
+     "label": "Middle School",
+     "url": "https://www.jacksonprep.net/academics/middle-school"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.jacksonprep.net/arts"
+    },
+    {
+     "label": "About Jackson Prep",
+     "url": "https://www.jacksonprep.net/about"
+    },
+    {
+     "label": "NMSC official list of Mississippi semifinalists, 2027 National Merit program (Sept 9, 2026)",
+     "url": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Mississippi (Stacker republication, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/mississippi/best-private-high-schools-mississippi"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math8.text corrected: page does mention accelerated 7th and honors 8th grade math (level stays null, courses not named)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "tuition",
+     "math",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  },
+  {
+   "id": "ms-jackson-academy",
+   "name": "Jackson Academy",
+   "state": "MS",
+   "city": "Jackson",
+   "metro": "Jackson",
+   "website": "https://jacksonacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1260,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 18660,
+    "boarding": null,
+    "lower": 11160,
+    "year": "2026-27",
+    "note": "Grades 9-12 $18,660; grades 6-8 $15,900; grade 5 $14,640; grades 1-4 $13,320; full-day kindergarten $11,160 (recorded as the lower figure); K4 full day $9,960; K3/K4 half day $6,540. A one-time $1,500 family membership is required for grades 5-12."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No counts and no time window are published, so nothing is recorded. The school's Post-Secondary Schools page lists Harvard, Stanford and MIT among colleges to which JA students \"have applied and been accepted\", without years, counts or any indication of enrollment.",
+    "source": "https://jacksonacademy.org/academics/upper-school/colleges/"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 2,
+     "year": 2027,
+     "source": "https://jacksonacademy.org/seniors-named-2027-national-merit-semifinalists/"
+    },
+    "apCount": 15,
+    "nicheGrade": "A",
+    "nicheRank": "#3 Best Private High School in Mississippi (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level rests on Niche 2027 (#3 private high school in Mississippi). The school publishes no average ACT or SAT and no school profile was found. Two National Merit semifinalists in the 2027 program; one of four Mississippi schools with a Cum Laude Society chapter, per the school. On the College Board AP School Honor Roll for 2024-25 with 15 AP courses and a sixteenth being added; 140 students took 287 AP exams with an 86% pass rate. Enrollment and the 7:1 ratio are Niche's figures."
+   },
+   "math": {
+    "level": null,
+    "courses": "AP Precalculus, AP Calculus (the school does not say whether AB or BC), AP Statistics",
+    "via": null,
+    "source": "https://jacksonacademy.org/college-board-recognizes-ja-for-ap-program-excellence/"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Middle School curriculum chart: Math 6, Pre-Algebra in 7th, and Introduction to Algebra or Honors Algebra 1 in 8th.",
+    "source": "https://jacksonacademy.org/academics/middle-school/curriculum/"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "No boys' volleyball: the athletics site's varsity boys' teams are archery, baseball, basketball, cross country, football, golf, soccer, tennis and track; Varsity Volleyball is listed under girls' teams only.",
+    "source": "https://goraiders.org/api/get_teams.php?level=varsity&gender=boys"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Marching and concert band, competitive show choir, theatre (fall musical, competition one-act and spring play), visual arts with AP 2-D Art and Design and AP Drawing; a 30,000-square-foot Performing Arts Center with an 800-seat hall and black box theatre.",
+    "source": "https://jacksonacademy.org/arts-music/"
+   },
+   "highlights": "Independent day school in Jackson with a Cum Laude Society chapter and AP Capstone; its upper school course catalog sits behind a login, so the math ceiling beyond AP Calculus could not be confirmed.",
+   "sources": [
+    {
+     "label": "Tuition 2026-2027",
+     "url": "https://jacksonacademy.org/admissions/tuition/"
+    },
+    {
+     "label": "Post-secondary schools (acceptance list)",
+     "url": "https://jacksonacademy.org/academics/upper-school/colleges/"
+    },
+    {
+     "label": "College Board recognizes JA for AP program excellence (AP course list)",
+     "url": "https://jacksonacademy.org/college-board-recognizes-ja-for-ap-program-excellence/"
+    },
+    {
+     "label": "Seniors named 2027 National Merit semifinalists",
+     "url": "https://jacksonacademy.org/seniors-named-2027-national-merit-semifinalists/"
+    },
+    {
+     "label": "Upper School",
+     "url": "https://jacksonacademy.org/academics/upper-school/"
+    },
+    {
+     "label": "Middle School curriculum",
+     "url": "https://jacksonacademy.org/academics/middle-school/curriculum/"
+    },
+    {
+     "label": "JA athletics site (team lists)",
+     "url": "https://goraiders.org/"
+    },
+    {
+     "label": "Arts & Music",
+     "url": "https://jacksonacademy.org/arts-music/"
+    },
+    {
+     "label": "About JA",
+     "url": "https://jacksonacademy.org/about-ja/"
+    },
+    {
+     "label": "NMSC official list of Mississippi semifinalists, 2027 National Merit program (Sept 9, 2026)",
+     "url": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Mississippi (Stacker republication, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/mississippi/best-private-high-schools-mississippi"
+    },
+    {
+     "label": "JA varsity boys team list",
+     "url": "https://goraiders.org/api/get_teams.php?level=varsity&gender=boys"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "volleyball.source now points to the site's varsity boys team list (the home page does not show it)"
+    ],
+    "confirmed": [
+     "hsm (no counts or years published)",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "tuition",
+     "math.courses",
+     "math8",
+     "volleyball",
+     "arts",
+     "enrollment",
+     "studentTeacherRatio",
+     "grades",
+     "gender",
+     "boarding",
+     "hasHS",
+     "hasMS",
+     "hasES"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+  "state": "MS",
+  "target": 8,
+  "schools": [
+    {
+      "name": "St. Andrew's Episcopal School",
+      "city": "Ridgeland",
+      "control": "private",
+      "why": "Coed PK-12 Episcopal day school. Niche 2027 #1 private high school in Mississippi, the only A+ on the list (Stacker, Sep 29, 2026). NMSC's official 2027 Mississippi semifinalist list shows 8 St. Andrew's semifinalists, the most of any private school in the state; the school's own release reported 14 in the Class of 2025, which a local paper put at 21% of a 66-member senior class. The school's 'Acceptances and Matriculations, Classes 2020-2024' page lists Harvard, Stanford, Yale, Duke and Columbia as matriculations (no counts; MIT not listed). Private School Review lists average ACT 30, highest among Mississippi private high schools. PolarisList ranks it #3 in Mississippi."
+    },
+    {
+      "name": "The Mississippi School for Mathematics and Science",
+      "city": "Columbus",
+      "control": "public",
+      "why": "State residential public school for grades 11-12 on the Mississippi University for Women campus, admission by application. Niche 2027 #1 public high school in Mississippi, A+ (Stacker/AOL, Oct 16, 2026); US News 2023-24 #1 in Mississippi and #144 nationally (Sun Herald, Sep 2023). School's 2024-25 profile: 118 seniors, Class of 2024 mean ACT 28.2, and Harvard, Yale, Columbia, Duke, Carnegie Mellon, Harvey Mudd and Rice among colleges attended by 2024 graduates; course list includes Calculus III. National Merit semifinalists: 16 (2026 program) and 13 (2025 program) per the school; 8 on NMSC's 2027 list (the school's release says 9). PolarisList ranks it #1 in Mississippi for elite-college placement."
+    },
+    {
+      "name": "Madison Central High School",
+      "city": "Madison",
+      "control": "public",
+      "why": "Zoned district public school (Madison County). NMSC's official 2027 list shows 23 Madison Central semifinalists, by far the most of any school in Mississippi (145 statewide); the 2024 list showed 16, also the state high. Niche 2027 #2 public high school in Mississippi, one of two A+ grades (Stacker/AOL). PolarisList #5 in Mississippi. US News 2024: #10 in Mississippi."
+    },
+    {
+      "name": "Oxford High School",
+      "city": "Oxford",
+      "control": "public",
+      "why": "Zoned district public school in the University of Mississippi's home town. PolarisList ranks it #2 in Mississippi for Harvard/Princeton/MIT placement (counts not shown on the page). NMSC lists: 7 semifinalists in the 2027 program, 8 in the 2024 program; Oxford Eagle reported 3 in the 2025 program. Niche 2027 #17 public high school in Mississippi (grade A). US News 2023-24: #11 in Mississippi."
+    },
+    {
+      "name": "Ocean Springs High School",
+      "city": "Ocean Springs",
+      "control": "public",
+      "why": "Zoned district public school on the Gulf Coast. US News 2024: #1 in Mississippi and #682 nationally (Clarion Ledger / Sun Herald, Apr 2024); #2 in the 2023-24 edition behind MSMS. NMSC's 2027 list shows 9 semifinalists, second most in the state. Niche 2027 #14 public high school in Mississippi (grade A)."
+    },
+    {
+      "name": "Lewisburg High School",
+      "city": "Olive Branch",
+      "control": "public",
+      "why": "Zoned district public school (DeSoto County, Memphis suburbs). US News 2024: #2 in Mississippi and #1,464 nationally; #3 in the 2023-24 edition. Niche 2027 #5 public high school in Mississippi (grade A). NMSC lists: at least 8 semifinalists in the 2027 program (a column break in the PDF leaves two more names ambiguous between Lewisburg and Hernando) and 9 in the 2024 program."
+    },
+    {
+      "name": "Jackson Preparatory School",
+      "city": "Flowood",
+      "control": "private",
+      "why": "Coed PK-12 independent day school. Niche 2027 #6 private high school in Mississippi, grade A (Stacker). PolarisList #10 in Mississippi, the only private school on that list besides St. Andrew's. NMSC lists: 3 semifinalists in the 2027 program, at least 3 in the 2024 program (PDF column order leaves two further names ambiguous). Homes.com lists average ACT 29 and SAT 1260 (third-party figure, not from the school)."
+    },
+    {
+      "name": "Jackson Academy",
+      "city": "Jackson",
+      "control": "private",
+      "why": "Coed PK-12 independent day school. Niche 2027 #3 private high school in Mississippi, grade A (Stacker). Two semifinalists in the 2027 National Merit program (NMSC list and school release), 4 in the 2024 program; the school's release notes it is one of four Mississippi schools with a Cum Laude Society chapter. Third-party average ACT figures disagree (26 on Private School Review, 28 on Homes.com). Chosen over Sacred Heart (Hattiesburg), Niche #2 private, which has no 2027 semifinalists and a listed ACT of 25."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Not sanctioned by the Mississippi High School Activities Association (MHSAA)",
+    "since": null,
+    "season": null,
+    "note": "The 2026-27 MHSAA Handbook, section 7.6.1, lists the sports recognized for boys (basketball, football, baseball, golf, cross country, track, tennis, soccer, swimming, bowling, powerlifting, archery, wrestling) and volleyball is not among them; section 7.6.2 recognizes 'girls' volleyball', and the rules table reads 'Volleyball (Girls)'. MHSAA volleyball is a girls' fall sport with seven state championships (1A-7A) held in mid-October. No boys' volleyball championship, emerging-sport status or club league was found. The private-school association (MAIS) sponsors volleyball, but no boys' division was found; its own sports list was not opened, so that is unconfirmed. St. Andrew's Episcopal's team list shows volleyball as a fall sport with no boys' team labeled.",
+    "source": "https://www.misshsaa.com/wp-content/uploads/2026/10/2026-27-MHSAA-Handbook-Final-V7.pdf"
+  },
+  "listSources": [
+    { "label": "Stacker: Best private high schools in Mississippi (Niche 2027 rankings, Sep 29, 2026)", "url": "https://stacker.com/stories/mississippi/best-private-high-schools-mississippi" },
+    { "label": "Stacker via AOL: Best public high schools in Mississippi (Niche 2027 rankings, Oct 16, 2026)", "url": "https://www.aol.com/best-public-high-schools-mississippi-150827966.html" },
+    { "label": "NMSC official list: Mississippi semifinalists, 2027 National Merit Scholarship Program (hosted by digitalpsat.org)", "url": "https://www.digitalpsat.org/pdf/27-MS-Semifinalists-NatlMeritProgram.pdf" },
+    { "label": "NMSC official list: Mississippi semifinalists, 2024 program (hosted by Piqosity)", "url": "https://piqosity.com/wp-content/uploads/2023/09/Mississippi-NMSF-2324.pdf" },
+    { "label": "Piqosity: Mississippi National Merit Semifinalists 2024-2025", "url": "https://www.piqosity.com/?p=13914" },
+    { "label": "Clarion Ledger via Yahoo: US News 2024 Mississippi rankings (Apr 29, 2024)", "url": "https://www.yahoo.com/news/see-mississippi-high-school-earned-093358125.html" },
+    { "label": "Sun Herald via Yahoo: US News 2023-24 top 20 in Mississippi (Sep 5, 2023)", "url": "https://ca.news.yahoo.com/8-mississippi-coast-high-schools-120000229.html" },
+    { "label": "PolarisList: Best high schools in Mississippi (matriculation data 2015-2026)", "url": "https://www.polarislist.com/best-high-schools-in-mississippi" },
+    { "label": "St. Andrew's Episcopal: acceptances and matriculations, Classes 2020-2024", "url": "https://www.gosaints.org/academics/college-counseling/college-matriculations" },
+    { "label": "St. Andrew's Episcopal: 14 National Merit semifinalists, Class of 2025", "url": "https://www.gosaints.org/news-detail?pk=1523789" },
+    { "label": "MSMS 2024-25 counseling profile", "url": "https://themsms.org/wp-content/uploads/2026/08/2024-25-counseling-profile.pdf" },
+    { "label": "MSMS: 16 semifinalists, 2026 National Merit program (Sep 12, 2025)", "url": "https://themsms.org/msms-national-merit-semifinalists-2026/" },
+    { "label": "MSMS: 9 semifinalists, 2027 National Merit program (Sep 24, 2026)", "url": "https://themsms.org/msms-national-merit-semifinalists-2027/" },
+    { "label": "Oxford Eagle: Oxford High semifinalists, 2025 program (Sep 17, 2024)", "url": "https://oxfordeagle.com/?p=157206" },
+    { "label": "Jackson Academy: seniors named 2027 National Merit semifinalists", "url": "https://jacksonacademy.org/seniors-named-2027-national-merit-semifinalists/" },
+    { "label": "Private School Review: Mississippi private high school ACT averages (2026-27)", "url": "https://privateschoolreview.com/act-score-stats/mississippi/high" },
+    { "label": "MHSAA 2026-27 Handbook (sport recognition, section 7.6)", "url": "https://www.misshsaa.com/wp-content/uploads/2026/10/2026-27-MHSAA-Handbook-Final-V7.pdf" }
+  ]
+}
