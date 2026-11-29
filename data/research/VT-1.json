@@ -1,0 +1,1233 @@
+{
+ "state": "VT",
+ "part": 1,
+ "schools": [
+  {
+   "id": "vt-st-johnsbury-academy",
+   "name": "St. Johnsbury Academy",
+   "state": "VT",
+   "city": "St. Johnsbury",
+   "metro": null,
+   "website": "https://stjacademy.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12, PG",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 907,
+   "enrollmentHS": 907,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 25635,
+    "boarding": 74155,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Good Neighbor boarding tuition for Vermont, New Hampshire and Quebec residents is $45,950. Most day students come from sending towns that pay tuition on their behalf. Extra fees for ESL or Guided Studies."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": 1,
+    "window": "2026",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's college counseling page lists MIT among the colleges the Class of 2026 is attending (no counts, so recorded as at least 1). Harvard and Stanford are not on that class list, but it does not claim to be complete, so they are left null. Its 'representative' five-year enrollment list includes Harvard and MIT but not Stanford, again without counts. PolarisList (via Burlington Free Press) reported 0 Harvard, 0 MIT and 1 Princeton enrollee from the class of 2024.",
+    "source": "https://stjacademy.org/academic-opportunities-excellence/guidance-and-college-counseling/"
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 8,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published; rolling admission for boarders, town-tuitioned day students.",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2027,
+     "source": "https://stjacademy.org/seniors-named-semifinalists-in-the-72nd-annual-national-merit-scholarship-program/"
+    },
+    "apCount": 30,
+    "nicheGrade": "A",
+    "nicheRank": "#9 Best Private High School in Vermont (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#9 private high school in Vermont, 2027 list, grade A). Seven National Merit semifinalists in the class of 2027, the most of any Vermont high school and 27% of the state total per the school (six in the class of 2026). School pages cite 30 to 31 AP courses and the AP Capstone Diploma. No school-published SAT or ACT average was found."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Multivariable Calculus, Linear Algebra",
+    "via": null,
+    "source": "https://stjacademy.org/wp-content/uploads/2026/01/Course-Bulletin.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's fall teams page lists girls' volleyball only; no boys' volleyball team. St. Johnsbury does not appear in the VPA boys volleyball playoff records for 2016-2026.",
+    "source": "https://stjacademy.org/athletics/fall-sports/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Charles Hosmer Morse Center for the Arts; pre-professional dance program (Graham technique and ballet, guest choreographers); band, jazz band, chorus, strings, guitar, the Hilltones a cappella group, AP Music Theory; three levels of acting; filmmaking, printmaking, AP Art.",
+    "source": "https://stjacademy.org/arts/performing-arts/"
+   },
+   "highlights": "Vermont's leader in National Merit semifinalists two years running, with multivariable calculus and linear algebra on campus; day tuition is far below other New England boarding schools.",
+   "sources": [
+    {
+     "label": "Day student tuition 2026-27",
+     "url": "https://stjacademy.org/admissions/applying-as-a-day-student/"
+    },
+    {
+     "label": "Boarding tuition 2026-27",
+     "url": "https://stjacademy.org/admissions/applying-as-a-boarding-student/"
+    },
+    {
+     "label": "Affording SJA (Good Neighbor tuition, class size 12, 30 APs)",
+     "url": "https://stjacademy.org/admissions/affording-sja/"
+    },
+    {
+     "label": "The SJA Experience (220 courses, 31 APs, class size 12)",
+     "url": "https://stjacademy.org/the-sja-experience/"
+    },
+    {
+     "label": "Guidance and college counseling (Class of 2026 colleges, five-year list)",
+     "url": "https://stjacademy.org/academic-opportunities-excellence/guidance-and-college-counseling/"
+    },
+    {
+     "label": "Course Bulletin 2025-26 (math courses)",
+     "url": "https://stjacademy.org/wp-content/uploads/2025/05/Course-Bulletin-2025-2026.pdf"
+    },
+    {
+     "label": "Course Bulletin 2026-27 (math courses)",
+     "url": "https://stjacademy.org/wp-content/uploads/2026/01/Course-Bulletin.pdf"
+    },
+    {
+     "label": "Fall teams",
+     "url": "https://stjacademy.org/athletics/fall-sports/"
+    },
+    {
+     "label": "Fine arts",
+     "url": "https://stjacademy.org/arts/"
+    },
+    {
+     "label": "Performing arts",
+     "url": "https://stjacademy.org/arts/performing-arts/"
+    },
+    {
+     "label": "Seven National Merit semifinalists, class of 2027 (Sep 30, 2026)",
+     "url": "https://stjacademy.org/seniors-named-semifinalists-in-the-72nd-annual-national-merit-scholarship-program/"
+    },
+    {
+     "label": "Six National Merit semifinalists, class of 2026 (Sep 17, 2025)",
+     "url": "https://stjacademy.org/six-sja-seniors-named-national-merit-scholarship-semifinalists/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Vermont (via Stacker; enrollment 907, 8:1)",
+     "url": "https://www.stacker.com/vermont/best-private-high-schools-vermont"
+    },
+    {
+     "label": "Burlington Free Press via Yahoo: PolarisList class of 2024",
+     "url": "https://www.yahoo.com/news/whats-best-vermont-high-school-091044056.html"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball school-by-school playoff results 2016-2026",
+     "url": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math source moved to the 2026-27 Course Bulletin, which is readable and lists the same post-calculus courses",
+     "hsm note clarified; counts unchanged",
+     "enrollment 907 is Niche's figure (via Stacker); Boarding School Review shows 995 and no figure was found on the school pages opened"
+    ],
+    "confirmed": [
+     "hsm.mit",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "classSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "vt-south-burlington-high-school",
+   "name": "South Burlington High School",
+   "state": "VT",
+   "city": "South Burlington",
+   "metro": "Burlington",
+   "website": "https://sbhs.sbschools.net",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned South Burlington district high school; about 15% of students come from sending towns with school choice",
+   "enrollment": 813,
+   "enrollmentHS": 813,
+   "gradClassSize": 188,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition for residents."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": null,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The school's own list of colleges where the classes of 2023-2026 enrolled (linked from the 2026-27 profile, no counts) includes Stanford, recorded as at least 1, and does not show Harvard or MIT. PolarisList, as reported by the Burlington Free Press, credits the school with 2 MIT enrollees and 0 Harvard from the class of 2024. Because the two sources disagree on MIT, the school's list may be incomplete, so MIT and Harvard are both left null rather than recorded as 0.",
+    "source": "https://docs.google.com/document/d/1pBYzHhq3oFvAx_-MFrEu63hyV4dJcnsWAEoc69dUzEA/edit?usp=sharing"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 11,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1123,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 14,
+    "nicheGrade": "A",
+    "nicheRank": "#1 Best Public High School in Vermont (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#1 public high school in Vermont, 2027 list, grade A). The 2026-27 school profile reports SAT means of 580 EBRW and 543 Math (1123) for 131 test takers in the class of 2027, 371 AP exams averaging 3.5, and 74% of graduates heading to four-year colleges. The profile lists 14 AP courses (AP Chemistry not offered in 2026-27 per the profile; the program of studies also marks AP Computer Science A as not offered that year). US News rank not obtained."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Foundations of Calculus, Discrete Math (elective, not post-calculus)",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1XuZKi34MjbqA_qpWsngfS6GWh2DFThuGi1zVQ5reJdw/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "VPA state champion in 2024 (14-0, beat Essex 3-0 in the final); state semifinalist in 2026 (lost to Essex); quarterfinalist in 2025; state finalist in 2023. Vermont has a single boys' division.",
+    "source": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Symphonic Band (auditioned), Mixed Chorus, Concert Chorus and a small select choral ensemble, Music Theory and Piano, Theater Arts: Production and Performance, Art I-IV, painting, photography. One fine arts credit required to graduate.",
+    "source": "https://docs.google.com/document/d/1XuZKi34MjbqA_qpWsngfS6GWh2DFThuGi1zVQ5reJdw/edit?usp=sharing"
+   },
+   "highlights": "Niche's top-ranked Vermont public high school and the 2024 state champion in boys' volleyball.",
+   "sources": [
+    {
+     "label": "SBHS School Profile 2026-27",
+     "url": "https://aptg.co/vd7gnj"
+    },
+    {
+     "label": "SBHS college enrollment list, classes of 2023-2026",
+     "url": "https://docs.google.com/document/d/1pBYzHhq3oFvAx_-MFrEu63hyV4dJcnsWAEoc69dUzEA/edit?usp=sharing"
+    },
+    {
+     "label": "SBHS Programs of Study 2026-27",
+     "url": "https://docs.google.com/document/d/1XuZKi34MjbqA_qpWsngfS6GWh2DFThuGi1zVQ5reJdw/edit?usp=sharing"
+    },
+    {
+     "label": "SBHS counseling page (links to profile and programs of study)",
+     "url": "https://sbhs.sbschools.net/o/sbhs/page/guidanceschool-counseling"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Vermont (via Stacker; 11:1 ratio)",
+     "url": "https://stacker.com/vermont/best-public-high-schools-vermont"
+    },
+    {
+     "label": "Burlington Free Press via Yahoo: PolarisList class of 2024",
+     "url": "https://www.yahoo.com/news/whats-best-vermont-high-school-091044056.html"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball school-by-school playoff results 2016-2026",
+     "url": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball Division 1 brackets by year",
+     "url": "https://vermontsportshistory.com/s/YearBoys.pdf"
+    },
+    {
+     "label": "MaxPreps: 2026 VPA boys volleyball state championship bracket",
+     "url": "https://www.maxpreps.com/tournament/QdfNIxwavEyK9zCt0ogBMQ/RA-NMzMU5EOeHy3Fxfzi3Q/boys-volleyball-fall-26/2026-vpa-(vermont)-boys-volleyball-state-championships-division-1.htm"
+    },
+    {
+     "label": "MaxPreps: 2025 Vermont boys volleyball state championship bracket",
+     "url": "https://www.maxpreps.com/tournament/wP76dXFsWkywmhUayAzg0A/jVsQANiBnUCvGrB1tob-fg/boys-volleyball-fall-25/2025-vermont-(2025)-boys-volleyball-state-championships-division-1.htm"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm.harvard 0 -> null: the school's college list omits MIT although PolarisList reports 2 MIT enrollees in 2024, so absence from it does not establish zero",
+     "academics text: AP Computer Science A also not offered in 2026-27"
+    ],
+    "confirmed": [
+     "hsm.stanford",
+     "academics.level",
+     "academics.satAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "vt-champlain-valley-union-high-school",
+   "name": "Champlain Valley Union High School",
+   "state": "VT",
+   "city": "Hinesburg",
+   "metro": "Burlington",
+   "website": "https://cvuhs.cvsdvt.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned union high school for Charlotte, Hinesburg, Shelburne, Williston and St. George",
+   "enrollment": 1186,
+   "enrollmentHS": 1186,
+   "gradClassSize": 303,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition for residents."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": null,
+    "mit": 1,
+    "window": "2024",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList count of class of 2024 enrollees at Harvard, Princeton and MIT, as reported by the Burlington Free Press (Apr 4, 2025). Stanford is not covered by that list. The school itself publishes no matriculation counts.",
+    "source": "https://www.yahoo.com/news/whats-best-vermont-high-school-091044056.html"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1085,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 12,
+    "nicheGrade": "A-",
+    "nicheRank": "#3 Best Public High School in Vermont (Niche 2027, via Stacker)",
+    "usNewsRank": "#3 in Vermont, #1,061 National (2025-26 edition as cited by Aralia; not verified on usnews.com)",
+    "text": "Level 3 on Niche (#3 public high school in Vermont, 2027 list, grade A-). The 2026-27 school profile reports class of 2026 SAT means of 565 Reading/Writing and 520 Math (1085) with the SAT given free to all juniors, and 208 students taking 330 AP exams with 86% scoring 3 or higher. Twelve AP courses in the 2026-27 course booklet (the profile lists 11, omitting Calculus BC), no honors tracks, AP normally limited to grades 11-12. No National Merit count published."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics, Calculus (non-AP)",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1M1SFSOjHwjfmo9UCcH7lsDvNvkpkHtpj/export?format=pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 3,
+    "text": "VPA state semifinalist in 2024, 2025 and 2026 (lost to Burlington 3-2 in the 2026 semifinal as the #2 seed); state champion in 2016-2019. Vermont has a single boys' division.",
+    "source": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Chorus, Treble Choir, Percussion Ensemble, AP Music Theory, AP Art and Design, and a theatre program with its own performing arts site. Half a fine arts credit required.",
+    "source": "https://docs.google.com/document/d/1M1SFSOjHwjfmo9UCcH7lsDvNvkpkHtpj/export?format=pdf"
+   },
+   "highlights": "Vermont's largest high school, a perennial boys' volleyball semifinalist with four state titles from 2016 to 2019.",
+   "sources": [
+    {
+     "label": "CVU School Profile 2026-27",
+     "url": "https://cvuhs.cvsdvt.org/school-info-1f/school-profile"
+    },
+    {
+     "label": "CVU Course Offering Booklet 2026-27",
+     "url": "https://docs.google.com/document/d/1M1SFSOjHwjfmo9UCcH7lsDvNvkpkHtpj/export?format=pdf"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Vermont (via Stacker; 15:1 ratio)",
+     "url": "https://stacker.com/vermont/best-public-high-schools-vermont"
+    },
+    {
+     "label": "Aralia: top public high schools in Vermont (US News ranks, secondary source, Mar 2026)",
+     "url": "https://www.aralia.com/helpful-information/top-10-public-high-schools-in-vermont/"
+    },
+    {
+     "label": "Burlington Free Press via Yahoo: PolarisList class of 2024",
+     "url": "https://www.yahoo.com/news/whats-best-vermont-high-school-091044056.html"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball school-by-school playoff results 2016-2026",
+     "url": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball Division 1 brackets by year",
+     "url": "https://vermontsportshistory.com/s/YearBoys.pdf"
+    },
+    {
+     "label": "MaxPreps: 2026 VPA boys volleyball state championship bracket",
+     "url": "https://www.maxpreps.com/tournament/QdfNIxwavEyK9zCt0ogBMQ/RA-NMzMU5EOeHy3Fxfzi3Q/boys-volleyball-fall-26/2026-vpa-(vermont)-boys-volleyball-state-championships-division-1.htm"
+    },
+    {
+     "label": "MaxPreps: 2025 Vermont boys volleyball state championship bracket",
+     "url": "https://www.maxpreps.com/tournament/wP76dXFsWkywmhUayAzg0A/jVsQANiBnUCvGrB1tob-fg/boys-volleyball-fall-25/2025-vermont-(2025)-boys-volleyball-state-championships-division-1.htm"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.apCount 11 -> 12: the 2026-27 course booklet also lists AP Calculus BC"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.satAvg",
+     "academics.nicheRank",
+     "academics.usNewsRank (as cited by Aralia only)",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "vt-the-putney-school",
+   "name": "The Putney School",
+   "state": "VT",
+   "city": "Putney",
+   "metro": null,
+   "website": "https://www.putneyschool.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "9-12, PG",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 182,
+   "enrollmentHS": 182,
+   "gradClassSize": 64,
+   "tuition": {
+    "day": 51600,
+    "boarding": 82600,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Plus tuition refund insurance (2.9% of tuition), health fee ($400 boarding, $200 day) and about $1,500 in books and materials."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 1,
+    "window": "2023-25",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's 'College Matriculations (2023-2025)' list with per-college counts: 185 matriculations at 97 colleges, which matches roughly three senior classes of about 60, so absences are recorded as 0. MIT appears once; Harvard and Stanford do not appear. The 2026-27 profile's three-year acceptance list also shows MIT but not Harvard or Stanford.",
+    "source": "https://www.putneyschool.org/wp-content/uploads/2025/09/Recent-College-Matriculations-2023-2025.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 3,
+   "admitRate": {
+    "pct": 60,
+    "note": "The 2026-27 school profile says 60% of applicants were accepted for the 2026-2027 school year.",
+    "source": "https://www.putneyschool.org/wp-content/uploads/2026/09/2026-College-Profile.pdf"
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Vermont (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#1 private high school in Vermont, 2027 list, grade A+). Progressive school that does not use rank, awards or an honors/AP designation and publishes no test scores or National Merit counts; the 2023-2025 matriculation list includes MIT, Penn (2), Brown, Cornell, Swarthmore, Harvey Mudd and Carnegie Mellon."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Calculus 1, Calculus 2, Statistics, Advanced Topics in Mathematics (post-Calculus 2, one term; recent topics include group theory, linear algebra, graph theory and multivariable calculus)",
+    "via": null,
+    "source": "https://www.putneyschool.org/mathematics-courses/"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": null,
+    "text": "The school lists a competitive 'Volleyball Team' (added as a spring sport) and an all-gender recreational volleyball activity without saying whether there is a boys' team. Putney does not appear in the VPA boys volleyball playoff records.",
+    "source": "https://www.putneyschool.org/athletics-and-recreation/"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Arts are central to the program: the Michael S. Currier Center (gallery and performing arts center), for-credit academic arts (chamber music, jazz combo, music theory and composition, recording, ceramics, sculpture, fiber arts, printmaking, filmmaking, theater) and a required Evening Arts program with more than 25 disciplines including chorus, orchestra with the Windham Philharmonic and gamelan.",
+    "source": "https://www.putneyschool.org/the-arts/"
+   },
+   "highlights": "Progressive boarding school on a working dairy farm where every student holds a job and takes evening arts classes.",
+   "sources": [
+    {
+     "label": "Tuition and financial aid 2026-27",
+     "url": "https://www.putneyschool.org/tuition-and-financial-aid/"
+    },
+    {
+     "label": "2026-27 School Profile (182 students, 64 seniors, 60% accepted)",
+     "url": "https://www.putneyschool.org/wp-content/uploads/2026/09/2026-College-Profile.pdf"
+    },
+    {
+     "label": "College Matriculations 2023-2025",
+     "url": "https://www.putneyschool.org/wp-content/uploads/2025/09/Recent-College-Matriculations-2023-2025.pdf"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.putneyschool.org/college-counseling/"
+    },
+    {
+     "label": "Mathematics courses",
+     "url": "https://www.putneyschool.org/mathematics-courses/"
+    },
+    {
+     "label": "Athletics and recreation",
+     "url": "https://www.putneyschool.org/athletics-and-recreation/"
+    },
+    {
+     "label": "Competitive athletics",
+     "url": "https://www.putneyschool.org/competitive-athletics-courses/"
+    },
+    {
+     "label": "Recreational activities",
+     "url": "https://www.putneyschool.org/recreational-activity-courses/"
+    },
+    {
+     "label": "The Arts",
+     "url": "https://www.putneyschool.org/the-arts/"
+    },
+    {
+     "label": "Arts courses",
+     "url": "https://www.putneyschool.org/arts-courses/"
+    },
+    {
+     "label": "Music evening arts",
+     "url": "https://www.putneyschool.org/music-evenings/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Vermont (via Stacker; 3:1 ratio)",
+     "url": "https://www.stacker.com/vermont/best-private-high-schools-vermont"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball school-by-school playoff results 2016-2026",
+     "url": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+    },
+    {
+     "label": "Putney adds volleyball and spring rowing",
+     "url": "https://www.putneyschool.org/putney-adds-volleyball-rowing-to-spring-sports/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "volleyball text: team was added as a spring sport, gender still not stated, level stays null",
+     "hsm note: cross-checked against the profile's acceptance list"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.nicheRank",
+     "admitRate",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "vt-essex-high-school",
+   "name": "Essex High School",
+   "state": "VT",
+   "city": "Essex Junction",
+   "metro": "Burlington",
+   "website": "https://www.ewsd.org/o/ehs",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Essex Westford district high school for Essex Junction, Essex Town and Westford",
+   "enrollment": 1260,
+   "enrollmentHS": 1260,
+   "gradClassSize": 338,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition for residents."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": null,
+    "mit": 1,
+    "window": "2024",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList count of class of 2024 enrollees at Harvard, Princeton and MIT, as reported by the Burlington Free Press (Apr 4, 2025). Stanford is not covered by that list. The school itself publishes no matriculation counts.",
+    "source": "https://www.yahoo.com/news/whats-best-vermont-high-school-091044056.html"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 16,
+    "nicheGrade": "B+",
+    "nicheRank": "#7 Best Public High School in Vermont (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#7 public high school in Vermont, 2027 list, grade B+). The 2026-27 school profile reports about 1,260 students, 338 in the class of 2027, and 272 students taking 482 AP exams in 2025-26 with 91% scoring 3 or higher; 66% of 2026 graduates went to four-year colleges. The 2026-27 program of studies has 16 AP courses, counting AP Macroeconomics and Microeconomics separately. No SAT average or National Merit count is published; US News rank not obtained."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC Honors, AP Statistics, AP Precalculus, AP Computer Science A",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1d1cxwU5m_Cz8myy8u1k5bMT-byOezXQrMfMlQcKzMCs/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "VPA state champion in 2025 (13-0, beat Mt. Mansfield 3-1) and 2026 (12-1, swept Burlington 3-0); state finalist in 2024. Vermont has a single boys' division.",
+    "source": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Academy of Visual and Performing Arts pathway with guest artists, master classes and internships; Symphonic Band, Wind Ensemble, Orchestra, Essex Jazz Collective, Art I through Art IV-AP Art. One fine arts credit required.",
+    "source": "https://docs.google.com/document/d/1d1cxwU5m_Cz8myy8u1k5bMT-byOezXQrMfMlQcKzMCs/edit?usp=sharing"
+   },
+   "highlights": "Back-to-back Vermont boys' volleyball state champion (2025, 2026) with STEM, Global Leadership and arts academies.",
+   "sources": [
+    {
+     "label": "Essex High School Profile 2026-27",
+     "url": "https://aptg.co/X34xLy"
+    },
+    {
+     "label": "Essex High School Program of Studies 2026-27",
+     "url": "https://docs.google.com/document/d/1d1cxwU5m_Cz8myy8u1k5bMT-byOezXQrMfMlQcKzMCs/edit?usp=sharing"
+    },
+    {
+     "label": "EHS counseling page (links the school profile)",
+     "url": "https://www.ewsd.org/o/ehs/page/counseling"
+    },
+    {
+     "label": "EHS program of studies page (archived copy read)",
+     "url": "https://web.archive.org/web/2026/https://www.ewsd.org/o/ehs/page/program-of-studies"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Vermont (via Stacker; 12:1 ratio)",
+     "url": "https://stacker.com/vermont/best-public-high-schools-vermont"
+    },
+    {
+     "label": "Burlington Free Press via Yahoo: PolarisList class of 2024",
+     "url": "https://www.yahoo.com/news/whats-best-vermont-high-school-091044056.html"
+    },
+    {
+     "label": "WCAX: Essex boys beat Mt. Mansfield 3-1 for the 2025 title",
+     "url": "https://www.wcax.com/2025/11/03/essex-middlebury-girls-essex-boys-claim-hs-volleyball-crowns/"
+    },
+    {
+     "label": "WCAX year in review 2026 (Essex boys volleyball champions)",
+     "url": "https://www.wcax.com/2026/12/22/year-review-high-schools/"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball school-by-school playoff results 2016-2026",
+     "url": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball Division 1 brackets by year",
+     "url": "https://vermontsportshistory.com/s/YearBoys.pdf"
+    },
+    {
+     "label": "MaxPreps: 2026 VPA boys volleyball state championship bracket",
+     "url": "https://www.maxpreps.com/tournament/QdfNIxwavEyK9zCt0ogBMQ/RA-NMzMU5EOeHy3Fxfzi3Q/boys-volleyball-fall-26/2026-vpa-(vermont)-boys-volleyball-state-championships-division-1.htm"
+    },
+    {
+     "label": "MaxPreps: 2025 Vermont boys volleyball state championship bracket",
+     "url": "https://www.maxpreps.com/tournament/wP76dXFsWkywmhUayAzg0A/jVsQANiBnUCvGrB1tob-fg/boys-volleyball-fall-25/2025-vermont-(2025)-boys-volleyball-state-championships-division-1.htm"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics text: explained how the 16 AP courses are counted"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "vt-mt-mansfield-union-high-school",
+   "name": "Mt. Mansfield Union High School",
+   "state": "VT",
+   "city": "Jericho",
+   "metro": "Burlington",
+   "website": "https://mmu.mmuusd.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned union high school for Bolton, Huntington, Jericho, Richmond and Underhill",
+   "enrollment": 708,
+   "enrollmentHS": 708,
+   "gradClassSize": 205,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition for residents."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school profile publishes no college list or Harvard, Stanford or MIT counts, and the school is not among the five Vermont schools in the PolarisList class of 2024 report.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1121,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 15,
+    "nicheGrade": "A-",
+    "nicheRank": "#4 Best Public High School in Vermont (Niche 2027, via Stacker)",
+    "usNewsRank": "#1 in Vermont, #478 National (2025-26 edition as cited by Aralia; not verified on usnews.com)",
+    "text": "Level 3 on Niche (#4 public high school in Vermont, 2027 list, grade A-). The newest school profile posted is 2024-25: SAT total 1121 (April 2024 school-day test), 180 students taking 355 AP exams in 2024 with 77% at 3 or higher, 15 AP courses, and National Merit finalists of 2 (2024), 4 (2023) and 8 (2022). Its 2018-19 ACT composite was 26.8 for 85 students."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus AB, AP Statistics, Math 4 (introduces differential calculus), AP Computer Science Principles",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1viCudIxxdo3T8KPzB-tZVXm66ClEVONH4rK2Hmw2dgc/edit?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "VPA state finalist in 2025 (11-3, lost the final to Essex 3-1); state semifinalist in 2024; quarterfinalist in 2026. Vermont has a single boys' division.",
+    "source": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, Wind Ensemble, String Ensemble, Concert Choir, AP Music Theory, AP Studio Art, a theatre department and the annual MMUsic Cabaret.",
+    "source": "https://docs.google.com/document/d/1viCudIxxdo3T8KPzB-tZVXm66ClEVONH4rK2Hmw2dgc/edit?usp=sharing"
+   },
+   "highlights": "Cited as Vermont's top public high school in the US News 2025-26 edition; 2025 state finalist in boys' volleyball.",
+   "sources": [
+    {
+     "label": "MMU School Profile 2024-25 (newest posted)",
+     "url": "https://docs.google.com/document/d/1UnJn7_CMNZCg2urZBtciVEHKqER-T539PWwSmI2Cchc/edit?usp=sharing"
+    },
+    {
+     "label": "MMU school profile page",
+     "url": "https://mmu.mmuusd.org/students/student_services/school_profile"
+    },
+    {
+     "label": "MMU Program of Studies 2026-27",
+     "url": "https://docs.google.com/document/d/1viCudIxxdo3T8KPzB-tZVXm66ClEVONH4rK2Hmw2dgc/edit?usp=sharing"
+    },
+    {
+     "label": "MMU fall teams (Volleyball (Boys) listed)",
+     "url": "https://mmu.mmuusd.org/co-_curriculars/athletics/fall_teams"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Vermont (via Stacker; enrollment 688, 13:1)",
+     "url": "https://stacker.com/vermont/best-public-high-schools-vermont"
+    },
+    {
+     "label": "Aralia: top public high schools in Vermont (US News ranks, secondary source, Mar 2026)",
+     "url": "https://www.aralia.com/helpful-information/top-10-public-high-schools-in-vermont/"
+    },
+    {
+     "label": "Burlington Free Press via Yahoo: PolarisList class of 2024",
+     "url": "https://www.yahoo.com/news/whats-best-vermont-high-school-091044056.html"
+    },
+    {
+     "label": "WCAX: Essex boys beat Mt. Mansfield 3-1 for the 2025 title",
+     "url": "https://www.wcax.com/2025/11/03/essex-middlebury-girls-essex-boys-claim-hs-volleyball-crowns/"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball school-by-school playoff results 2016-2026",
+     "url": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball Division 1 brackets by year",
+     "url": "https://vermontsportshistory.com/s/YearBoys.pdf"
+    },
+    {
+     "label": "MaxPreps: 2026 VPA boys volleyball state championship bracket",
+     "url": "https://www.maxpreps.com/tournament/QdfNIxwavEyK9zCt0ogBMQ/RA-NMzMU5EOeHy3Fxfzi3Q/boys-volleyball-fall-26/2026-vpa-(vermont)-boys-volleyball-state-championships-division-1.htm"
+    },
+    {
+     "label": "MaxPreps: 2025 Vermont boys volleyball state championship bracket",
+     "url": "https://www.maxpreps.com/tournament/wP76dXFsWkywmhUayAzg0A/jVsQANiBnUCvGrB1tob-fg/boys-volleyball-fall-25/2025-vermont-(2025)-boys-volleyball-state-championships-division-1.htm"
+    }
+   ],
+   "dated": [
+    "enrollment",
+    "gradClassSize",
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "academics.level",
+     "academics.satAvg",
+     "academics.apCount",
+     "academics.nicheRank",
+     "academics.usNewsRank (as cited by Aralia only)",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "vt-burlington-high-school",
+   "name": "Burlington High School",
+   "state": "VT",
+   "city": "Burlington",
+   "metro": "Burlington",
+   "website": "https://bhs.bsdvt.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Burlington School District high school",
+   "enrollment": 874,
+   "enrollmentHS": 874,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition for residents."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": 0,
+    "window": "2024",
+    "years": 1,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "PolarisList count of class of 2024 enrollees at Harvard, Princeton and MIT, as reported by the Burlington Free Press (Apr 4, 2025). Stanford is not covered by that list. The school itself publishes no matriculation counts.",
+    "source": "https://www.yahoo.com/news/whats-best-vermont-high-school-091044056.html"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 13,
+    "nicheGrade": "A-",
+    "nicheRank": "#6 Best Public High School in Vermont (Niche 2027, via Stacker, listed as Burlington Senior High School)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche (#6 public high school in Vermont, 2027 list, grade A-). The 2025-26 school profile reports 874 students, 13 AP classes offered in 2024-25, 109 college classes completed through Vermont dual enrollment and 2 National Merit Commended Scholars; it gives no SAT average or semifinalist count. US News rank not obtained."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus AB, Calculus (non-AP), AP Statistics, Pre-Calculus Honors, AP Computer Science A",
+    "via": null,
+    "source": "https://docs.google.com/document/d/1-j-rlYVt9CngMk_91HR_UO8RDJ-YuSmjzow2Ul5FUs4/edit?tab=t.0"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 4,
+    "text": "VPA state finalist in 2026 (8-4, beat CVU 3-2 in the semifinal, lost the final to Essex 3-0); state semifinalist in 2025; state champion in 2021, 2022 and 2023. Vermont has a single boys' division.",
+    "source": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert and Symphonic Orchestra, Freshman Band, Concert Band, Wind Ensemble, Jazz Ensemble, Concert, Chamber and Senior Choirs, theater, AP Music Theory, AP Drawing, AP 2D Art and Design and AP Art History.",
+    "source": "https://docs.google.com/document/d/1-j-rlYVt9CngMk_91HR_UO8RDJ-YuSmjzow2Ul5FUs4/edit?tab=t.0"
+   },
+   "highlights": "Three straight boys' volleyball state titles (2021-2023) and a 2026 finals appearance; the only Vermont school with a Harvard enrollee in the PolarisList class of 2024 report.",
+   "sources": [
+    {
+     "label": "BHS School Profile 2025-26",
+     "url": "https://bhs.bsdvt.org/wp-content/uploads/sites/10/2025/09/BHS-school-profile-2025-2026.pdf"
+    },
+    {
+     "label": "BHS school profile page",
+     "url": "https://bhs.bsdvt.org/guidance/collegepost-graduation-planning/"
+    },
+    {
+     "label": "BHS Program of Studies 2026-27",
+     "url": "https://docs.google.com/document/d/1-j-rlYVt9CngMk_91HR_UO8RDJ-YuSmjzow2Ul5FUs4/edit?tab=t.0"
+    },
+    {
+     "label": "BHS program of studies page",
+     "url": "https://bhs.bsdvt.org/guidance/program-of-study/"
+    },
+    {
+     "label": "Burlington Athletics (Boys Volleyball listed)",
+     "url": "http://burlingtonathletics.com/"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Vermont (via Stacker; enrollment 921, 12:1)",
+     "url": "https://stacker.com/vermont/best-public-high-schools-vermont"
+    },
+    {
+     "label": "Burlington Free Press via Yahoo: PolarisList class of 2024",
+     "url": "https://www.yahoo.com/news/whats-best-vermont-high-school-091044056.html"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball school-by-school playoff results 2016-2026",
+     "url": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball Division 1 brackets by year",
+     "url": "https://vermontsportshistory.com/s/YearBoys.pdf"
+    },
+    {
+     "label": "MaxPreps: 2026 VPA boys volleyball state championship bracket",
+     "url": "https://www.maxpreps.com/tournament/QdfNIxwavEyK9zCt0ogBMQ/RA-NMzMU5EOeHy3Fxfzi3Q/boys-volleyball-fall-26/2026-vpa-(vermont)-boys-volleyball-state-championships-division-1.htm"
+    },
+    {
+     "label": "MaxPreps: 2025 Vermont boys volleyball state championship bracket",
+     "url": "https://www.maxpreps.com/tournament/wP76dXFsWkywmhUayAzg0A/jVsQANiBnUCvGrB1tob-fg/boys-volleyball-fall-25/2025-vermont-(2025)-boys-volleyball-state-championships-division-1.htm"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "hsm",
+     "academics.level",
+     "academics.apCount",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition",
+     "math",
+     "enrollment",
+     "studentTeacherRatio",
+     "arts",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  },
+  {
+   "id": "vt-vermont-commons-school",
+   "name": "Vermont Commons School",
+   "state": "VT",
+   "city": "South Burlington",
+   "metro": "Burlington",
+   "website": "https://www.vermontcommons.org",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 99,
+   "enrollmentHS": 58,
+   "gradClassSize": 19,
+   "tuition": {
+    "day": 34500,
+    "boarding": null,
+    "lower": 30400,
+    "year": null,
+    "note": "Comprehensive fee as shown on the Affording VCS page in December 2026 (the page does not label the school year): $34,500 for grades 9-12 and $30,400 for grades 6-8, including books, activities, athletics and Encounter Week programs. Flexible tuition from 20% to 100% of the fee."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile lists college matriculations for 2021-2026 (about 70 enrollments, including Yale, Columbia, Amherst, Swarthmore and Middlebury (4)); Harvard, Stanford and MIT are not on it, but the list does not claim to be complete, so no zeros are recorded.",
+    "source": null
+   },
+   "classSize": 12,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1308,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#8 Best Private High School in Vermont (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on SAT: the 2026-27 school profile charts a 1308 average (670 Reading and Writing, 638 Math) for the classes of 2025 and 2026; the school's At a Glance page separately quotes 1263. Also #8 private high school in Vermont on Niche 2027 (grade A). Uses Contract Honors in place of AP courses; 12 students chose to sit AP exams in 2025-26. The profile says students have been National Merit semifinalists and finalists without giving counts."
+   },
+   "math": {
+    "level": 1,
+    "courses": "Calculus (non-AP: limits, derivatives, integrals), Statistics, Pre-Calculus, Math 1-4 integrated sequence",
+    "via": null,
+    "source": "https://web.archive.org/web/20251029000353/https://vermontcommons.org/wp-content/uploads/VCS-Course-Catalog-2025-26.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "The 2025-26 course catalog lists Math 1 (Pre-Algebra) and Math 2 (Beginning Algebra) after 6th grade math but does not say which course 8th graders take.",
+    "source": "https://web.archive.org/web/20251029000353/https://vermontcommons.org/wp-content/uploads/VCS-Course-Catalog-2025-26.pdf"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "The 2026-27 school profile lists JV Boys Volleyball among extracurriculars (alongside Varsity Girls Volleyball). The school last appeared in the VPA boys' playoffs in 2022 (0-7) and has no 2024-2026 playoff result.",
+    "source": "https://www.vermontcommons.org/s/2026-27-School-Profile-Web.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "The 2025-26 course catalog lists Vocal Ensemble, Rock Band, Advanced Music Theory and Performance, Music Studio, musical theater, acting, drawing, painting and printmaking (some offered in alternating years); theater has mainstage productions and a pit orchestra. Six quarter-credit arts courses required.",
+    "source": "https://web.archive.org/web/20251029000353/https://vermontcommons.org/wp-content/uploads/VCS-Course-Catalog-2025-26.pdf"
+   },
+   "highlights": "A 99-student day school for grades 6-12 with classes of 12 and three Encounter Weeks of experiential learning each year.",
+   "sources": [
+    {
+     "label": "2026-27 School Profile",
+     "url": "https://www.vermontcommons.org/s/2026-27-School-Profile-Web.pdf"
+    },
+    {
+     "label": "VCS at a Glance",
+     "url": "https://www.vermontcommons.org/vcs-at-a-glance"
+    },
+    {
+     "label": "Affording VCS (tuition)",
+     "url": "https://www.vermontcommons.org/affording-vcs"
+    },
+    {
+     "label": "College counseling",
+     "url": "https://www.vermontcommons.org/college-counseling"
+    },
+    {
+     "label": "Academic learning",
+     "url": "https://www.vermontcommons.org/academic-learning"
+    },
+    {
+     "label": "Culture and community (athletics, clubs, theater)",
+     "url": "https://www.vermontcommons.org/culture-community"
+    },
+    {
+     "label": "Middle school",
+     "url": "https://www.vermontcommons.org/middle-school"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Vermont (via Stacker; enrollment 97, 7:1)",
+     "url": "https://www.stacker.com/vermont/best-private-high-schools-vermont"
+    },
+    {
+     "label": "Vermont Sports History: VPA boys volleyball school-by-school playoff results 2016-2026",
+     "url": "https://vermontsportshistory.com/s/TeamBoys-gxaf.pdf"
+    },
+    {
+     "label": "Course Catalog 2025-26 (archived Oct 29, 2025)",
+     "url": "https://web.archive.org/web/20251029000353/https://vermontcommons.org/wp-content/uploads/VCS-Course-Catalog-2025-26.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math null -> level 1: the 2025-26 course catalog (archived) tops out at a non-AP Calculus course",
+     "math8 text corrected: a catalog exists but does not map courses to 8th grade; level stays null",
+     "arts 1 -> 2: catalog shows vocal ensemble, rock band, theater and visual arts",
+     "hsm note: matriculation total is about 70, not 71",
+     "enrollmentHS 58 is the profile's 2025-26 figure"
+    ],
+    "confirmed": [
+     "academics.level",
+     "academics.satAvg",
+     "academics.nicheRank",
+     "volleyball",
+     "tuition.day",
+     "tuition.lower",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding"
+    ]
+   }
+  }
+ ]
+}

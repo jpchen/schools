@@ -1,0 +1,78 @@
+{
+  "state": "VT",
+  "target": 8,
+  "schools": [
+    {
+      "name": "St. Johnsbury Academy",
+      "city": "St. Johnsbury",
+      "control": "private",
+      "why": "Six National Merit semifinalists in the 2026 program (class of 2026), the highest total of any Vermont high school that year per the school's Sept 2025 announcement (17 of the state's 76 high schools had any). The school's college counseling page lists MIT among Class of 2026 destinations and both Harvard and MIT among colleges attended in the past five years (no counts published; Stanford not listed); PolarisList, as reported by the Burlington Free Press, shows one Princeton enrollee from the class of 2024. Day and boarding independent academy that also serves as the high school for its sending towns; school pages cite 31+ AP courses and the AP Capstone Diploma. Niche 2027 #9 private high school in Vermont (grade A)."
+    },
+    {
+      "name": "South Burlington High School",
+      "city": "South Burlington",
+      "control": "public",
+      "why": "Niche 2027 #1 public high school in Vermont (grade A, via Stacker Oct 2026) and #1 in the 2023 edition as well. Ranked first in Vermont by PolarisList for the class of 2024 with 2 MIT enrollees (Burlington Free Press, Apr 2025), the most Harvard/Princeton/MIT enrollees of any Vermont school in that list. No school-published SAT average or National Merit count was found in this pass (third-party figures not relied on)."
+    },
+    {
+      "name": "Champlain Valley Union High School",
+      "city": "Hinesburg",
+      "control": "public",
+      "why": "Niche 2027 #3 public high school in Vermont (A-); listed #3 in Vermont / #1,061 nationally in the US News ranking cited by Aralia (Mar 2026, 2025-26 edition, not verified against usnews.com). PolarisList (via Burlington Free Press) shows 1 MIT enrollee from the class of 2024. Vermont's largest high school (1,251 students per Niche). Appears in the VPA boys' volleyball Northern District standings on High School on SI. The school profile page returned 403 in this session, so no school-published SAT or National Merit figures."
+    },
+    {
+      "name": "The Putney School",
+      "city": "Putney",
+      "control": "private",
+      "why": "Niche 2027 #1 private high school in Vermont (A+, 220 students, grades 9-12, day and boarding). Published 2023-2025 matriculation list (as summarized by College Transitions, Dec 2026): 185 enrollments at 97 colleges including MIT 1, Penn 2, Brown 1, Cornell 1, Carnegie Mellon 1, WashU 2; Harvard and Stanford do not appear. Progressive school with a very strong arts program; it does not publish test scores or National Merit counts that could be found."
+    },
+    {
+      "name": "Essex High School",
+      "city": "Essex Junction",
+      "control": "public",
+      "why": "Niche 2027 #7 public high school in Vermont (B+, 1,224 students). PolarisList (via Burlington Free Press) shows 1 MIT enrollee from the class of 2024, tied for second in the state. The state's top boys' volleyball program right now: VPA state champion in 2025 (beat Mt. Mansfield 3-1 on Nov 2, 2025, its first title in six final appearances) and again in 2026 per WCAX's Dec 2026 year in review. No school-published SAT or National Merit figures found in this pass."
+    },
+    {
+      "name": "Mt. Mansfield Union High School",
+      "city": "Jericho",
+      "control": "public",
+      "why": "Listed #1 in Vermont / #478 nationally in the US News ranking cited by Aralia (Mar 2026, 2025-26 edition; not verified against usnews.com, which timed out in this session, and the 2026-27 edition's Vermont order could not be opened). Niche 2027 #4 public high school in Vermont (A-). Boys' volleyball: 2025 VPA state finalist (lost the final to Essex 3-1, WCAX). No Harvard/Stanford/MIT or National Merit data found."
+    },
+    {
+      "name": "Burlington High School",
+      "city": "Burlington",
+      "control": "public",
+      "why": "Niche 2027 #6 public high school in Vermont (A-, listed as Burlington Senior High School, 921 students). PolarisList (via Burlington Free Press) shows 1 Harvard enrollee from the class of 2024, the only Harvard enrollee reported for any Vermont school in that list. Fields VPA boys' volleyball (Northern District standings and an Oct 2026 result on High School on SI). No school-published SAT or National Merit figures found in this pass."
+    },
+    {
+      "name": "Vermont Commons School",
+      "city": "South Burlington",
+      "control": "private",
+      "why": "Niche 2027 #8 private high school in Vermont (A); independent day school, grades 6-12, about 100 students, average class size 12, school-published average SAT 1263 and 100% four-year college admission (VCS at a Glance, 2026). School news reports National Merit semifinalists in several years (two in the 2021 program; one in the class of 2026), notable for senior classes this small. No Harvard/Stanford/MIT counts found (profile PDF redirected and could not be opened). Chosen for the eighth slot over Stowe High School (Niche 2027 #2 public, A-), Vermont Academy (Niche #4 private; 2021-26 matriculation sample has Dartmouth 2 but no Harvard/Stanford/MIT), Woodstock Union (Niche #5 public) and the ski academies Green Mountain Valley School and Stratton Mountain School (Niche #2 and #3 private, sport-specialized)."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": true,
+    "association": "Vermont Principals' Association (VPA)",
+    "since": "2016",
+    "season": "Fall",
+    "note": "The VPA sanctioned boys' and girls' volleyball as varsity sports beginning with the fall 2016 season (VolleyMob, Jan 10, 2017). Boys play in the fall with a single state championship in early November. Essex won the 2025 title, beating Mt. Mansfield 3-1 on Nov 2, 2025 (first title in six final appearances, WCAX), and won again in 2026 per WCAX's Dec 22, 2026 year in review (2026 finalist and score not found). Boys' teams appearing in the High School on SI Northern District standings: Champlain Valley Union, South Burlington, Essex, Burlington, Mt. Mansfield, Lyndon Institute, Enosburg Falls, Rice Memorial and BFA-St. Albans (season of that table not labeled); MaxPreps also shows Montpelier with a fall 2025 schedule. The VPA's own volleyball page returned 404 in this session.",
+    "source": "https://volleymob.com/?p=3210"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Vermont (via Stacker, Sep 29, 2026)", "url": "https://www.stacker.com/vermont/best-private-high-schools-vermont" },
+    { "label": "Niche 2027 Best Public High Schools in Vermont (via Stacker, Oct 16, 2026)", "url": "https://stacker.com/vermont/best-public-high-schools-vermont" },
+    { "label": "Niche 2023 Best Public High Schools in Vermont (via Stacker/AOL, Apr 2024; dated, for comparison)", "url": "https://www.aol.com/best-public-high-schools-vermont-150814231.html" },
+    { "label": "Burlington Free Press / Yahoo (Apr 4, 2025): PolarisList top 5 Vermont schools by Harvard, Princeton, MIT enrollees, class of 2024", "url": "https://www.yahoo.com/news/whats-best-vermont-high-school-091044056.html" },
+    { "label": "Aralia: Top public high schools in Vermont (US News 2025-26 state and national ranks, secondary source, Mar 2026)", "url": "https://www.aralia.com/helpful-information/top-10-public-high-schools-in-vermont/" },
+    { "label": "St. Johnsbury Academy: six National Merit semifinalists, most in Vermont (Sep 17, 2025)", "url": "https://stjacademy.org/six-sja-seniors-named-national-merit-scholarship-semifinalists/" },
+    { "label": "St. Johnsbury Academy guidance and college counseling (Class of 2026 and five-year college lists)", "url": "https://stjacademy.org/academics/guidance-and-college-counseling/" },
+    { "label": "College Transitions: Putney School college matriculation 2023-2025 (Dec 17, 2026)", "url": "https://www.collegetransitions.com/blog/putney-school-college-matriculation-2023-2025/" },
+    { "label": "Vermont Commons School: VCS at a Glance (SAT 1263, class size 12)", "url": "http://www.vermontcommons.org/vcs-at-a-glance" },
+    { "label": "Vermont Academy college counseling (2021-2026 matriculation sample)", "url": "https://vermontacademy.org/academics/college-counseling" },
+    { "label": "WCAX (Nov 3, 2025): Essex boys beat Mt. Mansfield 3-1 for the state volleyball title", "url": "https://www.wcax.com/2025/11/03/essex-middlebury-girls-essex-boys-claim-hs-volleyball-crowns/" },
+    { "label": "WCAX (Dec 22, 2026): Year in review, high schools (Essex boys volleyball champion 2026)", "url": "https://www.wcax.com/2026/12/22/year-review-high-schools/" },
+    { "label": "VolleyMob (Jan 10, 2017): VPA sanctioned boys and girls volleyball as a varsity sport for the 2016 fall season", "url": "https://volleymob.com/?p=3210" },
+    { "label": "High School on SI: Vermont boys volleyball Northern District standings", "url": "https://www.si.com/high-school/stats/vermont/boys-volleyball/teams/503037-mt-mansfield-cougars/standings" }
+  ]
+}
