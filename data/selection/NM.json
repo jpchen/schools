@@ -1,0 +1,85 @@
+{
+  "state": "NM",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Albuquerque Academy",
+      "city": "Albuquerque",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in New Mexico (A+, 1,166 students, 7:1, via Stacker). The school's 2025-26 profile (updated September 8, 2025) reports 1,182 students in grades 6-12, 176 in the class of 2026, 20 AP courses plus 48 courses designated Advanced, and National Merit semifinalist counts of 13, 20, 16, 17 and 18 for the classes of 2022-2026 (18 of 176 is about 10% of the class of 2026); class of 2026 SAT middle 50% is EBRW 600-710 and Math 550-710, ACT 24-30. The school's matriculation page for the classes of 2023-26 lists Harvard (5), Stanford (7) and MIT (no count shown, so one), plus Princeton (3); College Transitions' tally of that list is 663 enrollments with 27 at Ivy League colleges. By far the largest National Merit and Harvard/Stanford/MIT numbers found for any New Mexico school. No class of 2027 semifinalist count was found."
+    },
+    {
+      "name": "United World College-USA (UWC-USA)",
+      "city": "Montezuma",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in New Mexico (A+, 215 students, 8:1, via Stacker). Two-year residential school (grades 11-12 only) where every student takes the full IB Diploma; about 70% of students come from roughly 80 other countries. The school's Class of 2027 profile reports 92 students in the class, standard class size 14, an 8:1 student/faculty ratio, a 2026 IB diploma pass rate of 95% (82.6% worldwide) and average diploma score of 34 (31 worldwide), and a class of 2027 SAT median of 1255 (middle 50% 1135-1390, 64 first-time testers). Its 'Matriculations 2022-2026' list includes Stanford and MIT (no counts published) along with Princeton, Brown, Penn, Cambridge and LSE; Harvard does not appear on that list."
+    },
+    {
+      "name": "Santa Fe Preparatory School",
+      "city": "Santa Fe",
+      "control": "private",
+      "why": "#3 on Niche's 2027 Best Private High Schools in New Mexico (A+, 341 students, 8:1, via Stacker). College Transitions' tally of the school's matriculation list for the classes of 2022-2026 shows 4 enrolled at Stanford and 1 at MIT out of 251 listed enrollments, with Harvard not on the list; also Dartmouth (4), Cornell (3), Princeton, Penn and Yale (1 each). No National Merit count or test averages were verified (the school's own pages returned 403)."
+    },
+    {
+      "name": "Albuquerque Institute of Math & Science (AIMS@UNM)",
+      "city": "Albuquerque",
+      "control": "public",
+      "why": "Charter school ranked #6 nationally and #3 among charter schools in the U.S. News 2025-2026 Best High Schools rankings (U.S. News release of August 19, 2025, via Yahoo), the only New Mexico school in the national top 10. Public School Review's 2026-27 list ranks it #1 among New Mexico public high schools on state test proficiency (90% math, 90% reading). #6 on Niche's 2027 Best Public High Schools in New Mexico (A, 311 students, 19:1, via Stacker). The U.S. News 2026-27 state page could not be opened; a search result summary indicated it is again first in the state with a lower national rank, but that figure is unverified. No National Merit or Harvard/Stanford/MIT data were found."
+    },
+    {
+      "name": "Los Alamos High School",
+      "city": "Los Alamos",
+      "control": "public",
+      "why": "District public school with ten seniors named semifinalists in the 2026 National Merit Scholarship Program (Los Alamos Daily Post, September 2025), the largest count verified for a New Mexico public school in the 2026 program. Tied for #4-5 among New Mexico public high schools on state test proficiency in Public School Review's 2026-27 list (53% math, 74% reading) and #12 on Niche's 2027 Best Public High Schools in New Mexico (A, 1,181 students, 15:1, via Stacker). No class of 2027 semifinalist count and no Harvard/Stanford/MIT data were found."
+    },
+    {
+      "name": "La Cueva High School",
+      "city": "Albuquerque",
+      "control": "public",
+      "why": "#3 on Niche's 2027 Best Public High Schools in New Mexico (A+, 1,826 students, 15:1, via Stacker) and the highest-ranked comprehensive district school on that list. #3 among New Mexico public high schools on state test proficiency in Public School Review's 2026-27 list (55% math, 70% reading). KOB reported that 18 of Albuquerque Public Schools' 32 National Merit semifinalists from the 2023 PSAT (2024 program) were La Cueva seniors. Dated: no newer semifinalist count was found. No Harvard/Stanford/MIT data were found."
+    },
+    {
+      "name": "Sandia Preparatory School",
+      "city": "Albuquerque",
+      "control": "private",
+      "why": "#5 on Niche's 2027 Best Private High Schools in New Mexico (A+, 447 students, 7:1, via Stacker). The school's 2025-26 profile reports 500 students in grades 6-12, 71 in the class of 2026, a 7:1 student-to-teacher ratio, and class of 2026 averages of SAT 1190 (47 testers) and ACT 26 (23 testers); it offers on-campus dual-credit courses through CNM and UNM rather than AP. Five members of the class of 2026 were named National Merit semifinalists (school news, September 11, 2025), about 7% of the class. The profile's 2022-2025 acceptances and enrollments list was not checked for Harvard, Stanford or MIT."
+    },
+    {
+      "name": "Cottonwood Classical Preparatory School",
+      "city": "Albuquerque",
+      "control": "public",
+      "why": "IB World School charter (grades 6-12, nearly 800 students) that states on its own profile page that it is #2 in New Mexico in U.S. News & World Report (no year given), and #7 on Niche's 2027 Best Public High Schools in New Mexico (A, 852 students, 14:1, via Stacker). The profile reports that 21 of 24 IB Diploma candidates in the class of 2023 earned the diploma (88%), and a class of 2024 mean SAT of 1106 with all 69 seniors tested. Dated: the profile's figures are for the classes of 2023 and 2024. No National Merit or Harvard/Stanford/MIT data were found; this is the weakest-evidenced pick."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "New Mexico Activities Association (NMAA) - boys' volleyball is not sanctioned; it is played as a club sport",
+    "since": "Club play since 2022 (five seasons completed as of May 2026); never sanctioned",
+    "season": "Spring",
+    "note": "The NMAA Commission minutes of May 20, 2026 record a discussion item presented by the East Mountain High School athletic director: boys' volleyball 'has now completed its fifth season in New Mexico and is currently classified as a club sport'; no action was taken. Earlier, the NMAA Board of Directors' February 19, 2025 summary says the board 'did not vote on a proposal to approve Boys' Volleyball as a sanctioned activity due to lack of a second motion' (the commission had passed it 9-6, per a June 2025 press report). The Albuquerque Journal reported on September 23, 2026 that boys volleyball is still going through the NMAA's process and is more likely to be classified as an activity than a varsity sport. A May 2025 advocacy petition says 21 public, charter and private high schools have fielded teams since the inaugural 2022 season, playing in the spring. No NMAA state championship exists for boys' volleyball; who runs the club league and its postseason was not determined.",
+    "source": "https://www.nmact.org/file/Minutes_052026.pdf"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in New Mexico (via Stacker, Sept 29, 2026)", "url": "https://stacker.com/stories/new-mexico/best-private-high-schools-new-mexico" },
+    { "label": "Niche 2027 Best Public High Schools in New Mexico (via Stacker, Oct 16, 2026)", "url": "https://stacker.com/stories/new-mexico/best-public-high-schools-new-mexico" },
+    { "label": "U.S. News 2025-2026 Best High Schools release, national top 10 (via Yahoo)", "url": "https://www.yahoo.com/news/articles/u-news-announces-2025-2026-182000383.html" },
+    { "label": "Public School Review: top-ranked New Mexico public high schools 2026-27 (state test proficiency)", "url": "https://www.publicschoolreview.com/top-ranked-public-schools/new-mexico/high" },
+    { "label": "Albuquerque Academy 2025-26 school profile (National Merit 2022-2026, class size, tests)", "url": "https://www.aa.edu/wp-content/uploads/2025/09/SchoolProfile25-26.pdf" },
+    { "label": "Albuquerque Academy college matriculation, classes of 2023-26", "url": "https://www.aa.edu/college-matriculation/" },
+    { "label": "College Transitions: Albuquerque Academy matriculation 2023-2026", "url": "https://www.collegetransitions.com/blog/albuquerque-academy-college-matriculation-2023-2026/" },
+    { "label": "Albuquerque Academy: 18 National Merit semifinalists, class of 2026", "url": "https://www.aa.edu/?p=47731" },
+    { "label": "UWC-USA Class of 2027 school profile (IB results, SAT, matriculations 2022-2026)", "url": "https://www.uwc-usa.org/wp-content/uploads/2026/10/UWC-USA-Class-of-2027-School-Profile.pdf" },
+    { "label": "College Transitions: Santa Fe Prep matriculation 2022-2026", "url": "https://www.collegetransitions.com/blog/santa-fe-prep-college-matriculation-2022-2026/" },
+    { "label": "Los Alamos Daily Post: ten LAHS seniors named 2026 National Merit semifinalists", "url": "https://ladailypost.com/ten-lahs-seniors-named-semifinalists-in-2026-national-merit-scholarship-program/" },
+    { "label": "KOB: 32 APS National Merit semifinalists, 18 from La Cueva (2023 PSAT)", "url": "https://www.kob.com/new-mexico/32-aps-students-named-as-semifinalists-for-national-merit-scholarship/" },
+    { "label": "Sandia Prep 2025-26 school profile", "url": "https://www.sandiaprep.org/uploads/files/College-Counseling/sandia-prep-school-profile.pdf" },
+    { "label": "Sandia Prep: five National Merit semifinalists, class of 2026", "url": "https://www.sandiaprep.org/stay-connected/sundevil-news/five-prep-seniors-named-national-merit-scholarship-semifinalists" },
+    { "label": "Cottonwood Classical Preparatory School profile", "url": "https://cottonwoodclassical.org/about/school-profile/" },
+    { "label": "NMAA Commission minutes, May 20, 2026 (boys' volleyball is a club sport)", "url": "https://www.nmact.org/file/Minutes_052026.pdf" },
+    { "label": "NMAA Board of Directors summary, February 19, 2025 (no vote on boys' volleyball)", "url": "https://www.nmact.org/file/021925_Board_Summary.pdf" },
+    { "label": "Albuquerque Journal, Sept 23, 2026: NMAA process for boys volleyball", "url": "https://www.abqjournal.com/sports/nmaa-considering-different-ways-to-determine-classifications/3127593" },
+    { "label": "2nd Life Media Alamogordo, June 17, 2025: boys volleyball proposal stalled (9-6 commission vote)", "url": "https://2ndlifemediaalamogordo.town.news/g/alamogordo-nm/n/312797/nmaa-considers-girls-flag-football-and-boy-volleyball-stalled" },
+    { "label": "Petition: sanction boys' volleyball in New Mexico (May 2025; 21 schools since 2022, spring season)", "url": "https://www.change.org/p/grow-the-game-sanction-boys-volleyball-in-new-mexico" }
+  ],
+  "notes": "Niche's own pages were not opened; both Niche lists were read through Stacker's 2027-edition republications. The U.S. News 2026-27 New Mexico page timed out and could not be opened, so no 2026-27 U.S. News rank is recorded as verified; the only U.S. News figures used are the 2025-26 national top 10 (AIMS #6) and Cottonwood's undated self-reported state rank. No statewide school-by-school National Merit list was found, and no class of 2027 (September 2026) semifinalist count was found for any New Mexico school; counts are for the 2026 program (Albuquerque Academy 18, Los Alamos 10, Sandia Prep 5) and the 2024 program (La Cueva 18). Harvard/Stanford/MIT evidence exists only for Albuquerque Academy, UWC-USA and Santa Fe Prep; none was verified for any public school. The web search budget for the session ran out partway through, so Bosque School, East Mountain High School, Mandela International Magnet School and New Mexico School for the Arts were not researched beyond the lists above. The order is a judgement across these sources, not a single published ranking: the three independents with published matriculation lead, AIMS follows on its national U.S. News rank, Los Alamos and La Cueva on National Merit counts, then Sandia Prep and Cottonwood. UWC-USA enrolls grades 11-12 only. Considered and left out: Bosque School, Albuquerque (Niche #4 private, A+; Private School Review shows grades 6-12, 486 students, average class size 16; its outcomes page returned 403 and no National Merit or matriculation data were verified - a reasonable alternative to Cottonwood for the eighth place), San Juan College High School, Farmington (Niche #1 public, early college), East Mountain High School, Sandia Park (Niche #2 public), Arrowhead Park Early College High School, Las Cruces (Niche #4 public), Albuquerque School of Excellence (Niche #5 public), Mandela International Magnet School, Santa Fe (Niche #14 public; #2 on Public School Review's proficiency list), The ASK Academy, Rio Rancho (tied #4-5 on Public School Review), New Mexico School for the Arts, Santa Fe, New Mexico Military Institute, Roswell (one 2026 National Merit semifinalist per a search result), St. Pius X (Niche #7 private), Menaul School (Niche #9 private), St. Michael's High School (Niche #13 private), Axiom Christian Classical School (Niche #6 private, 117 students), Eldorado High School (Niche #22 public)."
+}

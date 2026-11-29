@@ -1,0 +1,1183 @@
+{
+ "state": "NM",
+ "part": 1,
+ "schools": [
+  {
+   "state": "NM",
+   "religion": null,
+   "gender": "Coed",
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "id": "nm-albuquerque-academy",
+   "name": "Albuquerque Academy",
+   "city": "Albuquerque",
+   "metro": "Albuquerque",
+   "website": "https://www.aa.edu",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 1165,
+   "enrollmentHS": null,
+   "gradClassSize": 171,
+   "tuition": {
+    "day": 30118,
+    "boarding": null,
+    "lower": 30118,
+    "year": "2026-27",
+    "note": "One rate for grades 6-12; covers lunch and most extracurriculars, sports and clubs. From the school's apply page as archived June 22, 2026; the live page now posts the 2027-28 rate, $31,250. Bus service is an extra fee."
+   },
+   "hsm": {
+    "harvard": 5,
+    "stanford": 7,
+    "mit": 1,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the school's 2026-27 profile and College Matriculation page: \"The classes of 2023-2026 have matriculated at...\" with counts in parentheses where more than one student enrolled. Harvard University (5), Stanford University (7), Massachusetts Institute of Technology (no count shown, so one). The previous profile (classes of 2022-2025) listed Harvard (4), Stanford (4), MIT (one).",
+    "source": "https://www.aa.edu/wp-content/uploads/2026/09/Albuquerque-Academy-SchoolProfile26-27.pdf"
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 6,
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 11,
+     "year": 2027,
+     "source": "https://www.aa.edu/wp-content/uploads/2026/09/Albuquerque-Academy-SchoolProfile26-27.pdf"
+    },
+    "apCount": 23,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in New Mexico (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #2 on Niche's 2027 Best Private High Schools in New Mexico (A+), read through Stacker. National Merit semifinalists per the 2026-27 profile: 20, 16, 17, 18 and 11 for the classes of 2023-2027; 11 of 171 in the class of 2027 is about 6% (18 of 176, about 10%, in the class of 2026, which would have met the level 4 bar). No SAT/ACT averages are published, only middle 50% ranges for the class of 2027: SAT EBRW 600-710, Math 530-690; ACT 25-33. 23 AP courses plus 50 courses designated Advanced."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: AP Calculus AB, AP Calculus BC, AP Statistics, Advanced Modeling with Multivariable Calculus I/II (includes second-order and partial differential equations), Advanced Logic and Probability. Through Global Online Academy, open to grades 10-12 as one of a student's regular courses: Linear Algebra, Multivariable Calculus I/II, Number Theory",
+    "via": "Linear Algebra via Global Online Academy (online consortium); Multivariable Calculus taught on campus (level 3 without the consortium)",
+    "source": "https://cg.aa.edu/"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Three 8th-grade tracks: Pre-Algebra/Algebra 8, Algebra 8, or Algebra II/Geometry 8; \"especially advanced students may test to be admitted into higher-level courses.\"",
+    "source": "https://www.aa.edu/academics/departments/"
+   },
+   "volleyball": {
+    "level": 1,
+    "text": "The school's Teams & Schedules calendar list includes \"Varsity Boys Volleyball\" alongside the girls' teams. Boys' volleyball is a club sport in New Mexico (not NMAA-sanctioned), so there is no state association bracket; no 2024-2026 results were found.",
+    "source": "https://www.aa.edu/athletics/teams-schedules/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (concert, symphonic, jazz), string orchestra, chorus, classical guitar, dance and theatre from grade 6, plus steel drum and mariachi bands and a spring musical; the school says its advanced groups take part in regional and national festivals. Two arts credits required.",
+    "source": "https://www.aa.edu/academics/departments/"
+   },
+   "highlights": "Grades 6-12 day school on a 312-acre campus; 82 National Merit semifinalists across the classes of 2023-2027.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (enrollment, class of 2027, AP count, National Merit 2023-2027, matriculation 2023-2026)",
+     "url": "https://www.aa.edu/wp-content/uploads/2026/09/Albuquerque-Academy-SchoolProfile26-27.pdf"
+    },
+    {
+     "label": "School Profile 2025-26 (matriculation 2022-2025)",
+     "url": "https://www.aa.edu/wp-content/uploads/2025/09/SchoolProfile25-26.pdf"
+    },
+    {
+     "label": "College Guidance / College Matriculation, classes of 2023-26",
+     "url": "https://www.aa.edu/college-matriculation/"
+    },
+    {
+     "label": "Tuition Assistance: tuition and payment options (2027-28 tuition)",
+     "url": "https://www.aa.edu/admission/tuition-assistance/"
+    },
+    {
+     "label": "Applying to the Academy (2027-28 tuition, what it covers)",
+     "url": "https://www.aa.edu/admission/apply/"
+    },
+    {
+     "label": "Academic departments (math sequence, performing arts)",
+     "url": "https://www.aa.edu/academics/departments/"
+    },
+    {
+     "label": "Divisions (grade 8 math options)",
+     "url": "https://www.aa.edu/academics/divisions/"
+    },
+    {
+     "label": "Teams & Schedules (head coaches, team calendars)",
+     "url": "https://www.aa.edu/athletics/teams-schedules/"
+    },
+    {
+     "label": "Home page (6:1 ratio, average class size 15)",
+     "url": "https://www.aa.edu/"
+    },
+    {
+     "label": "Niche 2027 New Mexico private high schools via Stacker",
+     "url": "https://stacker.com/stories/new-mexico/best-private-high-schools-new-mexico"
+    },
+    {
+     "label": "NMAA Commission minutes, May 20, 2026 (boys' volleyball is a club sport)",
+     "url": "https://www.nmact.org/file/Minutes_052026.pdf"
+    },
+    {
+     "label": "Applying to the Academy, archived June 22, 2026 (2026-27 tuition)",
+     "url": "https://web.archive.org/web/20260622162015/https://www.aa.edu/admission/apply/"
+    },
+    {
+     "label": "Curriculum Guide (math course descriptions, Global Online Academy policy)",
+     "url": "https://cg.aa.edu/"
+    },
+    {
+     "label": "Global Online Academy: Linear Algebra",
+     "url": "https://globalonlineacademy.org/student-program/student-courses/linear-algebra"
+    },
+    {
+     "label": "Global Online Academy course catalog 2027-28",
+     "url": "https://globalonlineacademy.org/assets/media/publications/2027-2028-GOA-Course-Catalog.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "tuition: 2027-28 figure ($31,250) replaced with the current-year 2026-27 figure ($30,118)",
+     "math: level 3 to 4, Linear Algebra available for credit through Global Online Academy (via set)",
+     "highlights: removed unsupported claim of largest National Merit numbers in the state (La Cueva reports more for the class of 2027)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "state": "NM",
+   "religion": null,
+   "gender": "Coed",
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "id": "nm-united-world-college-usa",
+   "name": "United World College-USA (UWC-USA)",
+   "city": "Montezuma",
+   "metro": null,
+   "website": "https://www.uwc-usa.org",
+   "control": "private",
+   "kind": "International",
+   "grades": "11-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "boarding": "boarding",
+   "selective": null,
+   "enrollment": 215,
+   "enrollmentHS": 215,
+   "gradClassSize": 92,
+   "tuition": {
+    "day": null,
+    "boarding": 56900,
+    "lower": null,
+    "year": "2025-26",
+    "note": "All students board. The fees page as archived July 21, 2026 gives $56,900 for 2025-26; the Class of 2027 profile gives the same \"full tuition\" without naming a year. The live fees page lists $59,800 for 2027-28; no figure labelled 2026-27 was found. 37% of the class of 2027 receive the full cost of attendance and 42% partial aid; US Davis Scholars receive $25,000 a year."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": 1,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The Class of 2027 profile's \"Matriculations 2022-2026\" list names Stanford University and Massachusetts Institute of Technology without counts, so each is recorded as at least one. Harvard does not appear on that list; the list does not claim to be complete, so Harvard is left null.",
+    "source": "https://www.uwc-usa.org/wp-content/uploads/2026/10/UWC-USA-Class-of-2027-School-Profile.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 8,
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in New Mexico (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #1 on Niche's 2027 Best Private High Schools in New Mexico (A+), read through Stacker. No AP: every student takes the full IB Diploma; 2026 IB pass rate 95% (82.6% worldwide) and average diploma score 34 (31 worldwide). Class of 2027 SAT median 1255 (middle 50% 1135-1390, 64 first-time testers); that is a median, not a mean, so satAvg is left null. About 70% of students come from roughly 80 other countries."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Mathematics: Analysis & Approaches HL/SL; Applications & Interpretation HL/SL",
+    "via": null,
+    "source": "https://www.uwc-usa.org/wp-content/uploads/2026/10/UWC-USA-Class-of-2027-School-Profile.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": null,
+    "text": "No interscholastic sports list was found on the school site. The field house page mentions regular volleyball games in the gym as recreation, which is not evidence of a boys' school team.",
+    "source": "https://www.uwc-usa.org/living/campus/edith-lansing-field-house/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "IB Dance, Theater Arts and Visual Arts (HL/SL); two student-led productions a year, visiting-artist residencies, a Spring Dance Concert, African Chorus and other music ensembles, annual public visual art exhibition.",
+    "source": "https://www.uwc-usa.org/learning/co-curricular-programs/"
+   },
+   "highlights": "Two-year residential IB Diploma school (grades 11-12 only), one of 18 United World Colleges; most students are nominated by national committees in their home countries.",
+   "sources": [
+    {
+     "label": "Class of 2027 School Profile (class size, ratio, IB results, SAT, courses, matriculations 2022-2026, tuition)",
+     "url": "https://www.uwc-usa.org/wp-content/uploads/2026/10/UWC-USA-Class-of-2027-School-Profile.pdf"
+    },
+    {
+     "label": "Scholarships & Fees (2027-28 tuition)",
+     "url": "https://www.uwc-usa.org/admissions/scholarships-fees/"
+    },
+    {
+     "label": "Co-Curricular Programs (arts)",
+     "url": "https://www.uwc-usa.org/learning/co-curricular-programs/"
+    },
+    {
+     "label": "Arts & Culture Programs",
+     "url": "https://www.uwc-usa.org/learning/co-curricular-programs/arts-culture-programs/"
+    },
+    {
+     "label": "Edith Lansing Field House",
+     "url": "https://www.uwc-usa.org/living/campus/edith-lansing-field-house/"
+    },
+    {
+     "label": "Academic FAQs",
+     "url": "https://www.uwc-usa.org/learning/academic-faqs/"
+    },
+    {
+     "label": "Niche 2027 New Mexico private high schools via Stacker (rank, 215 students, 8:1)",
+     "url": "https://stacker.com/stories/new-mexico/best-private-high-schools-new-mexico"
+    },
+    {
+     "label": "Scholarships & Fees, archived July 21, 2026 (2025-26 tuition)",
+     "url": "https://web.archive.org/web/20260721130800/https://www.uwc-usa.org/admissions/scholarships-fees/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "tuition: $56,900 relabelled from 2026-27 to 2025-26, the year the school's fees page gives"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "math",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "boarding",
+     "arts"
+    ]
+   }
+  },
+  {
+   "state": "NM",
+   "religion": null,
+   "gender": "Coed",
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "id": "nm-santa-fe-preparatory-school",
+   "name": "Santa Fe Preparatory School",
+   "city": "Santa Fe",
+   "metro": "Santa Fe",
+   "website": "https://www.sfprep.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 322,
+   "enrollmentHS": null,
+   "gradClassSize": 56,
+   "tuition": {
+    "day": 29599,
+    "boarding": null,
+    "lower": 29599,
+    "year": "2026-27",
+    "note": "One rate for grades 7-12. Required grade-level fees $645-$720; optional fees $25-$500; $200 tuition insurance when paying in installments."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 3,
+    "mit": 1,
+    "window": "2022-26",
+    "years": 5,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "From the \"College Matriculation 2022 - 2026\" list in the 2026-27 school profile: Harvard University (no count, so one), Stanford University (3), Massachusetts Institute of Technology (one). The About page's class of 2026 list includes Harvard. A separate matriculation PDF on the college counseling page, also labelled 2022-2026, shows Stanford (4), MIT and no Harvard; the profile is used here as the newer document.",
+    "source": "https://santafeprep.static.amais.com/Santa_Fe_Prep_School_Profile_202627-1059.pdf?version=639257906253870000"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 9,
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 5,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Private High School in New Mexico (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #3 on Niche's 2027 Best Private High Schools in New Mexico (A+), read through Stacker. The 2026-27 profile publishes no SAT/ACT averages or National Merit counts (about half of students take the SAT or ACT). 5 AP courses in 2026-27 (Spanish Language, Calculus AB, Environmental Science, Biology, Chemistry) plus honors courses; 100% of the class of 2026 attend four-year colleges."
+   },
+   "math": {
+    "level": 4,
+    "courses": "On campus: AP Calculus AB; Advanced Topics in Mathematics - Honors (BC portion of AP Calculus in the first semester, then possible topics such as multivariable calculus, differential equations, linear algebra, number theory); Statistics. Through Global Online Academy, open to juniors and seniors by application for elective credit: Multivariable Calculus I/II, Linear Algebra, Number Theory",
+    "via": "Multivariable Calculus and Linear Algebra via Global Online Academy (online consortium); level 3 without the consortium",
+    "source": "https://docs.google.com/document/d/1OwJGyogfxrDrks2yhGbTVXzypy8wR_yNsVJKxVYTNKc/edit?usp=sharing"
+   },
+   "math8": {
+    "level": 3,
+    "text": "Integrated Math II (geometry, right-triangle trigonometry, quadratics) is open to grades 8-10; Integrated Math I is open to grades 7-9.",
+    "source": "https://www.sfprep.org/ams/Catalog_MS_2627_1-1024.pdf?version=639245446587900000"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's Teams page lists every team by gender; volleyball appears only as Girls Volleyball (varsity and JV). No boys' volleyball team.",
+    "source": "https://www.sfprep.org/teams"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Orchestra, chamber music, contemporary band, vocal performance, acting and advanced drama; fall play and spring musical (Best Musical Production at the 2023 state Enchantment Awards); ceramics, darkroom photography, drawing, painting and printmaking in the historic Meem Art Building. Four semesters of arts required.",
+    "source": "https://www.sfprep.org/arts"
+   },
+   "highlights": "Grades 7-12 day school of 322 students with a 14-student average class and the only Malone Scholars partnership in New Mexico.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (enrollment, seniors, class size, AP list, matriculation 2022-2026)",
+     "url": "https://santafeprep.static.amais.com/Santa_Fe_Prep_School_Profile_202627-1059.pdf?version=639257906253870000"
+    },
+    {
+     "label": "College Matriculation 2022-2026 PDF (college counseling page)",
+     "url": "https://www.sfprep.org/ams/Prep_College_Matriculation-1026.pdf?version=639245462505300000"
+    },
+    {
+     "label": "About (Prep at a Glance; class of 2026 matriculation)",
+     "url": "https://www.sfprep.org/about"
+    },
+    {
+     "label": "Affording Prep (2026-27 tuition and fees)",
+     "url": "https://www.sfprep.org/affording-prep"
+    },
+    {
+     "label": "Upper School Curriculum Guide 2026-27",
+     "url": "https://santafeprep.static.amais.com/Catalog_US_2627__2_-1051.pdf"
+    },
+    {
+     "label": "Middle School Curriculum Guide 2026-27",
+     "url": "https://www.sfprep.org/ams/Catalog_MS_2627_1-1024.pdf?version=639245446587900000"
+    },
+    {
+     "label": "Teams (full list)",
+     "url": "https://www.sfprep.org/teams"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.sfprep.org/arts"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.sfprep.org/college-counseling"
+    },
+    {
+     "label": "Academics (average class size 14)",
+     "url": "https://www.sfprep.org/academics"
+    },
+    {
+     "label": "Niche 2027 New Mexico private high schools via Stacker",
+     "url": "https://stacker.com/stories/new-mexico/best-private-high-schools-new-mexico"
+    },
+    {
+     "label": "Santa Fe Prep Global Online Academy Policy FAQ (all GOA courses available, elective credit)",
+     "url": "https://docs.google.com/document/d/1OwJGyogfxrDrks2yhGbTVXzypy8wR_yNsVJKxVYTNKc/edit?usp=sharing"
+    },
+    {
+     "label": "Global Online Academy: Linear Algebra",
+     "url": "https://globalonlineacademy.org/student-program/student-courses/linear-algebra"
+    },
+    {
+     "label": "Global Online Academy course catalog 2027-28",
+     "url": "https://globalonlineacademy.org/assets/media/publications/2027-2028-GOA-Course-Catalog.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math: level 3 to 4, all Global Online Academy courses are open to juniors and seniors for elective credit (via set)"
+    ],
+    "confirmed": [
+     "hsm",
+     "academics",
+     "volleyball",
+     "tuition",
+     "math",
+     "math8",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "state": "NM",
+   "religion": null,
+   "gender": "Coed",
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "id": "nm-albuquerque-institute-of-math-and-science",
+   "name": "Albuquerque Institute of Math & Science (AIMS@UNM)",
+   "city": "Albuquerque",
+   "metro": "Albuquerque",
+   "website": "https://www.aims-unm.org",
+   "control": "public",
+   "kind": "Charter",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "boarding": "day",
+   "selective": "Lottery; charter school on the University of New Mexico campus",
+   "enrollment": 311,
+   "enrollmentHS": 138,
+   "gradClassSize": 38,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Tuition-free public charter. Families pay course fees for dual credit college classes."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No matriculation list or school profile with college destinations was found on the school site.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#6 Best Public High School in New Mexico (Niche 2027, via Stacker)",
+    "usNewsRank": "#68 National, #1 New Mexico (2026-27)",
+    "text": "Level 4 on U.S. News: #68 nationally and #1 in New Mexico in the 2026-2027 Best High Schools rankings. U.S. News reports a 100% AP participation rate, 138 students in grades 9-12 and 38 in 12th grade. The school requires dual enrollment at UNM or CNM from 10th grade (24 college credit hours to graduate); the published course sequence names AP World History, AP US History, AP English, AP Literature, AP Government/Economics and AP Calculus, but no full AP count is given. Total enrollment (311) and the 19:1 ratio are Niche figures via Stacker; the school site also states 19:1."
+   },
+   "math": {
+    "level": null,
+    "courses": "Honors Algebra I (8th), Honors Geometry (9th), Algebra II / Pre-Calculus (10th), AP Calculus (11th; AB or BC not stated), then dual enrollment \"advanced math\" in 12th. The ceiling is not published: the college course is not named, so no level is assigned",
+    "via": "senior-year math is dual enrollment at UNM or CNM",
+    "source": "https://www.aims-unm.org/page/academics"
+   },
+   "math8": {
+    "level": 2,
+    "text": "All students take Honors Algebra I in 8th grade (Math I in 6th, Math II in 7th).",
+    "source": "https://www.aims-unm.org/page/academics"
+   },
+   "volleyball": {
+    "level": null,
+    "text": "Could not determine. The school lists Volleyball (Coach Hinkle) among its competitive teams without saying boys or girls. MaxPreps lists both a girls' and a boys' volleyball team for AIMS, but the boys' page is an unclaimed placeholder with no coach, roster, schedule or results.",
+    "source": "https://www.maxpreps.com/nm/albuquerque/albuquerque-institute-of-math-and-science-archers/volleyball/boys/fall/"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Creative arts are offered as \"intensives\" rather than a full program: art, digital art, jewelry, modeling (list posted for 2021-2022). No band, orchestra, choir or theater program was found.",
+    "source": "https://www.aims-unm.org/page/creative-arts"
+   },
+   "highlights": "Lottery charter on the UNM campus where every student takes dual enrollment college courses from 10th grade; top-ranked New Mexico school on U.S. News.",
+   "sources": [
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in New Mexico",
+     "url": "https://www.usnews.com/education/best-high-schools/new-mexico/rankings"
+    },
+    {
+     "label": "U.S. News school page (AP participation, 12th grade enrollment)",
+     "url": "https://www.usnews.com/education/best-high-schools/new-mexico/districts/albuquerque-institute-of-math--science/albuquerque-institute-of-math-and-science-12876"
+    },
+    {
+     "label": "AIMS Academics (course of studies, dual enrollment requirement)",
+     "url": "https://www.aims-unm.org/page/academics"
+    },
+    {
+     "label": "AIMS Dual Credit Information",
+     "url": "https://www.aims-unm.org/page/dual-credit-information"
+    },
+    {
+     "label": "AIMS Admissions Process (lottery, math sequence)",
+     "url": "https://www.aims-unm.org/page/admissions-process"
+    },
+    {
+     "label": "AIMS Athletics",
+     "url": "https://www.aims-unm.org/page/athletics"
+    },
+    {
+     "label": "AIMS Creative Arts",
+     "url": "https://www.aims-unm.org/page/creative-arts"
+    },
+    {
+     "label": "AIMS home page, archived Sept 4, 2026 (19:1 ratio, ranking claims)",
+     "url": "https://web.archive.org/web/20260904171514/https://www.aims-unm.org/"
+    },
+    {
+     "label": "MaxPreps New Mexico boys volleyball teams",
+     "url": "https://www.maxpreps.com/nm/volleyball/boys/schools/"
+    },
+    {
+     "label": "Niche 2027 New Mexico public high schools via Stacker",
+     "url": "https://stacker.com/stories/new-mexico/best-public-high-schools-new-mexico"
+    },
+    {
+     "label": "MaxPreps AIMS boys volleyball page",
+     "url": "https://www.maxpreps.com/nm/albuquerque/albuquerque-institute-of-math-and-science-archers/volleyball/boys/fall/"
+    },
+    {
+     "label": "MaxPreps AIMS school page (team list)",
+     "url": "https://www.maxpreps.com/nm/albuquerque/albuquerque-institute-of-math-and-science-archers/"
+    }
+   ],
+   "dated": [
+    "arts"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math: level 2 to null, neither Calculus BC nor any named post-calculus course is published",
+     "academics text: removed prior-year ranking not taken from an opened page",
+     "volleyball: text and source updated, still undeterminable"
+    ],
+    "confirmed": [
+     "academics",
+     "math8",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "selective",
+     "arts"
+    ]
+   }
+  },
+  {
+   "state": "NM",
+   "religion": null,
+   "gender": "Coed",
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "id": "nm-los-alamos-high-school",
+   "name": "Los Alamos High School",
+   "city": "Los Alamos",
+   "metro": null,
+   "website": "https://lahs.laschools.net",
+   "control": "public",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "boarding": "day",
+   "selective": "Zoned district high school (Los Alamos Public Schools)",
+   "enrollment": 1078,
+   "enrollmentHS": 1078,
+   "gradClassSize": 277,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile has no college matriculation list.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "academics": {
+    "level": 2,
+    "satAvg": 1035,
+    "actAvg": 26.2,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2027,
+     "source": "https://resources.finalsite.net/images/v1790724185/laschoolsnet/omgswka2jukkje1ealuw/2026-2027LAHSSchoolProfile092426.pdf"
+    },
+    "apCount": 24,
+    "nicheGrade": "A",
+    "nicheRank": "#12 Best Public High School in New Mexico (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,042 National, #8 New Mexico (2026-27)",
+    "text": "Level 2 on ACT: graduating class of 2026 mean ACT composite 26.2 and mean SAT 1035 (every junior takes the SAT as a state requirement; the class of 2027 mean is 1078), from the 2026-27 school profile. National Merit semifinalists: 18, 11, 6, 10 and 9 for the classes of 2023-2027 (9 of 277 is about 3%). 24 AP courses; 727 AP exams in 2026 with 88% scoring 3 or higher. The 15:1 ratio is a Niche figure via Stacker. The school profile prints a state rank of #4 beside the #1,042 national rank; U.S. News itself shows #8 in New Mexico."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, AP Statistics, AP Calculus AB, AP Calculus BC (the highest math course in the LAHS catalog); over 50 dual enrollment courses are offered through UNM-Los Alamos and Northern New Mexico College, but no post-BC math course was confirmed",
+    "via": null,
+    "source": "https://sites.google.com/laschools.net/lahs-course-catalog/courses-with-descriptions/mathematics"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The district athletics page lists every LAHS head coach by sport, with boys' and girls' teams named separately; there is a single Volleyball entry (the fall girls' season) and no boys' volleyball.",
+    "source": "https://www.laschools.net/departments/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, jazz band, concert and symphonic strings, three choirs (Concert Choir, Bel Canto, Schola Cantorum), AP Music Theory, drama, dance and visual art including AP Studio Art. The profile lists Topper Marching Band state champions 2025 and choir state champions 2026.",
+    "source": "https://sites.google.com/laschools.net/lahs-course-catalog/courses-with-descriptions/fine-arts/music"
+   },
+   "highlights": "Public high school of the Los Alamos National Laboratory community; 2020 Regeneron Science Talent Search top prize winner.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27 (enrollment, SAT/ACT, National Merit, AP, U.S. News rank)",
+     "url": "https://resources.finalsite.net/images/v1790724185/laschoolsnet/omgswka2jukkje1ealuw/2026-2027LAHSSchoolProfile092426.pdf"
+    },
+    {
+     "label": "School Profile page",
+     "url": "https://lahs.laschools.net/about/school-profile"
+    },
+    {
+     "label": "Course catalog: mathematics",
+     "url": "https://sites.google.com/laschools.net/lahs-course-catalog/courses-with-descriptions/mathematics"
+    },
+    {
+     "label": "Course catalog: course list",
+     "url": "https://sites.google.com/laschools.net/lahs-course-catalog/course-list"
+    },
+    {
+     "label": "Course catalog: music",
+     "url": "https://sites.google.com/laschools.net/lahs-course-catalog/courses-with-descriptions/fine-arts/music"
+    },
+    {
+     "label": "Los Alamos Public Schools athletics (head coach list)",
+     "url": "https://www.laschools.net/departments/athletics"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in New Mexico",
+     "url": "https://www.usnews.com/education/best-high-schools/new-mexico/rankings"
+    },
+    {
+     "label": "Niche 2027 New Mexico public high schools via Stacker",
+     "url": "https://stacker.com/stories/new-mexico/best-public-high-schools-new-mexico"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics text: noted that the school profile's state rank (#4) disagrees with U.S. News (#8)"
+    ],
+    "confirmed": [
+     "hsm (none published)",
+     "academics",
+     "volleyball",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "state": "NM",
+   "religion": null,
+   "gender": "Coed",
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "id": "nm-la-cueva-high-school",
+   "name": "La Cueva High School",
+   "city": "Albuquerque",
+   "metro": "Albuquerque",
+   "website": "https://lacueva.aps.edu",
+   "control": "public",
+   "kind": "District public",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "boarding": "day",
+   "selective": "Zoned (Albuquerque Public Schools); accepts district transfers, nearly 15% of students come from outside its boundaries",
+   "enrollment": 1897,
+   "enrollmentHS": 1897,
+   "gradClassSize": 431,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": null
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 profile lists colleges attended by the class of 2026 from self-reported data (includes Princeton, Columbia, Cornell, Carnegie Mellon, Johns Hopkins); Harvard, Stanford and MIT are not on it, but the list has no counts and does not claim to be complete.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "academics": {
+    "level": 3,
+    "satAvg": 1082,
+    "actAvg": 24.2,
+    "nationalMerit": {
+     "semifinalists": 17,
+     "year": 2027,
+     "source": "https://docs.google.com/document/d/1nvNoU8oDPQRpYg3pXcKAi-xMfZEN72wYkgEb77BMWkg/edit?usp=sharing"
+    },
+    "apCount": 30,
+    "nicheGrade": "A+",
+    "nicheRank": "#3 Best Public High School in New Mexico (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,106 National, #10 New Mexico (2026-27)",
+    "text": "Level 3 on Niche: #3 on Niche's 2027 Best Public High Schools in New Mexico (A+), read through Stacker. From the 2026-27 school profile: class of 2026 mean SAT 1082 (438 testers; the SAT is the state graduation assessment) and mean ACT 24.2 (37 testers). The profile says the class of 2027 \"has 17 National Merit Finalists\"; that wording is the school's, and the count is recorded here as the class of 2027 figure (17 of 431 seniors is about 4%). 30 AP courses are listed, 3 of them taught at other APS sites; 1,262 AP exams in May 2026 with 83% scoring 3 or higher. The 15:1 ratio is a Niche figure via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Precalculus, Calculus, AP Calculus AB, AP Calculus BC, AP Statistics, Probability & Statistics; AP Calculus BC is the highest course in the 2026-27 Course Offerings",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1781810872/apsedu/bqkrmb3shucrvdd6rjzq/LaCuevaCourseOfferings26-27.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's team list names boys' and girls' teams separately for basketball, soccer, tennis and track; volleyball appears once (the fall girls' program) and there is no boys' volleyball entry.",
+    "source": "https://lacueva.aps.edu/athletics/team-websites-coaching-staff-and-social-media-links"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert and marching band, two jazz bands, color guard, three orchestras (Concert, String, Camerata), four choirs including two show choirs, piano, classical guitar, drama, dance, stagecraft, AP Music Theory and visual arts. The school describes its band, orchestra and choir as national award-winning; specific awards were not verified.",
+    "source": "https://docs.google.com/document/d/1FGn0j48e4_7lA-jIo55yAkKdkthAL13kJRCTpG53Jrs/edit?tab=t.0"
+   },
+   "highlights": "Large comprehensive Albuquerque high school listing 30 AP courses, with 17 National Merit students in the class of 2027 and 156 state athletic championships.",
+   "sources": [
+    {
+     "label": "La Cueva High School Profile 2026-27 (enrollment, SAT/ACT, AP list, National Merit, class of 2026 colleges)",
+     "url": "https://docs.google.com/document/d/1nvNoU8oDPQRpYg3pXcKAi-xMfZEN72wYkgEb77BMWkg/edit?usp=sharing"
+    },
+    {
+     "label": "Course Offerings 2026-27",
+     "url": "https://resources.finalsite.net/images/v1781810872/apsedu/bqkrmb3shucrvdd6rjzq/LaCuevaCourseOfferings26-27.pdf"
+    },
+    {
+     "label": "Course Offerings page",
+     "url": "https://lacueva.aps.edu/programs/course-offering-handbook"
+    },
+    {
+     "label": "Team websites and coaching staff (full team list)",
+     "url": "https://lacueva.aps.edu/athletics/team-websites-coaching-staff-and-social-media-links"
+    },
+    {
+     "label": "Performing arts courses",
+     "url": "https://docs.google.com/document/d/1FGn0j48e4_7lA-jIo55yAkKdkthAL13kJRCTpG53Jrs/edit?tab=t.0"
+    },
+    {
+     "label": "Our School (about)",
+     "url": "https://lacueva.aps.edu/our-school"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in New Mexico",
+     "url": "https://www.usnews.com/education/best-high-schools/new-mexico/rankings"
+    },
+    {
+     "label": "Niche 2027 New Mexico public high schools via Stacker",
+     "url": "https://stacker.com/stories/new-mexico/best-public-high-schools-new-mexico"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "highlights: removed unsupported claim of most AP offerings in the district"
+    ],
+    "confirmed": [
+     "hsm (list has no Harvard, Stanford or MIT)",
+     "academics",
+     "volleyball",
+     "math",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "selective",
+     "arts"
+    ]
+   }
+  },
+  {
+   "state": "NM",
+   "religion": null,
+   "gender": "Coed",
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "id": "nm-sandia-preparatory-school",
+   "name": "Sandia Preparatory School",
+   "city": "Albuquerque",
+   "metro": "Albuquerque",
+   "website": "https://www.sandiaprep.org",
+   "control": "private",
+   "kind": "Independent",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 500,
+   "enrollmentHS": null,
+   "gradClassSize": 71,
+   "tuition": {
+    "day": 28200,
+    "boarding": null,
+    "lower": 28200,
+    "year": "2026-27",
+    "note": "One rate for grades 6-12, including a $1,000 non-refundable registration fee; covers campus organizations, retreats, PE clothing, athletic and field trip buses."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Harvard, Stanford and MIT do not appear on the 2025-26 profile's \"2022-2025 Acceptances & Enrollments\" list or on the class of 2023, 2024 and 2025 \"Accepted & Enrolled\" maps; none claims to be complete, so these are left null rather than 0.",
+    "source": null
+   },
+   "classSize": 15,
+   "studentTeacherRatio": 7,
+   "academics": {
+    "level": 3,
+    "satAvg": 1190,
+    "actAvg": 26,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "source": "https://www.sandiaprep.org/stay-connected/sundevil-news/five-prep-seniors-named-national-merit-scholarship-semifinalists"
+    },
+    "apCount": 0,
+    "nicheGrade": "A+",
+    "nicheRank": "#5 Best Private High School in New Mexico (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #5 on Niche's 2027 Best Private High Schools in New Mexico (A+), read through Stacker. Class of 2026 averages from the 2025-26 profile: SAT 1190 (47 testers) and ACT 26 (23 testers). Five National Merit semifinalists in the class of 2026 (71 students, about 7%); no class of 2027 count was found. The school does not offer AP courses; it teaches honors-level courses and on-campus dual-credit classes through CNM and UNM."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Precalculus, Statistics, Calculus 1, Calculus 2 (advanced integration, differential equations, infinite sequences and series, parametric and polar: roughly AP Calculus BC content); no multivariable calculus or linear algebra course",
+    "via": null,
+    "source": "https://www.sandiaprep.org/uploads/application/files/curriculum-guide-2025-flipbook.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Standard sequence is Foundations of Mathematics (6), Pre-Algebra (7), Algebra 1 (8); the 8th-grade program is \"primarily Algebra 1\".",
+    "source": "https://www.sandiaprep.org/uploads/application/files/curriculum-guide-2025-flipbook.pdf"
+   },
+   "volleyball": {
+    "level": null,
+    "text": "Could not determine. The school's sports list names \"Volleyball\" without gender (as it does for every sport), and its Teams and Schedules page had no team listings posted; MaxPreps shows only girls' volleyball for the school.",
+    "source": "https://www.sandiaprep.org/athletics/athletics-overview"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Chorus, guitar and jazz band from 6th grade; theater and technical theater, dance, visual arts (clay, photography), film and digital media. One arts credit plus additional arts/communications credit required.",
+    "source": "https://www.sandiaprep.org/arts/arts-overview"
+   },
+   "highlights": "No-AP independent school with on-campus UNM/CNM dual-credit courses, a two-year Odyssey Scholars research program and a no-cut athletics policy.",
+   "sources": [
+    {
+     "label": "School Profile 2025-26 (enrollment, class of 2026, test averages, acceptances 2022-2025)",
+     "url": "https://www.sandiaprep.org/uploads/files/College-Counseling/sandia-prep-school-profile.pdf"
+    },
+    {
+     "label": "Tuition and Financial Aid (2026-27 tuition)",
+     "url": "https://www.sandiaprep.org/admission/tuition-and-financial-aid"
+    },
+    {
+     "label": "Curriculum Guide 2025-26",
+     "url": "https://www.sandiaprep.org/uploads/application/files/curriculum-guide-2025-flipbook.pdf"
+    },
+    {
+     "label": "Five Prep seniors named National Merit semifinalists (class of 2026)",
+     "url": "https://www.sandiaprep.org/stay-connected/sundevil-news/five-prep-seniors-named-national-merit-scholarship-semifinalists"
+    },
+    {
+     "label": "Athletics Overview (sports list)",
+     "url": "https://www.sandiaprep.org/athletics/athletics-overview"
+    },
+    {
+     "label": "Teams and Schedules",
+     "url": "https://www.sandiaprep.org/athletics/teams-and-schedules"
+    },
+    {
+     "label": "Arts Overview",
+     "url": "https://www.sandiaprep.org/arts/arts-overview"
+    },
+    {
+     "label": "Music",
+     "url": "https://www.sandiaprep.org/arts/music"
+    },
+    {
+     "label": "Our School (500 students, average class size 15)",
+     "url": "https://www.sandiaprep.org/why-prep/our-school"
+    },
+    {
+     "label": "Middle School",
+     "url": "https://www.sandiaprep.org/academics/middle-school"
+    },
+    {
+     "label": "MaxPreps school page",
+     "url": "https://www.maxpreps.com/nm/albuquerque/sandia-prep-sundevils/"
+    },
+    {
+     "label": "Niche 2027 New Mexico private high schools via Stacker",
+     "url": "https://stacker.com/stories/new-mexico/best-private-high-schools-new-mexico"
+    },
+    {
+     "label": "Class of 2025 Accepted & Enrolled map",
+     "url": "https://www.sandiaprep.org/uploads/files/Academics/class-of-2025-matriculation-map-8522-x-1122-final-as-of-6225-2.pdf"
+    },
+    {
+     "label": "Class of 2024 Accepted & Enrolled map",
+     "url": "https://www.sandiaprep.org/uploads/files/class-of-2024-matriculation-map-8522-x-1122.pdf"
+    },
+    {
+     "label": "Class of 2023 Accepted & Enrolled map",
+     "url": "https://www.sandiaprep.org/uploads/files/Academics/class-of-2023-matriculation-map-web-version.pdf"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm note: added the class of 2023-2025 college maps, which also omit all three colleges"
+    ],
+    "confirmed": [
+     "hsm (none listed)",
+     "academics",
+     "tuition",
+     "math",
+     "math8",
+     "enrollment",
+     "gradClassSize",
+     "classSize",
+     "studentTeacherRatio",
+     "grades",
+     "arts"
+    ]
+   }
+  },
+  {
+   "state": "NM",
+   "religion": null,
+   "gender": "Coed",
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "id": "nm-cottonwood-classical-preparatory-school",
+   "name": "Cottonwood Classical Preparatory School",
+   "city": "Albuquerque",
+   "metro": "Albuquerque",
+   "website": "https://cottonwoodclassical.org",
+   "control": "public",
+   "kind": "Charter",
+   "grades": "6-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "boarding": "day",
+   "selective": "Random admission lottery (charter school)",
+   "enrollment": 852,
+   "enrollmentHS": 397,
+   "gradClassSize": 69,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": 0,
+    "year": "2026-27",
+    "note": "Tuition-free public charter."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The profile's College Matriculation 2019-2023 list (with counts) does not include Harvard, Stanford or MIT; the list does not claim to be complete and is dated, so these are left null rather than 0.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "academics": {
+    "level": 4,
+    "satAvg": 1106,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 0,
+    "nicheGrade": "A",
+    "nicheRank": "#7 Best Public High School in New Mexico (Niche 2027, via Stacker)",
+    "usNewsRank": "#146 National, #2 New Mexico (2026-27)",
+    "text": "Level 4 on U.S. News: #146 nationally and #2 in New Mexico in the 2026-2027 Best High Schools rankings. No AP: all juniors and seniors take the IB Diploma Program (24 IB courses including the core). The school's posted profile is for 2023-24: class of 2024 mean SAT 1106 with all 69 seniors tested, and 21 of 24 full-diploma candidates in the class of 2023 earned the IB Diploma (88%). Total enrollment (852) and the 14:1 ratio are Niche figures via Stacker; the school's own profile gives 16:1 in grades 11-12 and 24:1 in grades 6-10; grades 9-12 enrollment (397) is from U.S. News."
+   },
+   "math": {
+    "level": 2,
+    "courses": "IB Mathematics: Analysis & Approaches SL/HL; Applications & Interpretation SL (school profile web page). The 2023-24 PDF of the same profile lists Analysis & Approaches at SL only",
+    "via": null,
+    "source": "https://cottonwoodclassical.org/about/school-profile/"
+   },
+   "math8": {
+    "level": null,
+    "text": "Middle school math sequence not found (the math department page names Math Foundations, Algebra and Math 2 without grade placement).",
+    "source": "https://cottonwoodclassical.org/academics/departments/math-department/"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The High School Sports page names the school's varsity sports as basketball, cross country, golf, swimming, track and field, and \"girls volleyball\" (soccer is also listed); there is no boys' volleyball team.",
+    "source": "https://cottonwoodclassical.org/athletics/high-school-sports/"
+   },
+   "arts": {
+    "level": 1,
+    "text": "Electives department covers music, performing arts and visual arts with one music teacher; IB Visual Arts and IB Theater (SL/HL) and a choir. No band or orchestra program was found.",
+    "source": "https://cottonwoodclassical.org/academics/departments/electives/"
+   },
+   "highlights": "Lottery charter where every junior and senior takes the IB Diploma Program, taught through Paideia seminars.",
+   "sources": [
+    {
+     "label": "School Profile page (2023-24 profile: class of 2024, SAT, IB results, IB course list, matriculation 2019-2023)",
+     "url": "https://cottonwoodclassical.org/about/school-profile/"
+    },
+    {
+     "label": "School Profile PDF (2023-24)",
+     "url": "https://drive.google.com/file/d/1-ss0-RK4IdXtiA-Ik_iNRSs3KVjca23H/view?usp=drive_link"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in New Mexico",
+     "url": "https://www.usnews.com/education/best-high-schools/new-mexico/rankings"
+    },
+    {
+     "label": "High School Sports",
+     "url": "https://cottonwoodclassical.org/athletics/high-school-sports/"
+    },
+    {
+     "label": "Math Department",
+     "url": "https://cottonwoodclassical.org/academics/departments/math-department/"
+    },
+    {
+     "label": "Electives Department",
+     "url": "https://cottonwoodclassical.org/academics/departments/electives/"
+    },
+    {
+     "label": "Our Curriculum",
+     "url": "https://cottonwoodclassical.org/academics/our-curriculum/"
+    },
+    {
+     "label": "Niche 2027 New Mexico public high schools via Stacker",
+     "url": "https://stacker.com/stories/new-mexico/best-public-high-schools-new-mexico"
+    }
+   ],
+   "dated": [
+    "gradClassSize",
+    "academics",
+    "math"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math: level 1 to 2, the school profile page lists IB Analysis & Approaches HL",
+     "volleyball text: page states \"girls volleyball\" explicitly"
+    ],
+    "confirmed": [
+     "hsm (none listed)",
+     "academics",
+     "volleyball",
+     "math",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "selective",
+     "arts"
+    ]
+   }
+  }
+ ]
+}
