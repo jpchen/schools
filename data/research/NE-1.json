@@ -1,0 +1,1108 @@
+{
+ "state": "NE",
+ "part": 1,
+ "schools": [
+  {
+   "id": "ne-brownell-talbot-college-preparatory-school",
+   "name": "Brownell Talbot College Preparatory School",
+   "state": "NE",
+   "city": "Omaha",
+   "metro": "Omaha",
+   "website": "https://www.brownell.edu",
+   "control": "private",
+   "kind": "Independent",
+   "religion": null,
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 465,
+   "enrollmentHS": 134,
+   "gradClassSize": 37,
+   "tuition": {
+    "day": 19500,
+    "boarding": null,
+    "lower": 18600,
+    "year": "2027-28",
+    "note": "The school's tuition page now shows 2027-28 rates: Upper School (9-12) $19,500, Middle School (5-8) $21,000, Grade 4 $20,500, Kindergarten $18,600, Early Years $18,300. Upper School activities fee is generally $775-825, plus textbooks, a MacBook for new Upper School students and AP exam fees. International students pay an additional $8,000 a year. The archived page for 2026-27 listed Upper School $19,000 and Kindergarten $18,600."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": null,
+    "window": "2024-26",
+    "years": 3,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "The 2026-27 Upper School Profile lists colleges where graduates of the classes of 2024-2026 were accepted, with bold marking \"at least one matriculated student\". Harvard and Stanford are both bold, so each is at least 1; no counts are published. MIT is not on the 2024-2026 list, which is not stated to be complete. The earlier 2024-25 profile (classes of 2022-2024) had Harvard, Stanford and MIT all in bold.",
+    "source": "https://www.brownell.edu/userfiles/btmvc/documents/SchoolProfile_2026-2027.pdf"
+   },
+   "classSize": 14,
+   "studentTeacherRatio": 5.4,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published. The profile says admission is competitive.",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": 1315,
+    "actAvg": 29.8,
+    "nationalMerit": {
+     "semifinalists": 7,
+     "year": 2027,
+     "source": "https://www.brownell.edu/userfiles/btmvc/documents/SchoolProfile_2026-2027.pdf"
+    },
+    "apCount": 24,
+    "nicheGrade": "A+",
+    "nicheRank": "#1 Best Private High School in Nebraska (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from National Merit: 7 semifinalists in a class of 2027 of 37 (about 19%), per the 2026-27 profile. Same profile: class of 2027 ACT composite 29.8 (43% of the class tested) and SAT average 1315; 24 AP courses; Upper School average class size 14 and student-faculty ratio 5.4:1 (both Upper School figures)."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Algebra I, Geometry, Algebra II, PreCalculus, AP PreCalculus, Statistics, AP Statistics, AP Calculus AB, AP Calculus BC, Multivariable Calculus. The 2024-25 profile labelled the top course \"MSON Multivariable Calculus\".",
+    "via": "Multivariable Calculus through the Malone Schools Online Network (real-time online consortium), per the 2024-25 profile",
+    "source": "https://www.brownell.edu/userfiles/btmvc/documents/SchoolProfile_2026-2027.pdf"
+   },
+   "math8": {
+    "level": null,
+    "text": "The Middle School page does not describe the grade 8 math sequence.",
+    "source": "https://www.brownell.edu/academics/middle-school-grades-5-8-"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "Boys' volleyball is not sanctioned by the Nebraska School Activities Association. The school's athletics page lists its sports by season and the only volleyball is the fall NSAA (girls) team; no boys' volleyball is listed.",
+    "source": "https://www.brownell.edu/extracurricular/athletics"
+   },
+   "arts": {
+    "level": 3,
+    "text": "Orchestra, choir, jazz band, pep band, a cappella, fall musical, spring play and competition one-act; AP Music Theory and three AP studio art courses. Thespian Troupe 8093 is a Nebraska Thespians Gold Honor Troupe; its one-act was the Nebraska Chapter Select at the 2023 International Thespian Festival, and students wrote and performed an original musical at the 2024 Edinburgh Festival Fringe. Orchestra, choir, a cappella and both jazz combos earned Superior ratings at the 2024 district music contest.",
+    "source": "https://www.brownell.edu/userfiles/btmvc/documents/SchoolProfile_2026-2027.pdf"
+   },
+   "highlights": "Nebraska's only independent, coeducational PK-12 college-preparatory day school, with 7 National Merit semifinalists in a senior class of 37.",
+   "sources": [
+    {
+     "label": "Upper School Profile 2026-27 (enrollment, tests, National Merit, AP list, courses, acceptances and matriculation 2024-2026)",
+     "url": "https://www.brownell.edu/userfiles/btmvc/documents/SchoolProfile_2026-2027.pdf"
+    },
+    {
+     "label": "Upper School Profile 2024-25 (matriculation 2022-2024, MSON Multivariable Calculus)",
+     "url": "https://www.brownell.edu/userfiles/btmvc/documents/SchoolProfile_2024-2025.pdf"
+    },
+    {
+     "label": "Tuition and Financial Aid (2027-28 rates)",
+     "url": "https://www.brownell.edu/admissions/tuition-financial-aid"
+    },
+    {
+     "label": "Athletics (sports offered by season)",
+     "url": "https://www.brownell.edu/extracurricular/athletics"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.brownell.edu/extracurricular/arts"
+    },
+    {
+     "label": "College Counseling",
+     "url": "https://www.brownell.edu/academics/college-counseling"
+    },
+    {
+     "label": "Middle School",
+     "url": "https://www.brownell.edu/academics/middle-school-grades-5-8-"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Nebraska (via Stacker, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/nebraska/best-private-high-schools-nebraska"
+    },
+    {
+     "label": "Tuition 2026-27 (Wayback snapshot 20260107135717)",
+     "url": "https://web.archive.org/web/20260107135717/https://www.brownell.edu/admissions/tuition-financial-aid"
+    }
+   ],
+   "dated": [],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "tuition.note: added the 2026-27 rates (Upper School $19,000) from the archived tuition page; 2027-28 figures confirmed unchanged"
+    ],
+    "confirmed": [
+     "academics",
+     "nicheRank",
+     "nicheGrade",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hsm",
+     "nationalMerit",
+     "satAvg",
+     "actAvg",
+     "apCount",
+     "tuition",
+     "classSize",
+     "studentTeacherRatio",
+     "enrollment",
+     "gradClassSize"
+    ]
+   }
+  },
+  {
+   "id": "ne-millard-north-high-school",
+   "name": "Millard North High School",
+   "state": "NE",
+   "city": "Omaha",
+   "metro": "Omaha",
+   "website": "https://mnhs.mpsomaha.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned (Millard Public Schools); offers the IB Diploma Programme",
+   "enrollment": 2572,
+   "enrollmentHS": 2572,
+   "gradClassSize": 572,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published by the school.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 19,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 17,
+     "year": 2024,
+     "source": "https://drive.google.com/file/d/1GVIUxWUiFnzerfIcWJIblmAO8NmeFABA/view?usp=sharing"
+    },
+    "apCount": 27,
+    "nicheGrade": "A",
+    "nicheRank": "#2 Best Public High School in Nebraska (Niche 2027, via Stacker)",
+    "usNewsRank": "#1,456 National, #4 Nebraska (2026-27)",
+    "text": "Level from the Niche 2027 state rank (#2 public, via Stacker). The newest school profile on the school site is 2024-25: 17 National Merit \"semifinalists/finalists\" and 572 graduates in the class of 2024, 27 AP courses, 49 perfect ACT scores in school history, 19:1 student-teacher ratio, 61 IB Diploma candidates in the class of 2025. It gives no composite ACT average (only a chart and \"27% scored 27 or better\" for the class of 2024). Enrollment is the U.S. News 2026-27 figure."
+   },
+   "math": {
+    "level": 4,
+    "courses": "AP Calculus AB, AP Calculus BC, Calculus II and Advanced Topics, Calculus III and Differential Equations (vector analysis, partial differentiation, multiple integration, ordinary differential equations, Laplace transforms; prerequisite AP Calculus BC), AP Statistics, Discrete Mathematics, IB Mathematics Analysis and Approaches HL I-II, IB Applications and Interpretation HL/SL.",
+    "via": "Taught in the district; the 2026-27 handbook says the Calculus III course depends on instructor availability and students may need to attend it at another Millard high school. The handbook's dual-credit table pairs it with Metropolitan Community College MATH 2412 and MATH 2510.",
+    "source": "https://drive.google.com/file/d/1aBcgyraBdEoPr8cJ_iQQVtEs9KPvc1US/view?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "Boys' volleyball is not sanctioned by the Nebraska School Activities Association. The school's 2026-27 coaching staff list has one fall volleyball program (the NSAA girls' sport) and no boys' volleyball, and the 2026-27 activities and clubs list has no volleyball club. A district-wide \"Millard Schools\" club team plays in the Great Plains Region boys league (a USA Volleyball club league, not run by the school) and placed 4th at the league's 2026 state championship.",
+    "source": "https://drive.google.com/file/d/1x5B_Q7hGkvoddLNzkJhuia9-GgldCKEa/view?usp=sharing"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Symphonic Band, Wind Symphony, competitive and exhibition marching bands, jazz; Philharmonic, Symphony and Chamber orchestras; Concert Choir, Chorale and Singers; theatre courses; IB Visual Arts, IB Music and IB Film. Wikipedia lists state titles in marching band (2016) and winter guard (2025).",
+    "source": "https://docs.google.com/document/d/1Cl7YZ6aDq44X6oqSr0hPZaPetinjX-9lieZjvw2nA4k/edit?usp=sharing"
+   },
+   "highlights": "Nebraska's first IB Diploma school, with Calculus III and Differential Equations in the district catalog and 49 perfect ACT scores in school history (2024-25 profile).",
+   "sources": [
+    {
+     "label": "MNHS School Profile 2024-25 (newest linked on the school site)",
+     "url": "https://drive.google.com/file/d/1GVIUxWUiFnzerfIcWJIblmAO8NmeFABA/view?usp=sharing"
+    },
+    {
+     "label": "2026-2027 Curriculum Handbook (math and arts courses)",
+     "url": "https://drive.google.com/file/d/1aBcgyraBdEoPr8cJ_iQQVtEs9KPvc1US/view?usp=sharing"
+    },
+    {
+     "label": "2026-2027 Coaching/Activities Staff (sports list)",
+     "url": "https://drive.google.com/file/d/1x5B_Q7hGkvoddLNzkJhuia9-GgldCKEa/view?usp=sharing"
+    },
+    {
+     "label": "2026-27 MN Activities and Clubs",
+     "url": "https://docs.google.com/document/d/1Cl7YZ6aDq44X6oqSr0hPZaPetinjX-9lieZjvw2nA4k/edit?usp=sharing"
+    },
+    {
+     "label": "Millard North High School home page (links to profile, handbook, staff list)",
+     "url": "https://mnhs.mpsomaha.org"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best Nebraska High Schools (Wayback snapshot of 2026-12-04)",
+     "url": "https://web.archive.org/web/20261204101621/https://www.usnews.com/education/best-high-schools/nebraska/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Nebraska (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/nebraska/best-public-high-schools-nebraska"
+    },
+    {
+     "label": "Great Plains Region boys high school league: 2027 teams and 2025-2026 state championship results",
+     "url": "https://www.greatplainsvolleyball.org/boys-league-metro"
+    },
+    {
+     "label": "Millard North High School (Wikipedia: IB, state titles, perfect ACT scores)",
+     "url": "https://en.wikipedia.org/wiki/Millard_North_High_School"
+    }
+   ],
+   "dated": [
+    "academics",
+    "gradClassSize",
+    "studentTeacherRatio"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "academics",
+     "nicheRank",
+     "nicheGrade",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "nationalMerit",
+     "apCount",
+     "usNewsRank",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "ne-elkhorn-south-high-school",
+   "name": "Elkhorn South High School",
+   "state": "NE",
+   "city": "Omaha",
+   "metro": "Omaha",
+   "website": "https://www.elkhornweb.org/eshs/",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned (Elkhorn Public Schools)",
+   "enrollment": 1434,
+   "enrollmentHS": 1434,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published by the school.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school",
+    "source": null
+   },
+   "academics": {
+    "level": 4,
+    "satAvg": null,
+    "actAvg": 24.7,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2025,
+     "source": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/08/ESHS-School-Profile-2627.pdf"
+    },
+    "apCount": 16,
+    "nicheGrade": "A",
+    "nicheRank": "#1 Best Public High School in Nebraska (Niche 2027, via Stacker)",
+    "usNewsRank": "#223 National, #1 Nebraska (2026-27)",
+    "text": "Level from the U.S. News 2026-27 national rank (#223). The 2026-27 school profile reports a class of 2025 ACT composite of 24.7 with 100% of seniors tested (Nebraska gives the ACT to every junior), 9 National Merit semifinalists and 5 commended (labelled 2025), 16 AP courses, and about 1,500 students. Enrollment is the U.S. News figure; the student-teacher ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Algebra I through Pre-Calculus / Honors Pre-Calculus, AP Statistics, AP Calculus AB, AP Calculus BC (the ceiling in the 2027-28 district curriculum guide). The guide says dual-enrollment offerings vary by teacher credentials; no course beyond AP Calculus BC is listed. The school's 2026-27 dual-enrollment list has AP Calculus AB and BC as its highest math courses.",
+    "via": null,
+    "source": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "Boys' volleyball is not sanctioned by the Nebraska School Activities Association. The Elkhorn Public Schools 2027-28 curriculum guide lists every sport at the three Elkhorn high schools and the only volleyball is the fall (girls) team. A district-wide \"Elkhorn Schools\" club team is listed for the 2027 season of the Great Plains Region boys league, a USA Volleyball club league that is not run by the school; no result for it was found.",
+    "source": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District curriculum guide lists Freshman Band and Band (competitive or campus marching band, then concert band; pep band), Freshman, Treble and Concert Choir, show choir, theatre courses, one-act play, play production and a musical, and Art I-IV with ceramics. No orchestra is listed.",
+    "source": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+   },
+   "highlights": "Top-ranked Nebraska public high school on both U.S. News (2026-27) and Niche (2027).",
+   "sources": [
+    {
+     "label": "ESHS School Profile 2026-27",
+     "url": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/08/ESHS-School-Profile-2627.pdf"
+    },
+    {
+     "label": "ESHS counseling: curriculum guide and school profile page",
+     "url": "https://eshscounseling.elkhornweb.org/curriculum-guide/"
+    },
+    {
+     "label": "Elkhorn Public Schools Curriculum Guide 2027-28 (math sequence, arts courses, full athletics list)",
+     "url": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best Nebraska High Schools (Wayback snapshot of 2026-12-04)",
+     "url": "https://web.archive.org/web/20261204101621/https://www.usnews.com/education/best-high-schools/nebraska/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Nebraska (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/nebraska/best-public-high-schools-nebraska"
+    },
+    {
+     "label": "Great Plains Region boys high school league: 2027 teams and 2025-2026 state championship results",
+     "url": "https://www.greatplainsvolleyball.org/boys-league-metro"
+    },
+    {
+     "label": "ESHS Dual Enrollment Options 2026-27",
+     "url": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/08/Dual-Enrollment-Options-2026-2027.pdf"
+    }
+   ],
+   "dated": [
+    "academics"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "math.courses: ceiling re-checked against the school's 2026-27 dual enrollment list, which tops out at AP Calculus BC"
+    ],
+    "confirmed": [
+     "academics",
+     "nicheRank",
+     "nicheGrade",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "nationalMerit",
+     "actAvg",
+     "apCount",
+     "usNewsRank",
+     "enrollment",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "ne-mount-michael-benedictine-school",
+   "name": "Mount Michael Benedictine School",
+   "state": "NE",
+   "city": "Elkhorn",
+   "metro": "Omaha",
+   "website": "https://mountmichael.com",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Benedictine)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Boys",
+   "boarding": "day+boarding",
+   "selective": null,
+   "enrollment": 221,
+   "enrollmentHS": 221,
+   "gradClassSize": 58,
+   "tuition": {
+    "day": 17590,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "2026-27 tuition by grade: freshman $16,815, sophomore $17,075, junior $17,330, senior $17,590. Five-day residential room and board is an additional $8,525; the seven-day residential charge is not published (the page says additional fees apply). Fees of about $1,480 for registration, technology, and health and wellness."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": 1,
+    "mit": null,
+    "window": "2021-26",
+    "years": 6,
+    "kind": "admit",
+    "floor": true,
+    "note": "The 2026-27 school profile names Harvard and Stanford among the \"most common/popular colleges students were accepted to\" from 2021 to 2026. These are acceptances with no counts, so each is recorded as at least 1. MIT is not on the list, which is not a complete list.",
+    "source": "https://mountmichael.com/wp-content/uploads/2026/08/MM-School-Profile-26-27.pdf"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 7,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": 1329,
+    "actAvg": 27,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2026,
+     "source": "https://mountmichael.com/wp-content/uploads/2026/08/MM-School-Profile-26-27.pdf"
+    },
+    "apCount": 13,
+    "nicheGrade": "A",
+    "nicheRank": "#4 Best Private High School in Nebraska (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the Niche 2027 state rank (#4 private, via Stacker); the 5-year ACT average of 27 in the 2026-27 profile would be level 2 on its own. The class-stats page's multi-year SAT average of 1329 also falls in the level 3 band. The class of 2026 had 3 National Merit semifinalists, named on the school's AP & National Merit Scholars page; the profile lists 3 finalists and 3 semifinalists. The class-stats page gives a class of 2025 of 58 with an ACT average of 27.9, a 7:1 student-faculty ratio and average class sizes of 16 (grades 9-10) and 13 (grades 11-12). Enrollment is Niche's figure via Stacker; the profile says \"around 250\". AP count is the 13 AP courses named in the profile."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Algebra I through Pre-Calculus, AP Calculus AB (listed as AP Calculus I), Honors Calculus II/III, Statistics (independent study online). No linear algebra or differential equations course is listed.",
+    "via": "Taught at the school; Calculus I and Honors Calculus II and III carry dual-enrollment credit through Creighton University, Nebraska Wesleyan University or the University of Nebraska Omaha",
+    "source": "https://mountmichael.com/course-offerings/"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "Boys' volleyball is not sanctioned by the Nebraska School Activities Association. The school's athletics menu and 2026-27 profile list its sports (football, cross country, tennis, basketball, swimming, wrestling, bowling, soccer, baseball, track, golf, trapshooting) and volleyball is not among them.",
+    "source": "https://mountmichael.com/athletics/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (concert and pep band), choir, beginning guitar, private lessons, AP Music Theory; Art I-II and three levels of pottery; drama is offered as an activity rather than a course. No orchestra.",
+    "source": "https://mountmichael.com/course-offerings/"
+   },
+   "highlights": "Benedictine boys' boarding and day school on a 440-acre campus, a three-time National Blue Ribbon School (2012, 2019, 2025) and the only boarding school on this list.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27",
+     "url": "https://mountmichael.com/wp-content/uploads/2026/08/MM-School-Profile-26-27.pdf"
+    },
+    {
+     "label": "Class Stats, classes of 2018-2025",
+     "url": "https://mountmichael.com/class-stats/"
+    },
+    {
+     "label": "Tuition and Financial Aid 2026-27",
+     "url": "https://mountmichael.com/tuition-financial-aid/"
+    },
+    {
+     "label": "Course Offerings",
+     "url": "https://mountmichael.com/course-offerings/"
+    },
+    {
+     "label": "Course Descriptions (dual enrollment)",
+     "url": "https://mountmichael.com/course-descriptions/"
+    },
+    {
+     "label": "Music",
+     "url": "https://mountmichael.com/music/"
+    },
+    {
+     "label": "Athletics",
+     "url": "https://mountmichael.com/athletics/"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Nebraska (via Stacker, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/nebraska/best-private-high-schools-nebraska"
+    },
+    {
+     "label": "AP & National Merit Scholars (class of 2026 semifinalists)",
+     "url": "https://mountmichael.com/ap-national-merit-scholars/"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "academics.satAvg: filled 1329 (multi-year average on the class stats page)",
+     "academics.text: clarified that the class of 2026's 3 semifinalists and 3 finalists are not 6 separate semifinalists as far as the school's pages show; SAT average also meets level 3"
+    ],
+    "confirmed": [
+     "academics",
+     "nicheRank",
+     "nicheGrade",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hsm",
+     "nationalMerit",
+     "actAvg",
+     "apCount",
+     "tuition",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "ne-lincoln-east-high-school",
+   "name": "Lincoln East High School",
+   "state": "NE",
+   "city": "Lincoln",
+   "metro": "Lincoln",
+   "website": "https://ehs.lps.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned (Lincoln Public Schools)",
+   "enrollment": 1982,
+   "enrollmentHS": 1982,
+   "gradClassSize": 500,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published by the school.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 17,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 12,
+     "year": 2025,
+     "source": "https://drive.google.com/file/d/10PgypcHqD7ve6cANjj08bgweBsCCPtGU/view?usp=drive_link"
+    },
+    "apCount": null,
+    "nicheGrade": "A",
+    "nicheRank": "#4 Best Public High School in Nebraska (Niche 2027, via Stacker)",
+    "usNewsRank": "#2,529 National, #6 Nebraska (2026-27)",
+    "text": "Level from the Niche 2027 state rank (#4 public, via Stacker). The school profile linked from the counseling page lists 12 National Merit semifinalists and 6 finalists for 2025 (12 and 10 for 2024) and 500 graduates in 2025. It reports only ACT subject scale scores for 2024-25 (English 18.9, math 20.4, science 20.3), no composite. Enrollment is the U.S. News figure; the profile says about 1,800. Student-teacher ratio is Niche's via Stacker. The profile names about 20 AP courses but gives no count."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Algebra through Pre-Calculus, AP Statistics, AP Calculus, AP Calculus D (differentiated), Calculus III (vectors and surfaces, functions of several variables, partial differentiation, Lagrange multipliers, multiple integration, vector fields, Green's Theorem; prerequisite AP Calculus D). No linear algebra or differential equations course is listed for East in the 2026-27 guide.",
+    "via": null,
+    "source": "https://apps.lps.org/courseguide/?loc=302"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "Boys' volleyball is not sanctioned by the Nebraska School Activities Association. The school's athletics site lists only girls' volleyball. A club team named \"Lincoln East\", drawing from Lincoln East, Southeast and the area east of Lincoln, plays in the Great Plains Region boys league (a USA Volleyball club league, not a school program) and placed 3rd at the league's 2026 state championship.",
+    "source": "https://lincolneasths.rschoolteams.com/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "LPS course guide for East lists Freshman Band, Symphonic Band, Wind Ensemble, Varsity Jazz Band, percussion and color guard; Freshman, Varsity and Chamber orchestras; several choirs including jazz choir and varsity show choir; guitar and music technology; plus visual art courses such as drawing and digital art. The school site has theatre and thespian pages. Wikipedia lists three competitive show choirs.",
+    "source": "https://apps.lps.org/courseguide/?loc=302"
+   },
+   "highlights": "The top-ranked Nebraska public high school outside the Omaha area on Niche 2027, with Calculus III taught on campus and 12 National Merit semifinalists in 2025.",
+   "sources": [
+    {
+     "label": "Lincoln East school profile (linked from the counseling page; National Merit, graduates, ACT subject scores)",
+     "url": "https://drive.google.com/file/d/10PgypcHqD7ve6cANjj08bgweBsCCPtGU/view?usp=drive_link"
+    },
+    {
+     "label": "Lincoln East counseling center page (Wayback snapshot of 2026-11-03)",
+     "url": "https://web.archive.org/web/20261103105508/https://ehs.lps.org/o/ehs/page/counseling-center"
+    },
+    {
+     "label": "LPS Course Guide, East High School, 2026-27 (math and music departments)",
+     "url": "https://apps.lps.org/courseguide/?loc=302"
+    },
+    {
+     "label": "Lincoln East athletics site (teams list)",
+     "url": "https://lincolneasths.rschoolteams.com/"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best Nebraska High Schools (Wayback snapshot of 2026-12-04)",
+     "url": "https://web.archive.org/web/20261204101621/https://www.usnews.com/education/best-high-schools/nebraska/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Nebraska (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/nebraska/best-public-high-schools-nebraska"
+    },
+    {
+     "label": "Great Plains Region boys high school league: 2027 teams and 2025-2026 state championship results",
+     "url": "https://www.greatplainsvolleyball.org/boys-league-metro"
+    },
+    {
+     "label": "Lincoln East High School (Wikipedia: enrollment, show choirs)",
+     "url": "https://en.wikipedia.org/wiki/Lincoln_East_High_School"
+    }
+   ],
+   "dated": [
+    "academics"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "academics",
+     "nicheRank",
+     "nicheGrade",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "nationalMerit",
+     "usNewsRank",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "ne-duchesne-academy-of-the-sacred-heart",
+   "name": "Duchesne Academy of the Sacred Heart",
+   "state": "NE",
+   "city": "Omaha",
+   "metro": "Omaha",
+   "website": "https://www.duchesneacademy.org",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic (Sacred Heart)",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Girls",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 346,
+   "enrollmentHS": 346,
+   "gradClassSize": 87,
+   "tuition": {
+    "day": 15925,
+    "boarding": null,
+    "lower": null,
+    "year": null,
+    "note": "The school does not publish a tuition rate: its tuition page describes Family Individualized Tuition and lists only 2026-27 fees (registration $350, activities $675, technology $600). The $15,925 figure is from Private School Review, which does not state the year it applies to."
+   },
+   "hsm": {
+    "harvard": 0,
+    "stanford": 0,
+    "mit": 0,
+    "window": "2023-26",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": false,
+    "note": "The college counseling page publishes alphabetical college enrollment lists for the classes of 2023, 2024, 2025 and 2026. Harvard, Stanford and MIT appear on none of them. The lists are presented as each class's enrollments but are not explicitly labelled complete. The 2026-27 school profile's list of colleges its 2023-2026 graduates matriculated to also has none of the three.",
+    "source": "https://www.duchesneacademy.org/student-life/counseling/college-counseling"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 26,
+    "nationalMerit": null,
+    "apCount": 15,
+    "nicheGrade": "A+",
+    "nicheRank": "#2 Best Private High School in Nebraska (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level from the Niche 2027 state rank (#2 private, via Stacker); the class of 2027 mean ACT composite of 26 (middle 50% 22-30) in the 2026-27 profile would be level 2 on its own. Same profile: 346 students, 87 seniors, 9:1 student-faculty ratio, 15 AP and 20 honors courses, and 94% of 2025 AP test takers scoring 3 or higher. No National Merit count is published. The class of 2026 had 70 students."
+   },
+   "math": {
+    "level": 3,
+    "courses": "Algebra I through Pre-Calculus (regular, honors, AP), AP Statistics, AP Calculus BC (dual enrollment), Calculus III Honors (prerequisite AP Calculus BC; taken with Applied Engineering Honors Math Focus).",
+    "via": "Taught at the school; AP Calculus carries dual-enrollment credit through Creighton University",
+    "source": "https://resources.finalsite.net/images/v1795195831/duchesneacademyorg/twgg4tbubh3qrbasxuey/COURSEDESCRIPTIONBOOK2026-2027.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "Girls' school; no boys' teams.",
+    "source": null
+   },
+   "arts": {
+    "level": 2,
+    "text": "Duchesne Choir and auditioned Select Choir, Band, String Ensemble, Jazz Band and world drumming; drama courses and a theater program; 2D, 3D, ceramics, film and digital photography and AP Studio Art. Two fine arts credits are required to graduate.",
+    "source": "https://resources.finalsite.net/images/v1795195831/duchesneacademyorg/twgg4tbubh3qrbasxuey/COURSEDESCRIPTIONBOOK2026-2027.pdf"
+   },
+   "highlights": "Sacred Heart girls' school founded in 1881, one of two Nebraska private schools graded A+ by Niche for 2027.",
+   "sources": [
+    {
+     "label": "School Profile 2026-27",
+     "url": "https://resources.finalsite.net/images/v1791551767/duchesneacademyorg/knevfiiwvxrvq0to1rcb/schoolprofile26-27v8.pdf"
+    },
+    {
+     "label": "School Profile page",
+     "url": "https://www.duchesneacademy.org/academics/school-profile"
+    },
+    {
+     "label": "Course Description Book 2026-27",
+     "url": "https://resources.finalsite.net/images/v1795195831/duchesneacademyorg/twgg4tbubh3qrbasxuey/COURSEDESCRIPTIONBOOK2026-2027.pdf"
+    },
+    {
+     "label": "College Counseling (class of 2026 stats; enrollment lists for classes of 2023-2026)",
+     "url": "https://www.duchesneacademy.org/student-life/counseling/college-counseling"
+    },
+    {
+     "label": "Tuition and Affordability (2026-27 fees; no tuition rate)",
+     "url": "https://www.duchesneacademy.org/admissions/tuition-and-affordability"
+    },
+    {
+     "label": "Arts",
+     "url": "https://www.duchesneacademy.org/arts"
+    },
+    {
+     "label": "Mathematics department",
+     "url": "https://www.duchesneacademy.org/academics/departments/mathematics"
+    },
+    {
+     "label": "Private School Review listing (tuition figure, year not stated)",
+     "url": "https://www.privateschoolreview.com/duchesne-academy-of-the-sacred-heart-profile/68131"
+    },
+    {
+     "label": "Niche 2027 Best Private High Schools in Nebraska (via Stacker, Sept 29, 2026)",
+     "url": "https://stacker.com/stories/nebraska/best-private-high-schools-nebraska"
+    }
+   ],
+   "dated": [
+    "tuition"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm.note: added that the 2026-27 profile's own 2023-2026 matriculation list also has none of the three"
+    ],
+    "confirmed": [
+     "academics",
+     "nicheRank",
+     "nicheGrade",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "hsm",
+     "actAvg",
+     "apCount",
+     "enrollment",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition (fees and absence of a published rate; the $15,925 is Private School Review's undated figure)"
+    ]
+   }
+  },
+  {
+   "id": "ne-elkhorn-north-high-school",
+   "name": "Elkhorn North High School",
+   "state": "NE",
+   "city": "Omaha",
+   "metro": "Omaha",
+   "website": "https://www.elkhornweb.org/enhs/",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned (Elkhorn Public Schools)",
+   "enrollment": 1050,
+   "enrollmentHS": 1050,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published by the school.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": null,
+    "apCount": 16,
+    "nicheGrade": "A",
+    "nicheRank": "#3 Best Public High School in Nebraska (Niche 2027, via Stacker)",
+    "usNewsRank": "#355 National, #2 Nebraska (2026-27)",
+    "text": "Level from the Niche 2027 state rank (#3 public, via Stacker); the U.S. News 2026-27 national rank of #355 is outside the top 250. The 2026-27 school profile reports 2 National Merit Finalists and 1 commended scholar for fall 2025 (no semifinalist count), 198 AP Scholars of all levels in fall 2026, 16 AP courses and about 1,200 students; it gives no ACT average. Enrollment is the U.S. News figure; the student-teacher ratio is Niche's via Stacker. The school opened in August 2020."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Algebra I through Pre-Calculus / Honors Pre-Calculus, AP Statistics, AP Calculus AB, AP Calculus BC (the ceiling in the 2027-28 district curriculum guide). The guide says dual-enrollment offerings vary by teacher credentials; no course beyond AP Calculus BC is listed.",
+    "via": null,
+    "source": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "Boys' volleyball is not sanctioned by the Nebraska School Activities Association. The Elkhorn Public Schools 2027-28 curriculum guide lists every sport at the three Elkhorn high schools and the only volleyball is the fall (girls) team. A district-wide \"Elkhorn Schools\" club team is listed for the 2027 season of the Great Plains Region boys league, a USA Volleyball club league that is not run by the school; no result for it was found.",
+    "source": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District curriculum guide lists Freshman Band and Band (competitive or campus marching band, then concert band; pep band), Freshman, Treble and Concert Choir, show choir, theatre courses, one-act play, play production and a musical, and Art I-IV with ceramics. No orchestra is listed.",
+    "source": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+   },
+   "highlights": "Opened in 2020 and already #2 in Nebraska on U.S. News (2026-27).",
+   "sources": [
+    {
+     "label": "Elkhorn North School Profile 2026-27",
+     "url": "https://enhscounseling.elkhornweb.org/wp-content/uploads/2026/09/North-Profile-2026-27-1.pdf"
+    },
+    {
+     "label": "ENHS school profile page",
+     "url": "https://enhscounseling.elkhornweb.org/ehs-school-profile/"
+    },
+    {
+     "label": "Elkhorn Public Schools Curriculum Guide 2027-28 (math sequence, arts courses, full athletics list)",
+     "url": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best Nebraska High Schools (Wayback snapshot of 2026-12-04)",
+     "url": "https://web.archive.org/web/20261204101621/https://www.usnews.com/education/best-high-schools/nebraska/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Nebraska (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/nebraska/best-public-high-schools-nebraska"
+    },
+    {
+     "label": "Great Plains Region boys high school league: 2027 teams and 2025-2026 state championship results",
+     "url": "https://www.greatplainsvolleyball.org/boys-league-metro"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "academics",
+     "nicheRank",
+     "nicheGrade",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "apCount",
+     "usNewsRank",
+     "enrollment",
+     "studentTeacherRatio"
+    ]
+   }
+  },
+  {
+   "id": "ne-elkhorn-high-school",
+   "name": "Elkhorn High School",
+   "state": "NE",
+   "city": "Elkhorn",
+   "metro": "Omaha",
+   "website": "https://www.elkhornweb.org/ehs/",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned (Elkhorn Public Schools)",
+   "enrollment": 769,
+   "enrollmentHS": 769,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "Not published by the school.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 15,
+   "admitRate": {
+    "pct": null,
+    "note": "Public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 9,
+     "year": 2026,
+     "source": "https://ehscounseling.elkhornweb.org/wp-content/uploads/2026/08/2026-2027-EHS-School-Profile-2.pdf"
+    },
+    "apCount": 16,
+    "nicheGrade": "A",
+    "nicheRank": "#5 Best Public High School in Nebraska (Niche 2027, via Stacker)",
+    "usNewsRank": "#830 National, #3 Nebraska (2026-27)",
+    "text": "Level from the Niche 2027 state rank (#5 public, via Stacker). The 2026-27 school profile lists 9 National Merit semifinalists and 9 finalists for the class of 2026, 123 AP Scholars of all levels in fall 2026, 16 AP courses and about 850 students; it gives no ACT average. Enrollment is the U.S. News figure; the student-teacher ratio is Niche's via Stacker."
+   },
+   "math": {
+    "level": 2,
+    "courses": "Algebra I through Pre-Calculus / Honors Pre-Calculus, AP Statistics, AP Calculus AB, AP Calculus BC (the ceiling in the 2027-28 district curriculum guide). The guide says dual-enrollment offerings vary by teacher credentials; no course beyond AP Calculus BC is listed.",
+    "via": null,
+    "source": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "Boys' volleyball is not sanctioned by the Nebraska School Activities Association. The Elkhorn Public Schools 2027-28 curriculum guide lists every sport at the three Elkhorn high schools and the only volleyball is the fall (girls) team. A district-wide \"Elkhorn Schools\" club team is listed for the 2027 season of the Great Plains Region boys league, a USA Volleyball club league that is not run by the school; no result for it was found.",
+    "source": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+   },
+   "arts": {
+    "level": 2,
+    "text": "District curriculum guide lists Freshman Band and Band (competitive or campus marching band, then concert band; pep band), Freshman, Treble and Concert Choir, show choir, theatre courses, one-act play, play production and a musical, and Art I-IV with ceramics. No orchestra is listed.",
+    "source": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+   },
+   "highlights": "The smallest of the three Elkhorn high schools, ranked #3 in Nebraska by U.S. News (2026-27).",
+   "sources": [
+    {
+     "label": "EHS School Profile 2026-27",
+     "url": "https://ehscounseling.elkhornweb.org/wp-content/uploads/2026/08/2026-2027-EHS-School-Profile-2.pdf"
+    },
+    {
+     "label": "EHS school profile page",
+     "url": "https://ehscounseling.elkhornweb.org/ehs-school-profile/"
+    },
+    {
+     "label": "Elkhorn Public Schools Curriculum Guide 2027-28 (math sequence, arts courses, full athletics list)",
+     "url": "https://eshscounseling.elkhornweb.org/wp-content/uploads/2026/12/Curriculum-Guide-2728.pdf"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best Nebraska High Schools (Wayback snapshot of 2026-12-04)",
+     "url": "https://web.archive.org/web/20261204101621/https://www.usnews.com/education/best-high-schools/nebraska/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in Nebraska (via Stacker, Oct 16, 2026)",
+     "url": "https://stacker.com/stories/nebraska/best-public-high-schools-nebraska"
+    },
+    {
+     "label": "Great Plains Region boys high school league: 2027 teams and 2025-2026 state championship results",
+     "url": "https://www.greatplainsvolleyball.org/boys-league-metro"
+    }
+   ],
+   "dated": [],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [],
+    "confirmed": [
+     "academics",
+     "nicheRank",
+     "nicheGrade",
+     "math",
+     "volleyball",
+     "arts",
+     "grades",
+     "gender",
+     "boarding",
+     "nationalMerit",
+     "apCount",
+     "usNewsRank",
+     "enrollment",
+     "studentTeacherRatio"
+    ]
+   }
+  }
+ ]
+}

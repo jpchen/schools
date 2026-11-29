@@ -1,0 +1,81 @@
+{
+  "state": "NE",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Brownell Talbot College Preparatory School",
+      "city": "Omaha",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Nebraska (A+, via Stacker; PK-12, 462 students, 8:1). The school's 2024-25 Upper School Profile shows Harvard, Stanford and MIT all in bold (at least one matriculated student each) for the classes of 2022-2024; no counts are published. Same profile: 152 upper-school students, class of 2025 has 24 members with 2 National Merit semifinalists, ACT composite 27.9 (63% tested), average class size 12.2, 21 AP courses, Multivariable Calculus through the Malone Schools Online Network. Describes itself as Nebraska's only private, independent, coeducational college-preparatory day school."
+    },
+    {
+      "name": "Millard North High School",
+      "city": "Omaha",
+      "control": "public",
+      "why": "#2 on Niche's 2027 Best Public High Schools in Nebraska (A, via Stacker). Wikipedia: first school in Nebraska to offer the IB Diploma Programme, 2,534 students (2023-24), and 48 students with a perfect ACT score including a record 9 in the class of 2025. Reported as #4 in Nebraska in U.S. News 2026-27 in a search-result summary of the U.S. News page; the page itself timed out, so that rank is not confirmed on an opened page. No National Merit count or Harvard/Stanford/MIT data was found."
+    },
+    {
+      "name": "Elkhorn South High School",
+      "city": "Omaha",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in Nebraska (A, via Stacker). Reported as #1 in Nebraska in U.S. News 2026-27 in search-result summaries of the U.S. News Nebraska and Omaha pages; those pages timed out, so the rank is not confirmed on an opened page. Zoned Elkhorn Public Schools high school. No National Merit count or Harvard/Stanford/MIT data was found."
+    },
+    {
+      "name": "Mount Michael Benedictine School",
+      "city": "Elkhorn",
+      "control": "private",
+      "why": "#4 on Niche's 2027 Best Private High Schools in Nebraska (A, via Stacker; grades 9-12, 221 students, 6:1). Catholic Benedictine boys' boarding and day school, and the only boarding option on this list. The school's 2026-27 profile reports 3 National Merit Finalists and 3 semifinalists in the class of 2026, a 5-year ACT average of 27, Honors Calculus III, and Harvard and Stanford among colleges students were accepted to in 2021-2026 (acceptances, no counts; MIT not listed). Its class-stats page gives a class of 2025 of 58 with an average ACT of 27.9. National Blue Ribbon School in 2012, 2019 and 2025. Its published sports list has no volleyball."
+    },
+    {
+      "name": "Lincoln East High School",
+      "city": "Lincoln",
+      "control": "public",
+      "why": "#4 on Niche's 2027 Best Public High Schools in Nebraska (A, via Stacker), the highest-placed school outside the Omaha area. Reported as #6 in Nebraska in U.S. News 2026-27 in a search-result summary of the U.S. News page (not confirmed on an opened page). Zoned Lincoln Public Schools high school. Older Lincoln Public Schools posts seen only in search results show 8 National Merit semifinalists (2017) and 5 (2022-23); no current count and no Harvard/Stanford/MIT data was found."
+    },
+    {
+      "name": "Duchesne Academy of the Sacred Heart",
+      "city": "Omaha",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in Nebraska and one of only two Nebraska private schools graded A+ (via Stacker; 325 students, 9:1). Catholic (Sacred Heart) girls' school. Catholic Voice Omaha reported 82 graduates and more than $26 million in scholarship offers for the class of 2022 (dated). No test averages, National Merit semifinalist count or Harvard/Stanford/MIT data was verified on an opened page."
+    },
+    {
+      "name": "Elkhorn North High School",
+      "city": "Elkhorn",
+      "control": "public",
+      "why": "#3 on Niche's 2027 Best Public High Schools in Nebraska (A, via Stacker). Reported as #2 in Nebraska in U.S. News 2026-27 in a search-result summary of the U.S. News page (not confirmed on an opened page). Zoned Elkhorn Public Schools high school. No National Merit count or Harvard/Stanford/MIT data was found."
+    },
+    {
+      "name": "Elkhorn High School",
+      "city": "Elkhorn",
+      "control": "public",
+      "why": "#5 on Niche's 2027 Best Public High Schools in Nebraska (A, via Stacker). Reported as #3 in Nebraska in U.S. News 2026-27 in a search-result summary of the U.S. News page (not confirmed on an opened page). Zoned Elkhorn Public Schools high school. No National Merit count or Harvard/Stanford/MIT data was found. The eighth slot is a close call against Marian, Creighton Prep and Skutt Catholic."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Not sanctioned by the Nebraska School Activities Association (NSAA); boys play in the Great Plains Boys Volleyball League run by USA Volleyball's Great Plains Region",
+    "since": null,
+    "season": "Spring (club league, March-April; not an NSAA season)",
+    "note": "Club/emerging only. The NSAA home page lists a single fall 'Volleyball' sport and no boys volleyball. The Great Plains Region's boys-league page says the league was founded in 2025 with the goal of getting boys volleyball sanctioned through the NSAA, and that the 2027 high school league runs March-April 2027. The Omaha Central Register (April 10, 2025) described the inaugural season as six teams in Omaha and Lincoln and said sanctioning would most likely make it a spring sport. AVCA (March 31, 2026) listed a 2026 State Championship on May 3 at the Bellevue University Athletic Field House; this is a league event, not an NSAA championship. A local report (April 2, 2026) says Johnson County Central joined as the only non-Class A team. A Change.org petition created April 17, 2026 asks the NSAA to sanction the sport in 2027. No NSAA vote was found. The league's member-school list was not found (the 2026 league packet returned 403), so any boys' team at a listed school must be confirmed school by school.",
+    "source": "https://www.greatplainsvolleyball.org/boys-league"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Nebraska (via Stacker, top 25, Sept 29, 2026)", "url": "https://stacker.com/stories/nebraska/best-private-high-schools-nebraska" },
+    { "label": "Niche 2027 Best Public High Schools in Nebraska (via Stacker, top 25, Oct 16, 2026)", "url": "https://stacker.com/stories/nebraska/best-public-high-schools-nebraska" },
+    { "label": "U.S. News 2026-27 Best High Schools in Nebraska (page timed out; ranks seen only in search-result summaries)", "url": "https://www.usnews.com/education/best-high-schools/nebraska/rankings" },
+    { "label": "U.S. News 2026-27 Best High Schools in Omaha, NE (page timed out; ranks seen only in search-result summaries)", "url": "https://www.usnews.com/education/best-high-schools/nebraska/rankings/omaha-ne-36540" },
+    { "label": "Brownell Talbot 2024-25 Upper School Profile (enrollment, ACT, National Merit, AP list, acceptances and matriculation for classes of 2022-2024)", "url": "https://www.brownell.edu/userfiles/btmvc/documents/SchoolProfile_2024-2025.pdf" },
+    { "label": "Mount Michael School Profile 2026-27 (National Merit class of 2026, ACT, courses, sports list, college acceptances 2021-2026)", "url": "https://mountmichael.com/wp-content/uploads/2026/08/MM-School-Profile-26-27.pdf" },
+    { "label": "Mount Michael class stats, classes of 2018-2025 (class size, ACT, National Merit)", "url": "https://mountmichael.com/class-stats/" },
+    { "label": "Millard North High School (Wikipedia: IB Diploma Programme, enrollment, perfect ACT scores)", "url": "https://en.wikipedia.org/wiki/Millard_North_High_School" },
+    { "label": "Catholic Voice Omaha: class of 2022 roundup for archdiocesan high schools (May 20, 2022; dated)", "url": "https://catholicvoiceomaha.com/?p=48759" },
+    { "label": "Skutt Catholic quick facts (736 students, 70 National Merit semifinalists in school history, 17 AP classes)", "url": "https://skuttcatholic.com/about/quick-facts/" },
+    { "label": "NSAA home page: list of sanctioned sports (no boys volleyball)", "url": "https://nsaahome.org/" },
+    { "label": "Great Plains Region boys league page (founded 2025, March-April season, seeking NSAA sanction)", "url": "https://www.greatplainsvolleyball.org/boys-league" },
+    { "label": "Omaha Central Register: inaugural Nebraska boys high school volleyball league, six teams (April 10, 2025)", "url": "https://www.omahacentralregister.com/11301/sports/boys-volleyball-seeks-to-capitalize-on-sports-growth" },
+    { "label": "AVCA affiliations post: 2026 Nebraska boys state championship May 3 at Bellevue University; NSAA sanction effort (March 31, 2026)", "url": "https://www.avca.org/blog/avca-affiliations-march-31-2026/" },
+    { "label": "Johnson County Central joins the Nebraska boys volleyball league (April 2, 2026)", "url": "https://www.anewspaper.net/article/1907,jcc-boys-volleyball-is-now-in-the-nebraska-boys-volleyball-league" },
+    { "label": "Petition asking the NSAA to sanction boys high school volleyball (Change.org, created April 17, 2026)", "url": "https://www.change.org/p/sanction-boys-high-school-volleyball-in-nebraska" }
+  ],
+  "selectionNotes": "Niche.com returned 403, so Niche ranks are from Stacker's republication of the 2027 lists. Both U.S. News pages timed out; the U.S. News 2026-27 state ranks quoted (Elkhorn South #1, Elkhorn North #2, Elkhorn High #3, Millard North #4, Bennington #5, Lincoln East #6) come only from search-result summaries and no national ranks were obtained, so they must be re-verified. No school-by-school National Merit list for Nebraska was found for the 2026 or 2027 program (statewide totals of 108 and 119 appeared in search summaries without a confirmed year); the session's web-search budget ran out before school and district announcements for Millard, Elkhorn and Lincoln could be located, and the Millard North, Creighton Prep and Lincoln East pages tried returned 403, 404 or empty content. Harvard/Stanford/MIT evidence exists for only two schools: Brownell Talbot (all three, matriculations, classes of 2022-24, no counts) and Mount Michael (Harvard and Stanford acceptances, 2021-26, no counts). The cities for Elkhorn North and Elkhorn High were not confirmed on an opened page (the Stacker list gives only the district); Elkhorn South's Omaha address came from a U.S. News search summary. Considered and left out: Marian High School (Niche #3 private, A; girls; 158 graduates in 2022), Creighton Preparatory School (Niche #6 private, A; Jesuit boys' school, 975 students; its college-planning page returned 403 and no test, National Merit or matriculation data was verified), Mercy High School (Niche #5 private), V.J. & Angela Skutt Catholic (Niche #12 private, A-; 70 National Merit semifinalists over the school's history), Lincoln Southwest (Niche #7 public), Millard West (Niche #8 public), Bennington (U.S. News #5 per search summary) and Adams Central (Niche #6 public). Three Elkhorn district schools make the list because they hold three of the top five places on Niche's public list and, per the unconfirmed summaries, the top three on U.S. News. Order is a judgement across the sources, not a single published ranking."
+}
