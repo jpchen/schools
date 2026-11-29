@@ -1,0 +1,1231 @@
+{
+  "state": "MT",
+  "part": 1,
+  "schools": [
+    {
+      "id": "mt-bozeman-high-school",
+      "name": "Bozeman High School",
+      "state": "MT",
+      "city": "Bozeman",
+      "metro": "Bozeman",
+      "website": "https://bhs.bsd7.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Bozeman Public Schools high school",
+      "enrollment": 1380,
+      "enrollmentHS": 1380,
+      "gradClassSize": 360,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-2027 College Admissions Profile gives only destination percentages (72.6% four-year college for the class of 2026) and no college-by-college list; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": 23,
+        "nationalMerit": {
+          "semifinalists": 4,
+          "year": 2027,
+          "source": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        "apCount": 19,
+        "nicheGrade": "A",
+        "nicheRank": "#1 Best Public High School in Montana (Niche 2027, via Stacker)",
+        "usNewsRank": "#1 in Montana, #733 National (2026-2027)",
+        "text": "Level 3 on Niche (#1 public high school in Montana, 2027 list); also #1 in Montana in U.S. News 2026-2027 (#733 nationally, 51% AP participation). School profile: 2026 ACT composite 23.0 (all juniors tested; 23.7 in 2025), 1,143 AP exams in 2026, 19 AP courses, 4 National Merit semifinalists in 2026-27 (6 in 2025-26) from a class of about 360. No SAT average is published."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; no course beyond AP Calculus BC in the 2026-2027 curriculum guide",
+        "via": null,
+        "source": "https://bozemanhighcounseling.weebly.com/uploads/1/4/4/3/144348254/2026-2027curriculumguide_finaldraft.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics site lists Volleyball only under girls' sports (5 teams); the boys' list has baseball, basketball, cross country, football, golf, soccer, swimming, tennis, track and wrestling. Boys' volleyball is not sanctioned by the MHSA.",
+        "source": "https://bozemanhighschoolathletics.arbiterwebsites.com/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Three concert bands (Concert, Symphonic, Wind Ensemble) plus jazz and marching band, four orchestras (Concert, Firenze, Symphony, Philharmonic), several choirs, theater, AP Music Theory, AP Art, ceramics, painting, sculpture and graphic design; a Fine Arts diploma distinction.",
+        "source": "https://bozemanhighcounseling.weebly.com/uploads/1/4/4/3/144348254/2026-2027curriculumguide_finaldraft.pdf"
+      },
+      "highlights": "Montana's top-ranked public high school on both Niche (2027) and U.S. News (2026-2027).",
+      "sources": [
+        {
+          "label": "Bozeman High 2026-2027 College Admissions Profile (enrollment, ACT, AP, National Merit, class of 2026 destinations)",
+          "url": "https://bozemanhighcounseling.weebly.com/uploads/1/4/4/3/144348254/2026-2027_college_admissions_profile__1_.pdf"
+        },
+        {
+          "label": "School profile page (counseling site)",
+          "url": "https://bozemanhighcounseling.weebly.com/school-profile.html"
+        },
+        {
+          "label": "BHS/GHS Curriculum Guide 2026-2027 (math, AP list, arts)",
+          "url": "https://bozemanhighcounseling.weebly.com/uploads/1/4/4/3/144348254/2026-2027curriculumguide_finaldraft.pdf"
+        },
+        {
+          "label": "Bozeman High athletics site (sports by gender)",
+          "url": "https://bozemanhighschoolathletics.arbiterwebsites.com/"
+        },
+        {
+          "label": "U.S. News school page (rank, 16:1 ratio, AP participation)",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/districts/bozeman-high-school/bozeman-high-school-12038"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Montana",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Montana (via Stacker, 16 Oct 2026; niche.com itself is bot-walled)",
+          "url": "https://stacker.com/stories/montana/best-public-high-schools-montana"
+        },
+        {
+          "label": "NMSC 2027 National Merit semifinalists, Montana list (9 Sep 2026 press release PDF)",
+          "url": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        {
+          "label": "MHSA volleyball page and sport list (volleyball is a fall girls' sport; no boys' volleyball)",
+          "url": "https://www.mhsa.org/sports-activities/fall/volleyball/"
+        },
+        {
+          "label": "MaxPreps Montana boys volleyball page (no teams, rankings or scores listed; opened Dec 2026)",
+          "url": "https://www.maxpreps.com/mt/volleyball/boys/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "Highlight: dropped the unsupported claim of having the state's deepest orchestra and band program"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "academics.level",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "math",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "academics.actAvg"
+        ]
+      }
+    },
+    {
+      "id": "mt-whitefish-high-school",
+      "name": "Whitefish High School",
+      "state": "MT",
+      "city": "Whitefish",
+      "metro": null,
+      "website": "https://whs.wsd44.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Whitefish School District high school; out-of-district students may apply",
+      "enrollment": 618,
+      "enrollmentHS": 618,
+      "gradClassSize": 122,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school profile or matriculation list was found on the school or counseling pages; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 14,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": 21.9,
+        "nationalMerit": {
+          "semifinalists": 4,
+          "year": 2027,
+          "source": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        "apCount": 14,
+        "nicheGrade": "B+",
+        "nicheRank": "#5 Best Public High School in Montana (Niche 2027, via Stacker)",
+        "usNewsRank": "#5 in Montana, #1,447 National (2026-2027)",
+        "text": "Level 3 on Niche (#5 public high school in Montana, 2027 list). U.S. News 2026-2027: #5 in Montana, 54% AP participation, 92% graduation rate. 4 National Merit semifinalists in the 2027 program from a senior class of about 122 (about 3%). The registration handbook lists 14 AP courses plus Pre-AP English (the school counts \"fifteen AP opportunities\") and the AP Capstone diploma. The newest official ACT composite found is 21.9 for the spring 2019 junior class (state testing of all juniors, reported by the Bigfork Eagle), so it is dated and does not set the level; no SAT average is published."
+      },
+      "math": {
+        "level": 1,
+        "courses": "AP Calculus (the registration handbook does not say AB or BC; described as \"differential and integral calculus\", grade 12), AP Statistics, AP Pre-Calculus. Running Start classes at Flathead Valley Community College are available by approval, but no specific math courses are listed.",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1rvBfjJSb45tBR1cDs0bTO-l1ghJooDagLROCjv4I2FI/edit?tab=t.0"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's fall sports list has a single Volleyball team (the MHSA girls' fall season) alongside football, women's and men's soccer, cross country and golf; no volleyball in winter or spring. Boys' volleyball is not sanctioned by the MHSA.",
+        "source": "https://whs.wsd44.org/apps/pages/index.jsp?uREC_ID=192522&type=d&termREC_ID=&pREC_ID=1060584"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Band, Wind Ensemble, Jazz Ensemble, Percussion Ensemble, two orchestras (Sinfonia, Camerata), Concert and Treble choirs, Music Theory and Music Technology, Theatre Arts I-II, and drawing, painting and Art II/III.",
+        "source": "https://docs.google.com/document/d/1rvBfjJSb45tBR1cDs0bTO-l1ghJooDagLROCjv4I2FI/edit?tab=t.0"
+      },
+      "highlights": "Small resort-town public school with the AP Capstone diploma and as many 2027 National Merit semifinalists (4) as Bozeman High from a class one third the size.",
+      "sources": [
+        {
+          "label": "Whitefish High School Registration Handbook (courses, AP list, dual credit)",
+          "url": "https://docs.google.com/document/d/1rvBfjJSb45tBR1cDs0bTO-l1ghJooDagLROCjv4I2FI/edit?tab=t.0"
+        },
+        {
+          "label": "WHS athletics: fall sports 2026",
+          "url": "https://whs.wsd44.org/apps/pages/index.jsp?uREC_ID=192522&type=d&termREC_ID=&pREC_ID=1060584"
+        },
+        {
+          "label": "WHS athletics: winter sports 2026/2027",
+          "url": "https://whs.wsd44.org/apps/pages/index.jsp?uREC_ID=192522&type=d&termREC_ID=&pREC_ID=1060585"
+        },
+        {
+          "label": "WHS athletics: spring sports",
+          "url": "https://whs.wsd44.org/apps/pages/index.jsp?uREC_ID=192522&type=d&termREC_ID=&pREC_ID=1060586"
+        },
+        {
+          "label": "WHS counseling page (no school profile linked)",
+          "url": "https://whs.wsd44.org/apps/pages/index.jsp?uREC_ID=83480&type=d"
+        },
+        {
+          "label": "U.S. News school page (enrollment 618, 122 seniors, 14:1 ratio)",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/districts/whitefish-high-school/whitefish-high-school-12150"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Montana",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Montana (via Stacker, 16 Oct 2026; niche.com itself is bot-walled)",
+          "url": "https://stacker.com/stories/montana/best-public-high-schools-montana"
+        },
+        {
+          "label": "NMSC 2027 National Merit semifinalists, Montana list (9 Sep 2026 press release PDF)",
+          "url": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        {
+          "label": "MHSA volleyball page and sport list (volleyball is a fall girls' sport; no boys' volleyball)",
+          "url": "https://www.mhsa.org/sports-activities/fall/volleyball/"
+        },
+        {
+          "label": "MaxPreps Montana boys volleyball page (no teams, rankings or scores listed; opened Dec 2026)",
+          "url": "https://www.maxpreps.com/mt/volleyball/boys/"
+        },
+        {
+          "label": "Bigfork Eagle, 20 Sep 2019: state-reported 2019 ACT composites (Whitefish 21.9)",
+          "url": "https://bigforkeagle.com/news/2019/sep/20/test-scores-show-local-students-on-par-with-15"
+        }
+      ],
+      "dated": [
+        "academics.actAvg"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "Filled actAvg 21.9 (2019 state testing of juniors, dated); level unchanged, it rests on Niche #5 in Montana"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "academics.level",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "math",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "mt-hellgate-high-school",
+      "name": "Hellgate High School",
+      "state": "MT",
+      "city": "Missoula",
+      "metro": "Missoula",
+      "website": "https://hellgate.mcpsmt.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Missoula County Public Schools high school; IB Diploma Programme open to its students",
+      "enrollment": 1312,
+      "enrollmentHS": 1312,
+      "gradClassSize": 312,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school profile or matriculation list was found on the school site; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 14,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 1,
+        "satAvg": null,
+        "actAvg": 21.2,
+        "nationalMerit": {
+          "semifinalists": 6,
+          "year": 2027,
+          "source": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        "apCount": 12,
+        "nicheGrade": "B+",
+        "nicheRank": "#12 Best Public High School in Montana (Niche 2027, via Stacker)",
+        "usNewsRank": "#6 in Montana, #2,015 National (2026-2027)",
+        "text": "Level 1 on the ACT criterion, using dated evidence: the newest official composite found is 21.2 for the spring 2019 junior class (state testing of nearly all juniors, reported by KGVO), and Niche places the school #12 among Montana public high schools (2027), outside the top 10 needed for level 3. Niche's own averages (SAT 1310, ACT 28, archived Feb 2024) are reported by Niche users and were not used because the official figure is far lower. Verified: 6 National Merit semifinalists in the 2027 program, tied for the most in Montana, from a senior class of about 312 (about 2%); U.S. News 2026-2027 #6 in Montana with 40% AP participation and an 84% graduation rate; IB Diploma Programme plus 12 AP courses."
+      },
+      "math": {
+        "level": 1,
+        "courses": "AP Calculus AB, AP Statistics, IB Math Applications and Interpretation SL (years 1-2), Pre-Calculus, Intro to AI Principles; no Calculus BC or IB HL math in the department course guide",
+        "via": null,
+        "source": "https://docs.google.com/document/d/1wsBZveBJZADgHVO9ET8Da6R0KEcP54tv5vUeCLmp0Jc/edit?usp=sharing"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics menu lists one Volleyball team (the MHSA girls' fall season) while basketball and soccer are split into boys' and girls' teams; no boys' volleyball. Boys' volleyball is not sanctioned by the MHSA.",
+        "source": "https://hellgate.mcpsmt.org/athletics/welcome-to-hellgate-athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Concert Band, Symphonic Band, Wind Ensemble, Jazz Band and Percussion Ensemble; two orchestras; four choirs; IB Music SL; theatre and visual art departments including AP Art and Design. The school says its choir was selected to perform at Carnegie Hall in 2014 and 2024.",
+        "source": "https://docs.google.com/document/d/1zN3E-0wJ2W9h6sJuxjmvKQ5Y3gNXJ3guuA3AXkaf9to/edit?usp=sharing"
+      },
+      "highlights": "IB World School that tied for the most National Merit semifinalists in Montana in the 2027 program (6).",
+      "sources": [
+        {
+          "label": "Hellgate course offerings page (links to department guides)",
+          "url": "https://hellgate.mcpsmt.org/academics/course-offerings"
+        },
+        {
+          "label": "HHS Advanced Course Options Guide (AP, Honors and IB list)",
+          "url": "https://docs.google.com/document/d/1SMJNESuv9ScBgl0AJiuKOIdcCQYGjGPIKc9Zf5u6gbM/edit?usp=sharing"
+        },
+        {
+          "label": "HHS Math Department Course Guide",
+          "url": "https://docs.google.com/document/d/1wsBZveBJZADgHVO9ET8Da6R0KEcP54tv5vUeCLmp0Jc/edit?usp=sharing"
+        },
+        {
+          "label": "HHS Music Department Course Guide",
+          "url": "https://docs.google.com/document/d/1zN3E-0wJ2W9h6sJuxjmvKQ5Y3gNXJ3guuA3AXkaf9to/edit?usp=sharing"
+        },
+        {
+          "label": "Hellgate AP & IB courses page",
+          "url": "https://hellgate.mcpsmt.org/resources/academic-counseling/ap-ib-courses"
+        },
+        {
+          "label": "Hellgate athletics page (sports list)",
+          "url": "https://hellgate.mcpsmt.org/athletics/welcome-to-hellgate-athletics"
+        },
+        {
+          "label": "About Hellgate (about 1,312 students, IB, choir at Carnegie Hall)",
+          "url": "https://hellgate.mcpsmt.org/about/homepage"
+        },
+        {
+          "label": "U.S. News school page (312 seniors, 14:1 ratio, AP participation)",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/districts/missoula-high-school/hellgate-high-school-12106"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Montana",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Montana (via Stacker, 16 Oct 2026; niche.com itself is bot-walled)",
+          "url": "https://stacker.com/stories/montana/best-public-high-schools-montana"
+        },
+        {
+          "label": "NMSC 2027 National Merit semifinalists, Montana list (9 Sep 2026 press release PDF)",
+          "url": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        {
+          "label": "MHSA volleyball page and sport list (volleyball is a fall girls' sport; no boys' volleyball)",
+          "url": "https://www.mhsa.org/sports-activities/fall/volleyball/"
+        },
+        {
+          "label": "MaxPreps Montana boys volleyball page (no teams, rankings or scores listed; opened Dec 2026)",
+          "url": "https://www.maxpreps.com/mt/volleyball/boys/"
+        },
+        {
+          "label": "KGVO, 13 Sep 2019: state-reported 2019 ACT composites (Hellgate 21.2)",
+          "url": "https://newstalkkgvo.com/2019-act-scores-show-montana-high-school-juniors-have-work-to-do"
+        },
+        {
+          "label": "Niche profile, Wayback snapshot 8 Feb 2024 (user-reported SAT/ACT, not used for the level)",
+          "url": "https://web.archive.org/web/20240208132554/https://www.niche.com/k12/hellgate-high-school-missoula-mt/"
+        }
+      ],
+      "dated": [
+        "academics"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "Filled actAvg 21.2 (2019 state testing of juniors, dated)",
+          "academics.level null -> 1 on that ACT figure"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "math",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "mt-gallatin-high-school",
+      "name": "Gallatin High School",
+      "state": "MT",
+      "city": "Bozeman",
+      "metro": "Bozeman",
+      "website": "https://ghs.bsd7.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Bozeman Public Schools high school (opened fall 2020)",
+      "enrollment": 1442,
+      "enrollmentHS": 1442,
+      "gradClassSize": 353,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school profile or matriculation list was found on the Gallatin High site or its counseling pages; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 3,
+          "year": 2027,
+          "source": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        "apCount": 19,
+        "nicheGrade": "A-",
+        "nicheRank": "#3 Best Public High School in Montana (Niche 2027, via Stacker)",
+        "usNewsRank": "#9 in Montana, #2,438 National (2026-2027)",
+        "text": "Level 3 on Niche (#3 public high school in Montana, 2027 list, grade A-). U.S. News 2026-2027: #9 in Montana, 44% AP participation, 90% graduation rate. 3 National Merit semifinalists in the 2027 program from a senior class of about 353. Shares the Bozeman district curriculum guide, which lists 19 AP courses offered at BHS and GHS. No school-published SAT or ACT average was found."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; no course beyond AP Calculus BC in the shared BHS/GHS 2026-2027 curriculum guide",
+        "via": null,
+        "source": "https://bozemanhighcounseling.weebly.com/uploads/1/4/4/3/144348254/2026-2027curriculumguide_finaldraft.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics site lists Volleyball only under girls' sports (5 teams); the boys' list has baseball, basketball, cross country, football, golf, soccer, swimming, tennis, track and wrestling. Boys' volleyball is not sanctioned by the MHSA.",
+        "source": "https://gallatinraptors.arbiterwebsites.com/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "The shared BHS/GHS curriculum guide lists concert, symphonic and wind ensemble bands, jazz band, orchestras, choirs, theater, AP Music Theory, AP Art, ceramics, painting and sculpture, with a Fine Arts diploma distinction. Which ensembles run at Gallatin specifically was not confirmed.",
+        "source": "https://bozemanhighcounseling.weebly.com/uploads/1/4/4/3/144348254/2026-2027curriculumguide_finaldraft.pdf"
+      },
+      "highlights": "Bozeman's second district high school, opened in 2020, with the same AP catalog as Bozeman High.",
+      "sources": [
+        {
+          "label": "BHS/GHS Curriculum Guide 2026-2027 (math, AP list, arts)",
+          "url": "https://bozemanhighcounseling.weebly.com/uploads/1/4/4/3/144348254/2026-2027curriculumguide_finaldraft.pdf"
+        },
+        {
+          "label": "Gallatin High athletics site (sports by gender)",
+          "url": "https://gallatinraptors.arbiterwebsites.com/"
+        },
+        {
+          "label": "Gallatin High: Our School (opened fall 2020)",
+          "url": "https://ghs.bsd7.org/our-school"
+        },
+        {
+          "label": "Gallatin High counseling page (no school profile linked)",
+          "url": "https://ghs.bsd7.org/counseling"
+        },
+        {
+          "label": "U.S. News school page (enrollment 1,442, 353 seniors, 16:1 ratio)",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/districts/bozeman-high-school/gallatin-high-school-410265"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Montana",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Montana (via Stacker, 16 Oct 2026; niche.com itself is bot-walled)",
+          "url": "https://stacker.com/stories/montana/best-public-high-schools-montana"
+        },
+        {
+          "label": "NMSC 2027 National Merit semifinalists, Montana list (9 Sep 2026 press release PDF)",
+          "url": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        {
+          "label": "MHSA volleyball page and sport list (volleyball is a fall girls' sport; no boys' volleyball)",
+          "url": "https://www.mhsa.org/sports-activities/fall/volleyball/"
+        },
+        {
+          "label": "MaxPreps Montana boys volleyball page (no teams, rankings or scores listed; opened Dec 2026)",
+          "url": "https://www.maxpreps.com/mt/volleyball/boys/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [],
+        "confirmed": [
+          "hsm (none published)",
+          "academics.level",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "math",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "mt-glacier-high-school",
+      "name": "Glacier High School",
+      "state": "MT",
+      "city": "Kalispell",
+      "metro": "Flathead Valley",
+      "website": "https://glacier.sd5.k12.mt.us",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Kalispell Public Schools high school (opened 2007)",
+      "enrollment": 1450,
+      "enrollmentHS": 1450,
+      "gradClassSize": 295,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The 2026-2027 school profile names colleges attended over the past five classes (Amherst, Brown, Yale, Dartmouth, Williams, Swarthmore, University of Michigan) without counts; Harvard, Stanford and MIT are not named and the list does not claim to be complete.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 1,
+        "satAvg": null,
+        "actAvg": 20.3,
+        "nationalMerit": {
+          "semifinalists": 5,
+          "year": 2027,
+          "source": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        "apCount": 17,
+        "nicheGrade": "B+",
+        "nicheRank": "#13 Best Public High School in Montana (Niche 2027, via Stacker)",
+        "usNewsRank": "#11 in Montana, #2,998 National (2026-2027)",
+        "text": "Level 1 on the ACT criterion: the 2026-2027 school profile reports a 2026 mean ACT composite of 20.3 for 302 juniors (all juniors are tested as the state assessment), and Niche places it #13 among Montana publics, outside the top 10. Also verified: 5 National Merit semifinalists in the 2027 program (third most in Montana) from a class of about 300; 17 AP courses; 652 AP exams in 2026 with 72% scoring 3 or higher; 47% of the class of 2026 to four-year colleges."
+      },
+      "math": {
+        "level": 1,
+        "courses": "AP Calculus AB, AP Statistics, AP Precalculus; dual-credit College Algebra (M 121), Contemporary Math (M 105) and Intro to Statistics (STAT 216) through Flathead Valley Community College. No Calculus BC or post-calculus course in the 2026-27 course menu.",
+        "via": null,
+        "source": "https://resources.finalsite.net/images/v1771965863/sd5k12mtus/fvxzqp57mga4veymsxob/26-27GHSCourseMenu-CoreCredits.pdf"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The Glacier activities site lists one Volleyball team (the MHSA girls' fall season) while basketball and soccer are split into boys' and girls' teams; no boys' volleyball. Boys' volleyball is not sanctioned by the MHSA.",
+        "source": "https://sites.google.com/sd5.k12.mt.us/glacierhighactivities/home"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Band, choir and orchestra each with a dedicated director, theatre, AP Music Theory and AP Studio Art (2-D and 3-D); a Fine Arts graduation distinction with music, theatre and visual art pathways.",
+        "source": "https://glacier.sd5.k12.mt.us/departments4/music-department-update"
+      },
+      "highlights": "Five National Merit semifinalists in the 2027 program and a Project Lead the Way engineering academy.",
+      "sources": [
+        {
+          "label": "Glacier High School Profile 2026-2027 (enrollment, AP list, ACT, class of 2026, college placements)",
+          "url": "https://resources.finalsite.net/images/v1789739651/sd5k12mtus/zneqdjdz4hzvmprnbwko/Profile2026-2027PDF.pdf"
+        },
+        {
+          "label": "School profile page",
+          "url": "https://glacier.sd5.k12.mt.us/about-us/school-profile"
+        },
+        {
+          "label": "2026-27 GHS Course Menu, core credits (math sequence)",
+          "url": "https://resources.finalsite.net/images/v1771965863/sd5k12mtus/fvxzqp57mga4veymsxob/26-27GHSCourseMenu-CoreCredits.pdf"
+        },
+        {
+          "label": "Glacier High activities and athletics site (sports list)",
+          "url": "https://sites.google.com/sd5.k12.mt.us/glacierhighactivities/home"
+        },
+        {
+          "label": "Music department and Fine Arts distinction",
+          "url": "https://glacier.sd5.k12.mt.us/departments4/music-department-update"
+        },
+        {
+          "label": "U.S. News school page (16:1 ratio, AP participation)",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/districts/flathead-high-school/glacier-high-school-12094"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Montana",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Montana (via Stacker, 16 Oct 2026; niche.com itself is bot-walled)",
+          "url": "https://stacker.com/stories/montana/best-public-high-schools-montana"
+        },
+        {
+          "label": "NMSC 2027 National Merit semifinalists, Montana list (9 Sep 2026 press release PDF)",
+          "url": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        {
+          "label": "MHSA volleyball page and sport list (volleyball is a fall girls' sport; no boys' volleyball)",
+          "url": "https://www.mhsa.org/sports-activities/fall/volleyball/"
+        },
+        {
+          "label": "MaxPreps Montana boys volleyball page (no teams, rankings or scores listed; opened Dec 2026)",
+          "url": "https://www.maxpreps.com/mt/volleyball/boys/"
+        }
+      ],
+      "dated": [],
+      "confidence": "high",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [],
+        "confirmed": [
+          "hsm (none published)",
+          "academics.level",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "math",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "academics.actAvg"
+        ]
+      }
+    },
+    {
+      "id": "mt-helena-high-school",
+      "name": "Helena High School",
+      "state": "MT",
+      "city": "Helena",
+      "metro": "Helena",
+      "website": "https://hhs.helenaschools.org",
+      "control": "public",
+      "kind": "District public",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Helena Public Schools high school",
+      "enrollment": 979,
+      "enrollmentHS": 979,
+      "gradClassSize": 230,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "No school profile or matriculation list was found on the school or counseling pages; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 16,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": null,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 6,
+          "year": 2027,
+          "source": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        "apCount": 16,
+        "nicheGrade": null,
+        "nicheRank": "Not in the top 25 of Niche 2027 Best Public High Schools in Montana (via Stacker)",
+        "usNewsRank": "#16 in Montana, #4,252 National (2026-2027)",
+        "text": "No level assigned: no school-published SAT or ACT average was found and the school is outside the Niche 2027 top 25 for Montana publics. Verified: 6 National Merit semifinalists in the 2027 program, tied for the most in Montana, from a senior class of about 230 (about 2.6%); U.S. News 2026-2027 #16 in Montana with 38% AP participation and an 86% graduation rate; 16 AP courses in the online catalog (14 AP courses plus Computer Science Principles and Computer Science A, listed as \"AP Option\"; AP European History runs in odd years). Niche shows SAT 1300 (55 responses) and ACT 26 (305 responses), archived Jan 2026, but these are reported by Niche users, not school averages, so they are not used for the level."
+      },
+      "math": {
+        "level": 2,
+        "courses": "AP Calculus AB, AP Calculus BC (grade 12, after AB), AP Statistics, AP Pre-Calculus (Helena College credit option); nothing beyond Calculus BC in the online catalog",
+        "via": null,
+        "source": "https://hhs.helenaschools.org/counseling-and-career-guidance/current-new-student-resources/hhs-course-registration/digital-course-catalog-coming-soon"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics list has one Volleyball team (the MHSA girls' fall season) while basketball, soccer, cross country and track are split into boys' and girls' teams; no boys' volleyball. Boys' volleyball is not sanctioned by the MHSA.",
+        "source": "https://hhs.helenaschools.org/extracurricular/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Freshman, Concert, Symphonic and Jazz bands; three orchestras (Harmonia, Philharmonia, Sinfonia); choirs; Theater 1-3 and two technical theater courses; class piano and a visual art sequence.",
+        "source": "https://hhs.helenaschools.org/counseling-and-career-guidance/current-new-student-resources/hhs-course-registration/digital-course-catalog-coming-soon"
+      },
+      "highlights": "Tied for the most National Merit semifinalists in Montana in the 2027 program (6) and offers AP Calculus BC.",
+      "sources": [
+        {
+          "label": "Helena High online course catalog (math, AP, arts)",
+          "url": "https://hhs.helenaschools.org/counseling-and-career-guidance/current-new-student-resources/hhs-course-registration/digital-course-catalog-coming-soon"
+        },
+        {
+          "label": "Helena High athletics (sports list)",
+          "url": "https://hhs.helenaschools.org/extracurricular/athletics"
+        },
+        {
+          "label": "Helena High counseling: ACT, AP and PSAT information (no averages published)",
+          "url": "https://hhs.helenaschools.org/counseling-and-career-guidance/current-new-student-resources/act-advanced-placement-and-psatnmsqt-information"
+        },
+        {
+          "label": "U.S. News school page (enrollment 979, 230 seniors, 16:1 ratio)",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/districts/helena-high-school/helena-high-school-12089"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Montana",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Montana (via Stacker, 16 Oct 2026; niche.com itself is bot-walled)",
+          "url": "https://stacker.com/stories/montana/best-public-high-schools-montana"
+        },
+        {
+          "label": "NMSC 2027 National Merit semifinalists, Montana list (9 Sep 2026 press release PDF)",
+          "url": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        {
+          "label": "MHSA volleyball page and sport list (volleyball is a fall girls' sport; no boys' volleyball)",
+          "url": "https://www.mhsa.org/sports-activities/fall/volleyball/"
+        },
+        {
+          "label": "MaxPreps Montana boys volleyball page (no teams, rankings or scores listed; opened Dec 2026)",
+          "url": "https://www.maxpreps.com/mt/volleyball/boys/"
+        },
+        {
+          "label": "Niche profile, Wayback snapshot 19 Jan 2026 (user-reported SAT/ACT, not used for the level)",
+          "url": "https://web.archive.org/web/20260119111534/https://www.niche.com/k12/helena-high-school-helena-mt/"
+        }
+      ],
+      "dated": [],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "apCount 15 -> 16 after recounting the catalog",
+          "Noted Niche user-reported SAT 1300 / ACT 26 in the text without using them as school averages; level stays null"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "academics.nationalMerit",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "math",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "mt-lone-peak-high-school",
+      "name": "Lone Peak High School",
+      "state": "MT",
+      "city": "Big Sky",
+      "metro": null,
+      "website": "https://www.bssd72.org/page/lphs",
+      "control": "public",
+      "kind": "District public (IB World School)",
+      "religion": null,
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": "Zoned Big Sky School District high school; IB Diploma Programme open to all juniors and seniors",
+      "enrollment": 117,
+      "enrollmentHS": 117,
+      "gradClassSize": 29,
+      "tuition": {
+        "day": 0,
+        "boarding": null,
+        "lower": null,
+        "year": "2026-27",
+        "note": "Public school, no tuition."
+      },
+      "hsm": {
+        "harvard": 1,
+        "stanford": 1,
+        "mit": 0,
+        "window": "2023",
+        "years": 1,
+        "kind": "admit",
+        "floor": true,
+        "note": "Admits, not enrollments. Explore Big Sky (26 Apr 2023) published the district's list of the 62 colleges that accepted the 28 seniors of the class of 2023: Harvard and Stanford are on it, MIT is not. The list gives no counts; the article says the valedictorian was accepted to Harvard, Yale, Stanford and Vanderbilt, so 1 each is a minimum. No newer list was found.",
+        "source": "https://www.explorebigsky.com/five-dozen-colleges-accept-lone-peak-seniors/48669"
+      },
+      "classSize": null,
+      "studentTeacherRatio": 12,
+      "admitRate": {
+        "pct": null,
+        "note": "Zoned public school",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": null,
+        "nationalMerit": {
+          "semifinalists": 0,
+          "year": 2027,
+          "source": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        "apCount": null,
+        "nicheGrade": "B+",
+        "nicheRank": "#9 Best Public High School in Montana (Niche 2027, via Stacker)",
+        "usNewsRank": "#2 in Montana, #742 National (2026-2027)",
+        "text": "Level 3 on Niche (#9 public high school in Montana, 2027 list). U.S. News 2026-2027: #2 in Montana and #742 nationally, 52% IB participation, 100% graduation rate, 29 seniors. IB Diploma Programme school with no AP courses listed; no National Merit semifinalists in the 2027 program. No school-published SAT or ACT average was found."
+      },
+      "math": {
+        "level": 1,
+        "courses": "IB Mathematics: Analysis and Approaches SL and IB Mathematics: Applications and Interpretation SL (no HL math among the listed IB subjects). The school says students may also enroll in online providers (Montana Digital Academy, BYU, University of Nebraska, Edgenuity) but lists no specific math courses.",
+        "via": null,
+        "source": "https://www.bssd72.org/page/ib"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The district athletics page lists baseball, basketball, football, golf, soccer, tennis, track & field and a single Volleyball program (the MHSA girls' fall season); no boys' volleyball. Boys' volleyball is not sanctioned by the MHSA.",
+        "source": "https://www.bssd72.org/page/athletics"
+      },
+      "arts": {
+        "level": 2,
+        "text": "IB Music, Theater and Visual Arts each at SL and HL; music and art as specialist courses; Thespian Society and a cappella group; the Warren Miller Performing Arts Center on campus.",
+        "source": "https://www.bssd72.org/page/ib"
+      },
+      "highlights": "A 117-student IB World School at Big Sky ranked #2 in Montana by U.S. News, with ski days and expeditions built into the program.",
+      "sources": [
+        {
+          "label": "Lone Peak High School page (academic overview)",
+          "url": "https://www.bssd72.org/page/lphs"
+        },
+        {
+          "label": "IB Diploma Program page (subject offerings)",
+          "url": "https://www.bssd72.org/page/ib"
+        },
+        {
+          "label": "Big Sky School District athletics (sports list)",
+          "url": "https://www.bssd72.org/page/athletics"
+        },
+        {
+          "label": "Explore Big Sky, 26 Apr 2023: class of 2023 college acceptances",
+          "url": "https://www.explorebigsky.com/five-dozen-colleges-accept-lone-peak-seniors/48669"
+        },
+        {
+          "label": "U.S. News school page (enrollment 117, 29 seniors, 12:1 ratio, IB participation)",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/districts/big-sky-school-k-12/lone-peak-high-school-92077"
+        },
+        {
+          "label": "U.S. News 2026-2027 Best High Schools in Montana",
+          "url": "https://www.usnews.com/education/best-high-schools/montana/rankings"
+        },
+        {
+          "label": "Niche 2027 Best Public High Schools in Montana (via Stacker, 16 Oct 2026; niche.com itself is bot-walled)",
+          "url": "https://stacker.com/stories/montana/best-public-high-schools-montana"
+        },
+        {
+          "label": "NMSC 2027 National Merit semifinalists, Montana list (9 Sep 2026 press release PDF)",
+          "url": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        {
+          "label": "MHSA volleyball page and sport list (volleyball is a fall girls' sport; no boys' volleyball)",
+          "url": "https://www.mhsa.org/sports-activities/fall/volleyball/"
+        },
+        {
+          "label": "MaxPreps Montana boys volleyball page (no teams, rankings or scores listed; opened Dec 2026)",
+          "url": "https://www.maxpreps.com/mt/volleyball/boys/"
+        },
+        {
+          "label": "Senior Acceptances, LPHS Class of 2023 (list image in the Explore Big Sky article)",
+          "url": "https://www.explorebigsky.com/wp-content/uploads/2023/04/LPHS-Acceptances.png"
+        }
+      ],
+      "dated": [
+        "hsm"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "hsm.mit null -> 0: read the full 62-college acceptance list image; MIT is not on it",
+          "Corrected the name of the Warren Miller Performing Arts Center"
+        ],
+        "confirmed": [
+          "hsm.harvard",
+          "hsm.stanford",
+          "hsm.window",
+          "hsm.kind (admit)",
+          "academics.level",
+          "academics.nationalMerit",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "academics.usNewsRank",
+          "math",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding"
+        ]
+      }
+    },
+    {
+      "id": "mt-loyola-sacred-heart-high-school",
+      "name": "Loyola Sacred Heart High School",
+      "state": "MT",
+      "city": "Missoula",
+      "metro": "Missoula",
+      "website": "https://missoulacatholicschools.org/loyola-sacred-heart-high-school/",
+      "control": "private",
+      "kind": "Catholic",
+      "religion": "Catholic (diocesan, Jesuit-endorsed)",
+      "grades": "9-12",
+      "hasHS": true,
+      "hasMS": false,
+      "hasES": false,
+      "gender": "Coed",
+      "boarding": "day",
+      "selective": null,
+      "enrollment": 181,
+      "enrollmentHS": 181,
+      "gradClassSize": 31,
+      "tuition": {
+        "day": 13805,
+        "boarding": null,
+        "lower": null,
+        "year": "2024-25",
+        "note": "Last explicitly published figure: \"Maximum Tuition Level: Freshman-Senior $13,805\" on the admissions page as archived 26 Jan 2025 (the page did not name the year). The current page shows only a sliding \"2025-2026 MCS Tuition Model\" with no full-tuition figure: families pay from $2,130 (income up to $50,000) to full tuition (income over $165,000), with need awards up to $12,645; application fee $172. In each income band the lowest tuition plus the largest award comes to $14,775, which suggests the 2025-26 full tuition, but the school does not state that figure."
+      },
+      "hsm": {
+        "harvard": null,
+        "stanford": null,
+        "mit": null,
+        "window": null,
+        "years": null,
+        "kind": null,
+        "floor": false,
+        "note": "The school publishes scholarship totals by class (31 graduates in 2026, 43 in 2025) but no college matriculation list; no Harvard, Stanford or MIT counts are published.",
+        "source": null
+      },
+      "classSize": null,
+      "studentTeacherRatio": 9,
+      "admitRate": {
+        "pct": null,
+        "note": "Not published",
+        "source": null
+      },
+      "academics": {
+        "level": 3,
+        "satAvg": null,
+        "actAvg": 24.3,
+        "nationalMerit": {
+          "semifinalists": 1,
+          "year": 2027,
+          "source": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        "apCount": 7,
+        "nicheGrade": "A",
+        "nicheRank": "#1 Best Private High School in Montana (Niche 2027, via Stacker)",
+        "usNewsRank": null,
+        "text": "Level 3 on Niche (#1 private high school in Montana, 2027 list, grade A). The school's ACT chart gives a three-year average composite of 24.3 against 19.4 for the US (chart uploaded May 2026), which alone would be level 1. The school says over 90% of graduates go to four-year colleges. 1 National Merit semifinalist in the 2027 program; recent classes have 31 to 43 graduates. The course catalog marks 7 AP courses."
+      },
+      "math": {
+        "level": 3,
+        "courses": "Honors Calculus, a year course with college credit available through Carroll College: semester 1 single-variable differential and integral calculus; semester 2 \"Differential Equations and Linear Algebra\" (difference and differential equations, linear algebra, introduction to series). Rated 3 rather than 4 because this is the school's only calculus year, not a course taken after Calculus BC; no multivariable calculus. Also Probability & Linear Math and Honors Pre-Calculus (University of Montana dual credit). No AP Calculus.",
+        "via": null,
+        "source": "https://drive.google.com/file/d/1n3Bx7zn7NfdUC15bhjGsm6XE6UeDxmgS/view?usp=sharing"
+      },
+      "math8": null,
+      "volleyball": {
+        "level": 0,
+        "text": "The school's athletics page lists one Volleyball team (the MHSA girls' fall season) while basketball and soccer are split into boys' and girls' teams; no boys' volleyball. Boys' volleyball is not sanctioned by the MHSA.",
+        "source": "https://missoulacatholicschools.org/lsh-athletics-activities/"
+      },
+      "arts": {
+        "level": 2,
+        "text": "Instrumental Ensemble (strings, woodwinds, brass, percussion), Treble Choir and Ignatian Mixed Choir, Art 1, Advanced Art, Ceramics and AP Studio Art. No theatre course appears in the catalog.",
+        "source": "https://drive.google.com/file/d/1n3Bx7zn7NfdUC15bhjGsm6XE6UeDxmgS/view?usp=sharing"
+      },
+      "highlights": "Jesuit-founded (1912) Catholic high school of about 180 students, ranked the #1 private high school in Montana by Niche; its speech team has won 40 state championships.",
+      "sources": [
+        {
+          "label": "LSH admissions page (2025-2026 tuition model)",
+          "url": "https://missoulacatholicschools.org/admissions-2/"
+        },
+        {
+          "label": "LSH admissions page, Wayback snapshot 26 Jan 2025 (maximum tuition $13,805)",
+          "url": "https://web.archive.org/web/20250126143122/https://missoulacatholicschools.org/admissions-2/"
+        },
+        {
+          "label": "LSH school info (graduates by year, college-going rate, Jesuit endorsement)",
+          "url": "https://missoulacatholicschools.org/school-info-2/"
+        },
+        {
+          "label": "LSH Course Catalog (math, AP, fine arts)",
+          "url": "https://drive.google.com/file/d/1n3Bx7zn7NfdUC15bhjGsm6XE6UeDxmgS/view?usp=sharing"
+        },
+        {
+          "label": "LSH athletics and activities (sports list, speech titles)",
+          "url": "https://missoulacatholicschools.org/lsh-athletics-activities/"
+        },
+        {
+          "label": "Private School Review profile (enrollment 181; lists 11:1 ratio and sliding-scale tuition)",
+          "url": "https://www.privateschoolreview.com/loyola-sacred-heart-high-school-profile"
+        },
+        {
+          "label": "Niche 2027 Best Private High Schools in Montana (via Stacker)",
+          "url": "https://stacker.com/stories/montana/best-private-high-schools-montana"
+        },
+        {
+          "label": "NMSC 2027 National Merit semifinalists, Montana list (9 Sep 2026 press release PDF)",
+          "url": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf"
+        },
+        {
+          "label": "MHSA volleyball page and sport list (volleyball is a fall girls' sport; no boys' volleyball)",
+          "url": "https://www.mhsa.org/sports-activities/fall/volleyball/"
+        },
+        {
+          "label": "MaxPreps Montana boys volleyball page (no teams, rankings or scores listed; opened Dec 2026)",
+          "url": "https://www.maxpreps.com/mt/volleyball/boys/"
+        },
+        {
+          "label": "LSH ACT benchmark chart (three-year composite 24.3)",
+          "url": "https://missoulacatholicschools.org/wp-content/uploads/2026/05/LHS-Data-2-1024x764.png"
+        }
+      ],
+      "dated": [
+        "tuition"
+      ],
+      "confidence": "medium",
+      "verification": {
+        "date": "2026-12-31",
+        "changes": [
+          "Filled actAvg 24.3 from the school's ACT chart image; level unchanged, it rests on Niche #1 private in Montana",
+          "Tuition note: 2025-26 aid bands add up to $14,775; the last stated figure $13,805 is kept"
+        ],
+        "confirmed": [
+          "hsm (none published)",
+          "academics.level",
+          "academics.nationalMerit",
+          "academics.apCount",
+          "academics.nicheGrade",
+          "academics.nicheRank",
+          "math",
+          "volleyball",
+          "arts",
+          "enrollment",
+          "studentTeacherRatio",
+          "gradClassSize",
+          "grades",
+          "gender",
+          "boarding",
+          "tuition.day (archived page, year not stated there)"
+        ]
+      }
+    }
+  ]
+}

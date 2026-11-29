@@ -1,0 +1,75 @@
+{
+  "state": "MT",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Bozeman High School",
+      "city": "Bozeman",
+      "control": "public",
+      "why": "#1 in Montana in U.S. News for the 2025-26 school year (No. 660 nationally of nearly 18,000, per KMMS/Explore Big Sky, Aug 2025) and also #1 in the two prior editions found (2024, 2025). #1 on Niche's 2027 Best Public High Schools in Montana (A, via Stacker). 4 semifinalists on NMSC's 2027 National Merit list for Montana (48 statewide). No published Harvard/Stanford/MIT matriculation list found."
+    },
+    {
+      "name": "Whitefish High School",
+      "city": "Whitefish",
+      "control": "public",
+      "why": "#3 in Montana in U.S. News 2025-26 and #2 in the 2024 and 2025 editions per local press. #5 on Niche's 2027 Best Public High Schools in Montana (B+, via Stacker). 4 semifinalists on NMSC's 2027 National Merit list, as many as Bozeman High from a much smaller district. No Harvard/Stanford/MIT data found."
+    },
+    {
+      "name": "Hellgate High School",
+      "city": "Missoula",
+      "control": "public",
+      "why": "Tied for the most National Merit semifinalists in Montana on NMSC's 2027 list (6, with Helena High). #12 on Niche's 2027 Best Public High Schools in Montana (B+, via Stacker); U.S. News had it #6-7 in the state in the edition reported in April 2024 (newer rank not found). Missoula County Public Schools district high school. No Harvard/Stanford/MIT data found."
+    },
+    {
+      "name": "Gallatin High School",
+      "city": "Bozeman",
+      "control": "public",
+      "why": "#3 on Niche's 2027 Best Public High Schools in Montana (A-, via Stacker), one of only four publics graded A- or better. #4 in Montana in U.S. News 2025-26 per local press. 3 semifinalists on NMSC's 2027 National Merit list. Bozeman's second district high school. No Harvard/Stanford/MIT data found."
+    },
+    {
+      "name": "Glacier High School",
+      "city": "Kalispell",
+      "control": "public",
+      "why": "5 semifinalists on NMSC's 2027 National Merit list, third most in the state. #3 in Montana in U.S. News in the 2024 and 2025 editions per local press (2025-26 rank not found). #13 on Niche's 2027 Best Public High Schools in Montana (B+, via Stacker). No Harvard/Stanford/MIT data found."
+    },
+    {
+      "name": "Helena High School",
+      "city": "Helena",
+      "control": "public",
+      "why": "Tied for the most National Merit semifinalists in Montana on NMSC's 2027 list (6, with Hellgate). Included on that evidence alone: it is not in Niche's 2027 top 25 public high schools in Montana (via Stacker) and no U.S. News rank or Harvard/Stanford/MIT data was found."
+    },
+    {
+      "name": "Lone Peak High School",
+      "city": "Big Sky",
+      "control": "public",
+      "why": "#2 in Montana in U.S. News 2025-26 (No. 943 nationally; #1 in the state for college curriculum breadth, #2 for college readiness, per Explore Big Sky, Aug 2025). IB Diploma school. Explore Big Sky (Apr 2023) reported the class of 2023 valedictorian was accepted to Harvard, Yale and Stanford (admits, class of 28; dated). #9 on Niche's 2027 Best Public High Schools in Montana (B+, via Stacker). No semifinalists on NMSC's 2027 list; it had 2 in the cycle announced Sept 2022."
+    },
+    {
+      "name": "Loyola Sacred Heart High School",
+      "city": "Missoula",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in Montana and the only traditional private high school graded A (via Stacker; the one A+ entry, the Traveling School, is a semester program). 1 semifinalist on NMSC's 2027 National Merit list. Catholic 9-12. No Harvard/Stanford/MIT data found. The best private option in a state whose strongest schools by test results and rankings are district publics."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "Montana High School Association (MHSA)",
+    "since": null,
+    "season": null,
+    "note": "MHSA does not sanction boys' volleyball. Its sport list shows volleyball only as a fall sport, which its own volleyball page describes as one of Montana's 'most dynamic and widely played girls' sports'; the only emerging sport listed is girls flag football. MontanaSports (undated) reports that once girls flag football is sanctioned MHSA will add a boys sport for Title IX compliance, with boys volleyball one of several options under discussion (alongside boys flag football, pickleball and bowling); no decision or date found. Boys play club only (e.g. boys U18 club events listed in Kalispell in spring 2026); no school-based boys' league was found.",
+    "source": "https://www.mhsa.org/sports-activities/fall/volleyball/"
+  },
+  "listSources": [
+    { "label": "Niche 2027 Best Private High Schools in Montana (via Stacker, Sep 29 2026; niche.com itself returned 403)", "url": "https://stacker.com/stories/montana/best-private-high-schools-montana" },
+    { "label": "Niche 2027 Best Public High Schools in Montana (via Stacker, Oct 16 2026)", "url": "https://stacker.com/stories/montana/best-public-high-schools-montana" },
+    { "label": "NMSC 2027 National Merit semifinalists, Montana list (Sept 9 2026 press release PDF hosted by Ravalli Republic)", "url": "https://bloximages.chicago2.vip.townnews.com/ravallirepublic.com/content/tncms/assets/v3/editorial/d/49/d49eb9dd-8c27-4f18-ab34-e06a861b348a/6ace94925b021.pdf.pdf" },
+    { "label": "U.S. News 2025-26 Montana top four (Explore Big Sky, Aug 27 2025)", "url": "https://www.explorebigsky.com/?p=157805" },
+    { "label": "U.S. News 2025-26 Montana top four, Bozeman No. 660 nationally (KMMS, Aug 27 2025)", "url": "https://kmmsam.com/ixp/12/p/montana-high-school-rankings/" },
+    { "label": "U.S. News 2025 edition Montana top three (my1035, Aug 7 2025)", "url": "https://my1035.com/best-montana-high-schools-2025/" },
+    { "label": "U.S. News Montana top seven (KGVO, Apr 26 2024)", "url": "https://newstalkkgvo.com/ixp/108/p/montanas-top-high-schools-revealed-by-education-experts" },
+    { "label": "Lone Peak class of 2023 college acceptances (Explore Big Sky, Apr 26 2023)", "url": "https://explorebigsky.com/five-dozen-colleges-accept-lone-peak-seniors/48669" },
+    { "label": "Lone Peak National Merit semifinalists (Explore Big Sky, Sep 21 2022)", "url": "https://www.explorebigsky.com/two-lphs-students-named-national-merit-scholarship-corporation-semifinalists/45730" },
+    { "label": "MHSA volleyball page and sport list", "url": "https://www.mhsa.org/sports-activities/fall/volleyball/" },
+    { "label": "MontanaSports: MHSA to add a boys sport after girls flag football is sanctioned", "url": "https://www.montanasports.com/high-school/brian-michelotti-mhsa-faces-girls-basketball-decline-as-participation-trends-shift" }
+  ]
+}
