@@ -1,0 +1,117 @@
+{
+  "state": "ND",
+  "target": 8,
+  "schools": [
+    {
+      "name": "Century High School",
+      "city": "Bismarck",
+      "control": "public",
+      "why": "#1 on Niche's 2027 Best Public High Schools in North Dakota (A-, 1,406 students, 16:1; via Stacker, 16 Oct 2026) and #2 overall (A) on Stacker's Niche-based public+private list (31 Aug 2026). Named North Dakota's #1 school in U.S. News per KEYZ radio (6 Nov 2024; edition year not stated) and #1 in the state in the U.S. News list reported 25 Apr 2017. 6 National Merit semifinalists in the Forum's statewide list of 16 Sep 2022 (tied for most in the state; dated, newest per-school list found). Zoned Bismarck district public. No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Fargo Davies High School",
+      "city": "Fargo",
+      "control": "public",
+      "why": "#3 in North Dakota in U.S. News per KEYZ radio (6 Nov 2024; edition year not stated); #11 on Niche's 2027 public list (B+, 1,277 students, 13:1) and #5 overall (A-) on Stacker's Niche-based public+private list (31 Aug 2026). 3 National Merit semifinalists in the 16 Sep 2022 statewide list (dated). 2 of North Dakota's 10 U.S. Presidential Scholars semifinalists in 2026, the most of any school with Grand Forks Central (Valley News Live, 21 May 2026). Zoned Fargo district public. No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Red River High School",
+      "city": "Grand Forks",
+      "control": "public",
+      "why": "6 National Merit semifinalists in the 16 Sep 2022 statewide list, tied with Century for the most in the state (dated; newest per-school list found). #14 on Niche's 2027 public list (B+, 1,190 students, 14:1) and #7 overall (A-) on Stacker's Niche-based public+private list (31 Aug 2026). #4 in the state in the U.S. News list reported 25 Apr 2017 (dated). Zoned Grand Forks district public. No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Grand Forks Central High School",
+      "city": "Grand Forks",
+      "control": "public",
+      "why": "#8 on Niche's 2027 public list (B+, 1,115 students, 14:1) and #3 overall (A-) on Stacker's Niche-based public+private list (31 Aug 2026). 2 of North Dakota's 10 U.S. Presidential Scholars semifinalists in 2026 (Valley News Live, 21 May 2026). 3 National Merit semifinalists in the 16 Sep 2022 statewide list (dated). A 2021 graduate named a U.S. Presidential Scholar planned to attend Harvard (Grand Forks Herald via Yahoo, 15 May 2021): a single reported case, not a school-published count. Zoned Grand Forks district public."
+    },
+    {
+      "name": "Oak Grove Lutheran School",
+      "city": "Fargo",
+      "control": "private",
+      "why": "#1 on Niche's 2027 Best Private High Schools in North Dakota (A, 746 students, 12:1; via Stacker, 29 Sep 2026) and #1 overall on Stacker's Niche-based public+private list (31 Aug 2026). Lutheran school with early-learning and elementary divisions as well as high school. No National Merit semifinalists in the 16 Sep 2022 statewide list; the school homepage gave no test scores or college placement data in this session, so Harvard/Stanford/MIT counts are unverified."
+    },
+    {
+      "name": "Shanley High School",
+      "city": "Fargo",
+      "control": "private",
+      "why": "#2 on Niche's 2027 Best Private High Schools in North Dakota (A-, listed with Sacred Heart Middle School, 575 students, 9:1; via Stacker) and #9 overall on Stacker's Niche-based public+private list. One of North Dakota's 10 U.S. Presidential Scholars semifinalists in 2026 (Valley News Live) and 1 National Merit semifinalist in the 16 Sep 2022 statewide list (dated). Catholic. No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "North High School",
+      "city": "Fargo",
+      "control": "public",
+      "why": "#5 in North Dakota in U.S. News per KEYZ radio (6 Nov 2024; edition year not stated), #3 in the list reported 25 Apr 2017 and #1 in the state in the 2016 list (96.5 The Walleye, 8 May 2016). #16 on Niche's 2027 public list (B+, 1,110 students, 13:1) and #10 overall (A-) on Stacker's Niche-based public+private list. One U.S. Presidential Scholars semifinalist in 2026. No National Merit semifinalists in the 16 Sep 2022 list. Zoned Fargo district public. No Harvard/Stanford/MIT counts found."
+    },
+    {
+      "name": "Rugby High School",
+      "city": "Rugby",
+      "control": "public",
+      "why": "#4 on Niche's 2027 public list (A-, 304 students, 13:1), one of only four A- publics, and #6 overall on Stacker's Niche-based public+private list. Ranked first among North Dakota's Blue Ribbon public high schools by Public School Review (2026-27; math proficiency 65-69%, reading 55-59%). Small rural district school; chosen for the last place over Bismarck High (#9 Niche public, one 2026 Presidential Scholars semifinalist) and Minot High (3 National Merit semifinalists in 2022) on list position. No National Merit semifinalists in the 16 Sep 2022 list and no Harvard/Stanford/MIT counts found."
+    }
+  ],
+  "volleyballContext": {
+    "sanctioned": false,
+    "association": "North Dakota High School Activities Association (NDHSAA)",
+    "since": null,
+    "season": null,
+    "note": "The NDHSAA site lists volleyball under girls' sports only; its boys' sports are baseball, basketball, cross country, football, golf, hockey, soccer, swimming & diving, tennis, track & field and wrestling. No sanctioned boys' volleyball and no school-based boys' club league was found in this session, so North Dakota schools should be level 0 unless a school itself shows a boys' team.",
+    "source": "https://ndhsaa.com"
+  },
+  "listSources": [
+    {
+      "label": "Niche 2027 Best Public High Schools in North Dakota (via Stacker, 16 Oct 2026)",
+      "url": "https://stacker.com/stories/north-dakota/best-public-high-schools-north-dakota"
+    },
+    {
+      "label": "Niche 2027 Best Private High Schools in North Dakota (via Stacker, 29 Sep 2026)",
+      "url": "https://stacker.com/stories/north-dakota/best-private-high-schools-north-dakota"
+    },
+    {
+      "label": "Stacker best high schools in North Dakota, public and private, Niche data (31 Aug 2026; Niche edition year not stated)",
+      "url": "https://stacker.com/stories/north-dakota/best-high-schools-north-dakota"
+    },
+    {
+      "label": "U.S. News North Dakota top five as reported by KEYZ radio (6 Nov 2024; edition year not stated)",
+      "url": "https://keyzradio.com/north-dakotas-best-high-schools/"
+    },
+    {
+      "label": "U.S. News North Dakota top five as reported by US 103.3 (25 Apr 2017, dated)",
+      "url": "https://us1033.com/north-dakotas-top-ranked-school-is-located-in-bismarck/"
+    },
+    {
+      "label": "U.S. News North Dakota top two as reported by 96.5 The Walleye (8 May 2016, dated)",
+      "url": "https://965thewalleye.com/the-top-high-schools-in-north-dakota/"
+    },
+    {
+      "label": "31 North Dakota National Merit semifinalists by school (Forum staff, 16 Sep 2022, dated)",
+      "url": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    {
+      "label": "North Dakota National Merit semifinalist totals by class (Compass Prep; 26 in class of 2026)",
+      "url": "https://www.compassprep.com/national-merit-semifinalists-by-state/"
+    },
+    {
+      "label": "Ten North Dakota U.S. Presidential Scholars semifinalists (Valley News Live, 21 May 2026)",
+      "url": "https://www.valleynewslive.com/2026/05/21/ten-north-dakota-students-named-us-presidential-scholars-semifinalists/"
+    },
+    {
+      "label": "Grand Forks Central graduate headed to Harvard (Grand Forks Herald via Yahoo, 15 May 2021)",
+      "url": "https://www.yahoo.com/now/grand-forks-county-students-selected-003100929.html"
+    },
+    {
+      "label": "Blue Ribbon public high schools in North Dakota (Public School Review, 2026-27)",
+      "url": "https://www.publicschoolreview.com/north-dakota/blue-ribbon-public-schools/high"
+    },
+    {
+      "label": "NDHSAA sports list (volleyball under girls' sports only)",
+      "url": "https://ndhsaa.com"
+    },
+    {
+      "label": "NDHSAA sports list on Wikipedia (volleyball girls only)",
+      "url": "https://en.wikipedia.org/wiki/North_Dakota_High_School_Activities_Association"
+    }
+  ],
+  "notes": "U.S. News and Niche pages could not be opened directly (timeouts / 403), so rankings come from Stacker and local radio reports of them. No per-school National Merit list newer than September 2022 was found; the session's web search budget ran out before more could be tried. No school-published Harvard/Stanford/MIT matriculation data was found for any North Dakota school."
+}

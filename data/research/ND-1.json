@@ -1,0 +1,1384 @@
+{
+ "state": "ND",
+ "part": 1,
+ "schools": [
+  {
+   "id": "nd-century-high-school",
+   "name": "Century High School",
+   "state": "ND",
+   "city": "Bismarck",
+   "metro": "Bismarck",
+   "website": "https://chs.bismarckschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Bismarck Public Schools high school",
+   "enrollment": 1438,
+   "enrollmentHS": 1438,
+   "gradClassSize": 360,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": 1,
+    "stanford": null,
+    "mit": null,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "PolarisList 'Last 4 Years': Harvard 1 (college class of 2026), Princeton 0, MIT 0. PolarisList labels years by college graduation class, so college classes 2023-26 correspond to earlier high school classes; it calls its data about 87% complete, so the count is a floor and its zeros are left null. It does not track Stanford. The school publishes no counts. College classes of 2023-2026 correspond to high school classes of roughly 2019-2022, which is the window shown.",
+    "source": "https://www.polarislist.com/schools/nd/century-high-school-156008"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 16.8,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 23.8,
+    "nationalMerit": {
+     "semifinalists": 5,
+     "year": 2026,
+     "source": "https://resources.finalsite.net/images/v1757357790/bismarckk12ndus/pcpoq1dpvtcswdxseg6r/CHSProfileSY2526.jpg"
+    },
+    "apCount": 16,
+    "nicheGrade": "A-",
+    "nicheRank": "#1 Best Public High School in North Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": "#1 in North Dakota, #1,248 National (2026-2027)",
+    "text": "Level 3 on Niche: #1 public high school in North Dakota on the 2027 list (grade A-). The school's 2025-26 profile reports an ACT composite of 23.8 for 2025 (159 tested; 20.6 with 297 tested in 2024), which on test scores alone would be level 1. The profile lists 5 National Merit semifinalists under 2025 with finalists still to be determined, read here as the September 2025 announcement (class of 2026), and 2 each under 2024 and 2023; the statewide list of 16 Sep 2022 named 6. U.S. News 2026-2027: #1 in North Dakota, #1,248 nationally, 95% graduation rate, college readiness index 48.6. The 2027-28 registration guide says Bismarck Public Schools offers 16 AP courses (the 2025-26 profile lists 15, the school's AP web page 17)."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC, AP Statistics; Probability & Statistics with a dual-credit option (MATH 210 through Bismarck State College)",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1796761124/bismarckk12ndus/k0pbsnghbjuha4zt9ykm/2027-2028CHSRegistrationGuide1.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's sports list names Boys' Cross Country, Soccer, Tennis, Basketball, Hockey, Swimming, Wrestling, Golf and Track plus Football and Baseball; the only volleyball entry is the fall (girls') team. Boys' volleyball is not sanctioned in North Dakota: the NDHSAA lists volleyball under girls' sports only.",
+    "source": "https://chs.bismarckschools.org/activities/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (Freshmen, Prep, Concert, Jazz Ensemble), choir (Freshmen, Prep, Concert, Jazz Choir), orchestra (Freshmen, Concert, Chamber), Theatre Arts, ceramics and sculpture, AP Studio Art and Music Theory Fundamentals; extracurricular band, choir, orchestra, drama, debate and speech.",
+    "source": "https://resources.finalsite.net/images/v1796761124/bismarckk12ndus/k0pbsnghbjuha4zt9ykm/2027-2028CHSRegistrationGuide1.pdf"
+   },
+   "highlights": "Ranked first in North Dakota by both U.S. News (2026-2027) and Niche's 2027 public high school list.",
+   "sources": [
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in North Dakota",
+     "url": "https://www.usnews.com/education/best-high-schools/north-dakota/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in North Dakota (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-public-high-schools-north-dakota"
+    },
+    {
+     "label": "31 North Dakota National Merit semifinalists by school (Forum News Service, 16 Sep 2022)",
+     "url": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    {
+     "label": "NCES Common Core of Data, Century High School (2025-2026 school year)",
+     "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=380001400047"
+    },
+    {
+     "label": "Century High School AP courses page",
+     "url": "https://chs.bismarckschools.org/academics/advanced-placement/ap-at-century"
+    },
+    {
+     "label": "CHS 2027-2028 Registration Guide (PDF)",
+     "url": "https://resources.finalsite.net/images/v1796761124/bismarckk12ndus/k0pbsnghbjuha4zt9ykm/2027-2028CHSRegistrationGuide1.pdf"
+    },
+    {
+     "label": "Century High School athletics (sports list)",
+     "url": "https://chs.bismarckschools.org/activities/athletics"
+    },
+    {
+     "label": "Century High School fine arts",
+     "url": "https://chs.bismarckschools.org/activities/fine-arts"
+    },
+    {
+     "label": "CHS Profile page (shows the 2025-26 profile as an image)",
+     "url": "https://chs.bismarckschools.org/student-services/seniors/chs-profile"
+    },
+    {
+     "label": "NDHSAA sports list (volleyball under girls' sports only)",
+     "url": "https://ndhsaa.com"
+    },
+    {
+     "label": "PolarisList matriculation counts",
+     "url": "https://www.polarislist.com/schools/nd/century-high-school-156008"
+    },
+    {
+     "label": "PolarisList methodology",
+     "url": "https://www.polarislist.com/methodology"
+    },
+    {
+     "label": "Century High School Profile 2025-2026 (image)",
+     "url": "https://resources.finalsite.net/images/v1757357790/bismarckk12ndus/pcpoq1dpvtcswdxseg6r/CHSProfileSY2526.jpg"
+    }
+   ],
+   "dated": [
+    "hsm"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm.harvard null -> 1 (PolarisList, floor)",
+     "actAvg null -> 23.8: the profile page is not empty, it is an image",
+     "National Merit 6 (2022 list) -> 5 (2025-26 profile)",
+     "apCount 17 -> 16 per 2027-28 registration guide",
+     "arts: AP Music Theory is not in the current guide; replaced with Music Theory Fundamentals; source changed to the guide",
+     "2026-12-31: window relabelled from college class years to high school class years"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "kind",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.level",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "nd-fargo-davies-high-school",
+   "name": "Fargo Davies High School",
+   "state": "ND",
+   "city": "Fargo",
+   "metro": "Fargo-Moorhead",
+   "website": "https://davies.fargo.k12.nd.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Fargo Public Schools high school",
+   "enrollment": 1280,
+   "enrollmentHS": 1280,
+   "gradClassSize": 293,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school's building profile gives no college matriculation data; no Harvard, Stanford or MIT counts are published.",
+    "source": null
+   },
+   "classSize": 24,
+   "studentTeacherRatio": 13.3,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 1,
+    "satAvg": null,
+    "actAvg": 24.2,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2023,
+     "source": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    "apCount": 21,
+    "nicheGrade": "B+",
+    "nicheRank": "#11 Best Public High School in North Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": "#3 in North Dakota, #2,367 National (2026-2027)",
+    "text": "Level 1 on test scores: the Fargo Public Schools 2025-26 annual report gives Davies an average ACT composite of 24.2, below the level 2 floor of 25; Niche's 2027 list places it #11 among North Dakota public high schools (B+), just outside the top 10. U.S. News 2026-2027 #3 in North Dakota and #2,367 nationally (90% graduation rate, college readiness 34.4); 3 National Merit semifinalists in the statewide list of 16 Sep 2022; 2 of North Dakota's 10 U.S. Presidential Scholars semifinalists in 2026. The newest per-school National Merit list found is the statewide list published 16 Sep 2022 (the article does not state the class year; September 2022 semifinalists are the graduating class of 2023). The 2026-27 Fargo Program of Studies lists 21 AP courses with Davies as a site."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB and AP Statistics at Davies; AP Calculus BC (prerequisite AP Calculus AB)",
+    "via": "AP Calculus BC is listed at North High School only; the district catalog says classes held at one school are available to students from all the others",
+    "source": "https://drive.google.com/file/d/1WTye0h9ybxp-ddsJ7pbSKpwuD-w7tKPJ/view?usp=drive_link"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's athletics page lists boys' baseball, basketball, cross country, football, golf, hockey, soccer, swimming & diving, tennis, track and wrestling; volleyball appears once, as the fall (girls') team. Boys' volleyball is not sanctioned in North Dakota: the NDHSAA lists volleyball under girls' sports only.",
+    "source": "https://davies.fargo.k12.nd.us/activities/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, choir and orchestra (including Jazz Ensemble and Chamber Orchestra courses), a drama department staging a musical, a one-act and a three-act play each year, and AP Art (2-D, Drawing, 3-D) and AP Art History. Fargo Public Schools was named a Best Community for Music Education by NAMM for the 17th consecutive year (district-level award).",
+    "source": "https://davies.fargo.k12.nd.us/activities/fine-arts"
+   },
+   "highlights": "Home to 2 of North Dakota's 10 U.S. Presidential Scholars semifinalists in 2026; opened in 2011 as the newest of Fargo's three comprehensive high schools.",
+   "sources": [
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in North Dakota",
+     "url": "https://www.usnews.com/education/best-high-schools/north-dakota/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in North Dakota (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-public-high-schools-north-dakota"
+    },
+    {
+     "label": "31 North Dakota National Merit semifinalists by school (Forum News Service, 16 Sep 2022)",
+     "url": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    {
+     "label": "Ten North Dakota U.S. Presidential Scholars semifinalists (Valley News Live, 21 May 2026)",
+     "url": "https://www.valleynewslive.com/2026/05/21/ten-north-dakota-students-named-us-presidential-scholars-semifinalists/"
+    },
+    {
+     "label": "NCES Common Core of Data, Fargo Davies High School (2025-2026 school year)",
+     "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=380678000855"
+    },
+    {
+     "label": "Fargo Public Schools 2026-27 Program of Studies, grades 9-12 (PDF)",
+     "url": "https://drive.google.com/file/d/1WTye0h9ybxp-ddsJ7pbSKpwuD-w7tKPJ/view?usp=drive_link"
+    },
+    {
+     "label": "Fargo Public Schools 2025-2026 Annual Report (PDF): Davies ACT average and class size, p. 54",
+     "url": "https://drive.google.com/file/d/0B1-SQirIj3kjOEtfWmhBVXV4VEE/view?usp=sharing&resourcekey=0-eZLBz-xnlvTPKYFvJwYw9w"
+    },
+    {
+     "label": "Davies High School building profile",
+     "url": "https://davies.fargo.k12.nd.us/about-us/building-profile"
+    },
+    {
+     "label": "Davies High School athletics (sports list)",
+     "url": "https://davies.fargo.k12.nd.us/activities/athletics"
+    },
+    {
+     "label": "Davies High School fine arts",
+     "url": "https://davies.fargo.k12.nd.us/activities/fine-arts"
+    },
+    {
+     "label": "NDHSAA sports list (volleyball under girls' sports only)",
+     "url": "https://ndhsaa.com"
+    }
+   ],
+   "dated": [
+    "academics.nationalMerit"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "actAvg null -> 24.2 (district annual report p. 54)",
+     "academics.level null -> 1 (ACT below 25, Niche #11)",
+     "classSize null -> 24 (district annual report)"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "kind",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "nd-red-river-high-school",
+   "name": "Red River High School",
+   "state": "ND",
+   "city": "Grand Forks",
+   "metro": "Grand Forks",
+   "website": "https://redriver.gfschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Grand Forks Public Schools high school (southern half of Grand Forks)",
+   "enrollment": 1192,
+   "enrollmentHS": 1192,
+   "gradClassSize": 284,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": 1,
+    "window": "2019-22",
+    "years": 4,
+    "kind": "matriculation",
+    "floor": true,
+    "note": "PolarisList 'Last 4 Years': MIT 1 (college class of 2026), Harvard 0, Princeton 0. PolarisList labels years by college graduation class, so college classes 2023-26 correspond to earlier high school classes; it calls its data about 87% complete, so the count is a floor and its zeros are left null. It does not track Stanford. The school publishes no counts. College classes of 2023-2026 correspond to high school classes of roughly 2019-2022, which is the window shown.",
+    "source": "https://www.polarislist.com/schools/nd/red-river-high-school-168315"
+   },
+   "classSize": null,
+   "studentTeacherRatio": 12,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 1,
+    "satAvg": null,
+    "actAvg": 20.62,
+    "nationalMerit": {
+     "semifinalists": 6,
+     "year": 2023,
+     "source": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    "apCount": 15,
+    "nicheGrade": "B+",
+    "nicheRank": "#14 Best Public High School in North Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": "#6 in North Dakota, #3,117 National (2026-2027)",
+    "text": "Level 1 on test scores: the state dashboard gives an average ACT composite of 20.62 for 2024-25 (97% participation; state 19.66), below the level 2 floor of 25; Niche's 2027 list places the school #14 among North Dakota public high schools (B+), outside the top 10. 6 National Merit semifinalists in the statewide list of 16 Sep 2022, tied with Century for the most in the state; U.S. News 2026-2027 #6 in North Dakota and #3,117 nationally (91% graduation rate, college readiness 30.6). The newest per-school National Merit list found is the statewide list published 16 Sep 2022 (the article does not state the class year; September 2022 semifinalists are the graduating class of 2023). The 2026-2027 Grand Forks course description book lists 15 AP courses district-wide."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus A/B (stated to follow the College Board AB Calculus syllabus), Calculus A/B, AP Statistics, Discrete Mathematics, dual-credit College Algebra",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1vyrelSUCAKOEOYQPW9d4HV681zDclTer/view?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's fall, winter and spring sports pages list boys' soccer, tennis, cross country, hockey, swimming, wrestling, basketball, golf and track plus football and baseball; the only volleyball entry is the fall (girls') team. Boys' volleyball is not sanctioned in North Dakota: the NDHSAA lists volleyball under girls' sports only.",
+    "source": "https://redriver.gfschools.org/athletics/fall-sports"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Three bands and three jazz bands, two orchestras plus chamber music, choral ensembles, multiple theatre productions each year (plays, musicals and a children's traveling troupe), Theatre Guild and Art Club; AP Art History in the district catalog.",
+    "source": "https://redriver.gfschools.org/activities/music-clubs"
+   },
+   "highlights": "Tied for the most National Merit semifinalists in North Dakota (6) in the newest per-school list found (September 2022).",
+   "sources": [
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in North Dakota",
+     "url": "https://www.usnews.com/education/best-high-schools/north-dakota/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in North Dakota (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-public-high-schools-north-dakota"
+    },
+    {
+     "label": "31 North Dakota National Merit semifinalists by school (Forum News Service, 16 Sep 2022)",
+     "url": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    {
+     "label": "NCES Common Core of Data, Red River High School (2025-2026 school year)",
+     "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=380813000261"
+    },
+    {
+     "label": "Grand Forks Public Schools 2026-2027 High School Course Description Book (PDF)",
+     "url": "https://drive.google.com/file/d/1vyrelSUCAKOEOYQPW9d4HV681zDclTer/view?usp=sharing"
+    },
+    {
+     "label": "Red River High School: about our school",
+     "url": "https://redriver.gfschools.org/about/about-our-school"
+    },
+    {
+     "label": "Red River High School fall sports",
+     "url": "https://redriver.gfschools.org/athletics/fall-sports"
+    },
+    {
+     "label": "Red River High School winter sports",
+     "url": "https://redriver.gfschools.org/athletics/winter-sports"
+    },
+    {
+     "label": "Red River High School spring sports",
+     "url": "https://redriver.gfschools.org/athletics/spring-sports"
+    },
+    {
+     "label": "Red River High School music and theatre",
+     "url": "https://redriver.gfschools.org/activities/music-clubs"
+    },
+    {
+     "label": "RRHS Counseling Department site",
+     "url": "https://sites.google.com/mygfschools.org/rrhs-counseling/home"
+    },
+    {
+     "label": "NDHSAA sports list (volleyball under girls' sports only)",
+     "url": "https://ndhsaa.com"
+    },
+    {
+     "label": "PolarisList matriculation counts",
+     "url": "https://www.polarislist.com/schools/nd/red-river-high-school-168315"
+    },
+    {
+     "label": "PolarisList methodology",
+     "url": "https://www.polarislist.com/methodology"
+    },
+    {
+     "label": "Insights of North Dakota state dashboard: ACT performance, 2022-23 to 2024-25",
+     "url": "https://insights.nd.gov/Education/School/StateAssessment/Act/1800173603"
+    }
+   ],
+   "dated": [
+    "academics.nationalMerit",
+    "hsm",
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "hsm.mit null -> 1 (PolarisList, floor)",
+     "actAvg null -> 20.62 (state dashboard, 2024-25)",
+     "academics.level null -> 1 (ACT below 25, Niche #14)",
+     "2026-12-31: window relabelled from college class years to high school class years"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "kind",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "nd-grand-forks-central-high-school",
+   "name": "Grand Forks Central High School",
+   "state": "ND",
+   "city": "Grand Forks",
+   "metro": "Grand Forks",
+   "website": "https://gfc.gfschools.org",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Grand Forks Public Schools high school",
+   "enrollment": 1099,
+   "enrollmentHS": 1099,
+   "gradClassSize": 277,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "No school profile or matriculation list was found on the school or counseling sites; no Harvard, Stanford or MIT counts are published. PolarisList includes the school in its North Dakota list, but no per-college counts for it were visible without a subscription.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13.3,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 19.61,
+    "nationalMerit": {
+     "semifinalists": 3,
+     "year": 2023,
+     "source": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    "apCount": 15,
+    "nicheGrade": "B+",
+    "nicheRank": "#8 Best Public High School in North Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": "#7 in North Dakota, #4,001 National (2026-2027)",
+    "text": "Level 3 on Niche: #8 public high school in North Dakota on the 2027 list (grade B+; listed as Central High School). U.S. News 2026-2027: #7 in North Dakota, #4,001 nationally, 85% graduation rate, college readiness 21.4. 2 of North Dakota's 10 U.S. Presidential Scholars semifinalists in 2026 and 3 National Merit semifinalists in the statewide list of 16 Sep 2022. The newest per-school National Merit list found is the statewide list published 16 Sep 2022 (the article does not state the class year; September 2022 semifinalists are the graduating class of 2023). The 2026-2027 Grand Forks course description book lists 15 AP courses district-wide. The state dashboard gives an average ACT composite of 19.61 for 2024-25 (participation 90-94%; state 19.66), which on test scores alone would be level 1."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus A/B (stated to follow the College Board AB Calculus syllabus), Calculus A/B, AP Statistics, Discrete Mathematics, dual-credit College Algebra",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1vyrelSUCAKOEOYQPW9d4HV681zDclTer/view?usp=sharing"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's fall, winter and spring sports pages list boys' soccer, tennis, cross country, hockey, swimming, wrestling, basketball, golf and track plus football and baseball; the only volleyball entry is the fall (girls') team. Boys' volleyball is not sanctioned in North Dakota: the NDHSAA lists volleyball under girls' sports only.",
+    "source": "https://gfc.gfschools.org/athletics/fall-sports"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band, orchestra, pep band, drumline, auditioned Chamber Singers, drama and musical theater staged in the GFC Auditorium and a Black Box Theater; choir, jazz band and theatre arts courses and AP Art History in the district catalog.",
+    "source": "https://gfc.gfschools.org/activities/music-clubs"
+   },
+   "highlights": "Founded in 1882; home to 2 of North Dakota's 10 U.S. Presidential Scholars semifinalists in 2026.",
+   "sources": [
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in North Dakota",
+     "url": "https://www.usnews.com/education/best-high-schools/north-dakota/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in North Dakota (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-public-high-schools-north-dakota"
+    },
+    {
+     "label": "31 North Dakota National Merit semifinalists by school (Forum News Service, 16 Sep 2022)",
+     "url": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    {
+     "label": "Ten North Dakota U.S. Presidential Scholars semifinalists (Valley News Live, 21 May 2026)",
+     "url": "https://www.valleynewslive.com/2026/05/21/ten-north-dakota-students-named-us-presidential-scholars-semifinalists/"
+    },
+    {
+     "label": "NCES Common Core of Data, Central High School, Grand Forks (2025-2026 school year)",
+     "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=380813000254"
+    },
+    {
+     "label": "Grand Forks Public Schools 2026-2027 High School Course Description Book (PDF)",
+     "url": "https://drive.google.com/file/d/1vyrelSUCAKOEOYQPW9d4HV681zDclTer/view?usp=sharing"
+    },
+    {
+     "label": "Grand Forks Central: about our school",
+     "url": "https://gfc.gfschools.org/about-us/about-our-school"
+    },
+    {
+     "label": "Grand Forks Central fall sports",
+     "url": "https://gfc.gfschools.org/athletics/fall-sports"
+    },
+    {
+     "label": "Grand Forks Central winter sports",
+     "url": "https://gfc.gfschools.org/athletics/winter-sports"
+    },
+    {
+     "label": "Grand Forks Central spring sports",
+     "url": "https://gfc.gfschools.org/athletics/spring-sports"
+    },
+    {
+     "label": "Grand Forks Central music and drama",
+     "url": "https://gfc.gfschools.org/activities/music-clubs"
+    },
+    {
+     "label": "GFC Counseling Department site",
+     "url": "https://sites.google.com/mygfschools.org/gfccounselingdepartment/home"
+    },
+    {
+     "label": "NDHSAA sports list (volleyball under girls' sports only)",
+     "url": "https://ndhsaa.com"
+    },
+    {
+     "label": "Insights of North Dakota state dashboard: ACT performance, 2022-23 to 2024-25",
+     "url": "https://insights.nd.gov/Education/School/StateAssessment/Act/1800132393"
+    },
+    {
+     "label": "PolarisList North Dakota list",
+     "url": "https://www.polarislist.com/best-high-schools-in-north-dakota"
+    }
+   ],
+   "dated": [
+    "academics.nationalMerit",
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "actAvg null -> 19.61 (state dashboard, 2024-25)",
+     "hsm note expanded; counts stay null"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "kind",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.level",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "nd-oak-grove-lutheran-school",
+   "name": "Oak Grove Lutheran School",
+   "state": "ND",
+   "city": "Fargo",
+   "metro": "Fargo-Moorhead",
+   "website": "https://www.oakgrovelutheran.com",
+   "control": "private",
+   "kind": "Christian",
+   "religion": "Lutheran (ELCA)",
+   "grades": "PK-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": true,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 746,
+   "enrollmentHS": null,
+   "gradClassSize": null,
+   "tuition": {
+    "day": 12510,
+    "boarding": null,
+    "lower": 9370,
+    "year": "2026-27",
+    "note": "Grades 9-12 tuition $12,510 plus $500 tech fee and $200 curriculum & access fee ($13,210 total); K-1 tuition $9,370 ($9,570 with fee). International students live with host families; their 2026-27 total is $27,510 including an $8,000 host family stipend."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school publishes no school profile or matriculation list on the pages opened; no Harvard, Stanford or MIT counts are published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 14,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": null,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2023,
+     "source": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    "apCount": 2,
+    "nicheGrade": "A",
+    "nicheRank": "#1 Best Private High School in North Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #1 private high school in North Dakota on the 2027 list (grade A), and #1 on Stacker's Niche-based public-and-private list. The school publishes no ACT or SAT average; its site says over 90% of graduates pursue higher education. The 2024-25 course catalog (the newest posted) lists 2 AP courses (AP Calculus, AP Statistics) plus dual-credit courses through Valley City State University; the academics page also names Concordia College and online NDSU dual-credit courses. No Oak Grove student appears in the statewide National Merit semifinalist list of 16 Sep 2022. The newest per-school National Merit list found is the statewide list published 16 Sep 2022 (the article does not state the class year; September 2022 semifinalists are the graduating class of 2023)."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus (described as equivalent to a first-semester college calculus course), MATH 165 Calculus I (dual credit), AP Statistics, MATH 210 Elementary Statistics (dual credit)",
+    "via": "Calculus I, Precalculus and Elementary Statistics carry dual credit from Valley City State University, taught at Oak Grove",
+    "source": "https://www.oakgrovelutheran.com/wp-content/uploads/2025/03/2024-2025-9-12-Course-Catalog.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "Algebra I is listed for grades 8-9 (prerequisite Pre-Algebra or placement test); Geometry is listed for grades 9-10.",
+    "source": "https://www.oakgrovelutheran.com/wp-content/uploads/2025/03/2024-2025-9-12-Course-Catalog.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The school's athletics page lists every high school sport, including co-ops with Shanley and Fargo Public Schools; the only high school volleyball team is Girls Volleyball (grades 9-12). Boys' volleyball is not sanctioned in North Dakota: the NDHSAA lists volleyball under girls' sports only.",
+    "source": "https://www.oakgrovelutheran.com/athletics/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band (grades 6-12), pep band, brass and percussion ensembles; Chorale, auditioned Concert Choir with an annual spring tour, Carolers and Worship Team; a K-12 theatre department staging four productions a year in the Scheels Center for the Performing Arts; art, ceramics, painting and digital photography.",
+    "source": "https://www.oakgrovelutheran.com/fine-arts/"
+   },
+   "highlights": "Niche's #1 private high school in North Dakota (2027); a PK-12 Lutheran school on two Fargo campuses, founded in 1906.",
+   "sources": [
+    {
+     "label": "Niche 2027 Best Private High Schools in North Dakota (via Stacker, 29 Sep 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-private-high-schools-north-dakota"
+    },
+    {
+     "label": "Stacker best high schools in North Dakota, public and private, Niche data (31 Aug 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-high-schools-north-dakota"
+    },
+    {
+     "label": "31 North Dakota National Merit semifinalists by school (Forum News Service, 16 Sep 2022)",
+     "url": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    {
+     "label": "Oak Grove 2026-2027 Tuition and Fees (PDF)",
+     "url": "https://www.oakgrovelutheran.com/wp-content/uploads/2026/04/2026-2027-Tuition-Rates.pdf"
+    },
+    {
+     "label": "Oak Grove tuition page",
+     "url": "https://www.oakgrovelutheran.com/tuition/"
+    },
+    {
+     "label": "Oak Grove 2024-2025 grades 9-12 course catalog (PDF)",
+     "url": "https://www.oakgrovelutheran.com/wp-content/uploads/2025/03/2024-2025-9-12-Course-Catalog.pdf"
+    },
+    {
+     "label": "Oak Grove academics",
+     "url": "https://www.oakgrovelutheran.com/academics/"
+    },
+    {
+     "label": "Oak Grove athletics (sports list)",
+     "url": "https://www.oakgrovelutheran.com/athletics/"
+    },
+    {
+     "label": "Oak Grove fine arts",
+     "url": "https://www.oakgrovelutheran.com/fine-arts/"
+    },
+    {
+     "label": "About Oak Grove",
+     "url": "https://www.oakgrovelutheran.com/about-oak-grove-lutheran-school/"
+    },
+    {
+     "label": "Oak Grove 2024-2025 All Schools Brochure (Wayback Machine copy)",
+     "url": "https://web.archive.org/web/2026/https://www.oakgrovelutheran.com/wp-content/uploads/2024/11/2024-2025-All-Schools-Brochure-UPDATED-9.23.pdf"
+    },
+    {
+     "label": "NDHSAA sports list (volleyball under girls' sports only)",
+     "url": "https://ndhsaa.com"
+    },
+    {
+     "label": "Oak Grove 2026-2027 international program rates (PDF)",
+     "url": "https://www.oakgrovelutheran.com/wp-content/uploads/2026/04/2026-2027-Updated-Tuition-and-Fees.pdf"
+    },
+    {
+     "label": "Oak Grove FAQ (student to faculty ratio about 14-to-1)",
+     "url": "https://www.oakgrovelutheran.com/frequently-asked-questions/"
+    }
+   ],
+   "dated": [
+    "math",
+    "math8",
+    "academics.apCount",
+    "academics.nationalMerit"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "studentTeacherRatio 12 (Niche) -> 14 (the school's own FAQ)",
+     "tuition note: international fee schedule opened and added",
+     "noted Concordia and online NDSU dual credit"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "kind",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "religion",
+     "enrollment",
+     "tuition",
+     "academics.level",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "math8",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "nd-shanley-high-school",
+   "name": "Shanley High School",
+   "state": "ND",
+   "city": "Fargo",
+   "metro": "Fargo-Moorhead",
+   "website": "https://jp2schools.org/our-schools/shanley-high-school/",
+   "control": "private",
+   "kind": "Catholic",
+   "religion": "Catholic",
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": null,
+   "enrollment": 350,
+   "enrollmentHS": 350,
+   "gradClassSize": 74,
+   "tuition": {
+    "day": 10340,
+    "boarding": null,
+    "lower": null,
+    "year": "2027-28",
+    "note": "Grades 9-12 non-sponsoring-parish rate for 2027-28, the only full schedule posted; members of sponsoring parishes pay $8,695. Fees extra: $330 tech fee, $220 Shanley fee, $100 registration. The network states a $11,015 cost of education for grades 9-12, which international students pay. For 2026-27 the network's At a Glance sheet gives only one grades 9-12 figure, $8,125, without saying which rate it is; no 2026-27 non-sponsoring rate was found."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The 2026-27 school profile reports college plans only as percentages (class of 2026: 77% four-year, 14% two-year) and lists no colleges; no Harvard, Stanford or MIT counts are published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 9,
+   "admitRate": {
+    "pct": null,
+    "note": "Not published",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 23.3,
+    "nationalMerit": {
+     "semifinalists": 1,
+     "year": 2023,
+     "source": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    "apCount": 7,
+    "nicheGrade": "A-",
+    "nicheRank": "#2 Best Private High School in North Dakota (Niche 2027, via Stacker; listed with Sacred Heart Middle School)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #2 private high school in North Dakota on the 2027 list (grade A-). The school's own 2026-27 profile reports an ACT average of 23.3 for the class of 2027, which on test scores alone would be level 1. The profile lists 7 AP courses and 3 dual-credit offerings, and National Merit finalists of 1 (2025), 1 (2024), 4 (2023), 1 (2022) and 1 (2021); the statewide list of 16 Sep 2022 shows 1 Shanley semifinalist. One of North Dakota's 10 U.S. Presidential Scholars semifinalists in 2026. The 9:1 student-teacher ratio is Niche's figure for Shanley and Sacred Heart Middle School combined; the network itself states 14:1 across its five schools."
+   },
+   "math": {
+    "level": 1,
+    "courses": "AP Calculus AB (grade 12), Pre-Calculus, Probability and Statistics, dual-credit College Algebra (University of Mary)",
+    "via": null,
+    "source": "https://jp2schools.org/wp-content/uploads/2026/07/Program-of-Studies-2026-27.pdf"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's boys athletics page lists baseball, basketball, cross-country, football, golf, hockey, soccer, tennis, track & field and wrestling; volleyball appears only on the girls athletics page. Boys' volleyball is not sanctioned in North Dakota: the NDHSAA lists volleyball under girls' sports only.",
+    "source": "https://jp2schools.org/activities/boys-athletics/"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Concert Band, Concert Chorale, auditioned choral ensembles (Quintessence / Sandpebbles), Art I-III and Advanced Art, Art Club, and theater with a fall play and spring musical. No orchestra is listed.",
+    "source": "https://jp2schools.org/wp-content/uploads/2026/07/Program-of-Studies-2026-27.pdf"
+   },
+   "highlights": "Fargo's Catholic high school, part of a preschool-to-12 network dating to 1882; about 350 students in grades 9-12.",
+   "sources": [
+    {
+     "label": "Niche 2027 Best Private High Schools in North Dakota (via Stacker, 29 Sep 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-private-high-schools-north-dakota"
+    },
+    {
+     "label": "Stacker best high schools in North Dakota, public and private, Niche data (31 Aug 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-high-schools-north-dakota"
+    },
+    {
+     "label": "31 North Dakota National Merit semifinalists by school (Forum News Service, 16 Sep 2022)",
+     "url": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    {
+     "label": "Ten North Dakota U.S. Presidential Scholars semifinalists (Valley News Live, 21 May 2026)",
+     "url": "https://www.valleynewslive.com/2026/05/21/ten-north-dakota-students-named-us-presidential-scholars-semifinalists/"
+    },
+    {
+     "label": "Shanley High School 2026-27 School Profile (PDF)",
+     "url": "https://jp2schools.org/wp-content/uploads/2026/08/School-Profile-26-27.pdf"
+    },
+    {
+     "label": "Shanley Program of Studies 2026-27 (PDF)",
+     "url": "https://jp2schools.org/wp-content/uploads/2026/07/Program-of-Studies-2026-27.pdf"
+    },
+    {
+     "label": "JPII Catholic Schools Tuition and Fees Plan 2027-28 (PDF)",
+     "url": "https://jp2schools.org/wp-content/uploads/2026/12/3001a-Tuition-Fees-Plan-27-28.pdf"
+    },
+    {
+     "label": "Shanley High School page",
+     "url": "https://jp2schools.org/our-schools/shanley-high-school/"
+    },
+    {
+     "label": "Shanley counselor page",
+     "url": "https://jp2schools.org/our-schools/shanley-high-school/counselor/"
+    },
+    {
+     "label": "JPII boys athletics (sports list)",
+     "url": "https://jp2schools.org/activities/boys-athletics/"
+    },
+    {
+     "label": "JPII girls athletics (sports list)",
+     "url": "https://jp2schools.org/activities/girls-athletics/"
+    },
+    {
+     "label": "JPII clubs and activities",
+     "url": "https://jp2schools.org/activities/clubs-activities/"
+    },
+    {
+     "label": "JPII admissions resources",
+     "url": "https://jp2schools.org/admissions/admissions-resources/"
+    },
+    {
+     "label": "NDHSAA sports list (volleyball under girls' sports only)",
+     "url": "https://ndhsaa.com"
+    },
+    {
+     "label": "JPII Catholic Schools At a Glance (2026-27 tuition, 14:1 network ratio)",
+     "url": "https://jp2schools.org/wp-content/uploads/2026/07/At-A-GLANCE-25-26.pdf"
+    }
+   ],
+   "dated": [
+    "academics.nationalMerit"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "tuition note: a 2026-27 grades 9-12 figure ($8,125) is published; replaced the claim that none was posted",
+     "noted the network's own 14:1 ratio"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "kind",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "religion",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.level",
+     "academics.actAvg",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "nd-north-high-school",
+   "name": "North High School",
+   "state": "ND",
+   "city": "Fargo",
+   "metro": "Fargo-Moorhead",
+   "website": "https://north.fargo.k12.nd.us",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "9-12",
+   "hasHS": true,
+   "hasMS": false,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Fargo Public Schools high school",
+   "enrollment": 1053,
+   "enrollmentHS": 1053,
+   "gradClassSize": 228,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school's building profile reports college plans only as percentages (class of 2026: 68% four-year, 12% two-year or technical); no Harvard, Stanford or MIT counts are published.",
+    "source": null
+   },
+   "classSize": 22,
+   "studentTeacherRatio": 13.2,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 1,
+    "satAvg": null,
+    "actAvg": 23.82,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2023,
+     "source": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    "apCount": 23,
+    "nicheGrade": "B+",
+    "nicheRank": "#16 Best Public High School in North Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": "#2 in North Dakota, #2,016 National (2026-2027)",
+    "text": "Level 1 on test scores: the school's building profile reports an average ACT composite of 23.82 for the class of 2026, below the level 2 floor of 25 (the district annual report gives 24.1 for 2025-26); Niche's 2027 list places it #16 among North Dakota public high schools (B+), outside the top 10. U.S. News 2026-2027: #2 in North Dakota, #2,016 nationally (89% graduation rate, college readiness 33.9). One U.S. Presidential Scholars semifinalist in 2026; no North student appears in the statewide National Merit semifinalist list of 16 Sep 2022. The newest per-school National Merit list found is the statewide list published 16 Sep 2022 (the article does not state the class year; September 2022 semifinalists are the graduating class of 2023). The 2026-27 Fargo Program of Studies lists 23 AP courses with North as a site."
+   },
+   "math": {
+    "level": 2,
+    "courses": "AP Calculus AB, AP Calculus BC (the only Fargo site listed for BC), AP Statistics",
+    "via": null,
+    "source": "https://drive.google.com/file/d/1WTye0h9ybxp-ddsJ7pbSKpwuD-w7tKPJ/view?usp=drive_link"
+   },
+   "math8": null,
+   "volleyball": {
+    "level": 0,
+    "text": "The school's building profile lists its sports as baseball, basketball, cheerleading, cross country, football, golf, hockey, soccer, softball, swimming & diving, track, tennis, volleyball and wrestling; the athletics menu has a single Volleyball team (the fall girls' season). Boys' volleyball is not sanctioned in North Dakota: the NDHSAA lists volleyball under girls' sports only.",
+    "source": "https://north.fargo.k12.nd.us/activities/athletics"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band and pep band, choir and orchestra, a drama department staging a musical, a one-act and a three-act play each year, Thespian Society and Art Club; AP Art (2-D, Drawing, 3-D) and AP Art History. Fargo Public Schools was named a Best Community for Music Education by NAMM for the 17th consecutive year (district-level award).",
+    "source": "https://north.fargo.k12.nd.us/activities/fine-arts"
+   },
+   "highlights": "Ranked #2 in North Dakota by U.S. News (2026-2027) and the only Fargo high school listed as a site for AP Calculus BC.",
+   "sources": [
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in North Dakota",
+     "url": "https://www.usnews.com/education/best-high-schools/north-dakota/rankings"
+    },
+    {
+     "label": "Niche 2027 Best Public High Schools in North Dakota (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-public-high-schools-north-dakota"
+    },
+    {
+     "label": "31 North Dakota National Merit semifinalists by school (Forum News Service, 16 Sep 2022)",
+     "url": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    {
+     "label": "Ten North Dakota U.S. Presidential Scholars semifinalists (Valley News Live, 21 May 2026)",
+     "url": "https://www.valleynewslive.com/2026/05/21/ten-north-dakota-students-named-us-presidential-scholars-semifinalists/"
+    },
+    {
+     "label": "NCES Common Core of Data, North High School, Fargo (2025-2026 school year)",
+     "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=380678000205"
+    },
+    {
+     "label": "Fargo Public Schools 2026-27 Program of Studies, grades 9-12 (PDF)",
+     "url": "https://drive.google.com/file/d/1WTye0h9ybxp-ddsJ7pbSKpwuD-w7tKPJ/view?usp=drive_link"
+    },
+    {
+     "label": "Fargo Public Schools 2025-2026 Annual Report (PDF): North ACT average and class size, p. 55",
+     "url": "https://drive.google.com/file/d/0B1-SQirIj3kjOEtfWmhBVXV4VEE/view?usp=sharing&resourcekey=0-eZLBz-xnlvTPKYFvJwYw9w"
+    },
+    {
+     "label": "North High School building profile (class of 2026 ACT average)",
+     "url": "https://north.fargo.k12.nd.us/about-us/building-profile"
+    },
+    {
+     "label": "North High School athletics",
+     "url": "https://north.fargo.k12.nd.us/activities/athletics"
+    },
+    {
+     "label": "North High School fine arts",
+     "url": "https://north.fargo.k12.nd.us/activities/fine-arts"
+    },
+    {
+     "label": "NDHSAA sports list (volleyball under girls' sports only)",
+     "url": "https://ndhsaa.com"
+    }
+   ],
+   "dated": [
+    "academics.nationalMerit"
+   ],
+   "confidence": "high",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "classSize null -> 22 (district annual report p. 55)",
+     "noted the district ACT figure of 24.1"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "kind",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.level",
+     "academics.actAvg",
+     "academics.usNewsRank",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  },
+  {
+   "id": "nd-rugby-high-school",
+   "name": "Rugby High School",
+   "state": "ND",
+   "city": "Rugby",
+   "metro": null,
+   "website": "https://www.rugby.k12.nd.us/rugby-high",
+   "control": "public",
+   "kind": "District public",
+   "religion": null,
+   "grades": "7-12",
+   "hasHS": true,
+   "hasMS": true,
+   "hasES": false,
+   "gender": "Coed",
+   "boarding": "day",
+   "selective": "Zoned Rugby Public School District junior-senior high school",
+   "enrollment": 306,
+   "enrollmentHS": 203,
+   "gradClassSize": 44,
+   "tuition": {
+    "day": 0,
+    "boarding": null,
+    "lower": null,
+    "year": "2026-27",
+    "note": "Public school, no tuition."
+   },
+   "hsm": {
+    "harvard": null,
+    "stanford": null,
+    "mit": null,
+    "window": null,
+    "years": null,
+    "kind": null,
+    "floor": false,
+    "note": "The school publishes no school profile or matriculation list; no Harvard, Stanford or MIT counts are published.",
+    "source": null
+   },
+   "classSize": null,
+   "studentTeacherRatio": 13.1,
+   "admitRate": {
+    "pct": null,
+    "note": "Zoned public school",
+    "source": null
+   },
+   "academics": {
+    "level": 3,
+    "satAvg": null,
+    "actAvg": 18.44,
+    "nationalMerit": {
+     "semifinalists": 0,
+     "year": 2023,
+     "source": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    "apCount": 0,
+    "nicheGrade": "A-",
+    "nicheRank": "#4 Best Public High School in North Dakota (Niche 2027, via Stacker)",
+    "usNewsRank": null,
+    "text": "Level 3 on Niche: #4 public high school in North Dakota on the 2027 list (grade A-). The 2026-2027 registration guide lists no AP courses; advanced work is through dual-credit options (Dakota College at Bottineau) and interactive-television courses. The state dashboard gives an average ACT composite of 18.44 for 2024-25 (participation 96-100%; state 19.66), which on test scores alone would be level 1. The school was not among the U.S. News entries that loaded, and no Rugby student appears in the statewide National Merit semifinalist list of 16 Sep 2022. The newest per-school National Merit list found is the statewide list published 16 Sep 2022 (the article does not state the class year; September 2022 semifinalists are the graduating class of 2023)."
+   },
+   "math": {
+    "level": 0,
+    "courses": "Pre-Calculus, College Algebra, Trigonometry and Statistics (each with a dual-credit option); no calculus course is listed",
+    "via": null,
+    "source": "https://resources.finalsite.net/images/v1771961549/rugbyk12ndus/qwih51xmqslflxgee0ik/RegistrationGuide26-272.pdf"
+   },
+   "math8": {
+    "level": 2,
+    "text": "The registration guide gives Algebra 1 a grade placement of 8-11.",
+    "source": "https://resources.finalsite.net/images/v1771961549/rugbyk12ndus/qwih51xmqslflxgee0ik/RegistrationGuide26-272.pdf"
+   },
+   "volleyball": {
+    "level": 0,
+    "text": "The district's activities list names baseball, boys' and girls' basketball, cross country, football, boys' and girls' golf, hockey, softball, track & field, wrestling and a single Volleyball team (the fall girls' season). Boys' volleyball is not sanctioned in North Dakota: the NDHSAA lists volleyball under girls' sports only.",
+    "source": "https://www.rugby.k12.nd.us/rps-activities"
+   },
+   "arts": {
+    "level": 2,
+    "text": "Band (concert and pep band), Chorus, Piano and World Music Drumming courses; art courses from Art Fundamentals to Advanced Drawing, Painting, 3D Art and Advanced Art Exploration; One Act Play and Speech as activities.",
+    "source": "https://resources.finalsite.net/images/v1771961549/rugbyk12ndus/qwih51xmqslflxgee0ik/RegistrationGuide26-272.pdf"
+   },
+   "highlights": "A small rural grades 7-12 school (about 300 students) that Niche ranks #4 among North Dakota public high schools.",
+   "sources": [
+    {
+     "label": "Niche 2027 Best Public High Schools in North Dakota (via Stacker, 16 Oct 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-public-high-schools-north-dakota"
+    },
+    {
+     "label": "Stacker best high schools in North Dakota, public and private, Niche data (31 Aug 2026)",
+     "url": "https://stacker.com/stories/north-dakota/best-high-schools-north-dakota"
+    },
+    {
+     "label": "31 North Dakota National Merit semifinalists by school (Forum News Service, 16 Sep 2022)",
+     "url": "https://www.grandforksherald.com/news/north-dakota/31-north-dakota-students-named-semifinalists-for-national-merit-scholarship-program"
+    },
+    {
+     "label": "NCES Common Core of Data, Rugby High School (2025-2026 school year)",
+     "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=381613000563"
+    },
+    {
+     "label": "Rugby High School 2026-2027 Registration Guide (PDF)",
+     "url": "https://resources.finalsite.net/images/v1771961549/rugbyk12ndus/qwih51xmqslflxgee0ik/RegistrationGuide26-272.pdf"
+    },
+    {
+     "label": "Rugby Public Schools activities and organizations",
+     "url": "https://www.rugby.k12.nd.us/rps-activities"
+    },
+    {
+     "label": "Rugby High counseling page",
+     "url": "https://www.rugby.k12.nd.us/rugby-high/counseling"
+    },
+    {
+     "label": "U.S. News 2026-2027 Best High Schools in North Dakota",
+     "url": "https://www.usnews.com/education/best-high-schools/north-dakota/rankings"
+    },
+    {
+     "label": "NDHSAA sports list (volleyball under girls' sports only)",
+     "url": "https://ndhsaa.com"
+    },
+    {
+     "label": "Insights of North Dakota state dashboard: ACT performance, 2022-23 to 2024-25",
+     "url": "https://insights.nd.gov/Education/School/StateAssessment/Act/3500576143"
+    }
+   ],
+   "dated": [
+    "academics.nationalMerit",
+    "academics.actAvg"
+   ],
+   "confidence": "medium",
+   "verification": {
+    "date": "2026-12-31",
+    "changes": [
+     "actAvg null -> 18.44 (state dashboard, 2024-25)"
+    ],
+    "confirmed": [
+     "name",
+     "city",
+     "control",
+     "kind",
+     "grades",
+     "hasHS",
+     "hasMS",
+     "hasES",
+     "gender",
+     "boarding",
+     "enrollment",
+     "enrollmentHS",
+     "gradClassSize",
+     "studentTeacherRatio",
+     "tuition",
+     "academics.nationalMerit",
+     "academics.apCount",
+     "academics.nicheGrade",
+     "academics.nicheRank",
+     "academics.level",
+     "math8",
+     "math",
+     "volleyball",
+     "arts"
+    ]
+   }
+  }
+ ]
+}
