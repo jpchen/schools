@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Best K-12 Schools in America, State by State</title>
+<meta name="description" content="The best public and private schools in every state, ranked together by academics, Harvard / Stanford / MIT placement, math ceiling, class size, arts and boys' volleyball. Re-rank by your own priorities.">
+<meta property="og:title" content="The Best K-12 Schools in America, State by State">
+<meta property="og:description" content="Public and private schools ranked together, with sourced data on every school. Re-rank by your own priorities.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://schools.jpchen.com/">
+<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1413" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23175c4a'/%3E%3Cpath d='M16 7 4 13l12 6 9-4.5V21h2v-8z' fill='%23fff'/%3E%3Cpath d='M9 17.5V22c2 2 4.500 3 7 3s5-1 7-3v-4.500l-7 3.500z' fill='%23fff' opacity='.75'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero wrap">
+  <p class="eyebrow">Public and private, ranked together</p>
+  <h1>The best K-12 schools in America, state by state</h1>
+  <p class="lede" id="lede">Loading the research…</p>
+</header>
+
+<main>
+<section class="wrap atlas" aria-label="Map of the United States">
+  <div class="map-col">
+    <div class="map-head">
+      <h2 class="h3">States, ranked by their five best schools</h2>
+      <p class="muted small" id="mapCaption">Hover a state for its top schools. Click to open it.</p>
+    </div>
+    <div class="map-frame" id="mapFrame">
+      <svg id="map" role="group" aria-label="United States, shaded by state score"></svg>
+      <div class="tip" id="tip" role="status" aria-live="polite" hidden></div>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span>Lower</span><i class="ramp"></i><span>Higher state score</span>
+      <span class="legend-out"><i class="sw-out"></i>Outside tax filter</span>
+    </div>
+  </div>
+
+  <aside class="side">
+    <div class="card">
+      <div class="card-head">
+        <h2 class="h3">Your priorities</h2>
+        <button class="link" id="resetW" type="button">Reset</button>
+      </div>
+      <p class="muted small">Drag to reorder: weights run 5, 5, 4, 3, 2, 1 down the list. Fine-tune any weight with its slider.</p>
+      <ol class="prio" id="prio"></ol>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2 class="h3">State income tax</h2>
+        <output class="tax-out" id="taxOut">Any rate</output>
+      </div>
+      <p class="muted small">Top marginal rate on wages. A filter only; it never affects scores.</p>
+      <div class="chips" id="taxChips" role="group" aria-label="State income tax filter">
+        <button type="button" data-min="0" data-max="15" aria-pressed="true">Any</button>
+        <button type="button" data-min="0" data-max="0" aria-pressed="false">No income tax</button>
+        <button type="button" data-min="0" data-max="5" aria-pressed="false">Up to 5%</button>
+        <button type="button" data-min="5" data-max="15" aria-pressed="false">Over 5%</button>
+      </div>
+      <div class="dual" id="taxDual">
+        <div class="dual-track"><i id="taxFill"></i></div>
+        <input type="range" id="taxMin" min="0" max="15" step="0.5" value="0" aria-label="Minimum top tax rate">
+        <input type="range" id="taxMax" min="0" max="15" step="0.5" value="15" aria-label="Maximum top tax rate">
+      </div>
+      <div class="dual-scale small muted" aria-hidden="true"><span>0%</span><span>5%</span><span>10%</span><span>15%</span></div>
+    </div>
+  </aside>
+
+  <div class="states-rank">
+    <div class="card-head">
+      <h2 class="h3">State ranking</h2>
+      <p class="muted small" id="statesNote"></p>
+    </div>
+    <ol class="srank" id="srank"></ol>
+  </div>
+</section>
+
+<section class="explore" id="explore" aria-label="School rankings">
+  <div class="wrap">
+    <div class="ex-head">
+      <div>
+        <p class="eyebrow" id="exEyebrow">All states</p>
+        <h2 id="exTitle">The best schools in the country</h2>
+      </div>
+      <button class="pill ghost" id="allStates" type="button" hidden>← All states</button>
+    </div>
+    <div class="facts" id="facts"></div>
+
+    <div class="controls">
+      <div class="seg" id="lvl" role="group" aria-label="School level">
+        <button type="button" data-v="hs" aria-pressed="true">High school</button>
+        <button type="button" data-v="ms" aria-pressed="false">Middle school</button>
+        <button type="button" data-v="es" aria-pressed="false">Elementary</button>
+      </div>
+      <div class="seg" id="ctl" role="group" aria-label="Public or private">
+        <button type="button" data-v="" aria-pressed="true">All</button>
+        <button type="button" data-v="private" aria-pressed="false">Private</button>
+        <button type="button" data-v="public" aria-pressed="false">Public</button>
+      </div>
+    </div>
+    <div class="controls second">
+      <select id="fGender" aria-label="Gender"><option value="">Any gender</option><option value="Coed">Coed</option><option value="Boys">Boys</option><option value="Girls">Girls</option></select>
+      <select id="fBoard" aria-label="Boarding"><option value="">Day or boarding</option><option value="day">Day only</option><option value="boarding">Offers boarding</option></select>
+      <select id="fSpan" aria-label="Grade span"><option value="">Any grade span</option><option value="k12">K-12 (elementary through high school)</option><option value="hsonly">High school only (9-12)</option></select>
+      <select id="fVb" aria-label="Boys' volleyball"><option value="">Volleyball: any</option><option value="1">Has a boys' team</option><option value="3">Title-level boys' team</option></select>
+      <input type="search" id="q" placeholder="Search school or city" aria-label="Search school or city">
+      <span class="count muted small" id="count"></span>
+    </div>
+
+    <div class="podium">
+      <ol class="rank" id="rank"></ol>
+      <div class="key small muted">
+        <span><i class="dot pub"></i>Public</span><span><i class="dot pri"></i>Private</span>
+        <span id="rankNote"></span>
+      </div>
+    </div>
+
+    <div class="table-head">
+      <h3 class="h3">Every school, side by side</h3>
+      <p class="muted small">Click a column to sort, a row for sources. <span class="imp">Amber</span> marks data the school does not publish.</p>
+    </div>
+    <div class="scroll" id="scroll">
+      <table id="tbl">
+        <colgroup><col style="width:36px"><col style="width:58px"><col style="width:17%"><col style="width:104px"><col><col style="width:13%"><col><col><col style="width:74px"><col></colgroup>
+        <thead><tr>
+          <th data-k="rank" class="num">#</th>
+          <th data-k="fit" class="num">Fit</th>
+          <th data-k="name">School</th>
+          <th data-k="tuition" class="num">Tuition</th>
+          <th data-k="A">Academics</th>
+          <th data-k="F">Harvard / Stanford / MIT</th>
+          <th data-k="M" id="thMath">Highest math</th>
+          <th data-k="V">Boys' volleyball</th>
+          <th data-k="S" class="num">Class size</th>
+          <th data-k="R">Music &amp; art</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="more"><button class="pill" id="more" type="button" hidden>Show more</button></div>
+  </div>
+</section>
+
+<section class="wrap method" id="method">
+  <h2>How the ranking works</h2>
+  <div class="cols">
+    <div>
+      <h3 class="h3">Score</h3>
+      <p>Each school gets a fit score from 0 to 100: a weighted average of six components, each built from published, sourced figures. Academics and Harvard / Stanford / MIT placement carry the most weight by default, equally (5 each), then math ceiling (4), boys' volleyball (3), music and art (2) and small classes (1); reorder or re-weight them above and every ranking on this page updates.</p>
+      <p>A state's score is the average fit of its <b>five best schools</b>. Nothing below fifth place counts, so a state is judged by its ceiling, not its median. State income tax is never part of a score.</p>
+    </div>
+    <div>
+      <h3 class="h3">Components</h3>
+      <ul>
+        <li><b>Academics</b>: 1 to 5 from average SAT / ACT, National Merit semifinalists and national or state rankings.</li>
+        <li><b>Harvard, Stanford, MIT</b>: students enrolling, half by count per year (15 a year is full marks) and half by share of the class (10% is full marks). Admit-only figures are discounted 40%.</li>
+        <li><b>Math ceiling</b>: 2 is AP Calculus BC, 3 multivariable, 4 multivariable and linear algebra, 5 proof-based courses beyond those.</li>
+        <li><b>Boys' volleyball</b>: 0 none, 1 fields a team, up to 4 for a state finalist in 2024 to 2026.</li>
+        <li><b>Small classes</b>: 12 or fewer is full marks, 28 is zero.</li>
+        <li><b>Music &amp; art</b>: 1 limited, 2 full program, 3 distinctive.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="h3">What is not known</h3>
+      <p>Nothing here is estimated. Every figure links to the page it came from, and a second researcher re-checked each school against its sources. Where a school publishes nothing, the cell says so in <span class="imp">amber</span> and the score uses a fixed low value: no published Harvard / Stanford / MIT counts scores 8 of 100 on that component, and an unknown volleyball program scores zero. Most public schools do not publish college-by-college enrollment, which holds them down on that component.</p>
+      <p class="muted small" id="compiled"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot small muted">
+  <p>Tuition, courses and team results change every year. Confirm with each school before deciding. Rankings reflect the weights you set; the levels are a reading of published evidence, not official ratings.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
