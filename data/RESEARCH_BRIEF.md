@@ -145,7 +145,7 @@ ensembles or awards, major dedicated facilities); 2 = full program (band or orch
 
 Many school websites block plain fetchers. Do not give up and record null after a 403. Work through these, in order:
 
-1. `node /Users/jpchen/schools/scripts/fetch-page.mjs <url> [--links]` loads the page in a real headless browser and
+1. `node scripts/fetch-page.mjs <url> [--links]` loads the page in a real headless browser and
    prints its text (and, with `--links`, every link on it, which is how you find the course catalog or school
    profile PDF). This works on most sites that return 403 to the normal fetch tool.
 2. PDFs (school profiles, course catalogs, tuition schedules): download with
