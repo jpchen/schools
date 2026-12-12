@@ -53,7 +53,8 @@ fs.mkdirSync(R('dist'), { recursive: true });
 for (const f of fs.readdirSync(R('dist'))) fs.rmSync(R('dist/' + f), { recursive: true, force: true });
 fs.cpSync(R('site'), R('dist'), { recursive: true });
 fs.mkdirSync(R('dist/data/detail'), { recursive: true });
-const generated = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10);
+// The date shown on the page is when the data was last checked, not when the site was built.
+const generated = Object.values(details).flatMap(d => Object.values(d)).map(d => d.verification?.date).filter(d => /^\d{4}-\d\d-\d\d$/.test(d || '')).sort().at(-1);
 fs.writeFileSync(R('dist/data/schools.json'), JSON.stringify({ generated, taxSource: tax.source || null, taxAsOf: tax.asOf || null, states, schools }));
 for (const [code, d] of Object.entries(details)) fs.writeFileSync(R(`dist/data/detail/${code}.json`), JSON.stringify(d));
 const kb = (fs.statSync(R('dist/data/schools.json')).size / 1024).toFixed(0);
