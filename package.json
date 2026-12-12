@@ -5,7 +5,7 @@
   "scripts": {
     "validate": "node scripts/validate.mjs data/research/*.json",
     "map": "node scripts/build-map.mjs",
-    "build": "node scripts/build.mjs",
+    "build": "npm run validate && node scripts/build.mjs",
     "dev": "npm run build && wrangler dev",
     "deploy": "npm run build && wrangler deploy"
   },
