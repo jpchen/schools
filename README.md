@@ -36,4 +36,13 @@ npm run dev          # local preview
 npm run deploy       # build + wrangler deploy to schools.jpchen.com
 ```
 
+## Deploy
+
 Hosting is a static-assets Cloudflare Worker (`wrangler.jsonc`) bound to the custom domain `schools.jpchen.com`.
+Every push to `main` is built and deployed by Cloudflare Workers Builds:
+
+- Build command: `npm run build` (validates every research file first, so bad data fails the build and the live site stays as it was)
+- Deploy command: `npx wrangler deploy`
+- Production branch: `main`
+
+`npm run deploy` does the same thing by hand.
