@@ -348,7 +348,7 @@ function detailHTML(s) {
   const site = safeUrl(s.website);
   const src = d ? d.sources.map(x => { const u = safeUrl(x.url); return u ? `<li><a href="${u}" target="_blank" rel="noopener noreferrer">${esc(x.label || x.url)}</a></li>` : ''; }).join('') : '<li class="muted">Loading…</li>';
   const v = d?.verification;
-  const ver = d ? (v ? `Independently re-checked ${esc(v.date || '')}.${v.confirmed?.length ? ` Confirmed: ${esc(v.confirmed.join(', '))}.` : ''}${v.changes?.length ? ` ${v.changes.length} correction${v.changes.length > 1 ? 's' : ''} made.` : ''}` : 'Not yet independently re-checked.') : '';
+  const ver = d ? (v ? `Independently re-checked against its sources${v.date ? ` on ${fmtDate(v.date)}` : ''}.${v.changes?.length ? ` ${v.changes.length} correction${v.changes.length > 1 ? 's' : ''} made.` : ''}` : 'Not yet independently re-checked.') : '';
   return `<tr class="detail" data-for="${esc(s.id)}"><td colspan="10"><div class="dt">
     <div><h5>Score breakdown</h5>${meters}<p class="muted small" style="margin-top:6px">Amber bars use a fixed value because nothing is published.</p></div>
     <div><h5>About</h5>${d?.highlights ? `<p>${esc(d.highlights)}</p>` : ''}${d?.academicsText ? `<p>${esc(d.academicsText)}</p>` : ''}<ul>${facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>${site ? `<p><a href="${site}" target="_blank" rel="noopener noreferrer">School website ↗</a></p>` : ''}</div>
