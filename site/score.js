@@ -6,13 +6,13 @@ export const CRITERIA = [
   { k: 'A', label: 'Academics', hint: 'Test scores, National Merit, national and state rankings' },
   { k: 'F', label: 'Harvard · Stanford · MIT', hint: 'Students enrolling at the three, per year and per graduate' },
   { k: 'M', label: 'Math ceiling', hint: 'Highest math course a student can take' },
-  { k: 'V', label: 'Boys’ volleyball', hint: 'Varsity program and 2024–26 results' },
+  { k: 'V', label: 'Athletics', hint: 'Alumni on current NCAA Division I rosters, in any sport' },
   { k: 'S', label: 'Small classes', hint: 'Average class size, or student–teacher ratio' },
   { k: 'R', label: 'Music & art', hint: 'Depth of the arts program' },
 ];
 
 // Weight by position in the priority list: the first two count most, and equally; the rest step down.
-// Defaults: academics 5, Harvard/Stanford/MIT 5, math ceiling 4, boys' volleyball 3, music & art 2, small classes 1.
+// Defaults: academics 5, Harvard/Stanford/MIT 5, math ceiling 4, athletics 3, music & art 2, small classes 1.
 export const POSITION_WEIGHTS = [5, 5, 4, 3, 2, 1];
 export const DEFAULT_ORDER = ['A', 'F', 'M', 'V', 'R', 'S'];
 
@@ -33,7 +33,18 @@ export function hsmStats(s) {
   return { total, perYear, rate, partial: parts.some(v => v == null) || !!h.floor, admit: h.kind === 'admit' };
 }
 
-export function components(s, level = 'hs') {
+// Division I: half by number of athletes, half by share of the student body that goes on to play
+// (rosters span about four graduating classes). Square root, so that a few athletes still register.
+export const D1_FULL = { count: 80, share: 0.12 };
+export function d1Score(s) {
+  const n = s.d1?.n || 0;
+  const abs = clamp(n / D1_FULL.count);
+  const students = s.enrollmentHS ?? (s.gradClassSize ? 4 * s.gradClassSize : null);
+  const blend = students ? 0.5 * abs + 0.5 * clamp(n / students / D1_FULL.share) : abs;
+  return Math.sqrt(blend);
+}
+
+export function components(s, level = 'hs', { vbOnly = false } = {}) {
   const out = {};
 
   // Academics: rubric level at mid-band, raised by where a published SAT/ACT average sits inside that band.
@@ -63,9 +74,12 @@ export function components(s, level = 'hs') {
   else if (s.math && s.math.level != null && level !== 'ms') out.M = { v: s.math.level / 5, imputed: false };
   else out.M = { v: 0.4, imputed: true };
 
-  // Boys' volleyball. Unknown counts as none: no program is assumed.
-  const v = s.volleyball || {};
-  out.V = v.level == null ? { v: 0, imputed: true } : { v: v.level / 4, imputed: false };
+  // Athletics. Default: alumni on current Division I rosters. With `vbOnly`: the boys' volleyball level instead,
+  // where unknown counts as none (no program is assumed).
+  if (vbOnly) {
+    const v = s.volleyball || {};
+    out.V = v.level == null ? { v: 0, imputed: true } : { v: v.level / 4, imputed: false };
+  } else out.V = { v: d1Score(s), imputed: false };
 
   // Small classes: 12 or fewer = full marks, 28 = zero. Falls back to student-teacher ratio (6:1 full, 20:1 zero).
   if (s.classSize != null) out.S = { v: clamp((28 - s.classSize) / 16), imputed: false };

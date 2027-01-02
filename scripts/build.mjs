@@ -12,6 +12,9 @@ const readJSON = p => JSON.parse(fs.readFileSync(p, 'utf8'));
 const map = readJSON(R('site/data/map.json'));
 const tax = fs.existsSync(R('data/tax.json')) ? readJSON(R('data/tax.json')) : { states: {} };
 
+// Alumni on Division I rosters, counted from the colleges' own roster pages (see the file's `method`).
+const ath = fs.existsSync(R('data/athletics.json')) ? readJSON(R('data/athletics.json')) : { schools: {} };
+
 const schools = [], details = {}, seen = new Map();
 for (const f of fs.readdirSync(R('data/research')).filter(f => f.endsWith('.json')).sort()) {
   let j;
@@ -31,8 +34,10 @@ for (const f of fs.readdirSync(R('data/research')).filter(f => f.endsWith('.json
     core.admitRate = { pct: core.admitRate?.pct ?? null };
     for (const k of ['math', 'math8', 'volleyball', 'arts']) if (core[k]) core[k] = { ...core[k], source: undefined };
     delete core.confidence;
+    const d1 = ath.schools[s.id];
+    core.d1 = d1 ? { n: d1.n, sports: d1.sports } : { n: 0, sports: [] };
     schools.push(core);
-    (details[s.state] ||= {})[s.id] = { ...more, sources: sources || [], verification: verification || null };
+    (details[s.state] ||= {})[s.id] = { ...more, d1Colleges: d1?.colleges || [], sources: sources || [], d1Sources: d1?.sources || [], verification: verification || null };
   }
 }
 
@@ -55,7 +60,7 @@ fs.cpSync(R('site'), R('dist'), { recursive: true });
 fs.mkdirSync(R('dist/data/detail'), { recursive: true });
 // The date shown on the page is when the data was last checked, not when the site was built.
 const generated = Object.values(details).flatMap(d => Object.values(d)).map(d => d.verification?.date).filter(d => /^\d{4}-\d\d-\d\d$/.test(d || '')).sort().at(-1);
-fs.writeFileSync(R('dist/data/schools.json'), JSON.stringify({ generated, taxSource: tax.source || null, taxAsOf: tax.asOf || null, states, schools }));
+fs.writeFileSync(R('dist/data/schools.json'), JSON.stringify({ generated, athletics: ath.coverage || null, taxSource: tax.source || null, taxAsOf: tax.asOf || null, states, schools }));
 for (const [code, d] of Object.entries(details)) fs.writeFileSync(R(`dist/data/detail/${code}.json`), JSON.stringify(d));
 const kb = (fs.statSync(R('dist/data/schools.json')).size / 1024).toFixed(0);
 console.log(`built dist/: ${schools.length} schools in ${Object.keys(details).length} states, schools.json ${kb} kB`);

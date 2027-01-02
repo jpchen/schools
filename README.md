@@ -11,6 +11,7 @@ data/
   tax.json              top marginal state income tax rates
   selection/<ST>.json   which schools were chosen per state, why, and the state's boys' volleyball context
   research/<ST>-<n>.json  one sourced record per school, with a verification log
+  athletics.json        Division I athletes per school, counted from published college rosters, with roster links
 scripts/
   validate.mjs          schema check for research files
   build-map.mjs         pre-projects state outlines to SVG paths (site/data/map.json)
@@ -21,8 +22,10 @@ site/                   static site: index.html, styles.css, app.js, score.js (t
 ## Scoring
 
 `site/score.js` is the whole model. A school's fit is a weighted average of six 0-1 components
-(academics, Harvard/Stanford/MIT placement, math ceiling, boys' volleyball, small classes, music and art).
-Weights come from the order of the priority list (5, 5, 4, 3, 2, 1 down the list: by default academics 5, Harvard/Stanford/MIT 5, math ceiling 4, boys' volleyball 3, music and art 2, small classes 1) and can be fine-tuned.
+(academics, Harvard/Stanford/MIT placement, math ceiling, athletics, small classes, music and art).
+Weights come from the order of the priority list (5, 5, 4, 3, 2, 1 down the list: by default academics 5, Harvard/Stanford/MIT 5, math ceiling 4, athletics 3, music and art 2, small classes 1) and can be fine-tuned.
+Athletics counts a school's current Division I athletes in any sport (half by number, half by share of students); its
+"Boys' volleyball only" switch scores the boys' volleyball program instead.
 A state's score is the mean fit of its five best schools. State income tax is a filter, never a score input.
 Unpublished data is never estimated: the cell is flagged and the component gets a fixed low value.
 

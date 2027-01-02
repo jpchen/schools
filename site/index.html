@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Best K-12 Schools in America, State by State</title>
-<meta name="description" content="The best public and private schools in every state, ranked together by academics, Harvard / Stanford / MIT placement, math ceiling, class size, arts and boys' volleyball. Re-rank by your own priorities.">
+<meta name="description" content="The best public and private schools in every state, ranked together by academics, Harvard / Stanford / MIT placement, math ceiling, class size, arts and athletics. Re-rank by your own priorities.">
 <meta property="og:title" content="The Best K-12 Schools in America, State by State">
 <meta property="og:description" content="Public and private schools ranked together, with sourced data on every school. Re-rank by your own priorities.">
 <meta property="og:type" content="website">
@@ -143,7 +143,7 @@
           <th data-k="A">Academics</th>
           <th data-k="F">Harvard / Stanford / MIT</th>
           <th data-k="M" id="thMath">Highest math</th>
-          <th data-k="V">Boys' volleyball</th>
+          <th data-k="V" id="thAth">D1 athletes</th>
           <th data-k="S" class="num">Class size</th>
           <th data-k="R">Music &amp; art</th>
         </tr></thead>
@@ -159,7 +159,7 @@
   <div class="cols">
     <div>
       <h3 class="h3">Score</h3>
-      <p>Each school gets a fit score from 0 to 100: a weighted average of six components, each built from published, sourced figures. Academics and Harvard / Stanford / MIT placement carry the most weight by default, equally (5 each), then math ceiling (4), boys' volleyball (3), music and art (2) and small classes (1); reorder or re-weight them above and every ranking on this page updates.</p>
+      <p>Each school gets a fit score from 0 to 100: a weighted average of six components, each built from published, sourced figures. Academics and Harvard / Stanford / MIT placement carry the most weight by default, equally (5 each), then math ceiling (4), athletics (3), music and art (2) and small classes (1); reorder or re-weight them above and every ranking on this page updates.</p>
       <p>A state's score is the average fit of its <b>five best schools</b>. Nothing below fifth place counts, so a state is judged by its ceiling, not its median. State income tax is never part of a score.</p>
     </div>
     <div>
@@ -168,7 +168,8 @@
         <li><b>Academics</b>: 1 to 5 from average SAT / ACT, National Merit semifinalists and national or state rankings.</li>
         <li><b>Harvard, Stanford, MIT</b>: students enrolling, half by count per year (15 a year is full marks) and half by share of the class (10% is full marks). Admit-only figures are discounted 40%.</li>
         <li><b>Math ceiling</b>: 2 is AP Calculus BC, 3 multivariable, 4 multivariable and linear algebra, 5 proof-based courses beyond those.</li>
-        <li><b>Boys' volleyball</b>: 0 none, 1 fields a team, up to 4 for a state finalist in 2024 to 2026.</li>
+        <li><b>Athletics</b>: alumni on current NCAA Division I rosters in any sport, half by number of athletes and half by share of the student body. <span id="d1Note"></span></li>
+        <li><b>Boys' volleyball only</b> (the switch under Athletics): replaces that with the school's own program. 0 none, 1 fields a team, up to 4 for a state finalist in 2024 to 2026.</li>
         <li><b>Small classes</b>: 12 or fewer is full marks, 28 is zero.</li>
         <li><b>Music &amp; art</b>: 1 limited, 2 full program, 3 distinctive.</li>
       </ul>

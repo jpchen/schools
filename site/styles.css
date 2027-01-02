@@ -90,7 +90,7 @@ button { cursor: pointer; }
 .link:hover { text-decoration: underline; }
 
 .prio { list-style: none; margin: 14px 0 0; padding: 0; position: relative; }
-.prio li { display: grid; grid-template-columns: 28px minmax(0, 1fr) 20px; grid-template-areas: "h l w" "h s w"; column-gap: 8px; align-items: center; padding: 8px 6px 6px 2px; border-radius: 10px; background: var(--surface); transition: background .2s, box-shadow .2s; touch-action: pan-y; }
+.prio li { display: grid; grid-template-columns: 28px minmax(0, 1fr) 20px; grid-template-areas: "h l w" "h s w" ". x x"; column-gap: 8px; align-items: center; padding: 8px 6px 6px 2px; border-radius: 10px; background: var(--surface); transition: background .2s, box-shadow .2s; touch-action: pan-y; }
 .prio li + li { border-top: 1px solid var(--rule); }
 .prio li.primary .pl { color: var(--accent); }
 .prio li.drag { box-shadow: var(--shadow); background: var(--accent-soft); z-index: 2; position: relative; border-top-color: transparent; }
@@ -100,6 +100,14 @@ button { cursor: pointer; }
 .prio li.drag .hdl { cursor: grabbing; }
 .prio .pl { grid-area: l; font-size: 14.5px; font-weight: 600; line-height: 1.2; }
 .prio input { grid-area: s; }
+.prio .sw { grid-area: x; display: inline-flex; align-items: center; gap: 8px; justify-self: start; min-height: 32px; font-size: 13px; color: var(--mut); cursor: pointer; }
+.prio .sw input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.prio .sw i { flex: none; width: 32px; height: 18px; border-radius: 9px; background: color-mix(in oklab, var(--mut) 55%, var(--surface)); position: relative; transition: background .2s; }
+.prio .sw i::after { content: ''; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%; background: var(--surface); box-shadow: 0 1px 2px rgb(0 0 0 / .25); transition: transform .2s; }
+.prio .sw input:checked + i { background: var(--accent); }
+.prio .sw input:checked + i::after { transform: translateX(14px); }
+.prio .sw:has(input:checked) { color: var(--ink); }
+.prio .sw input:focus-visible + i { outline: 2px solid var(--accent); outline-offset: 2px; }
 .prio output { grid-area: w; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; font-size: 14px; }
 input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 28px; background: none; margin: 0; cursor: pointer; --p: 50%; }
 input[type=range]::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: linear-gradient(90deg, var(--accent) var(--p), var(--rule) var(--p)); }
@@ -261,3 +269,6 @@ tr.detail td { background: var(--accent-soft); padding: 0 10px 16px; border-bott
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+.dt details { margin-top: 8px; }
+.dt summary { cursor: pointer; font-weight: 600; min-height: 32px; display: list-item; line-height: 32px; }

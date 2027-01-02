@@ -12,7 +12,7 @@ const PAGE = 40;
 
 const S = {
   order: [...DEFAULT_ORDER], weights: {}, taxMin: 0, taxMax: 15,
-  sel: null, lvl: 'hs', ctl: '', gender: '', board: '', span: '', vb: '', q: '',
+  sel: null, lvl: 'hs', ctl: '', gender: '', board: '', span: '', vb: '', q: '', vbOnly: false,
   sortK: 'fit', sortD: -1, limit: PAGE, open: new Set(),
 };
 let DATA, MAP, stateStats = {}, detailCache = {}, hot = null;
@@ -20,15 +20,19 @@ const resetWeights = () => { S.order.forEach((k, i) => (S.weights[k] = POSITION_
 resetWeights();
 
 /* ---------- data ---------- */
+const scoreAll = () => { for (const s of DATA.schools) s._c = { hs: components(s, 'hs', S), ms: components(s, 'ms', S), es: components(s, 'es', S) }; };
+const labelOf = k => (k === 'V' && S.vbOnly ? 'Boys’ volleyball' : CRITERIA.find(c => c.k === k).label);
 async function load() {
   const [d, m] = await Promise.all([fetch('data/schools.json').then(r => r.json()), fetch('data/map.json').then(r => r.json())]);
   DATA = d; MAP = m;
   DATA.states.DC.name = 'Washington, DC';
-  for (const s of DATA.schools) s._c = { hs: components(s, 'hs'), ms: components(s, 'ms'), es: components(s, 'es') };
+  scoreAll();
   const nStates = new Set(DATA.schools.map(s => s.state).filter(c => c !== 'DC')).size;
   const nPub = DATA.schools.filter(s => s.control === 'public').length;
-  $('lede').textContent = `${DATA.schools.length} schools in ${nStates} states and DC: ${DATA.schools.length - nPub} private and ${nPub} public, ranked together on academics, Harvard / Stanford / MIT placement, math ceiling, class size, arts and boys’ volleyball. Every figure is sourced. Reorder the priorities and the whole map re-ranks.`;
+  $('lede').textContent = `${DATA.schools.length} schools in ${nStates} states and DC: ${DATA.schools.length - nPub} private and ${nPub} public, ranked together on academics, Harvard / Stanford / MIT placement, math ceiling, class size, arts and athletics. Every figure is sourced. Reorder the priorities and the whole map re-ranks.`;
   $('compiled').textContent = `Research compiled ${fmtDate(DATA.generated)}. Tax rates: top marginal state rate on wage income${DATA.taxAsOf ? ', ' + DATA.taxAsOf : ''}.`;
+  const at = DATA.athletics;
+  if (at) $('d1Note').textContent = `Counted from ${at.teams.toLocaleString()} current team rosters at ${at.collegesRead} of ${at.collegesTotal} Division I colleges, read ${fmtDate(at.asOf)}, matching each athlete’s listed high school and hometown.${at.notRead.length ? ` Not readable: ${at.notRead.join(', ')}.` : ''} Some athletes list no high school, so counts are a floor.`;
   buildMap(); buildPrio(); bind();
   const h = location.hash.slice(1).toUpperCase();
   if (DATA.states[h]) S.sel = h;
@@ -173,12 +177,12 @@ const taxShort = t => (!t || t.rate == null ? '' : `${+t.rate.toFixed(2)}%`);
 const GRIP = '<svg width="12" height="18" viewBox="0 0 12 18" fill="currentColor" aria-hidden="true"><circle cx="3" cy="3" r="1.6"/><circle cx="9" cy="3" r="1.6"/><circle cx="3" cy="9" r="1.6"/><circle cx="9" cy="9" r="1.6"/><circle cx="3" cy="15" r="1.6"/><circle cx="9" cy="15" r="1.6"/></svg>';
 function buildPrio() {
   const ol = $('prio');
-  ol.innerHTML = S.order.map(k => { const c = CRITERIA.find(c => c.k === k); return `<li data-k="${k}" title="${esc(c.hint)}"><button class="hdl" type="button" aria-label="Reorder ${esc(c.label)}. Use arrow keys to move.">${GRIP}</button><span class="pl">${esc(c.label)}</span><input type="range" min="0" max="5" step="1" aria-label="${esc(c.label)} weight"><output></output></li>`; }).join('');
+  ol.innerHTML = S.order.map(k => { const c = CRITERIA.find(c => c.k === k); return `<li data-k="${k}" title="${esc(c.hint)}"><button class="hdl" type="button" aria-label="Reorder ${esc(c.label)}. Use arrow keys to move.">${GRIP}</button><span class="pl">${esc(c.label)}</span><input type="range" min="0" max="5" step="1" aria-label="${esc(c.label)} weight"><output></output>${k === 'V' ? '<label class="sw"><input type="checkbox" role="switch" id="vbOnly"><i aria-hidden="true"></i>Boys’ volleyball only</label>' : ''}</li>`; }).join('');
   syncPrio();
 }
 function syncPrio() {
   [...$('prio').children].forEach((li, i) => {
-    const w = S.weights[li.dataset.k], inp = li.querySelector('input');
+    const w = S.weights[li.dataset.k], inp = li.querySelector('input[type=range]');
     inp.value = w; inp.style.setProperty('--p', w * 20 + '%');
     li.querySelector('output').textContent = w;
     li.classList.toggle('primary', i < 2 && w === Math.max(...Object.values(S.weights)) && w > 0);
@@ -230,11 +234,13 @@ function bindPrio() {
     if (moveItem(h.closest('li'), e.key === 'ArrowUp' ? -1 : 1)) { commitOrder(); h.focus(); }
   });
   ol.addEventListener('input', e => {
-    const li = e.target.closest('li'); if (!li) return;
+    const li = e.target.closest('li'); if (!li || e.target.type !== 'range') return;
     S.weights[li.dataset.k] = +e.target.value; syncPrio(); schedule();
   });
-  $('resetW').addEventListener('click', () => { S.order = [...DEFAULT_ORDER]; resetWeights(); flipPrioTo(S.order); update(); });
+  $('vbOnly').addEventListener('change', e => setVbOnly(e.target.checked));
+  $('resetW').addEventListener('click', () => { if (S.vbOnly) { $('vbOnly').checked = false; S.vbOnly = false; scoreAll(); } S.order = [...DEFAULT_ORDER]; resetWeights(); flipPrioTo(S.order); update(); });
 }
+function setVbOnly(on) { S.vbOnly = on; scoreAll(); update(); }
 function flipPrioTo(order) {
   const ol = $('prio'), tops = new Map([...ol.children].map(li => [li, li.offsetTop]));
   order.forEach(k => ol.appendChild(ol.querySelector(`[data-k="${k}"]`)));
@@ -270,7 +276,7 @@ const sortVal = {
   rank: s => -s._fit, fit: s => s._fit, name: s => s.name,
   tuition: s => (s.control === 'public' ? 0 : s.tuition?.day ?? s.tuition?.boarding ?? null),
   A: s => (s._c.hs.A.imputed ? null : s._c.hs.A.v), F: s => { const h = hsmStats(s); return h ? h.perYear : null; },
-  M: s => (S.lvl === 'ms' ? s.math8?.level : s.math?.level) ?? null, V: s => s.volleyball?.level ?? null,
+  M: s => (S.lvl === 'ms' ? s.math8?.level : s.math?.level) ?? null, V: s => (S.vbOnly ? s.volleyball?.level ?? null : s.d1?.n ?? 0),
   S: s => (s.classSize != null ? -s.classSize : s.studentTeacherRatio != null ? -s.studentTeacherRatio - 100 : null), R: s => s.arts?.level ?? null,
 };
 function tuitionCell(s) {
@@ -301,6 +307,12 @@ function mathCell(s) {
   if (m.level == null) return none('Catalog not found');
   return `${pips(m.level, 5)}<span class="txt">${esc(m.courses || '')}${m.via ? ` <span class="muted">(${esc(m.via)})</span>` : ''}</span>`;
 }
+function d1Cell(s) {
+  const d = s.d1;
+  if (!d?.n) return '<span class="muted txt">None found on current rosters</span>';
+  const more = d.sports.length - 3;
+  return `<b>${d.n}</b> <span class="muted">on D1 rosters</span><span class="sub">${esc(d.sports.slice(0, 3).map(([k, n]) => `${k} ${n}`).join(' · '))}${more > 0 ? ` · ${more} more` : ''}</span>`;
+}
 function vbCell(s) {
   const v = s.volleyball || {};
   if (v.level == null) return none('Could not confirm a team');
@@ -325,13 +337,13 @@ function rowHTML(s) {
     <td class="cell" data-l="Academics"><div>${acadCell(s)}</div></td>
     <td class="cell" data-l="Harvard / Stanford / MIT"><div>${hsmCell(s)}</div></td>
     <td class="cell" data-l="${S.lvl === 'ms' ? '8th-grade math' : 'Highest math'}"><div>${mathCell(s)}</div></td>
-    <td class="cell" data-l="Boys’ volleyball"><div>${vbCell(s)}</div></td>
+    <td class="cell" data-l="${S.vbOnly ? 'Boys’ volleyball' : 'D1 athletes'}"><div>${S.vbOnly ? vbCell(s) : d1Cell(s)}</div></td>
     <td class="num cs" data-l="Class size"><div>${classCell(s)}</div></td>
     <td class="cell" data-l="Music &amp; art"><div>${artsCell(s)}</div></td></tr>${open ? detailHTML(s) : ''}`;
 }
 function detailHTML(s) {
   const c = s._c[S.lvl], d = detailCache[s.state]?.[s.id];
-  const meters = S.order.map(k => `<div class="meter${c[k].imputed ? ' imputed' : ''}"><span>${esc(CRITERIA.find(x => x.k === k).label)}</span><u><i style="width:${(c[k].v * 100).toFixed(0)}%"></i></u><em>${(c[k].v * 100).toFixed(0)}</em></div>`).join('');
+  const meters = S.order.map(k => `<div class="meter${c[k].imputed ? ' imputed' : ''}"><span>${esc(labelOf(k))}</span><u><i style="width:${(c[k].v * 100).toFixed(0)}%"></i></u><em>${(c[k].v * 100).toFixed(0)}</em></div>`).join('');
   const a = s.academics || {}, facts = [];
   if (s.selective) facts.push(`Admission: ${s.selective}`);
   if (s.enrollment) facts.push(`${s.enrollment.toLocaleString()} students${s.enrollmentHS ? ` (${s.enrollmentHS.toLocaleString()} in grades 9-12)` : ''}`);
@@ -344,15 +356,20 @@ function detailHTML(s) {
   if (s.hasMS && s.math8?.text && S.lvl !== 'ms') facts.push(`8th-grade math: ${s.math8.text}`);
   if (d?.tuitionNote) facts.push(`Tuition note: ${d.tuitionNote}`);
   if (d?.hsmNote) facts.push(`College counts: ${d.hsmNote}`);
+  if (s.d1?.n) facts.push(`Division I athletes by sport: ${s.d1.sports.map(([k, n]) => `${k} ${n}`).join(', ')}`);
+  if (d?.d1Colleges?.length) facts.push(`Playing at: ${d.d1Colleges.map(([c, n]) => (n > 1 ? `${c} (${n})` : c)).join(', ')}`);
+  if (s.volleyball?.text) facts.push(`Boys’ volleyball: ${s.volleyball.text}`);
   if (s.dated?.length) facts.push(`Older data: ${s.dated.join(', ')}`);
   const site = safeUrl(s.website);
-  const src = d ? d.sources.map(x => { const u = safeUrl(x.url); return u ? `<li><a href="${u}" target="_blank" rel="noopener noreferrer">${esc(x.label || x.url)}</a></li>` : ''; }).join('') : '<li class="muted">Loading…</li>';
+  const links = list => list.map(x => { const u = safeUrl(x.url); return u ? `<li><a href="${u}" target="_blank" rel="noopener noreferrer">${esc(x.label || x.url)}</a></li>` : ''; }).join('');
+  const src = d ? links(d.sources) : '<li class="muted">Loading…</li>';
+  const rosters = d?.d1Sources?.length ? `<details><summary>${d.d1Sources.length} Division I team roster${d.d1Sources.length > 1 ? 's' : ''}</summary><ul>${links(d.d1Sources)}</ul></details>` : '';
   const v = d?.verification;
   const ver = d ? (v ? `Independently re-checked against its sources${v.date ? ` on ${fmtDate(v.date)}` : ''}.${v.changes?.length ? ` ${v.changes.length} correction${v.changes.length > 1 ? 's' : ''} made.` : ''}` : 'Not yet independently re-checked.') : '';
   return `<tr class="detail" data-for="${esc(s.id)}"><td colspan="10"><div class="dt">
     <div><h5>Score breakdown</h5>${meters}<p class="muted small" style="margin-top:6px">Amber bars use a fixed value because nothing is published.</p></div>
     <div><h5>About</h5>${d?.highlights ? `<p>${esc(d.highlights)}</p>` : ''}${d?.academicsText ? `<p>${esc(d.academicsText)}</p>` : ''}<ul>${facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>${site ? `<p><a href="${site}" target="_blank" rel="noopener noreferrer">School website ↗</a></p>` : ''}</div>
-    <div><h5>Sources</h5><ul>${src}</ul><p class="muted small" style="margin-top:6px">${ver}</p></div></div></td></tr>`;
+    <div><h5>Sources</h5><ul>${src}</ul>${rosters}<p class="muted small" style="margin-top:6px">${ver}</p></div></div></td></tr>`;
 }
 async function toggleRow(id, forceOpen) {
   const s = DATA.schools.find(x => x.id === id); if (!s) return;
@@ -378,7 +395,7 @@ function paintExplorer() {
     const t = st.tax;
     if (t && t.rate != null) facts.push([t.rate === 0 ? 'No income tax' : `${+t.rate.toFixed(2)}%`, `${t.rate === 0 ? 'on wages' : `top marginal income tax rate${t.starts ? `, over ${money(t.starts)}` : ''}`}${t.year ? ` (${t.year})` : ''}`]);
     const v = st.volleyball;
-    if (v && typeof v === 'object') facts.push([v.sanctioned ? 'Sanctioned' : 'Not sanctioned', `Boys’ volleyball as a state high school sport${v.association ? ` (${v.association})` : ''}${v.season ? `. Season: ${v.season}` : ''}`]);
+    if (S.vbOnly && v && typeof v === 'object') facts.push([v.sanctioned ? 'Sanctioned' : 'Not sanctioned', `Boys’ volleyball as a state high school sport${v.association ? ` (${v.association})` : ''}${v.season ? `. Season: ${v.season}` : ''}`]);
     facts.push([String(rows.length), `${lvlName} researched here: ${rows.filter(s => s.control === 'private').length} private, ${rows.filter(s => s.control === 'public').length} public`]);
   }
   const fKey = JSON.stringify(facts);
@@ -388,6 +405,7 @@ function paintExplorer() {
   $('rankNote').textContent = rows.length > 10 ? `Top 10 of ${rows.length} shown` : '';
   $('count').textContent = `${rows.length} ${rows.length === 1 ? 'school' : 'schools'}`;
   $('thMath').textContent = S.lvl === 'ms' ? '8th-grade math' : 'Highest math';
+  $('thAth').textContent = S.vbOnly ? 'Boys’ volleyball' : 'D1 athletes';
   rowsCache = rows;
   paintTable();
 }
